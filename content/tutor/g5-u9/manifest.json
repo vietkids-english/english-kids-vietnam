@@ -1,0 +1,34 @@
+{
+  "id": "tutor-g5-u9",
+  "strand": "B",
+  "level": "g5",
+  "title": "Mr. Mia · Unit 9 · Our outdoor activities",
+  "titleVi": "Thầy Mía · Lớp 5 Unit 9 · Hoạt động ngoài trời",
+  "version": "0.4.1",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Hội thoại rẽ nhánh, đố vui, truyện chọn nhánh và hát theo cho Thầy Mía 2.0 (chạy trong máy). Tự soạn.",
+  "bundle": "v",
+  "path": "tutor/g5-u9",
+  "bytes": 2614311,
+  "files": [
+    {
+      "path": "tutor.json",
+      "bytes": 40855,
+      "sha": "cde4ef8772345ab3"
+    },
+    {
+      "path": "v.bin",
+      "bytes": 2564548,
+      "sha": "e47d3e01a8ff7b11"
+    },
+    {
+      "path": "v.json",
+      "bytes": 8908,
+      "sha": "5f37057367f7ca15"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

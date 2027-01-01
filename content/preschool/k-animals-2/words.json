@@ -1,0 +1,82 @@
+[
+ {
+  "id": "lion",
+  "en": "lion",
+  "vi": "con sư tử",
+  "img": "img/e-1f981.webp",
+  "audio": "audio/w-lion.mp3",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "tiger",
+  "en": "tiger",
+  "vi": "con hổ",
+  "img": "img/e-1f42f.webp",
+  "audio": "audio/w-tiger.mp3",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "elephant",
+  "en": "elephant",
+  "vi": "con voi",
+  "img": "🐘",
+  "audio": "audio/w-elephant.mp3",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "monkey",
+  "en": "monkey",
+  "vi": "con khỉ",
+  "img": "img/e-1f412.webp",
+  "audio": "audio/w-monkey.mp3",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "giraffe",
+  "en": "giraffe",
+  "vi": "con hươu cao cổ",
+  "img": "img/e-1f992.webp",
+  "audio": "audio/w-giraffe.mp3",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "zebra",
+  "en": "zebra",
+  "vi": "con ngựa vằn",
+  "img": "img/e-1f993.webp",
+  "audio": "audio/w-zebra.mp3",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "bear",
+  "en": "bear",
+  "vi": "con gấu",
+  "img": "img/e-1f43b.webp",
+  "audio": "audio/w-bear.mp3",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "crocodile",
+  "en": "crocodile",
+  "vi": "con cá sấu",
+  "img": "img/e-1f40a.webp",
+  "audio": "audio/w-crocodile.mp3",
+  "tags": [
+   "animals"
+  ]
+ }
+]

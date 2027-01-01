@@ -1,0 +1,453 @@
+{
+ "id": "k-school",
+ "strand": "A",
+ "level": "k",
+ "title": "My school",
+ "titleVi": "Trường mầm non",
+ "emoji": "🏫",
+ "parentTip": "Bố mẹ chơi cùng con: tập chào \"Good morning, teacher!\" trước khi đến lớp. Chiều đón con, hỏi \"Did you sing today?\".",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-teacher",
+     "type": "flashcard",
+     "word": "teacher",
+     "vi": "cô giáo",
+     "img": "👩‍🏫",
+     "audio": "audio/w-teacher.mp3"
+    },
+    {
+     "id": "fl-friend",
+     "type": "flashcard",
+     "word": "friend",
+     "vi": "bạn",
+     "img": "🧑‍🤝‍🧑",
+     "audio": "audio/w-friend.mp3"
+    },
+    {
+     "id": "fl-book",
+     "type": "flashcard",
+     "word": "book",
+     "vi": "quyển sách",
+     "img": "img/e-1f4d8.webp",
+     "audio": "audio/w-book.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-friend.mp3",
+     "choices": [
+      {
+       "img": "👩‍🏫"
+      },
+      {
+       "img": "🧑‍🤝‍🧑"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-crayon",
+     "type": "flashcard",
+     "word": "crayon",
+     "vi": "bút sáp",
+     "img": "img/e-1f58d.webp",
+     "audio": "audio/w-crayon.mp3"
+    },
+    {
+     "id": "fl-bag",
+     "type": "flashcard",
+     "word": "bag",
+     "vi": "cặp",
+     "img": "img/e-1f392.webp",
+     "audio": "audio/w-bag.mp3"
+    },
+    {
+     "id": "fl-chair",
+     "type": "flashcard",
+     "word": "chair",
+     "vi": "cái ghế",
+     "img": "img/e-1fa91.webp",
+     "audio": "audio/w-chair.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-chair.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f392.webp"
+      },
+      {
+       "img": "img/e-1fa91.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-sing",
+     "type": "flashcard",
+     "word": "sing",
+     "vi": "hát",
+     "img": "🎤",
+     "audio": "audio/w-sing.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Good morning, teacher!",
+     "audio": "audio/s1.mp3",
+     "img": "👩‍🏫"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Hello, friend!",
+     "audio": "audio/s2.mp3",
+     "img": "👋"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "My bag.",
+     "audio": "audio/s3.mp3",
+     "img": "img/e-1f392.webp"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Let's sing!",
+     "audio": "audio/s4.mp3",
+     "img": "🎤"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Goodbye!",
+     "audio": "audio/s5.mp3",
+     "img": "🤚"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "🪑",
+     "text": "Sit down, please!",
+     "audio": "audio/t1.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🧍",
+     "text": "Stand up, please!",
+     "audio": "audio/t2.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-3",
+     "emoji": "🎤",
+     "text": "Sing and dance!",
+     "audio": "audio/t3.mp3",
+     "move": "spin"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🤫",
+     "text": "Be quiet! Shh!",
+     "audio": "audio/t4.mp3",
+     "move": "waddle"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "choice",
+     "prompt": "Where is the book?",
+     "promptVi": "Quyển sách đâu?",
+     "audio": "audio/q-where.mp3",
+     "choices": [
+      {
+       "img": "👩‍🏫"
+      },
+      {
+       "img": "img/e-1f392.webp"
+      },
+      {
+       "img": "img/e-1f4d8.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "pl-2",
+     "type": "find",
+     "scene": "room",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "teacher",
+       "img": "👩‍🏫",
+       "audio": "audio/w-teacher.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the teacher!",
+        "audio": "audio/w-teacher.mp3"
+       }
+      },
+      {
+       "word": "friend",
+       "img": "🧑‍🤝‍🧑",
+       "audio": "audio/w-friend.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the friend!",
+        "audio": "audio/w-friend.mp3"
+       }
+      },
+      {
+       "word": "book",
+       "img": "img/e-1f4d8.webp",
+       "audio": "audio/w-book.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the book!",
+        "audio": "audio/w-book.mp3"
+       }
+      },
+      {
+       "word": "crayon",
+       "img": "img/e-1f58d.webp",
+       "audio": "audio/w-crayon.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the crayon!",
+        "audio": "audio/w-crayon.mp3"
+       }
+      },
+      {
+       "word": "bag",
+       "img": "img/e-1f392.webp",
+       "audio": "audio/w-bag.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the bag!",
+        "audio": "audio/w-bag.mp3"
+       }
+      },
+      {
+       "word": "chair",
+       "img": "img/e-1fa91.webp",
+       "audio": "audio/w-chair.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the chair!",
+        "audio": "audio/w-chair.mp3"
+       }
+      },
+      {
+       "word": "sing",
+       "img": "🎤",
+       "audio": "audio/w-sing.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the sing!",
+        "audio": "audio/w-sing.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "count",
+     "prompt": "How many crayons?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "img/e-1f58d.webp",
+     "n": 5,
+     "choices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "sort",
+     "prompt": "School or home?",
+     "promptVi": "Ở trường hay ở nhà?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "🏫 school",
+      "🏠 home"
+     ],
+     "items": [
+      {
+       "img": "👩‍🏫",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f6cf.webp",
+       "bin": 1
+      },
+      {
+       "img": "img/e-1f58d.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f6c1.webp",
+       "bin": 1
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "shop",
+     "seller": "👩‍🏫",
+     "basket": "🎒",
+     "stall": [
+      {
+       "word": "book",
+       "img": "img/e-1f4d8.webp",
+       "audio": "audio/w-book.mp3"
+      },
+      {
+       "word": "crayon",
+       "img": "img/e-1f58d.webp",
+       "audio": "audio/w-crayon.mp3"
+      },
+      {
+       "word": "bag",
+       "img": "img/e-1f392.webp",
+       "audio": "audio/w-bag.mp3"
+      },
+      {
+       "word": "chair",
+       "img": "img/e-1fa91.webp",
+       "audio": "audio/w-chair.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "bag",
+       "audio": "audio/w-bag.mp3",
+       "want": [
+        "bag"
+       ]
+      },
+      {
+       "say": "crayon",
+       "audio": "audio/w-crayon.mp3",
+       "want": [
+        "crayon"
+       ]
+      },
+      {
+       "say": "book",
+       "audio": "audio/w-book.mp3",
+       "want": [
+        "book"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "My teacher.",
+     "promptVi": "Cô giáo của con.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f392.webp"
+      },
+      {
+       "img": "🧑‍🤝‍🧑"
+      },
+      {
+       "img": "👩‍🏫"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "My friend.",
+     "promptVi": "Bạn của con.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f392.webp"
+      },
+      {
+       "img": "img/e-1f58d.webp"
+      },
+      {
+       "img": "🧑‍🤝‍🧑"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I like books.",
+     "promptVi": "Con thích sách.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I",
+      "like",
+      "books 📘"
+     ]
+    }
+   ]
+  }
+ ]
+}

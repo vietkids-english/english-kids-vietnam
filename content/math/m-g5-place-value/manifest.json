@@ -1,0 +1,129 @@
+{
+  "id": "m-g5-place-value",
+  "strand": "C",
+  "level": "g5",
+  "title": "Place value review",
+  "titleVi": "Ôn số tự nhiên",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "decimal-space-station",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g5-place-value",
+  "bytes": 366446,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 630,
+      "sha": "596ad38f9283b2ff"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 68109,
+      "sha": "1c775dbd00107ff3"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 21357,
+      "sha": "c2010288f2938e6e"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 16077,
+      "sha": "2020bf3f361e92a7"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 12141,
+      "sha": "1de1285a90319437"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 10029,
+      "sha": "6d28da22399dfb8f"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 15405,
+      "sha": "f0efcf93a2b08695"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 23949,
+      "sha": "1c2f62de8eb0d352"
+    },
+    {
+      "path": "audio/q-ch-3.mp3",
+      "bytes": 16461,
+      "sha": "ee511ec8ad60de85"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 13196,
+      "sha": "271218bdc6760528"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 15981,
+      "sha": "37fa59f9675b204a"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 14541,
+      "sha": "660359e2f1b66197"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 12717,
+      "sha": "e7ee9b3157eb0494"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 10797,
+      "sha": "6357b2b4905618bf"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 39981,
+      "sha": "ca07f426ac45a607"
+    },
+    {
+      "path": "audio/w-billion.mp3",
+      "bytes": 9164,
+      "sha": "e6652a9ccc0bc30e"
+    },
+    {
+      "path": "audio/w-divisible-by.mp3",
+      "bytes": 13772,
+      "sha": "a3da67021ff87c00"
+    },
+    {
+      "path": "audio/w-even-number.mp3",
+      "bytes": 11756,
+      "sha": "8bbf12db6e79513f"
+    },
+    {
+      "path": "audio/w-million.mp3",
+      "bytes": 10460,
+      "sha": "81284c66d603a7c0"
+    },
+    {
+      "path": "audio/w-odd-number.mp3",
+      "bytes": 10892,
+      "sha": "0e7d43f271037ae5"
+    },
+    {
+      "path": "audio/w-place-value.mp3",
+      "bytes": 12332,
+      "sha": "c812e4a70c967e69"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6699,
+      "sha": "ff81f4a0bd788591"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

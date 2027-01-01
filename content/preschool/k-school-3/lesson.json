@@ -1,0 +1,448 @@
+{
+ "id": "k-school-3",
+ "strand": "A",
+ "level": "k",
+ "title": "My school day",
+ "titleVi": "Một ngày ở trường",
+ "emoji": "📖",
+ "parentTip": "Bố mẹ chơi cùng con: chiều đón con, hỏi \"Did you have lunch? Did you nap?\". Đọc truyện trước giờ ngủ và nói \"Story time!\".",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-read",
+     "type": "flashcard",
+     "word": "read",
+     "vi": "đọc sách",
+     "img": "img/e-1f4d6.webp",
+     "audio": "audio/w-read.mp3"
+    },
+    {
+     "id": "fl-write",
+     "type": "flashcard",
+     "word": "write",
+     "vi": "viết",
+     "img": "✍️",
+     "audio": "audio/w-write.mp3"
+    },
+    {
+     "id": "fl-play",
+     "type": "flashcard",
+     "word": "play",
+     "vi": "chơi",
+     "img": "img/e-1f938.webp",
+     "audio": "audio/w-play.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-read.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f4d6.webp"
+      },
+      {
+       "img": "img/e-1f938.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-lunch",
+     "type": "flashcard",
+     "word": "lunch",
+     "vi": "bữa trưa",
+     "img": "img/e-1f371.webp",
+     "audio": "audio/w-lunch.mp3"
+    },
+    {
+     "id": "fl-nap",
+     "type": "flashcard",
+     "word": "nap",
+     "vi": "ngủ trưa",
+     "img": "😴",
+     "audio": "audio/w-nap.mp3"
+    },
+    {
+     "id": "fl-story",
+     "type": "flashcard",
+     "word": "story",
+     "vi": "nghe kể chuyện",
+     "img": "img/e-1f4da.webp",
+     "audio": "audio/w-story.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-story.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f4da.webp"
+      },
+      {
+       "img": "img/e-1f371.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-go-home",
+     "type": "flashcard",
+     "word": "go home",
+     "vi": "về nhà",
+     "img": "img/e-1f3e0.webp",
+     "audio": "audio/w-go-home.mp3"
+    },
+    {
+     "id": "fl-draw",
+     "type": "flashcard",
+     "word": "draw",
+     "vi": "vẽ tranh",
+     "img": "img/e-1f3a8.webp",
+     "audio": "audio/w-draw.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Let's read!",
+     "audio": "audio/s1.mp3",
+     "img": "img/e-1f4d6.webp"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Lunch time!",
+     "audio": "audio/s2.mp3",
+     "img": "img/e-1f371.webp"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Nap time. Shh!",
+     "audio": "audio/s3.mp3",
+     "img": "😴"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Story time!",
+     "audio": "audio/s4.mp3",
+     "img": "img/e-1f4da.webp"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Time to go home!",
+     "audio": "audio/s5.mp3",
+     "img": "img/e-1f3e0.webp"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "📖",
+     "text": "Open your book like this!",
+     "audio": "audio/t1.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🤸",
+     "text": "Play time! Run and jump!",
+     "audio": "audio/t2.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-3",
+     "emoji": "😴",
+     "text": "Nap time! Close your eyes. Shh!",
+     "audio": "audio/t3.mp3",
+     "move": "waddle"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🏠",
+     "text": "Wave goodbye and go home!",
+     "audio": "audio/t4.mp3",
+     "move": "fly"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f371.webp"
+       },
+       "right": "lunch",
+       "audio": "audio/w-lunch.mp3"
+      },
+      {
+       "left": {
+        "img": "😴"
+       },
+       "right": "nap",
+       "audio": "audio/w-nap.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f4da.webp"
+       },
+       "right": "story",
+       "audio": "audio/w-story.mp3"
+      }
+     ]
+    },
+    {
+     "id": "pl-2",
+     "type": "count",
+     "prompt": "How many books?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "img/e-1f4da.webp",
+     "n": 4,
+     "choices": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "find",
+     "scene": "room",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "read",
+       "img": "img/e-1f4d6.webp",
+       "audio": "audio/w-read.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the read!",
+        "audio": "audio/w-read.mp3"
+       }
+      },
+      {
+       "word": "write",
+       "img": "✍️",
+       "audio": "audio/w-write.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the write!",
+        "audio": "audio/w-write.mp3"
+       }
+      },
+      {
+       "word": "play",
+       "img": "img/e-1f938.webp",
+       "audio": "audio/w-play.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the play!",
+        "audio": "audio/w-play.mp3"
+       }
+      },
+      {
+       "word": "lunch",
+       "img": "img/e-1f371.webp",
+       "audio": "audio/w-lunch.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the lunch!",
+        "audio": "audio/w-lunch.mp3"
+       }
+      },
+      {
+       "word": "nap",
+       "img": "😴",
+       "audio": "audio/w-nap.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the nap!",
+        "audio": "audio/w-nap.mp3"
+       }
+      },
+      {
+       "word": "story",
+       "img": "img/e-1f4da.webp",
+       "audio": "audio/w-story.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the story!",
+        "audio": "audio/w-story.mp3"
+       }
+      },
+      {
+       "word": "go home",
+       "img": "img/e-1f3e0.webp",
+       "audio": "audio/w-go-home.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the go home!",
+        "audio": "audio/w-go-home.mp3"
+       }
+      },
+      {
+       "word": "draw",
+       "img": "img/e-1f3a8.webp",
+       "audio": "audio/w-draw.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the draw!",
+        "audio": "audio/w-draw.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "sort",
+     "prompt": "Eat or sleep?",
+     "promptVi": "Để ăn hay để ngủ?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "🍱 eat",
+      "😴 sleep"
+     ],
+     "items": [
+      {
+       "img": "img/e-1f35a.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f6cf.webp",
+       "bin": 1
+      },
+      {
+       "img": "img/e-1f944.webp",
+       "bin": 0
+      },
+      {
+       "img": "🌙",
+       "bin": 1
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "listen",
+     "audio": "audio/w-write.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f371.webp"
+      },
+      {
+       "img": "img/e-1f3a8.webp"
+      },
+      {
+       "img": "✍️"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "I can read.",
+     "promptVi": "Con đọc được.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "😴"
+      },
+      {
+       "img": "img/e-1f3a8.webp"
+      },
+      {
+       "img": "img/e-1f4d6.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Lunch time.",
+     "promptVi": "Đến giờ ăn trưa.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f938.webp"
+      },
+      {
+       "img": "img/e-1f371.webp"
+      },
+      {
+       "img": "img/e-1f4da.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I can write.",
+     "promptVi": "Con viết được.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I",
+      "can",
+      "write ✍️"
+     ]
+    }
+   ]
+  }
+ ]
+}

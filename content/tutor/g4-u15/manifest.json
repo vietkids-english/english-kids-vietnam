@@ -1,0 +1,34 @@
+{
+  "id": "tutor-g4-u15",
+  "strand": "B",
+  "level": "g4",
+  "title": "Mr. Mia · Unit 15 · My family's weekend",
+  "titleVi": "Thầy Mía · Lớp 4 Unit 15 · Cuối tuần của gia đình em",
+  "version": "0.4.1",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Hội thoại rẽ nhánh, đố vui, truyện chọn nhánh và hát theo cho Thầy Mía 2.0 (chạy trong máy). Tự soạn.",
+  "bundle": "v",
+  "path": "tutor/g4-u15",
+  "bytes": 2744133,
+  "files": [
+    {
+      "path": "tutor.json",
+      "bytes": 38053,
+      "sha": "4e678a619c528e2d"
+    },
+    {
+      "path": "v.bin",
+      "bytes": 2696144,
+      "sha": "2e8c41fdc7073396"
+    },
+    {
+      "path": "v.json",
+      "bytes": 9936,
+      "sha": "69c28cfc585d42ba"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

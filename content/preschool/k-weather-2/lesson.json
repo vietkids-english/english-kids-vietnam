@@ -1,0 +1,492 @@
+{
+ "id": "k-weather-2",
+ "strand": "A",
+ "level": "k",
+ "title": "Clothes",
+ "titleVi": "Quần áo",
+ "emoji": "👕",
+ "parentTip": "Bố mẹ chơi cùng con: lúc mặc đồ gọi tên \"T-shirt, shorts, socks\". Hỏi \"Is it hot or cold? What do you wear?\".",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-hat",
+     "type": "flashcard",
+     "word": "hat",
+     "vi": "cái mũ",
+     "img": "img/e-1f452.webp",
+     "audio": "audio/w-hat.mp3"
+    },
+    {
+     "id": "fl-coat",
+     "type": "flashcard",
+     "word": "coat",
+     "vi": "áo khoác",
+     "img": "img/e-1f9e5.webp",
+     "audio": "audio/w-coat.mp3"
+    },
+    {
+     "id": "fl-t-shirt",
+     "type": "flashcard",
+     "word": "T-shirt",
+     "vi": "áo phông",
+     "img": "img/e-1f455.webp",
+     "audio": "audio/w-t-shirt.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-hat.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f452.webp"
+      },
+      {
+       "img": "img/e-1f455.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-shorts",
+     "type": "flashcard",
+     "word": "shorts",
+     "vi": "quần đùi",
+     "img": "img/e-1fa73.webp",
+     "audio": "audio/w-shorts.mp3"
+    },
+    {
+     "id": "fl-dress",
+     "type": "flashcard",
+     "word": "dress",
+     "vi": "cái váy",
+     "img": "img/e-1f457.webp",
+     "audio": "audio/w-dress.mp3"
+    },
+    {
+     "id": "fl-shoes",
+     "type": "flashcard",
+     "word": "shoes",
+     "vi": "đôi giày",
+     "img": "img/e-1f45f.webp",
+     "audio": "audio/w-shoes.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-shorts.mp3",
+     "choices": [
+      {
+       "img": "img/e-1fa73.webp"
+      },
+      {
+       "img": "img/e-1f45f.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-socks",
+     "type": "flashcard",
+     "word": "socks",
+     "vi": "đôi tất",
+     "img": "img/e-1f9e6.webp",
+     "audio": "audio/w-socks.mp3"
+    },
+    {
+     "id": "fl-scarf",
+     "type": "flashcard",
+     "word": "scarf",
+     "vi": "khăn quàng cổ",
+     "img": "img/e-1f9e3.webp",
+     "audio": "audio/w-scarf.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Put on your hat.",
+     "audio": "audio/s1.mp3",
+     "img": "img/e-1f452.webp"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "It's cold. My coat!",
+     "audio": "audio/s2.mp3",
+     "img": "img/e-1f9e5.webp"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "It's hot. My T-shirt!",
+     "audio": "audio/s3.mp3",
+     "img": "img/e-1f455.webp"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I like my dress.",
+     "audio": "audio/s4.mp3",
+     "img": "img/e-1f457.webp"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "My new shoes!",
+     "audio": "audio/s5.mp3",
+     "img": "img/e-1f45f.webp"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "🧥",
+     "text": "Put on your coat! Arms in!",
+     "audio": "audio/t1.mp3",
+     "move": "fly"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🧦",
+     "text": "Put on your socks! Hop, hop!",
+     "audio": "audio/t2.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-3",
+     "emoji": "👒",
+     "text": "Wave your hat! Hello, sun!",
+     "audio": "audio/t3.mp3",
+     "move": "spin"
+    },
+    {
+     "id": "t-4",
+     "emoji": "👟",
+     "text": "Tap your shoes! Tap, tap!",
+     "audio": "audio/t4.mp3",
+     "move": "clap"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1fa73.webp"
+       },
+       "right": "shorts",
+       "audio": "audio/w-shorts.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f457.webp"
+       },
+       "right": "dress",
+       "audio": "audio/w-dress.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f45f.webp"
+       },
+       "right": "shoes",
+       "audio": "audio/w-shoes.mp3"
+      }
+     ]
+    },
+    {
+     "id": "pl-2",
+     "type": "find",
+     "scene": "room",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "hat",
+       "img": "img/e-1f452.webp",
+       "audio": "audio/w-hat.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the hat!",
+        "audio": "audio/w-hat.mp3"
+       }
+      },
+      {
+       "word": "coat",
+       "img": "img/e-1f9e5.webp",
+       "audio": "audio/w-coat.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the coat!",
+        "audio": "audio/w-coat.mp3"
+       }
+      },
+      {
+       "word": "T-shirt",
+       "img": "img/e-1f455.webp",
+       "audio": "audio/w-t-shirt.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the T-shirt!",
+        "audio": "audio/w-t-shirt.mp3"
+       }
+      },
+      {
+       "word": "shorts",
+       "img": "img/e-1fa73.webp",
+       "audio": "audio/w-shorts.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the shorts!",
+        "audio": "audio/w-shorts.mp3"
+       }
+      },
+      {
+       "word": "dress",
+       "img": "img/e-1f457.webp",
+       "audio": "audio/w-dress.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the dress!",
+        "audio": "audio/w-dress.mp3"
+       }
+      },
+      {
+       "word": "shoes",
+       "img": "img/e-1f45f.webp",
+       "audio": "audio/w-shoes.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the shoes!",
+        "audio": "audio/w-shoes.mp3"
+       }
+      },
+      {
+       "word": "socks",
+       "img": "img/e-1f9e6.webp",
+       "audio": "audio/w-socks.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the socks!",
+        "audio": "audio/w-socks.mp3"
+       }
+      },
+      {
+       "word": "scarf",
+       "img": "img/e-1f9e3.webp",
+       "audio": "audio/w-scarf.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the scarf!",
+        "audio": "audio/w-scarf.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "sort",
+     "prompt": "Hot day or cold day?",
+     "promptVi": "Trời nóng hay trời lạnh?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "☀️ hot",
+      "❄️ cold"
+     ],
+     "items": [
+      {
+       "img": "img/e-1fa73.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f9e3.webp",
+       "bin": 1
+      },
+      {
+       "img": "img/e-1f455.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f9e5.webp",
+       "bin": 1
+      }
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "shop",
+     "seller": "🧑‍💼",
+     "basket": "🛍️",
+     "stall": [
+      {
+       "word": "hat",
+       "img": "img/e-1f452.webp",
+       "audio": "audio/w-hat.mp3"
+      },
+      {
+       "word": "coat",
+       "img": "img/e-1f9e5.webp",
+       "audio": "audio/w-coat.mp3"
+      },
+      {
+       "word": "T-shirt",
+       "img": "img/e-1f455.webp",
+       "audio": "audio/w-t-shirt.mp3"
+      },
+      {
+       "word": "shorts",
+       "img": "img/e-1fa73.webp",
+       "audio": "audio/w-shorts.mp3"
+      },
+      {
+       "word": "dress",
+       "img": "img/e-1f457.webp",
+       "audio": "audio/w-dress.mp3"
+      },
+      {
+       "word": "shoes",
+       "img": "img/e-1f45f.webp",
+       "audio": "audio/w-shoes.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "dress",
+       "audio": "audio/w-dress.mp3",
+       "want": [
+        "dress"
+       ]
+      },
+      {
+       "say": "shoes",
+       "audio": "audio/w-shoes.mp3",
+       "want": [
+        "shoes"
+       ]
+      },
+      {
+       "say": "hat",
+       "audio": "audio/w-hat.mp3",
+       "want": [
+        "hat"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "count",
+     "prompt": "How many socks?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "img/e-1f9e6.webp",
+     "n": 4,
+     "choices": [
+      3,
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "My hat.",
+     "promptVi": "Mũ của con.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f9e3.webp"
+      },
+      {
+       "img": "img/e-1f455.webp"
+      },
+      {
+       "img": "img/e-1f452.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "My socks.",
+     "promptVi": "Đôi tất của con.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f9e3.webp"
+      },
+      {
+       "img": "img/e-1f9e6.webp"
+      },
+      {
+       "img": "img/e-1f457.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I see a scarf.",
+     "promptVi": "Con thấy khăn quàng cổ.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I",
+      "see",
+      "a scarf 🧣"
+     ]
+    }
+   ]
+  }
+ ]
+}

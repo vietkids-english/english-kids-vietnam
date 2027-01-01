@@ -1,0 +1,124 @@
+{
+  "id": "m-g2-divide-2-5",
+  "strand": "C",
+  "level": "g2",
+  "title": "Division: 2 and 5",
+  "titleVi": "Phép chia: bảng 2, bảng 5",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "clock-tower-town",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g2-divide-2-5",
+  "bytes": 319340,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 577,
+      "sha": "c375ac33346a45d5"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 53997,
+      "sha": "0f02c4082b3d586b"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 22701,
+      "sha": "758c87f3662ebcb3"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 15981,
+      "sha": "f45a7a97f55b6d68"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 13772,
+      "sha": "bb5c9c8392fab599"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 12044,
+      "sha": "06b1319adede6693"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 19053,
+      "sha": "3ab17d425f8e8ec4"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 13773,
+      "sha": "55b3e8d3e4ff17aa"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 16461,
+      "sha": "0c513b77842ddc81"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 19533,
+      "sha": "eb61f6af3d8408c9"
+    },
+    {
+      "path": "audio/q-nu-3.mp3",
+      "bytes": 16845,
+      "sha": "aa0cc9b1381c283f"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 12813,
+      "sha": "1f375eb66076c469"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 15981,
+      "sha": "759338382f953899"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 15117,
+      "sha": "83101beba856c207"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 13869,
+      "sha": "2aaaaf1f36e30626"
+    },
+    {
+      "path": "audio/w-divide.mp3",
+      "bytes": 9308,
+      "sha": "870d914e862030d3"
+    },
+    {
+      "path": "audio/w-divided-by.mp3",
+      "bytes": 13484,
+      "sha": "df037688f9b61213"
+    },
+    {
+      "path": "audio/w-each.mp3",
+      "bytes": 9164,
+      "sha": "9bfc1a5e3f1aa28b"
+    },
+    {
+      "path": "audio/w-equally.mp3",
+      "bytes": 10172,
+      "sha": "60d5c84334682da1"
+    },
+    {
+      "path": "audio/w-share.mp3",
+      "bytes": 8876,
+      "sha": "25648d6a44b6c7d1"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 5819,
+      "sha": "733187343d5a521e"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

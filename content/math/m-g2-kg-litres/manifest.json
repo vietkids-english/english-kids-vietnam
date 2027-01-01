@@ -1,0 +1,129 @@
+{
+  "id": "m-g2-kg-litres",
+  "strand": "C",
+  "level": "g2",
+  "title": "Kilograms and litres",
+  "titleVi": "Ki-lô-gam, lít",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "clock-tower-town",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g2-kg-litres",
+  "bytes": 342629,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 573,
+      "sha": "bb7691378094801d"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 68013,
+      "sha": "2fb5c71b4eff9094"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 13677,
+      "sha": "be2bae8e10e8cdd1"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 14780,
+      "sha": "9194bcd24eeb7a2d"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 14637,
+      "sha": "14dacc544e219ffe"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 11468,
+      "sha": "c1e972cd59a5fb57"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 12620,
+      "sha": "4b9f54f6930dbb64"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 12188,
+      "sha": "6ede1814cc426eab"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 14733,
+      "sha": "5f4314e31a9b7c08"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 21645,
+      "sha": "713407dbc1434a5f"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 19053,
+      "sha": "22566a1679dfad97"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 19053,
+      "sha": "6548f55b756ad049"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 14349,
+      "sha": "b3d391d91faa89a0"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 15021,
+      "sha": "e96bd37e61a1fae2"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 27885,
+      "sha": "b01ea035440cafb7"
+    },
+    {
+      "path": "audio/w-heavy.mp3",
+      "bytes": 10172,
+      "sha": "4caf53acaef7c57a"
+    },
+    {
+      "path": "audio/w-kilogram.mp3",
+      "bytes": 10892,
+      "sha": "2ef234ee90467d61"
+    },
+    {
+      "path": "audio/w-light.mp3",
+      "bytes": 9020,
+      "sha": "500e869933904a1c"
+    },
+    {
+      "path": "audio/w-litre.mp3",
+      "bytes": 8732,
+      "sha": "534615478ad5d756"
+    },
+    {
+      "path": "audio/w-weigh.mp3",
+      "bytes": 9740,
+      "sha": "9d5ae3455b2dee77"
+    },
+    {
+      "path": "img/e-1fab6.webp",
+      "bytes": 8550,
+      "sha": "e74103158b84d896"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 5828,
+      "sha": "6ca2a08b9b3cd7aa"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

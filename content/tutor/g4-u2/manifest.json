@@ -1,0 +1,34 @@
+{
+  "id": "tutor-g4-u2",
+  "strand": "B",
+  "level": "g4",
+  "title": "Mr. Mia · Unit 2 · Time and daily routines",
+  "titleVi": "Thầy Mía · Lớp 4 Unit 2 · Giờ giấc và việc hằng ngày",
+  "version": "0.4.1",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Hội thoại rẽ nhánh, đố vui, truyện chọn nhánh và hát theo cho Thầy Mía 2.0 (chạy trong máy). Tự soạn.",
+  "bundle": "v",
+  "path": "tutor/g4-u2",
+  "bytes": 2449294,
+  "files": [
+    {
+      "path": "tutor.json",
+      "bytes": 38861,
+      "sha": "6c1811528e4665ad"
+    },
+    {
+      "path": "v.bin",
+      "bytes": 2401364,
+      "sha": "dcdf8d70bcc6b200"
+    },
+    {
+      "path": "v.json",
+      "bytes": 9069,
+      "sha": "9195e2e3af2ca050"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

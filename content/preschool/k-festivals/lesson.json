@@ -1,0 +1,463 @@
+{
+ "id": "k-festivals",
+ "strand": "A",
+ "level": "k",
+ "title": "Festivals",
+ "titleVi": "Lễ hội",
+ "emoji": "🏮",
+ "parentTip": "Bố mẹ chơi cùng con: dịp Tết, Trung thu cùng con gọi tên \"lantern, mooncake, lucky money\". Tập chúc \"Happy New Year!\".",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-lantern",
+     "type": "flashcard",
+     "word": "lantern",
+     "vi": "đèn lồng",
+     "img": "img/e-1f3ee.webp",
+     "audio": "audio/w-lantern.mp3"
+    },
+    {
+     "id": "fl-mooncake",
+     "type": "flashcard",
+     "word": "mooncake",
+     "vi": "bánh trung thu",
+     "img": "img/e-1f96e.webp",
+     "audio": "audio/w-mooncake.mp3"
+    },
+    {
+     "id": "fl-moon",
+     "type": "flashcard",
+     "word": "moon",
+     "vi": "mặt trăng",
+     "img": "🌕",
+     "audio": "audio/w-moon.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-lantern.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f3ee.webp"
+      },
+      {
+       "img": "img/e-1f96e.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-star",
+     "type": "flashcard",
+     "word": "star",
+     "vi": "ngôi sao",
+     "img": "img/e-2b50.webp",
+     "audio": "audio/w-star.mp3"
+    },
+    {
+     "id": "fl-flower",
+     "type": "flashcard",
+     "word": "flower",
+     "vi": "bông hoa",
+     "img": "img/e-1f338.webp",
+     "audio": "audio/w-flower.mp3"
+    },
+    {
+     "id": "fl-lucky-money",
+     "type": "flashcard",
+     "word": "lucky money",
+     "vi": "lì xì",
+     "img": "img/e-1f9e7.webp",
+     "audio": "audio/w-lucky-money.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-lucky-money.mp3",
+     "choices": [
+      {
+       "img": "img/e-2b50.webp"
+      },
+      {
+       "img": "img/e-1f9e7.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-firework",
+     "type": "flashcard",
+     "word": "firework",
+     "vi": "pháo hoa",
+     "img": "img/e-1f386.webp",
+     "audio": "audio/w-firework.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Happy New Year!",
+     "audio": "audio/s1.mp3",
+     "img": "img/e-1f389.webp"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A lantern!",
+     "audio": "audio/s2.mp3",
+     "img": "img/e-1f3ee.webp"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Look at the moon!",
+     "audio": "audio/s3.mp3",
+     "img": "🌕"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Lucky money!",
+     "audio": "audio/s4.mp3",
+     "img": "img/e-1f9e7.webp"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Yummy mooncake!",
+     "audio": "audio/s5.mp3",
+     "img": "img/e-1f96e.webp"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "🏮",
+     "text": "Walk with your lantern!",
+     "audio": "audio/t1.mp3",
+     "move": "waddle"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🎆",
+     "text": "Fireworks! Jump up high! Boom!",
+     "audio": "audio/t2.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-3",
+     "emoji": "🦁",
+     "text": "Lion dance! Shake, shake!",
+     "audio": "audio/t3.mp3",
+     "move": "spin"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🌕",
+     "text": "Reach for the moon!",
+     "audio": "audio/t4.mp3",
+     "move": "fly"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "choice",
+     "prompt": "Where is the moon?",
+     "promptVi": "Mặt trăng đâu?",
+     "audio": "audio/q-where.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f96e.webp"
+      },
+      {
+       "img": "🌕"
+      },
+      {
+       "img": "img/e-1f338.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "pl-2",
+     "type": "sort",
+     "prompt": "Tet or Mid-Autumn?",
+     "promptVi": "Tết hay Trung thu?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "🧧 Tet",
+      "🌕 Mid-Autumn"
+     ],
+     "items": [
+      {
+       "img": "img/e-1f9e7.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f96e.webp",
+       "bin": 1
+      },
+      {
+       "img": "img/e-1f386.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f3ee.webp",
+       "bin": 1
+      }
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "shop",
+     "seller": "👵",
+     "basket": "🧺",
+     "stall": [
+      {
+       "word": "lantern",
+       "img": "img/e-1f3ee.webp",
+       "audio": "audio/w-lantern.mp3"
+      },
+      {
+       "word": "mooncake",
+       "img": "img/e-1f96e.webp",
+       "audio": "audio/w-mooncake.mp3"
+      },
+      {
+       "word": "star",
+       "img": "img/e-2b50.webp",
+       "audio": "audio/w-star.mp3"
+      },
+      {
+       "word": "flower",
+       "img": "img/e-1f338.webp",
+       "audio": "audio/w-flower.mp3"
+      },
+      {
+       "word": "lucky money",
+       "img": "img/e-1f9e7.webp",
+       "audio": "audio/w-lucky-money.mp3"
+      },
+      {
+       "word": "firework",
+       "img": "img/e-1f386.webp",
+       "audio": "audio/w-firework.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "star",
+       "audio": "audio/w-star.mp3",
+       "want": [
+        "star"
+       ]
+      },
+      {
+       "say": "mooncake",
+       "audio": "audio/w-mooncake.mp3",
+       "want": [
+        "mooncake"
+       ]
+      },
+      {
+       "say": "firework",
+       "audio": "audio/w-firework.mp3",
+       "want": [
+        "firework"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "find",
+     "scene": "street",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "lantern",
+       "img": "img/e-1f3ee.webp",
+       "audio": "audio/w-lantern.mp3",
+       "x": 300,
+       "y": 55,
+       "size": 80,
+       "ask": {
+        "text": "Find the lantern!",
+        "audio": "audio/w-lantern.mp3"
+       }
+      },
+      {
+       "word": "mooncake",
+       "img": "img/e-1f96e.webp",
+       "audio": "audio/w-mooncake.mp3",
+       "x": 60,
+       "y": 168,
+       "size": 80,
+       "ask": {
+        "text": "Find the mooncake!",
+        "audio": "audio/w-mooncake.mp3"
+       }
+      },
+      {
+       "word": "moon",
+       "img": "🌕",
+       "audio": "audio/w-moon.mp3",
+       "x": 180,
+       "y": 164,
+       "size": 80,
+       "ask": {
+        "text": "Find the moon!",
+        "audio": "audio/w-moon.mp3"
+       }
+      },
+      {
+       "word": "star",
+       "img": "img/e-2b50.webp",
+       "audio": "audio/w-star.mp3",
+       "x": 300,
+       "y": 168,
+       "size": 80,
+       "ask": {
+        "text": "Find the star!",
+        "audio": "audio/w-star.mp3"
+       }
+      },
+      {
+       "word": "flower",
+       "img": "img/e-1f338.webp",
+       "audio": "audio/w-flower.mp3",
+       "x": 75,
+       "y": 272,
+       "size": 80,
+       "ask": {
+        "text": "Find the flower!",
+        "audio": "audio/w-flower.mp3"
+       }
+      },
+      {
+       "word": "lucky money",
+       "img": "img/e-1f9e7.webp",
+       "audio": "audio/w-lucky-money.mp3",
+       "x": 200,
+       "y": 272,
+       "size": 80,
+       "ask": {
+        "text": "Find the lucky money!",
+        "audio": "audio/w-lucky-money.mp3"
+       }
+      },
+      {
+       "word": "firework",
+       "img": "img/e-1f386.webp",
+       "audio": "audio/w-firework.mp3",
+       "x": 312,
+       "y": 282,
+       "size": 80,
+       "ask": {
+        "text": "Find the firework!",
+        "audio": "audio/w-firework.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "count",
+     "prompt": "How many lanterns?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "img/e-1f3ee.webp",
+     "n": 4,
+     "choices": [
+      3,
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "A red lantern.",
+     "promptVi": "Một chiếc đèn lồng đỏ.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "img/e-2b50.webp"
+      },
+      {
+       "img": "img/e-1f3ee.webp"
+      },
+      {
+       "img": "img/e-1f338.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "I see the moon.",
+     "promptVi": "Con thấy mặt trăng.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "🌕"
+      },
+      {
+       "img": "img/e-1f9e7.webp"
+      },
+      {
+       "img": "img/e-1f386.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I like mooncakes.",
+     "promptVi": "Con thích bánh trung thu.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I",
+      "like",
+      "mooncakes 🥮"
+     ]
+    }
+   ]
+  }
+ ]
+}

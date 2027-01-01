@@ -1,0 +1,1671 @@
+{
+ "id": "g4-u14",
+ "lesson": "g4-u14-daily-activities",
+ "title": "Daily activities",
+ "titleVi": "Hoạt động hằng ngày",
+ "topic": "daily activities",
+ "topicVi": "việc hằng ngày",
+ "unitActs": [
+  "washclothes",
+  "cookdinner",
+  "cleanfloor",
+  "waterflowers",
+  "picktoys",
+  "trash",
+  "feedcat",
+  "walkdog",
+  "settable",
+  "foldclothes",
+  "washdishes",
+  "feedfish",
+  "recycle",
+  "cookrice",
+  "washcar",
+  "helpcooking",
+  "sandwich",
+  "morning",
+  "afternoon",
+  "evening",
+  "noon",
+  "afterschool",
+  "everyday",
+  "sponge",
+  "soap",
+  "trashcan",
+  "basket",
+  "pot",
+  "getup",
+  "breakfast",
+  "school",
+  "homework"
+ ],
+ "acts": [
+  {
+   "id": "washclothes",
+   "say": "wash the clothes",
+   "vi": "giặt quần áo",
+   "emoji": "🧺",
+   "cat": "do",
+   "kw": [
+    "wash clothes",
+    "washing clothes"
+   ],
+   "c": "Clean clothes smell very nice.",
+   "cVi": "Quần áo sạch thơm lắm.",
+   "q": "Do you like clean clothes?",
+   "qVi": "Em có thích quần áo sạch không?",
+   "yes": "Me too! They feel so fresh.",
+   "yesVi": "Thầy cũng vậy! Mặc thơm mát lắm.",
+   "no": "That is OK. Just try to help.",
+   "noVi": "Không sao. Em cứ thử giúp nhé.",
+   "what": "to make clothes clean",
+   "whatVi": "làm sạch quần áo"
+  },
+  {
+   "id": "cookdinner",
+   "say": "cook dinner",
+   "vi": "nấu bữa tối",
+   "emoji": "🍲",
+   "cat": "do",
+   "kw": [
+    "cook dinner",
+    "cooking dinner"
+   ],
+   "c": "Cook dinner with an adult nearby.",
+   "cVi": "Nấu bữa tối nhớ có người lớn.",
+   "q": "Do you like soup for dinner?",
+   "qVi": "Em có thích canh trong bữa tối không?",
+   "yes": "Yum! Warm soup is lovely.",
+   "yesVi": "Ngon quá! Canh nóng tuyệt lắm.",
+   "no": "That is OK. Pick what you like.",
+   "noVi": "Không sao. Em chọn món em thích.",
+   "what": "to make the evening meal",
+   "whatVi": "làm bữa ăn tối"
+  },
+  {
+   "id": "cleanfloor",
+   "say": "clean the floor",
+   "vi": "lau nhà",
+   "emoji": "🧽",
+   "cat": "do",
+   "kw": [
+    "clean floor",
+    "clean floors",
+    "cleaning floor"
+   ],
+   "c": "A clean floor feels nice.",
+   "cVi": "Sàn sạch đi thật thích.",
+   "q": "Do you take off your shoes?",
+   "qVi": "Em có cởi giày dép khi vào nhà không?",
+   "yes": "Great! The floor stays clean.",
+   "yesVi": "Tuyệt! Sàn nhà sạch lâu.",
+   "no": "Try it at the door.",
+   "noVi": "Em thử cởi ở cửa nhé.",
+   "what": "to make the floor clean",
+   "whatVi": "làm sạch sàn nhà"
+  },
+  {
+   "id": "waterflowers",
+   "say": "water the flowers",
+   "vi": "tưới hoa",
+   "emoji": "🌻",
+   "cat": "do",
+   "kw": [
+    "water flowers",
+    "water plants",
+    "watering flowers"
+   ],
+   "c": "Flowers need water and sunshine.",
+   "cVi": "Hoa cần nước và nắng.",
+   "q": "Do you like flowers?",
+   "qVi": "Em có thích hoa không?",
+   "yes": "Me too! Flowers are so pretty.",
+   "yesVi": "Thầy cũng vậy! Hoa đẹp quá.",
+   "no": "That is OK. Trees are nice.",
+   "noVi": "Không sao. Cây xanh cũng đẹp.",
+   "what": "to give flowers water",
+   "whatVi": "cho hoa uống nước"
+  },
+  {
+   "id": "picktoys",
+   "say": "pick up toys",
+   "vi": "nhặt đồ chơi",
+   "emoji": "🧸",
+   "cat": "do",
+   "kw": [
+    "pick up toys",
+    "pick up my toys",
+    "picking up toys"
+   ],
+   "c": "Tidy toys are easy to find.",
+   "cVi": "Đồ chơi gọn gàng thì dễ tìm.",
+   "q": "Do you have a toy box?",
+   "qVi": "Em có hộp đựng đồ chơi không?",
+   "yes": "Great! Put your toys inside.",
+   "yesVi": "Hay quá! Em cất đồ chơi vào đó nhé.",
+   "no": "A bag or basket works, too.",
+   "noVi": "Dùng túi hay rổ cũng được.",
+   "what": "to take toys off the floor",
+   "whatVi": "nhặt đồ chơi trên sàn"
+  },
+  {
+   "id": "trash",
+   "say": "take out the trash",
+   "vi": "đổ rác",
+   "emoji": "🚮",
+   "cat": "do",
+   "kw": [
+    "take out trash",
+    "take out rubbish",
+    "taking out trash"
+   ],
+   "c": "Taking out trash keeps homes fresh.",
+   "cVi": "Đổ rác giúp nhà cửa thơm tho.",
+   "q": "Do you wash your hands after?",
+   "qVi": "Làm xong em có rửa tay không?",
+   "yes": "Good job! Clean hands matter.",
+   "yesVi": "Giỏi lắm! Tay sạch rất quan trọng.",
+   "no": "Please wash them next time.",
+   "noVi": "Lần sau em nhớ rửa tay nhé.",
+   "what": "to carry trash outside",
+   "whatVi": "mang rác ra ngoài"
+  },
+  {
+   "id": "feedcat",
+   "say": "feed the cat",
+   "vi": "cho mèo ăn",
+   "emoji": "🐈",
+   "cat": "do",
+   "kw": [
+    "feed cat",
+    "feed cats",
+    "feeding cat"
+   ],
+   "c": "A hungry cat says meow.",
+   "cVi": "Mèo đói thì kêu meo meo.",
+   "q": "Do you like cats?",
+   "qVi": "Em có thích mèo không?",
+   "yes": "Me too! Be gentle with them.",
+   "yesVi": "Thầy cũng vậy! Em nhẹ nhàng nhé.",
+   "no": "That is OK. Just watch them.",
+   "noVi": "Không sao. Em ngắm chúng thôi.",
+   "what": "to give a cat food",
+   "whatVi": "cho mèo thức ăn"
+  },
+  {
+   "id": "walkdog",
+   "say": "walk the dog",
+   "vi": "dắt chó đi dạo",
+   "emoji": "🐕",
+   "cat": "do",
+   "kw": [
+    "walk dog",
+    "walking dog"
+   ],
+   "c": "Walk the dog with an adult.",
+   "cVi": "Dắt chó đi dạo cùng người lớn nhé.",
+   "q": "Do you like walking?",
+   "qVi": "Em có thích đi bộ không?",
+   "yes": "Great! Walking is good exercise.",
+   "yesVi": "Tuyệt! Đi bộ rất tốt cho sức khỏe.",
+   "no": "That is OK. Try a short one.",
+   "noVi": "Không sao. Em thử đi ngắn thôi.",
+   "what": "to take a dog outside",
+   "whatVi": "đưa chó ra ngoài đi dạo"
+  },
+  {
+   "id": "settable",
+   "say": "set the table",
+   "vi": "dọn bàn ăn",
+   "emoji": "🥢",
+   "cat": "do",
+   "kw": [
+    "set table",
+    "setting table"
+   ],
+   "c": "Set the table before dinner.",
+   "cVi": "Trước bữa tối mình dọn bàn ăn.",
+   "q": "Do you eat with your family?",
+   "qVi": "Em có ăn cơm cùng gia đình không?",
+   "yes": "How lovely! Enjoy your meals.",
+   "yesVi": "Ấm áp quá! Chúc em ăn ngon.",
+   "no": "That is OK. Enjoy your food.",
+   "noVi": "Không sao. Em ăn ngon miệng nhé.",
+   "what": "to put bowls on the table",
+   "whatVi": "bày bát đũa lên bàn"
+  },
+  {
+   "id": "foldclothes",
+   "say": "fold the clothes",
+   "vi": "gấp quần áo",
+   "emoji": "👕",
+   "cat": "do",
+   "kw": [
+    "fold clothes",
+    "folding clothes"
+   ],
+   "c": "Folded clothes look very neat.",
+   "cVi": "Quần áo gấp trông rất gọn.",
+   "q": "Can you fold a shirt?",
+   "qVi": "Em gấp được áo không?",
+   "yes": "Wow! That is a useful skill.",
+   "yesVi": "Ồ! Đó là kỹ năng có ích.",
+   "no": "Ask someone to show you.",
+   "noVi": "Em nhờ người lớn chỉ nhé.",
+   "what": "to make clothes neat",
+   "whatVi": "xếp quần áo cho gọn"
+  },
+  {
+   "id": "washdishes",
+   "say": "wash the dishes",
+   "vi": "rửa bát",
+   "emoji": "🍽️",
+   "cat": "do",
+   "kw": [
+    "wash dishes",
+    "washing dishes",
+    "do dishes",
+    "wash bowls",
+    "wash bowl"
+   ],
+   "c": "Be careful with wet dishes.",
+   "cVi": "Cầm bát ướt phải cẩn thận.",
+   "q": "Do you like soap bubbles?",
+   "qVi": "Em có thích bọt xà phòng không?",
+   "yes": "Me too! Bubbles are fun.",
+   "yesVi": "Thầy cũng vậy! Bọt vui ghê.",
+   "no": "That is OK. Just rinse well.",
+   "noVi": "Không sao. Em tráng sạch là được.",
+   "what": "to clean bowls and plates",
+   "whatVi": "làm sạch bát đĩa"
+  },
+  {
+   "id": "feedfish",
+   "say": "feed the fish",
+   "vi": "cho cá ăn",
+   "emoji": "🐟",
+   "cat": "do",
+   "kw": [
+    "feed fish",
+    "feeding fish"
+   ],
+   "c": "Fish need only a little food.",
+   "cVi": "Cá chỉ cần ăn một chút thôi.",
+   "q": "Do you like watching fish swim?",
+   "qVi": "Em có thích xem cá bơi không?",
+   "yes": "Me too! It is so calm.",
+   "yesVi": "Thầy cũng vậy! Nhìn thật yên bình.",
+   "no": "That is OK. Other pets are fun.",
+   "noVi": "Không sao. Con vật khác cũng vui.",
+   "what": "to give fish food",
+   "whatVi": "cho cá ăn"
+  },
+  {
+   "id": "recycle",
+   "say": "recycle",
+   "vi": "tái chế",
+   "emoji": "♻️",
+   "cat": "do",
+   "kw": [
+    "recycle*",
+    "recycling"
+   ],
+   "c": "Recycling helps keep Earth clean.",
+   "cVi": "Tái chế giúp Trái Đất sạch hơn.",
+   "q": "Do you save old bottles?",
+   "qVi": "Em có giữ lại chai cũ không?",
+   "yes": "Smart! Old things can be useful.",
+   "yesVi": "Thông minh! Đồ cũ vẫn có ích.",
+   "no": "Try saving one next time.",
+   "noVi": "Lần sau em thử giữ một cái.",
+   "what": "to make old things useful again",
+   "whatVi": "làm đồ cũ có ích trở lại"
+  },
+  {
+   "id": "cookrice",
+   "say": "cook rice",
+   "vi": "nấu cơm",
+   "emoji": "🍚",
+   "cat": "do",
+   "kw": [
+    "cook rice",
+    "cooking rice"
+   ],
+   "c": "Cook rice with an adult nearby.",
+   "cVi": "Nấu cơm nhớ có người lớn.",
+   "what": "to make rice ready to eat",
+   "whatVi": "nấu gạo thành cơm"
+  },
+  {
+   "id": "washcar",
+   "say": "wash the car",
+   "vi": "rửa xe",
+   "emoji": "🚗",
+   "cat": "do",
+   "kw": [
+    "wash car",
+    "washing car"
+   ],
+   "c": "Washing a car uses lots of water.",
+   "cVi": "Rửa xe tốn nhiều nước.",
+   "what": "to make a car clean",
+   "whatVi": "làm sạch ô tô"
+  },
+  {
+   "id": "helpcooking",
+   "say": "help with the cooking",
+   "vi": "phụ nấu ăn",
+   "emoji": "🧑‍🍳",
+   "cat": "do",
+   "kw": [
+    "help with cooking",
+    "help cooking"
+   ],
+   "c": "Helpers can wash vegetables safely.",
+   "cVi": "Phụ bếp có thể rửa rau an toàn.",
+   "what": "to help make food",
+   "whatVi": "giúp làm đồ ăn"
+  },
+  {
+   "id": "sandwich",
+   "say": "make sandwiches",
+   "vi": "làm bánh mì kẹp",
+   "emoji": "🥪",
+   "cat": "do",
+   "kw": [
+    "make sandwiches",
+    "make sandwich",
+    "making sandwiches"
+   ],
+   "c": "Sandwiches are bread with tasty things.",
+   "cVi": "Bánh mì kẹp có nhân rất ngon.",
+   "what": "to put food between bread",
+   "whatVi": "kẹp đồ ăn vào bánh mì"
+  },
+  {
+   "id": "morning",
+   "say": "in the morning",
+   "vi": "vào buổi sáng",
+   "emoji": "🌅",
+   "cat": "when",
+   "kw": [
+    "morning",
+    "mornings"
+   ],
+   "c": "The morning is bright and fresh.",
+   "cVi": "Buổi sáng trong lành, tươi mới.",
+   "what": "the early part of the day",
+   "whatVi": "đầu ngày"
+  },
+  {
+   "id": "afternoon",
+   "say": "in the afternoon",
+   "vi": "vào buổi chiều",
+   "emoji": "🌤️",
+   "cat": "when",
+   "kw": [
+    "afternoon",
+    "afternoons"
+   ],
+   "c": "The afternoon comes after lunch.",
+   "cVi": "Buổi chiều đến sau bữa trưa.",
+   "what": "the time after lunch",
+   "whatVi": "lúc sau bữa trưa"
+  },
+  {
+   "id": "evening",
+   "say": "in the evening",
+   "vi": "vào buổi tối",
+   "emoji": "🌆",
+   "cat": "when",
+   "kw": [
+    "evening",
+    "evenings"
+   ],
+   "c": "The evening is time to rest.",
+   "cVi": "Buổi tối là lúc nghỉ ngơi.",
+   "what": "the end of the day",
+   "whatVi": "cuối ngày"
+  },
+  {
+   "id": "noon",
+   "say": "at noon",
+   "vi": "vào buổi trưa",
+   "emoji": "🕛",
+   "cat": "when",
+   "kw": [
+    "noon"
+   ],
+   "c": "Many people eat lunch at noon.",
+   "cVi": "Nhiều người ăn trưa vào buổi trưa.",
+   "what": "the middle of the day",
+   "whatVi": "giữa ngày"
+  },
+  {
+   "id": "afterschool",
+   "say": "after school",
+   "vi": "sau giờ học",
+   "emoji": "🎒",
+   "cat": "when",
+   "kw": [
+    "after school"
+   ],
+   "c": "After school, have a rest first.",
+   "cVi": "Tan học, em nghỉ một lát trước.",
+   "what": "when school is finished",
+   "whatVi": "lúc đã tan học"
+  },
+  {
+   "id": "everyday",
+   "say": "every day",
+   "vi": "mỗi ngày",
+   "emoji": "📅",
+   "cat": "when",
+   "kw": [
+    "every day",
+    "everyday"
+   ],
+   "c": "Every day is a new day.",
+   "cVi": "Mỗi ngày là một ngày mới.",
+   "what": "all the days",
+   "whatVi": "tất cả các ngày"
+  },
+  {
+   "id": "sponge",
+   "say": "a sponge",
+   "vi": "một miếng bọt biển",
+   "emoji": "🧽",
+   "cat": "thing",
+   "kw": [
+    "sponge*"
+   ],
+   "c": "A sponge is soft and squishy.",
+   "cVi": "Miếng bọt biển mềm xốp.",
+   "what": "a soft thing for washing",
+   "whatVi": "vật mềm dùng để cọ rửa"
+  },
+  {
+   "id": "soap",
+   "say": "soap",
+   "vi": "xà phòng",
+   "emoji": "🧼",
+   "cat": "thing",
+   "kw": [
+    "soap"
+   ],
+   "c": "Soap makes lots of bubbles.",
+   "cVi": "Xà phòng tạo nhiều bọt.",
+   "q": "Do you wash with soap?",
+   "qVi": "Em có rửa tay bằng xà phòng không?",
+   "yes": "Great! That keeps germs away.",
+   "yesVi": "Tốt lắm! Vậy vi khuẩn tránh xa.",
+   "no": "Try it before you eat.",
+   "noVi": "Em thử trước khi ăn nhé.",
+   "what": "something for washing clean",
+   "whatVi": "thứ dùng để rửa sạch"
+  },
+  {
+   "id": "trashcan",
+   "say": "a trash can",
+   "vi": "một thùng rác",
+   "emoji": "🗑️",
+   "cat": "thing",
+   "kw": [
+    "trash can*",
+    "trashcan*",
+    "rubbish bin"
+   ],
+   "c": "Put litter in a trash can.",
+   "cVi": "Rác nhớ bỏ vào thùng.",
+   "what": "a box for trash",
+   "whatVi": "đồ đựng rác"
+  },
+  {
+   "id": "basket",
+   "say": "a laundry basket",
+   "vi": "một giỏ đồ giặt",
+   "emoji": "🧺",
+   "cat": "thing",
+   "kw": [
+    "laundry basket*",
+    "basket*"
+   ],
+   "c": "A laundry basket holds dirty clothes.",
+   "cVi": "Giỏ đồ giặt đựng quần áo bẩn.",
+   "what": "a basket for dirty clothes",
+   "whatVi": "giỏ đựng quần áo bẩn"
+  },
+  {
+   "id": "pot",
+   "say": "a pot",
+   "vi": "một cái nồi",
+   "emoji": "🍲",
+   "cat": "thing",
+   "kw": [
+    "pot",
+    "pots"
+   ],
+   "c": "A pot can be very hot.",
+   "cVi": "Nồi có thể rất nóng.",
+   "what": "a round thing for cooking",
+   "whatVi": "đồ tròn dùng để nấu"
+  },
+  {
+   "id": "getup",
+   "say": "get up",
+   "vi": "thức dậy",
+   "emoji": "⏰",
+   "cat": "day",
+   "kw": [
+    "get up",
+    "getting up"
+   ],
+   "c": "Getting up early feels good.",
+   "cVi": "Dậy sớm thấy khỏe người.",
+   "what": "to leave your bed",
+   "whatVi": "rời khỏi giường"
+  },
+  {
+   "id": "breakfast",
+   "say": "eat breakfast",
+   "vi": "ăn sáng",
+   "emoji": "🍳",
+   "cat": "day",
+   "kw": [
+    "eat breakfast",
+    "have breakfast"
+   ],
+   "c": "Breakfast gives us energy.",
+   "cVi": "Bữa sáng cho ta năng lượng.",
+   "what": "to have the first meal",
+   "whatVi": "ăn bữa đầu tiên"
+  },
+  {
+   "id": "school",
+   "say": "go to school",
+   "vi": "đi học",
+   "emoji": "🏫",
+   "cat": "day",
+   "kw": [
+    "go to school",
+    "going to school"
+   ],
+   "c": "School is a place to learn.",
+   "cVi": "Trường học là nơi để học.",
+   "what": "to travel to your school",
+   "whatVi": "đến trường"
+  },
+  {
+   "id": "homework",
+   "say": "do homework",
+   "vi": "làm bài tập",
+   "emoji": "✏️",
+   "cat": "day",
+   "kw": [
+    "do homework",
+    "doing homework"
+   ],
+   "c": "Homework helps us remember lessons.",
+   "cVi": "Bài tập giúp ta nhớ bài.",
+   "what": "to study at home",
+   "whatVi": "học bài ở nhà"
+  }
+ ],
+ "cats": {},
+ "beats": [
+  {
+   "id": "morning",
+   "q": [
+    {
+     "en": "What do you do in the morning?",
+     "vi": "Buổi sáng em làm gì?"
+    },
+    {
+     "en": "Think of morning. What do you do?",
+     "vi": "Nghĩ về buổi sáng. Em làm gì?"
+    }
+   ],
+   "hint": "I ___.",
+   "opts": [
+    {
+     "en": "I get up.",
+     "vi": "Em thức dậy.",
+     "emoji": "⏰",
+     "kw": [
+      "get up"
+     ],
+     "r": {
+      "en": "Good morning! A new day starts.",
+      "vi": "Chào buổi sáng! Ngày mới bắt đầu."
+     }
+    },
+    {
+     "en": "I eat breakfast.",
+     "vi": "Em ăn sáng.",
+     "emoji": "🍳",
+     "kw": [
+      "breakfast"
+     ],
+     "r": {
+      "en": "Great! Breakfast gives you energy.",
+      "vi": "Tốt! Bữa sáng cho em năng lượng."
+     }
+    },
+    {
+     "en": "I go to school.",
+     "vi": "Em đi học.",
+     "emoji": "🏫",
+     "kw": [
+      "school"
+     ],
+     "r": {
+      "en": "Nice! Have a good day there.",
+      "vi": "Hay! Chúc em đi học vui."
+     }
+    },
+    {
+     "en": "I water the flowers.",
+     "vi": "Em tưới hoa.",
+     "emoji": "🌻",
+     "kw": [
+      "water",
+      "flower*"
+     ],
+     "r": {
+      "en": "Lovely! The flowers say thank you.",
+      "vi": "Đẹp quá! Hoa cảm ơn em đó."
+     }
+    }
+   ],
+   "open": [
+    "i"
+   ],
+   "any": {
+    "en": "Thank you. Mornings are busy times.",
+    "vi": "Cảm ơn em. Buổi sáng bận rộn ghê."
+   }
+  },
+  {
+   "id": "help",
+   "q": [
+    {
+     "en": "How do you help at home?",
+     "vi": "Em giúp việc nhà thế nào?"
+    },
+    {
+     "en": "Tell me. What work do you do?",
+     "vi": "Kể thầy nghe. Em làm việc gì?"
+    }
+   ],
+   "hint": "I ___.",
+   "cat": "do",
+   "say": "I {a}.",
+   "you": {
+    "en": "You {a}.",
+    "vi": "em {a}."
+   },
+   "open": [
+    "i",
+    "i help"
+   ],
+   "any": {
+    "en": "Thank you. Small help is good.",
+    "vi": "Cảm ơn em. Giúp chút ít cũng tốt."
+   }
+  },
+  {
+   "id": "when",
+   "q": [
+    {
+     "en": "When do you help at home?",
+     "vi": "Em giúp việc nhà khi nào?"
+    },
+    {
+     "en": "Think of your help. When is it?",
+     "vi": "Nghĩ về việc em giúp. Lúc nào?"
+    }
+   ],
+   "hint": "I help ___.",
+   "cat": "when",
+   "say": "I help {a}.",
+   "open": [
+    "i help",
+    "in the",
+    "at",
+    "after",
+    "every"
+   ],
+   "any": {
+    "en": "I see. Thank you.",
+    "vi": "Thầy hiểu rồi. Cảm ơn em."
+   }
+  },
+  {
+   "id": "who",
+   "q": [
+    {
+     "en": "Who helps you at home?",
+     "vi": "Ở nhà ai giúp em?"
+    },
+    {
+     "en": "You need help. Who comes?",
+     "vi": "Em cần giúp. Ai đến giúp?"
+    }
+   ],
+   "hint": "My ___ helps me.",
+   "opts": [
+    {
+     "en": "My mom helps me.",
+     "vi": "Mẹ giúp em.",
+     "emoji": "👩",
+     "kw": [
+      "mom",
+      "mum",
+      "mother"
+     ],
+     "r": {
+      "en": "Moms can show us many things.",
+      "vi": "Mẹ chỉ cho ta nhiều điều."
+     }
+    },
+    {
+     "en": "My dad helps me.",
+     "vi": "Bố giúp em.",
+     "emoji": "👨",
+     "kw": [
+      "dad",
+      "father"
+     ],
+     "r": {
+      "en": "Dads can show us many things.",
+      "vi": "Bố chỉ cho ta nhiều điều."
+     }
+    },
+    {
+     "en": "My grandma helps me.",
+     "vi": "Bà giúp em.",
+     "emoji": "👵",
+     "kw": [
+      "grandma",
+      "grandmother",
+      "granny"
+     ],
+     "r": {
+      "en": "Grandmas are patient helpers.",
+      "vi": "Bà là người giúp rất kiên nhẫn."
+     }
+    },
+    {
+     "en": "My sister or brother helps me.",
+     "vi": "Anh chị em giúp em.",
+     "emoji": "🧑",
+     "kw": [
+      "sister",
+      "brother"
+     ],
+     "r": {
+      "en": "Working together is more fun.",
+      "vi": "Cùng làm thì vui hơn."
+     }
+    },
+    {
+     "en": "I do it myself.",
+     "vi": "Em tự làm.",
+     "emoji": "💪",
+     "kw": [
+      "myself",
+      "nobody"
+     ],
+     "r": {
+      "en": "OK. You can ask for help.",
+      "vi": "Được. Em cứ nhờ giúp khi cần nhé."
+     }
+    }
+   ],
+   "open": [
+    "my"
+   ],
+   "any": {
+    "en": "Thank you. Helping each other is good.",
+    "vi": "Cảm ơn em. Giúp nhau thật tốt."
+   }
+  },
+  {
+   "id": "cook",
+   "q": [
+    {
+     "en": "Do you like cooking?",
+     "vi": "Em có thích nấu ăn không?"
+    },
+    {
+     "en": "Cooking time! Do you like it?",
+     "vi": "Giờ nấu ăn! Em thích không?"
+    }
+   ],
+   "hint": "Yes, I do. / No, I do not.",
+   "opts": [
+    {
+     "en": "Yes, I do.",
+     "vi": "Có ạ.",
+     "emoji": "😋",
+     "kw": [
+      "yes"
+     ],
+     "r": {
+      "en": "Great! Always cook with an adult.",
+      "vi": "Hay quá! Nhớ nấu cùng người lớn."
+     }
+    },
+    {
+     "en": "No, I do not.",
+     "vi": "Không ạ.",
+     "emoji": "🙂",
+     "kw": [
+      "no"
+     ],
+     "r": {
+      "en": "That is OK. Eating is fun, too.",
+      "vi": "Không sao. Ăn ngon cũng vui mà."
+     }
+    }
+   ],
+   "open": [
+    "i"
+   ],
+   "any": {
+    "en": "I see. Cook with adults only.",
+    "vi": "Thầy hiểu. Nấu ăn cùng người lớn nhé."
+   }
+  },
+  {
+   "id": "dinner",
+   "q": [
+    {
+     "en": "What do you do after dinner?",
+     "vi": "Ăn tối xong em làm gì?"
+    },
+    {
+     "en": "Dinner is done. What next?",
+     "vi": "Cơm tối xong rồi. Rồi làm gì?"
+    }
+   ],
+   "hint": "I ___.",
+   "opts": [
+    {
+     "en": "I wash the dishes.",
+     "vi": "Em rửa bát.",
+     "emoji": "🍽️",
+     "kw": [
+      "dishes"
+     ],
+     "r": {
+      "en": "What a helpful job!",
+      "vi": "Việc làm giúp ích quá!"
+     }
+    },
+    {
+     "en": "I do my homework.",
+     "vi": "Em làm bài tập.",
+     "emoji": "✏️",
+     "kw": [
+      "homework"
+     ],
+     "r": {
+      "en": "Good! Take your time.",
+      "vi": "Tốt! Em cứ từ từ làm."
+     }
+    },
+    {
+     "en": "I watch TV.",
+     "vi": "Em xem ti vi.",
+     "emoji": "📺",
+     "kw": [
+      "tv",
+      "television"
+     ],
+     "r": {
+      "en": "Fun! Do not sit too close.",
+      "vi": "Vui đó! Đừng ngồi quá gần."
+     }
+    },
+    {
+     "en": "I go to bed.",
+     "vi": "Em đi ngủ.",
+     "emoji": "😴",
+     "kw": [
+      "bed"
+     ],
+     "r": {
+      "en": "Sweet dreams! Sleep helps you grow.",
+      "vi": "Ngủ ngon! Ngủ giúp em mau lớn."
+     }
+    }
+   ],
+   "open": [
+    "i"
+   ],
+   "any": {
+    "en": "Thank you. Evenings can be calm.",
+    "vi": "Cảm ơn em. Buổi tối thật yên."
+   }
+  },
+  {
+   "id": "hard",
+   "q": [
+    {
+     "en": "Which work is hard for you?",
+     "vi": "Việc nào khó với em?"
+    },
+    {
+     "en": "Some work is hard. Which one?",
+     "vi": "Có việc hơi khó. Việc nào?"
+    }
+   ],
+   "hint": "It is hard to ___.",
+   "cat": "do",
+   "say": "It is hard to {a}.",
+   "open": [
+    "it is",
+    "to"
+   ],
+   "any": {
+    "en": "That is OK. Practice can help.",
+    "vi": "Không sao. Tập dần sẽ quen."
+   }
+  },
+  {
+   "id": "tell",
+   "q": [
+    {
+     "en": "Tell me about your day.",
+     "vi": "Kể thầy nghe một ngày của em."
+    },
+    {
+     "en": "Say two things you do.",
+     "vi": "Nói hai việc em làm."
+    }
+   ],
+   "hint": "I ___. I like to help.",
+   "cat": "do",
+   "say": "I {a}. I like to help.",
+   "you": {
+    "en": "You {a}.",
+    "vi": "em {a}."
+   },
+   "open": [
+    "i",
+    "in the"
+   ],
+   "any": {
+    "en": "Thank you! That was good talking.",
+    "vi": "Cảm ơn em! Em nói hay lắm."
+   }
+  }
+ ],
+ "askme": [
+  "What do you do in the morning?",
+  "What do you do in the evening?",
+  "How do you help?",
+  "Can you cook?",
+  "Do you like cleaning?"
+ ],
+ "faq": [
+  {
+   "q": [
+    "how are you",
+    "how are you today",
+    "are you ok"
+   ],
+   "a": "I am great, thank you! I am happy to talk with you.|Thầy khỏe, cảm ơn em! Thầy vui vì được nói chuyện với em."
+  },
+  {
+   "q": [
+    "what is your name",
+    "who are you"
+   ],
+   "a": "I am Mr. Mia, your English teacher in this app.|Thầy là thầy Mía, thầy dạy tiếng Anh trong app này."
+  },
+  {
+   "q": [
+    "how old are you"
+   ],
+   "a": "I am as old as this app. Ha ha!|Thầy bằng tuổi app này. Ha ha!"
+  },
+  {
+   "q": [
+    "are you a robot",
+    "are you real",
+    "are you a real person",
+    "are you human"
+   ],
+   "a": "I am not a real person. I am a teacher inside this app.|Thầy không phải người thật. Thầy là thầy giáo ở trong app này."
+  },
+  {
+   "q": [
+    "do you like me",
+    "do you love me"
+   ],
+   "a": "I like talking with you. You try hard!|Thầy thích nói chuyện với em. Em rất cố gắng!"
+  },
+  {
+   "q": [
+    "when is your birthday"
+   ],
+   "a": "My birthday is the first day we talk. Today is a good day!|Sinh nhật thầy là ngày đầu tiên mình nói chuyện. Hôm nay cũng là ngày vui!"
+  },
+  {
+   "q": [
+    "can you see me",
+    "do you see me"
+   ],
+   "a": "No, I cannot see you. I only hear your words.|Không, thầy không nhìn thấy em. Thầy chỉ nghe lời em nói."
+  },
+  {
+   "q": [
+    "where are you",
+    "where do you live"
+   ],
+   "a": "I live inside this app. It is a small home!|Thầy sống trong app này. Ngôi nhà nhỏ xíu!"
+  },
+  {
+   "q": [
+    "what do you like",
+    "what do you like doing"
+   ],
+   "a": "I like good questions, like yours!|Thầy thích những câu hỏi hay, như câu của em!"
+  },
+  {
+   "q": [
+    "what do you do in the morning"
+   ],
+   "a": "I wait to say good morning!|Thầy chờ để nói chào buổi sáng!"
+  },
+  {
+   "q": [
+    "what do you do in the evening"
+   ],
+   "a": "I rest quietly inside the app.|Thầy nghỉ yên trong app."
+  },
+  {
+   "q": [
+    "do you help at home",
+    "how do you help"
+   ],
+   "a": "I help you with English words!|Thầy giúp em học từ tiếng Anh!"
+  },
+  {
+   "q": [
+    "do you like cooking",
+    "can you cook"
+   ],
+   "a": "I like it, but I cannot cook.|Thầy thích, nhưng thầy không nấu được."
+  },
+  {
+   "q": [
+    "do you like cleaning"
+   ],
+   "a": "Yes. A clean place feels nice.|Có. Chỗ sạch sẽ thật dễ chịu."
+  },
+  {
+   "q": [
+    "do you sleep",
+    "when do you sleep"
+   ],
+   "a": "I do not sleep. I wait quietly.|Thầy không ngủ. Thầy lặng lẽ chờ."
+  },
+  {
+   "q": [
+    "what do you eat for breakfast"
+   ],
+   "a": "I do not eat. Words feed me!|Thầy không ăn. Thầy \"no\" vì chữ!"
+  }
+ ],
+ "riddleText": {
+  "ask": {
+   "en": "Listen and guess the word!",
+   "vi": "Nghe rồi đoán từ nhé!"
+  },
+  "chip": "It is \"{a}\".",
+  "hint": "It is \"___\"."
+ },
+ "riddles": [
+  {
+   "a": "sponge",
+   "clues": [
+    {
+     "en": "It is soft.",
+     "vi": "Nó mềm."
+    },
+    {
+     "en": "It has many tiny holes.",
+     "vi": "Nó có nhiều lỗ nhỏ xíu."
+    },
+    {
+     "en": "You wash dishes with it.",
+     "vi": "Em dùng nó để rửa bát."
+    }
+   ]
+  },
+  {
+   "a": "soap",
+   "clues": [
+    {
+     "en": "It helps you get clean.",
+     "vi": "Nó giúp em sạch sẽ."
+    },
+    {
+     "en": "It makes many bubbles.",
+     "vi": "Nó tạo nhiều bọt."
+    },
+    {
+     "en": "You rub it on wet hands.",
+     "vi": "Em xát nó lên tay ướt."
+    }
+   ]
+  },
+  {
+   "a": "trashcan",
+   "clues": [
+    {
+     "en": "Many homes have it.",
+     "vi": "Nhiều nhà có nó."
+    },
+    {
+     "en": "It often has a lid.",
+     "vi": "Nó thường có nắp."
+    },
+    {
+     "en": "You put trash in it.",
+     "vi": "Em bỏ rác vào đó."
+    }
+   ]
+  },
+  {
+   "a": "basket",
+   "clues": [
+    {
+     "en": "It can hold many things.",
+     "vi": "Nó đựng được nhiều thứ."
+    },
+    {
+     "en": "It often waits near the washing.",
+     "vi": "Nó hay để gần chỗ giặt."
+    },
+    {
+     "en": "Dirty clothes go in it.",
+     "vi": "Quần áo bẩn được bỏ vào đó."
+    }
+   ]
+  },
+  {
+   "a": "pot",
+   "clues": [
+    {
+     "en": "It is often in the kitchen.",
+     "vi": "Nó thường ở trong bếp."
+    },
+    {
+     "en": "It can get very hot.",
+     "vi": "Nó có thể rất nóng."
+    },
+    {
+     "en": "People cook soup in it.",
+     "vi": "Người ta nấu canh trong đó."
+    }
+   ]
+  },
+  {
+   "a": "waterflowers",
+   "clues": [
+    {
+     "en": "It is a garden job.",
+     "vi": "Đó là một việc ngoài vườn."
+    },
+    {
+     "en": "It helps something grow.",
+     "vi": "Nó giúp thứ gì đó lớn lên."
+    },
+    {
+     "en": "Pretty blooms get a drink.",
+     "vi": "Những bông xinh được uống nước."
+    }
+   ]
+  },
+  {
+   "a": "washdishes",
+   "clues": [
+    {
+     "en": "You do it after meals.",
+     "vi": "Em làm việc đó sau bữa ăn."
+    },
+    {
+     "en": "You need water for it.",
+     "vi": "Em cần nước để làm."
+    },
+    {
+     "en": "Plates and bowls become clean.",
+     "vi": "Bát đĩa trở nên sạch."
+    }
+   ]
+  },
+  {
+   "a": "walkdog",
+   "clues": [
+    {
+     "en": "You do it outside.",
+     "vi": "Em làm việc đó ngoài trời."
+    },
+    {
+     "en": "A pet goes with you.",
+     "vi": "Một vật nuôi đi cùng em."
+    },
+    {
+     "en": "A puppy runs beside you.",
+     "vi": "Một chú cún chạy bên cạnh em."
+    }
+   ]
+  },
+  {
+   "a": "settable",
+   "clues": [
+    {
+     "en": "You do it before meals.",
+     "vi": "Em làm việc đó trước bữa ăn."
+    },
+    {
+     "en": "You need bowls and chopsticks.",
+     "vi": "Em cần bát và đũa."
+    },
+    {
+     "en": "You put them in their places.",
+     "vi": "Em đặt chúng vào đúng chỗ."
+    }
+   ]
+  },
+  {
+   "a": "foldclothes",
+   "clues": [
+    {
+     "en": "You do it with clean things.",
+     "vi": "Em làm việc này với đồ sạch."
+    },
+    {
+     "en": "You use your two hands.",
+     "vi": "Em dùng hai bàn tay."
+    },
+    {
+     "en": "Shirts become small and neat.",
+     "vi": "Áo trở nên nhỏ gọn."
+    }
+   ]
+  },
+  {
+   "a": "feedfish",
+   "clues": [
+    {
+     "en": "You do it for a pet.",
+     "vi": "Em làm việc này cho vật nuôi."
+    },
+    {
+     "en": "This pet lives in water.",
+     "vi": "Vật nuôi này sống dưới nước."
+    },
+    {
+     "en": "You give it a little food.",
+     "vi": "Em cho nó một ít thức ăn."
+    }
+   ]
+  },
+  {
+   "a": "recycle",
+   "clues": [
+    {
+     "en": "It helps our Earth.",
+     "vi": "Việc này giúp Trái Đất."
+    },
+    {
+     "en": "It is about old things.",
+     "vi": "Việc này liên quan đến đồ cũ."
+    },
+    {
+     "en": "Old paper becomes new paper.",
+     "vi": "Giấy cũ thành giấy mới."
+    }
+   ]
+  }
+ ],
+ "song": {
+  "mp3": "audio/chant.mp3",
+  "lines": [
+   {
+    "en": "In the morning, I water the flowers!",
+    "vi": "Buổi sáng, mình tưới những bông hoa!"
+   },
+   {
+    "en": "In the evening, I cook for hours!",
+    "vi": "Buổi tối, mình nấu ăn hàng giờ!"
+   },
+   {
+    "en": "Wash the car, clean the floor!",
+    "vi": "Rửa xe nào, lau sàn nhà nào!"
+   },
+   {
+    "en": "Pick up toys, help some more!",
+    "vi": "Nhặt đồ chơi, giúp thêm tay nào!"
+   }
+  ]
+ },
+ "story": {
+  "title": "The Robot That Folded Clothes",
+  "titleVi": "Chú rô-bốt gấp quần áo",
+  "start": "a",
+  "pages": {
+   "a": {
+    "img": "🤖🏠",
+    "lines": [
+     {
+      "en": "Tam has a little robot, Bibo.",
+      "vi": "Tâm có một chú rô-bốt nhỏ tên Bibo."
+     },
+     {
+      "en": "Bibo wants to help at home.",
+      "vi": "Bibo muốn giúp việc nhà."
+     }
+    ],
+    "q": {
+     "en": "Do they fold clothes or set the table?",
+     "vi": "Hai bạn gấp quần áo hay dọn bàn ăn?"
+    },
+    "opts": [
+     {
+      "en": "They fold clothes.",
+      "vi": "Hai bạn gấp quần áo.",
+      "emoji": "👕",
+      "kw": [
+       "fold*",
+       "clothes"
+      ],
+      "to": "b"
+     },
+     {
+      "en": "They set the table.",
+      "vi": "Hai bạn dọn bàn ăn.",
+      "emoji": "🥢",
+      "kw": [
+       "table"
+      ],
+      "to": "c"
+     }
+    ]
+   },
+   "b": {
+    "img": "👕😅",
+    "lines": [
+     {
+      "en": "Bibo finds shirts, socks and towels.",
+      "vi": "Bibo thấy áo, tất và khăn."
+     },
+     {
+      "en": "It rolls a shirt into a ball!",
+      "vi": "Chú cuộn cái áo thành quả bóng!"
+     }
+    ],
+    "q": {
+     "en": "Does Tam show Bibo how, or laugh?",
+     "vi": "Tâm chỉ cách cho Bibo, hay cười?"
+    },
+    "opts": [
+     {
+      "en": "Tam shows Bibo how.",
+      "vi": "Tâm chỉ cách cho Bibo.",
+      "emoji": "👐",
+      "kw": [
+       "show*"
+      ],
+      "to": "d"
+     },
+     {
+      "en": "Tam laughs.",
+      "vi": "Tâm bật cười.",
+      "emoji": "😂",
+      "kw": [
+       "laugh*"
+      ],
+      "to": "e"
+     }
+    ]
+   },
+   "c": {
+    "img": "🧦🍲",
+    "lines": [
+     {
+      "en": "Bibo puts a sock on the table!",
+      "vi": "Bibo đặt một chiếc tất lên bàn!"
+     },
+     {
+      "en": "Aunt Ly will be home for dinner.",
+      "vi": "Dì Ly sắp về ăn tối."
+     }
+    ],
+    "q": {
+     "en": "Does Tam get bowls or chopsticks?",
+     "vi": "Tâm đi lấy bát hay đũa?"
+    },
+    "opts": [
+     {
+      "en": "Tam gets the bowls.",
+      "vi": "Tâm đi lấy bát.",
+      "emoji": "🥣",
+      "kw": [
+       "bowl*"
+      ],
+      "to": "f"
+     },
+     {
+      "en": "Tam gets the chopsticks.",
+      "vi": "Tâm đi lấy đũa.",
+      "emoji": "🥢",
+      "kw": [
+       "chopstick*"
+      ],
+      "to": "g"
+     }
+    ]
+   },
+   "d": {
+    "img": "👐👕",
+    "lines": [
+     {
+      "en": "Tam folds a shirt very slowly.",
+      "vi": "Tâm gấp áo thật chậm."
+     },
+     {
+      "en": "Bibo watches every single step.",
+      "vi": "Bibo nhìn kỹ từng bước."
+     }
+    ],
+    "q": {
+     "en": "Does Bibo try a towel or sock?",
+     "vi": "Bibo tập gấp khăn hay tất?"
+    },
+    "opts": [
+     {
+      "en": "Bibo tries a towel.",
+      "vi": "Bibo gấp khăn.",
+      "emoji": "🧖",
+      "kw": [
+       "towel*"
+      ],
+      "to": "h"
+     },
+     {
+      "en": "Bibo tries a sock.",
+      "vi": "Bibo gấp tất.",
+      "emoji": "🧦",
+      "kw": [
+       "sock*"
+      ],
+      "to": "i"
+     }
+    ]
+   },
+   "e": {
+    "img": "😂🎈",
+    "lines": [
+     {
+      "en": "Tam laughs, and Bibo goes beep!",
+      "vi": "Tâm cười, còn Bibo kêu bíp!"
+     },
+     {
+      "en": "Later, they fold the shirt together.",
+      "vi": "Lát sau, hai bạn cùng gấp lại."
+     }
+    ],
+    "end": {
+     "en": "Mistakes can be funny. The end.",
+     "vi": "Làm sai đôi khi vui lắm. Hết."
+    }
+   },
+   "f": {
+    "img": "🥣🌼",
+    "lines": [
+     {
+      "en": "Bibo carries the bowls very slowly.",
+      "vi": "Bibo bưng bát thật chậm."
+     },
+     {
+      "en": "Tam has some flowers and a jug.",
+      "vi": "Tâm có ít hoa và một bình nước."
+     }
+    ],
+    "q": {
+     "en": "Does Bibo bring flowers or the jug?",
+     "vi": "Bibo mang hoa hay bình nước?"
+    },
+    "opts": [
+     {
+      "en": "Bibo brings the flowers.",
+      "vi": "Bibo mang hoa.",
+      "emoji": "🌼",
+      "kw": [
+       "flower*"
+      ],
+      "to": "j"
+     },
+     {
+      "en": "Bibo brings the jug.",
+      "vi": "Bibo mang bình nước.",
+      "emoji": "🫗",
+      "kw": [
+       "jug*",
+       "water"
+      ],
+      "to": "k"
+     }
+    ]
+   },
+   "g": {
+    "img": "🥢🙂",
+    "lines": [
+     {
+      "en": "Tam shows Bibo where chopsticks go.",
+      "vi": "Tâm chỉ Bibo chỗ đặt đũa."
+     },
+     {
+      "en": "Now the table is ready.",
+      "vi": "Giờ bàn ăn đã sẵn sàng."
+     }
+    ],
+    "end": {
+     "en": "Aunt Ly says, \"Great team!\" The end.",
+     "vi": "Dì Ly khen: \"Giỏi quá!\" Hết."
+    }
+   },
+   "h": {
+    "img": "🧖✨",
+    "lines": [
+     {
+      "en": "Bibo folds the towel into a square.",
+      "vi": "Bibo gấp khăn thành hình vuông."
+     },
+     {
+      "en": "Tam claps for the little robot.",
+      "vi": "Tâm vỗ tay khen rô-bốt nhỏ."
+     }
+    ],
+    "end": {
+     "en": "Bibo can help now. The end.",
+     "vi": "Giờ Bibo giúp được rồi. Hết."
+    }
+   },
+   "i": {
+    "img": "🧦😄",
+    "lines": [
+     {
+      "en": "Bibo folds two socks together.",
+      "vi": "Bibo gấp hai chiếc tất lại với nhau."
+     },
+     {
+      "en": "One is red and one is blue!",
+      "vi": "Một chiếc đỏ, một chiếc xanh!"
+     }
+    ],
+    "end": {
+     "en": "They laugh and try again. The end.",
+     "vi": "Hai bạn cười rồi làm lại. Hết."
+    }
+   },
+   "j": {
+    "img": "🌼🍽️",
+    "lines": [
+     {
+      "en": "The flowers make the table pretty.",
+      "vi": "Những bông hoa làm bàn ăn xinh hẳn."
+     },
+     {
+      "en": "Aunt Ly comes in and smiles.",
+      "vi": "Dì Ly bước vào và mỉm cười."
+     }
+    ],
+    "end": {
+     "en": "What a happy dinner! The end.",
+     "vi": "Bữa tối vui quá! Hết."
+    }
+   },
+   "k": {
+    "img": "🫗💦",
+    "lines": [
+     {
+      "en": "Oh! A little water spills.",
+      "vi": "Ôi! Nước đổ ra một chút."
+     },
+     {
+      "en": "Tam and Bibo wipe it together.",
+      "vi": "Tâm và Bibo cùng lau."
+     }
+    ],
+    "end": {
+     "en": "Now the table is clean. The end.",
+     "vi": "Giờ bàn đã sạch. Hết."
+    }
+   }
+  }
+ },
+ "noFix": [
+  "once"
+ ],
+ "fix": [
+  {
+   "key": "in-the",
+   "re": "\\bin (morning|afternoon|evening)\\b",
+   "to": "in the $1",
+   "tip": "Nói buổi trong ngày: in the morning."
+  },
+  {
+   "key": "at-noon",
+   "re": "\\bin the noon\\b",
+   "to": "at noon",
+   "tip": "Buổi trưa là \"at noon\"."
+  }
+ ]
+}

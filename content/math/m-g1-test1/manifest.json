@@ -1,0 +1,89 @@
+{
+  "id": "m-g1-test1",
+  "strand": "C",
+  "level": "g1",
+  "title": "Grade 1 Math Test",
+  "titleVi": "Kiểm tra Toán lớp 1",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "number-garden",
+  "note": "Đề kiểm tra Toán tiếng Anh, tự soạn (không chép sách).",
+  "path": "math/m-g1-test1",
+  "bytes": 199386,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 329,
+      "sha": "6789e79c944ac28a"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 12044,
+      "sha": "71ee32cb2cc2bb52"
+    },
+    {
+      "path": "audio/q10.mp3",
+      "bytes": 28556,
+      "sha": "f12b9d37afe8fde5"
+    },
+    {
+      "path": "audio/q11.mp3",
+      "bytes": 31436,
+      "sha": "5d4e816709396955"
+    },
+    {
+      "path": "audio/q12.mp3",
+      "bytes": 31148,
+      "sha": "13124ef621b33f7d"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 10700,
+      "sha": "316111c63be91257"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11468,
+      "sha": "3c2edce5cbeb3790"
+    },
+    {
+      "path": "audio/q4.mp3",
+      "bytes": 11180,
+      "sha": "c23e37f0b6fd70e7"
+    },
+    {
+      "path": "audio/q5.mp3",
+      "bytes": 15596,
+      "sha": "0af261a14bcbfeaa"
+    },
+    {
+      "path": "audio/q6.mp3",
+      "bytes": 11660,
+      "sha": "231158d5a252e6f7"
+    },
+    {
+      "path": "audio/q7.mp3",
+      "bytes": 8684,
+      "sha": "9bdbc154b75a8a53"
+    },
+    {
+      "path": "audio/q8.mp3",
+      "bytes": 12236,
+      "sha": "6dd7fb62a2cd9733"
+    },
+    {
+      "path": "audio/q9.mp3",
+      "bytes": 10892,
+      "sha": "4cf9b0bb3b15a664"
+    },
+    {
+      "path": "exam.json",
+      "bytes": 3457,
+      "sha": "f31597c8f9695827"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,144 @@
+{
+  "id": "m-g3-angles-shapes",
+  "strand": "C",
+  "level": "g3",
+  "title": "Angles, rectangles, squares, circles",
+  "titleVi": "Góc, hình chữ nhật, hình vuông, hình tròn",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "multiplication-mountain",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g3-angles-shapes",
+  "bytes": 430125,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 616,
+      "sha": "4a06b7c1cef07a1a"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 64557,
+      "sha": "0c3beef4b9d2f13d"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 18285,
+      "sha": "40c19a9bd8f1679e"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 13340,
+      "sha": "b946533f12302a26"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 12188,
+      "sha": "85cac736cd58f530"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 20780,
+      "sha": "bde53467852ac6a9"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 15789,
+      "sha": "9016d7943275e7ce"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 13965,
+      "sha": "0a1ce1a079ba6d79"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 13197,
+      "sha": "572f4cd2f1837dd7"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 17613,
+      "sha": "1a8a8c16f8282e0e"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 35373,
+      "sha": "db1105f3db9d5471"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 19053,
+      "sha": "0edb6c73f757f926"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 16653,
+      "sha": "8369817dec447cce"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 16173,
+      "sha": "68fe371a5b67af7b"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 39117,
+      "sha": "aa2dc33ff28f6b20"
+    },
+    {
+      "path": "audio/w-centre.mp3",
+      "bytes": 10604,
+      "sha": "702fad63ac1b405d"
+    },
+    {
+      "path": "audio/w-circle.mp3",
+      "bytes": 10316,
+      "sha": "fd7e622cf9e72182"
+    },
+    {
+      "path": "audio/w-radius.mp3",
+      "bytes": 11180,
+      "sha": "a99418fce2075b68"
+    },
+    {
+      "path": "audio/w-rectangle.mp3",
+      "bytes": 12332,
+      "sha": "1761e2ae6def44e9"
+    },
+    {
+      "path": "audio/w-right-angle.mp3",
+      "bytes": 12332,
+      "sha": "bf3637cd1e25a9a3"
+    },
+    {
+      "path": "audio/w-square.mp3",
+      "bytes": 10172,
+      "sha": "ea82f0195b027829"
+    },
+    {
+      "path": "img/e-1f4cf.webp",
+      "bytes": 5308,
+      "sha": "8168dcf04e654e36"
+    },
+    {
+      "path": "img/e-1f4d0.webp",
+      "bytes": 8658,
+      "sha": "f499954a2a947649"
+    },
+    {
+      "path": "img/e-1fa9f.webp",
+      "bytes": 25998,
+      "sha": "747a7e67b57d49f9"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6526,
+      "sha": "6cb9d0bc4e0b03ad"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

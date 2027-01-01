@@ -1,0 +1,16 @@
+[
+ {
+  "id": "ch-words",
+  "title": "In the countryside Words",
+  "titleVi": "Từ bài ở làng quê",
+  "audio": "audio/l-words.mp3",
+  "level": 1
+ },
+ {
+  "id": "ch-move",
+  "title": "Let's Move",
+  "titleVi": "Vận động theo lệnh",
+  "audio": "audio/l-move.mp3",
+  "level": 1
+ }
+]

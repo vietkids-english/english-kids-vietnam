@@ -1,0 +1,2055 @@
+{
+ "id": "g4-u17",
+ "strand": "B",
+ "grade": "g4",
+ "unit": 17,
+ "title": "In the city",
+ "titleVi": "Trong thành phố",
+ "emoji": "🏙️",
+ "words": [
+  {
+   "word": "bakery",
+   "vi": "tiệm bánh",
+   "img": "img/e-1f950.webp",
+   "audio": "audio/w-bakery.mp3",
+   "tags": [
+    "shops"
+   ]
+  },
+  {
+   "word": "supermarket",
+   "vi": "siêu thị",
+   "img": "img/e-1f6d2.webp",
+   "audio": "audio/w-supermarket.mp3",
+   "tags": [
+    "shops"
+   ]
+  },
+  {
+   "word": "bookstore",
+   "vi": "hiệu sách",
+   "img": "img/e-1f4d6.webp",
+   "audio": "audio/w-bookstore.mp3",
+   "tags": [
+    "shops"
+   ]
+  },
+  {
+   "word": "pharmacy",
+   "vi": "hiệu thuốc",
+   "img": "img/e-1f48a.webp",
+   "audio": "audio/w-pharmacy.mp3",
+   "tags": [
+    "shops"
+   ]
+  },
+  {
+   "word": "toy store",
+   "vi": "cửa hàng đồ chơi",
+   "img": "img/e-1f9f8.webp",
+   "audio": "audio/w-toy-store.mp3",
+   "tags": [
+    "shops"
+   ]
+  },
+  {
+   "word": "flower shop",
+   "vi": "tiệm hoa",
+   "img": "img/e-1f490.webp",
+   "audio": "audio/w-flower-shop.mp3",
+   "tags": [
+    "shops"
+   ]
+  },
+  {
+   "word": "cinema",
+   "vi": "rạp chiếu phim",
+   "img": "🎬",
+   "audio": "audio/w-cinema.mp3",
+   "tags": [
+    "places"
+   ]
+  },
+  {
+   "word": "museum",
+   "vi": "bảo tàng",
+   "img": "🏛️",
+   "audio": "audio/w-museum.mp3",
+   "tags": [
+    "places"
+   ]
+  },
+  {
+   "word": "park",
+   "vi": "công viên",
+   "img": "img/e-1f333.webp",
+   "audio": "audio/w-park.mp3",
+   "tags": [
+    "places"
+   ]
+  },
+  {
+   "word": "zoo",
+   "vi": "vườn thú",
+   "img": "img/e-1f981.webp",
+   "audio": "audio/w-zoo.mp3",
+   "tags": [
+    "places"
+   ]
+  },
+  {
+   "word": "bank",
+   "vi": "ngân hàng",
+   "img": "🏦",
+   "audio": "audio/w-bank.mp3",
+   "tags": [
+    "places"
+   ]
+  },
+  {
+   "word": "post office",
+   "vi": "bưu điện",
+   "img": "img/e-1f4ee.webp",
+   "audio": "audio/w-post-office.mp3",
+   "tags": [
+    "places"
+   ]
+  },
+  {
+   "word": "bus stop",
+   "vi": "bến xe buýt",
+   "img": "img/e-1f68f.webp",
+   "audio": "audio/w-bus-stop.mp3",
+   "tags": [
+    "street"
+   ]
+  },
+  {
+   "word": "traffic light",
+   "vi": "đèn giao thông",
+   "img": "img/e-1f6a6.webp",
+   "audio": "audio/w-traffic-light.mp3",
+   "tags": [
+    "street"
+   ]
+  },
+  {
+   "word": "crosswalk",
+   "vi": "vạch qua đường",
+   "img": "🚸",
+   "audio": "audio/w-crosswalk.mp3",
+   "tags": [
+    "street"
+   ]
+  },
+  {
+   "word": "bridge",
+   "vi": "cây cầu",
+   "img": "img/e-1f309.webp",
+   "audio": "audio/w-bridge.mp3",
+   "tags": [
+    "street"
+   ]
+  },
+  {
+   "word": "fountain",
+   "vi": "đài phun nước",
+   "img": "img/e-26f2.webp",
+   "audio": "audio/w-fountain.mp3",
+   "tags": [
+    "street"
+   ]
+  },
+  {
+   "word": "go straight",
+   "vi": "đi thẳng",
+   "img": "⬆️",
+   "audio": "audio/w-go-straight.mp3",
+   "tags": [
+    "getting"
+   ]
+  },
+  {
+   "word": "turn left",
+   "vi": "rẽ trái",
+   "img": "⬅️",
+   "audio": "audio/w-turn-left.mp3",
+   "tags": [
+    "getting"
+   ]
+  },
+  {
+   "word": "turn right",
+   "vi": "rẽ phải",
+   "img": "➡️",
+   "audio": "audio/w-turn-right.mp3",
+   "tags": [
+    "getting"
+   ]
+  },
+  {
+   "word": "tourist",
+   "vi": "khách du lịch",
+   "img": "🧳",
+   "audio": "audio/w-tourist.mp3",
+   "tags": [
+    "getting"
+   ]
+  },
+  {
+   "word": "taxi",
+   "vi": "xe taxi",
+   "img": "img/e-1f695.webp",
+   "audio": "audio/w-taxi.mp3",
+   "tags": [
+    "getting"
+   ]
+  },
+  {
+   "word": "get to",
+   "vi": "đi đến",
+   "img": "📍",
+   "audio": "audio/w-get-to.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "stop",
+   "vi": "dừng lại",
+   "img": "🛑",
+   "audio": "audio/w-stop.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "turn round",
+   "vi": "quay lại",
+   "img": "🔄",
+   "audio": "audio/w-turn-round.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "church",
+   "vi": "nhà thờ",
+   "img": "img/e-26ea.webp",
+   "audio": "audio/w-church.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "cafe",
+   "vi": "quán cà phê",
+   "img": "img/e-2615.webp",
+   "audio": "audio/w-cafe.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "statue",
+   "vi": "bức tượng",
+   "img": "img/e-1f5ff.webp",
+   "audio": "audio/w-statue.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "police car",
+   "vi": "xe cảnh sát",
+   "img": "img/e-1f693.webp",
+   "audio": "audio/w-police-car.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "market",
+   "vi": "chợ",
+   "img": "🏪",
+   "audio": "audio/w-market.mp3",
+   "tags": [
+    "ext"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "shops",
+   "name": "Shops",
+   "vi": "Cửa hàng",
+   "img": "🏪",
+   "audio": "audio/k-shops.mp3"
+  },
+  {
+   "id": "places",
+   "name": "Places",
+   "vi": "Địa điểm",
+   "img": "🏙️",
+   "audio": "audio/k-places.mp3"
+  },
+  {
+   "id": "street",
+   "name": "On the street",
+   "vi": "Trên phố",
+   "img": "img/e-1f6a6.webp",
+   "audio": "audio/k-on-the-street.mp3"
+  },
+  {
+   "id": "getting",
+   "name": "Getting around",
+   "vi": "Đi lại",
+   "img": "img/e-1f9ed.webp",
+   "audio": "audio/k-getting-around.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "img/e-1f4d7.webp",
+   "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "img/e-2b50.webp",
+   "audio": "audio/k-more-words.mp3"
+  }
+ ],
+ "patterns": [
+  "Where's the ___? – It's next to / opposite / between ___.",
+  "How can I get to ___? – Go straight. Turn left / right.",
+  "What does the sign say? – It says '___'."
+ ],
+ "review": "Khi đi đường, nhờ con chỉ \"Turn left! Turn right! Go straight!\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Where's the cinema? Where's the park?",
+     "Go straight, turn left, before it's dark!",
+     "Next to the bakery, opposite the zoo!",
+     "In the city, there's so much to do!"
+    ],
+    "imgs": [
+     "🎬🌳",
+     "⬆️⬅️🌙",
+     "🥐🦁",
+     "🏙️"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "ma-shops",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f950.webp"
+       },
+       "right": "bakery",
+       "audio": "audio/w-bakery.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f6d2.webp"
+       },
+       "right": "supermarket",
+       "audio": "audio/w-supermarket.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f4d6.webp"
+       },
+       "right": "bookstore",
+       "audio": "audio/w-bookstore.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f48a.webp"
+       },
+       "right": "pharmacy",
+       "audio": "audio/w-pharmacy.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-places",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎬"
+       },
+       "right": "cinema",
+       "audio": "audio/w-cinema.mp3"
+      },
+      {
+       "left": {
+        "img": "🏛️"
+       },
+       "right": "museum",
+       "audio": "audio/w-museum.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f333.webp"
+       },
+       "right": "park",
+       "audio": "audio/w-park.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f981.webp"
+       },
+       "right": "zoo",
+       "audio": "audio/w-zoo.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-street",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f68f.webp"
+       },
+       "right": "bus stop",
+       "audio": "audio/w-bus-stop.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f6a6.webp"
+       },
+       "right": "traffic light",
+       "audio": "audio/w-traffic-light.mp3"
+      },
+      {
+       "left": {
+        "img": "🚸"
+       },
+       "right": "crosswalk",
+       "audio": "audio/w-crosswalk.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f309.webp"
+       },
+       "right": "bridge",
+       "audio": "audio/w-bridge.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-getting",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "⬆️"
+       },
+       "right": "go straight",
+       "audio": "audio/w-go-straight.mp3"
+      },
+      {
+       "left": {
+        "img": "⬅️"
+       },
+       "right": "turn left",
+       "audio": "audio/w-turn-left.mp3"
+      },
+      {
+       "left": {
+        "img": "➡️"
+       },
+       "right": "turn right",
+       "audio": "audio/w-turn-right.mp3"
+      },
+      {
+       "left": {
+        "img": "🧳"
+       },
+       "right": "tourist",
+       "audio": "audio/w-tourist.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "📍"
+       },
+       "right": "get to",
+       "audio": "audio/w-get-to.mp3"
+      },
+      {
+       "left": {
+        "img": "🛑"
+       },
+       "right": "stop",
+       "audio": "audio/w-stop.mp3"
+      },
+      {
+       "left": {
+        "img": "🔄"
+       },
+       "right": "turn round",
+       "audio": "audio/w-turn-round.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-26ea.webp"
+       },
+       "right": "church",
+       "audio": "audio/w-church.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-2615.webp"
+       },
+       "right": "cafe",
+       "audio": "audio/w-cafe.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f5ff.webp"
+       },
+       "right": "statue",
+       "audio": "audio/w-statue.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f693.webp"
+       },
+       "right": "police car",
+       "audio": "audio/w-police-car.mp3"
+      },
+      {
+       "left": {
+        "img": "🏪"
+       },
+       "right": "market",
+       "audio": "audio/w-market.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-shops",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-toy-store.mp3",
+     "choices": [
+      {
+       "img": "🏦"
+      },
+      {
+       "img": "🏛️"
+      },
+      {
+       "img": "img/e-1f9f8.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-places",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-post-office.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f333.webp"
+      },
+      {
+       "img": "img/e-1f4ee.webp"
+      },
+      {
+       "img": "🏪"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-street",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-fountain.mp3",
+     "choices": [
+      {
+       "img": "img/e-26f2.webp"
+      },
+      {
+       "img": "img/e-1f68f.webp"
+      },
+      {
+       "img": "🏦"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-getting",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-taxi.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f695.webp"
+      },
+      {
+       "img": "img/e-1f5ff.webp"
+      },
+      {
+       "img": "img/e-1f693.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-turn-round.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f9f8.webp"
+      },
+      {
+       "img": "img/e-1f693.webp"
+      },
+      {
+       "img": "🔄"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-market.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f5ff.webp"
+      },
+      {
+       "img": "img/e-1f4d6.webp"
+      },
+      {
+       "img": "🏪"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "scene": {
+    "text": "Nam and Mai visit a big city with a map.",
+    "vi": "Nam và Mai tham quan một thành phố lớn với tấm bản đồ.",
+    "img": "img/t.webp",
+    "audio": "audio/scene.mp3"
+   },
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Excuse me. Where's the bakery?",
+     "vi": "Xin lỗi. Tiệm bánh ở đâu ạ?",
+     "img": "img/d00.webp",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's next to the bookstore.",
+     "vi": "Ở cạnh hiệu sách.",
+     "img": "🥐📖",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Where's the toy store?",
+     "vi": "Cửa hàng đồ chơi ở đâu?",
+     "img": "img/d02.webp",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "It's opposite the flower shop.",
+     "vi": "Ở đối diện tiệm hoa.",
+     "img": "img/d03.webp",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "How can I get to the museum?",
+     "vi": "Làm sao để đến bảo tàng?",
+     "img": "img/d04.webp",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Go straight. Turn left at the traffic light.",
+     "vi": "Đi thẳng. Rẽ trái ở chỗ đèn giao thông.",
+     "img": "img/d05.webp",
+     "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Is the bank near the bus stop?",
+     "vi": "Ngân hàng gần bến xe buýt phải không?",
+     "img": "🏦🚏",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes. The post office is next to it.",
+     "vi": "Đúng. Bưu điện ở cạnh đó.",
+     "img": "img/d07.webp",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I need the pharmacy. Where is it?",
+     "vi": "Mình cần hiệu thuốc. Nó ở đâu?",
+     "img": "img/e-1f48a.webp",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Turn right at the crosswalk.",
+     "vi": "Rẽ phải ở vạch qua đường.",
+     "img": "img/d09.webp",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "The zoo is between the bridge and the park.",
+     "vi": "Vườn thú ở giữa cây cầu và công viên.",
+     "img": "🦁🌉🌳",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Tourists take photos at the fountain.",
+     "vi": "Du khách chụp ảnh ở đài phun nước.",
+     "img": "img/d11.webp",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Let's take a taxi to the supermarket.",
+     "vi": "Đi taxi đến siêu thị đi.",
+     "img": "img/d12.webp",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Then we go to the cinema. Thank you!",
+     "vi": "Rồi mình đi rạp chiếu phim. Cảm ơn bạn!",
+     "img": "🎬🙏",
+     "audio": "audio/d14.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "➡️"
+      },
+      {
+       "img": "⬅️"
+      },
+      {
+       "img": "⬆️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f309.webp"
+      },
+      {
+       "img": "img/e-1f333.webp"
+      },
+      {
+       "img": "img/e-26f2.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f693.webp"
+      },
+      {
+       "img": "img/e-1f695.webp"
+      },
+      {
+       "img": "img/e-1f68c.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f68f.webp"
+      },
+      {
+       "img": "🚸"
+      },
+      {
+       "img": "img/e-1f6a6.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f9f8.webp"
+      },
+      {
+       "img": "img/e-1f950.webp"
+      },
+      {
+       "img": "img/e-1f490.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Where's",
+      "the",
+      "flower",
+      "shop?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "It's",
+      "opposite",
+      "the",
+      "supermarket."
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Turn",
+      "left",
+      "at",
+      "the",
+      "bridge."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "img/e-1f950.webp",
+     "sentence": "I buy bread at the ___.",
+     "choices": [
+      "bakery",
+      "bookstore"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "img/e-1f6a6.webp",
+     "sentence": "Stop at the traffic ___.",
+     "choices": [
+      "light",
+      "stop"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "⬅️",
+     "sentence": "Go straight and turn ___ at the bank.",
+     "choices": [
+      "left",
+      "right"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /ɪ/ và /i/",
+   "note": "city, cinema /ɪ/ ngắn; street, feet /i/ dài.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-city.mp3",
+     "choices": [
+      {
+       "img": "🛣️",
+       "text": "street"
+      },
+      {
+       "img": "🏙️",
+       "text": "city"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-cinema.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f36c.webp",
+       "text": "sweet"
+      },
+      {
+       "img": "🎬",
+       "text": "cinema"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-sweet.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f36c.webp",
+       "text": "sweet"
+      },
+      {
+       "img": "🏙️",
+       "text": "city"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-sea.mp3",
+     "choices": [
+      {
+       "img": "🌊",
+       "text": "sea"
+      },
+      {
+       "img": "🎬",
+       "text": "cinema"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "img/e-1f437.webp",
+     "audio": "audio/p-pig.mp3",
+     "say": "pig"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🌊",
+     "audio": "audio/p-sea.mp3",
+     "say": "sea"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "img/e-1f48a.webp",
+     "audio": "audio/s1.mp3",
+     "say": "Where's the pharmacy?",
+     "promptVi": "Hỏi: Hiệu thuốc ở đâu?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🏦💊",
+     "audio": "audio/s2.mp3",
+     "say": "It's next to the bank.",
+     "promptVi": "Trả lời: Ở cạnh ngân hàng"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "img/e-1f333.webp",
+     "audio": "audio/s3.mp3",
+     "say": "How can I get to the park?",
+     "promptVi": "Hỏi: Đến công viên bằng cách nào?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "⬆️➡️",
+     "audio": "audio/s4.mp3",
+     "say": "Go straight. Turn right.",
+     "promptVi": "Chỉ đường: Đi thẳng. Rẽ phải."
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "🧳⛲",
+     "audio": "audio/s5.mp3",
+     "say": "The tourists are at the fountain.",
+     "promptVi": "Nói: Các du khách ở đài phun nước"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🚏🏛️",
+     "audio": "audio/s6.mp3",
+     "say": "The bus stop is opposite the museum.",
+     "promptVi": "Nói: Bến xe buýt ở đối diện bảo tàng"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🪧",
+     "audio": "audio/s7.mp3",
+     "say": "What does the sign say?",
+     "promptVi": "Hỏi: Biển báo ghi gì?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🛑",
+     "audio": "audio/s8.mp3",
+     "say": "It says 'Stop'.",
+     "promptVi": "Trả lời: Biển ghi 'Dừng lại'"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "img/e-2615.webp",
+     "audio": "audio/s9.mp3",
+     "say": "Where is the cafe?",
+     "promptVi": "Hỏi: Quán cà phê ở đâu?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "img/e-26ea.webp",
+     "audio": "audio/s10.mp3",
+     "say": "It's next to the church.",
+     "promptVi": "Trả lời: Ở cạnh nhà thờ"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "Where's your school?",
+     "promptVi": "Trường bạn ở đâu?",
+     "say": "It's next to a park.",
+     "accept": [
+      "It's next to a bank.",
+      "It's next to a bakery.",
+      "It's next to a supermarket.",
+      "It's next to my house."
+     ],
+     "frame": "It's next to ___.",
+     "bank": [
+      "a park",
+      "a bank",
+      "a bakery",
+      "a supermarket",
+      "my house"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "How can I get to your school?",
+     "promptVi": "Đến trường bạn đi thế nào?",
+     "say": "Go straight.",
+     "accept": [
+      "Turn left.",
+      "Turn right.",
+      "Go straight and turn left."
+     ],
+     "frame": "___.",
+     "bank": [
+      "Go straight",
+      "Turn left",
+      "Turn right",
+      "Go straight and turn left"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "next to = bên cạnh, opposite = đối diện, between = ở giữa hai nơi.",
+     "title": "Next to, opposite, between",
+     "img": "🏪",
+     "sentences": [
+      {
+       "text": "The bakery is next to the bank.",
+       "vi": "Tiệm bánh ở cạnh ngân hàng.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "The school is opposite the park.",
+       "vi": "Trường học đối diện công viên.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "The shop is between the cinema and the café.",
+       "vi": "Cửa hàng nằm giữa rạp phim và quán cà phê.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The pharmacy is ___ the bank and the bakery.",
+     "choices": [
+      "next",
+      "between",
+      "to"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The bookstore is next ___ the school.",
+     "choices": [
+      "to",
+      "of",
+      "at"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The park is ___ the two streets.",
+     "choices": [
+      "next",
+      "opposite",
+      "between"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The toy store is ___ to my house.",
+     "choices": [
+      "next",
+      "between",
+      "behind"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "The",
+      "bakery",
+      "is",
+      "next",
+      "to",
+      "the",
+      "bookstore."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "The",
+      "park",
+      "is",
+      "opposite",
+      "my",
+      "school."
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Long and Lucy",
+     "img": "🏙️",
+     "sentences": [
+      {
+       "text": "Long, where's the bookstore?",
+       "vi": "Long ơi, hiệu sách ở đâu?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "It's next to the bakery, Lucy.",
+       "vi": "Nó ở cạnh tiệm bánh, Lucy ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "How can I get to the museum?",
+       "vi": "Mình đến bảo tàng bằng cách nào?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Go straight and turn left, Lucy.",
+       "vi": "Đi thẳng rồi rẽ trái, Lucy.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "Is the museum opposite the park?",
+       "vi": "Bảo tàng đối diện công viên à?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "Yes, it is. There's a bus stop too.",
+       "vi": "Đúng vậy. Ở đó có cả trạm xe buýt.",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "Thank you, Long!",
+       "vi": "Cảm ơn Long!",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Where is the bookstore?",
+     "promptVi": "Hiệu sách ở đâu?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Next to the bakery."
+      },
+      {
+       "text": "Next to the bank."
+      },
+      {
+       "text": "Opposite the zoo."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "How can Lucy get to the museum?",
+     "promptVi": "Lucy đến bảo tàng thế nào?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Turn right."
+      },
+      {
+       "text": "Go by taxi."
+      },
+      {
+       "text": "Go straight and turn left."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What is opposite the museum?",
+     "promptVi": "Cái gì đối diện bảo tàng?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "The bakery."
+      },
+      {
+       "text": "The park."
+      },
+      {
+       "text": "The bookstore."
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Jack in the city",
+     "img": "🏙️",
+     "sentences": [
+      {
+       "text": "Hello, I'm Jack.",
+       "vi": "Xin chào, mình là Jack.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I want to buy some bread.",
+       "vi": "Mình muốn mua bánh mì.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "The bakery is next to the bank.",
+       "vi": "Tiệm bánh ở cạnh ngân hàng.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "The bookstore is opposite the park.",
+       "vi": "Hiệu sách ở đối diện công viên.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "Go straight and turn left.",
+       "vi": "Đi thẳng rồi rẽ trái.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "The museum is near the bridge.",
+       "vi": "Bảo tàng ở gần cây cầu.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hello, I'm Jack.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I want to buy some bread.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The bakery is next to the bank.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The bookstore is opposite the park.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Go straight and turn left.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The museum is near the bridge.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What does Jack want to buy?",
+     "promptVi": "Jack muốn mua gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hello, I'm Jack. I want to buy some bread. The bakery is next to the bank. The bookstore is opposite the park. Go straight and turn left. The museum is near the bridge.",
+     "choices": [
+      {
+       "text": "Some bread."
+      },
+      {
+       "text": "Some flowers."
+      },
+      {
+       "text": "A book."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Where is the bakery?",
+     "promptVi": "Tiệm bánh ở đâu?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hello, I'm Jack. I want to buy some bread. The bakery is next to the bank. The bookstore is opposite the park. Go straight and turn left. The museum is near the bridge.",
+     "choices": [
+      {
+       "text": "Opposite the park."
+      },
+      {
+       "text": "Near the bridge."
+      },
+      {
+       "text": "Next to the bank."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What is opposite the park?",
+     "promptVi": "Cái gì ở đối diện công viên?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hello, I'm Jack. I want to buy some bread. The bakery is next to the bank. The bookstore is opposite the park. Go straight and turn left. The museum is near the bridge.",
+     "choices": [
+      {
+       "text": "The museum."
+      },
+      {
+       "text": "The bookstore."
+      },
+      {
+       "text": "The bakery."
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-bank",
+     "type": "write",
+     "mode": "letters",
+     "word": "bank",
+     "vi": "ngân hàng",
+     "img": "🏦",
+     "audio": "audio/w-bank.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-park",
+     "type": "write",
+     "mode": "letters",
+     "word": "park",
+     "vi": "công viên",
+     "img": "img/e-1f333.webp",
+     "audio": "audio/w-park.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-zoo",
+     "type": "write",
+     "mode": "letters",
+     "word": "zoo",
+     "vi": "vườn thú",
+     "img": "img/e-1f981.webp",
+     "audio": "audio/w-zoo.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-taxi",
+     "type": "write",
+     "mode": "letters",
+     "word": "taxi",
+     "vi": "xe taxi",
+     "img": "img/e-1f695.webp",
+     "audio": "audio/w-taxi.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-bakery",
+     "type": "write",
+     "mode": "type",
+     "word": "bakery",
+     "vi": "tiệm bánh",
+     "img": "img/e-1f950.webp",
+     "audio": "audio/w-bakery.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-bridge",
+     "type": "write",
+     "mode": "type",
+     "word": "bridge",
+     "vi": "cây cầu",
+     "img": "img/e-1f309.webp",
+     "audio": "audio/w-bridge.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-museum",
+     "type": "write",
+     "mode": "type",
+     "word": "museum",
+     "vi": "bảo tàng",
+     "img": "🏛️",
+     "audio": "audio/w-museum.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "pharmacy",
+     "vi": "hiệu thuốc",
+     "img": "img/e-1f48a.webp",
+     "frame": "I buy medicine at the ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "bookstore",
+     "vi": "hiệu sách",
+     "img": "img/e-1f4d6.webp",
+     "frame": "I can buy many books at the ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "bakery",
+     "vi": "Gần nhà mình có một ...",
+     "frame": "Near my home, there is a ___.",
+     "accept": [
+      "bakery",
+      "supermarket",
+      "pharmacy",
+      "park",
+      "bank",
+      "bus stop"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "bookstore",
+     "vi": "Mình thích đến ...",
+     "frame": "I like going to the ___.",
+     "accept": [
+      "bookstore",
+      "toy store",
+      "cinema",
+      "museum",
+      "zoo"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "bridge",
+     "vi": "Ở thành phố, mình thấy một ...",
+     "frame": "In the city, I can see a ___.",
+     "accept": [
+      "bridge",
+      "fountain",
+      "taxi",
+      "traffic light",
+      "crosswalk"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "street",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "bus stop",
+       "img": "img/e-1f68f.webp",
+       "audio": "audio/w-bus-stop.mp3",
+       "x": 300,
+       "y": 55,
+       "size": 62,
+       "ask": {
+        "text": "Find the bus stop!",
+        "audio": "audio/find-the-bus-stop.mp3"
+       }
+      },
+      {
+       "word": "traffic light",
+       "img": "img/e-1f6a6.webp",
+       "audio": "audio/w-traffic-light.mp3",
+       "x": 60,
+       "y": 168,
+       "size": 62,
+       "ask": {
+        "text": "Find the traffic light!",
+        "audio": "audio/find-the-traffic-light.mp3"
+       }
+      },
+      {
+       "word": "police car",
+       "img": "img/e-1f693.webp",
+       "audio": "audio/w-police-car.mp3",
+       "x": 180,
+       "y": 164,
+       "size": 62,
+       "ask": {
+        "text": "Find the police car!",
+        "audio": "audio/find-the-police-car.mp3"
+       }
+      },
+      {
+       "word": "taxi",
+       "img": "img/e-1f695.webp",
+       "audio": "audio/w-taxi.mp3",
+       "x": 300,
+       "y": 168,
+       "size": 62,
+       "ask": {
+        "text": "Find the taxi!",
+        "audio": "audio/find-the-taxi.mp3"
+       }
+      },
+      {
+       "word": "fountain",
+       "img": "img/e-26f2.webp",
+       "audio": "audio/w-fountain.mp3",
+       "x": 75,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the fountain!",
+        "audio": "audio/find-the-fountain.mp3"
+       }
+      },
+      {
+       "word": "church",
+       "img": "img/e-26ea.webp",
+       "audio": "audio/w-church.mp3",
+       "x": 200,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the church!",
+        "audio": "audio/find-the-church.mp3"
+       }
+      },
+      {
+       "word": "bank",
+       "img": "🏦",
+       "audio": "audio/w-bank.mp3",
+       "x": 312,
+       "y": 282,
+       "size": 62,
+       "ask": {
+        "text": "Find the bank!",
+        "audio": "audio/find-the-bank.mp3"
+       }
+      },
+      {
+       "word": "statue",
+       "img": "img/e-1f5ff.webp",
+       "audio": "audio/w-statue.mp3",
+       "x": 60,
+       "y": 380,
+       "size": 62,
+       "ask": {
+        "text": "Find the statue!",
+        "audio": "audio/find-the-statue.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "City guidebook! Add the cards to the book.",
+     "promptVi": "Quyển sách hướng dẫn thành phố! Thêm các thẻ vào sách nào.",
+     "seller": "💁",
+     "basket": "📘",
+     "stall": [
+      {
+       "word": "bakery",
+       "img": "img/e-1f950.webp",
+       "audio": "audio/w-bakery.mp3"
+      },
+      {
+       "word": "supermarket",
+       "img": "img/e-1f6d2.webp",
+       "audio": "audio/w-supermarket.mp3"
+      },
+      {
+       "word": "bookstore",
+       "img": "img/e-1f4d6.webp",
+       "audio": "audio/w-bookstore.mp3"
+      },
+      {
+       "word": "pharmacy",
+       "img": "img/e-1f48a.webp",
+       "audio": "audio/w-pharmacy.mp3"
+      },
+      {
+       "word": "toy store",
+       "img": "img/e-1f9f8.webp",
+       "audio": "audio/w-toy-store.mp3"
+      },
+      {
+       "word": "flower shop",
+       "img": "img/e-1f490.webp",
+       "audio": "audio/w-flower-shop.mp3"
+      },
+      {
+       "word": "cinema",
+       "img": "🎬",
+       "audio": "audio/w-cinema.mp3"
+      },
+      {
+       "word": "museum",
+       "img": "🏛️",
+       "audio": "audio/w-museum.mp3"
+      },
+      {
+       "word": "park",
+       "img": "img/e-1f333.webp",
+       "audio": "audio/w-park.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "Bakery for bread, bookstore for books.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "bakery",
+        "bookstore"
+       ]
+      },
+      {
+       "say": "The toy store is by the flower shop.",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "toy store",
+        "flower shop"
+       ]
+      },
+      {
+       "say": "Visit the museum, then the park and the cinema.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "museum",
+        "park",
+        "cinema"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "City guidebook! Add the cards to the book.",
+     "promptVi": "Quyển sách hướng dẫn thành phố! Thêm các thẻ vào sách nào.",
+     "seller": "💁",
+     "basket": "📘",
+     "stall": [
+      {
+       "word": "zoo",
+       "img": "img/e-1f981.webp",
+       "audio": "audio/w-zoo.mp3"
+      },
+      {
+       "word": "bank",
+       "img": "🏦",
+       "audio": "audio/w-bank.mp3"
+      },
+      {
+       "word": "post office",
+       "img": "img/e-1f4ee.webp",
+       "audio": "audio/w-post-office.mp3"
+      },
+      {
+       "word": "bus stop",
+       "img": "img/e-1f68f.webp",
+       "audio": "audio/w-bus-stop.mp3"
+      },
+      {
+       "word": "traffic light",
+       "img": "img/e-1f6a6.webp",
+       "audio": "audio/w-traffic-light.mp3"
+      },
+      {
+       "word": "crosswalk",
+       "img": "🚸",
+       "audio": "audio/w-crosswalk.mp3"
+      },
+      {
+       "word": "bridge",
+       "img": "img/e-1f309.webp",
+       "audio": "audio/w-bridge.mp3"
+      },
+      {
+       "word": "fountain",
+       "img": "img/e-26f2.webp",
+       "audio": "audio/w-fountain.mp3"
+      },
+      {
+       "word": "taxi",
+       "img": "img/e-1f695.webp",
+       "audio": "audio/w-taxi.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "The post office is near the bus stop.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "post office",
+        "bus stop"
+       ]
+      },
+      {
+       "say": "Taxis stop at the crosswalk and traffic light.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "taxi",
+        "crosswalk",
+        "traffic light"
+       ]
+      },
+      {
+       "say": "The zoo is by the fountain, near the bridge.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "zoo",
+        "fountain",
+        "bridge"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

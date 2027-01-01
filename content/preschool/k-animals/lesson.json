@@ -1,0 +1,449 @@
+{
+ "id": "k-animals",
+ "strand": "A",
+ "level": "k",
+ "title": "Animals",
+ "titleVi": "Con vật",
+ "emoji": "🐾",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-cat",
+     "type": "flashcard",
+     "word": "cat",
+     "vi": "con mèo",
+     "img": "img/e-1f431.webp",
+     "audio": "audio/w-cat.mp3"
+    },
+    {
+     "id": "fl-dog",
+     "type": "flashcard",
+     "word": "dog",
+     "vi": "con chó",
+     "img": "img/e-1f436.webp",
+     "audio": "audio/w-dog.mp3"
+    },
+    {
+     "id": "fl-bird",
+     "type": "flashcard",
+     "word": "bird",
+     "vi": "con chim",
+     "img": "img/e-1f426.webp",
+     "audio": "audio/w-bird.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-dog.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f431.webp"
+      },
+      {
+       "img": "img/e-1f436.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-fish",
+     "type": "flashcard",
+     "word": "fish",
+     "vi": "con cá",
+     "img": "img/e-1f41f.webp",
+     "audio": "audio/w-fish.mp3"
+    },
+    {
+     "id": "fl-duck",
+     "type": "flashcard",
+     "word": "duck",
+     "vi": "con vịt",
+     "img": "img/e-1f986.webp",
+     "audio": "audio/w-duck.mp3"
+    },
+    {
+     "id": "fl-chicken",
+     "type": "flashcard",
+     "word": "chicken",
+     "vi": "con gà",
+     "img": "img/e-1f414.webp",
+     "audio": "audio/w-chicken.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-fish.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f41f.webp"
+      },
+      {
+       "img": "img/e-1f986.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-cow",
+     "type": "flashcard",
+     "word": "cow",
+     "vi": "con bò",
+     "img": "img/e-1f404.webp",
+     "audio": "audio/w-cow.mp3"
+    },
+    {
+     "id": "fl-pig",
+     "type": "flashcard",
+     "word": "pig",
+     "vi": "con lợn",
+     "img": "img/e-1f437.webp",
+     "audio": "audio/w-pig.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-cat",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A cat.",
+     "audio": "audio/s-cat.mp3",
+     "img": "img/e-1f431.webp"
+    },
+    {
+     "id": "sp-dog",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A dog.",
+     "audio": "audio/s-dog.mp3",
+     "img": "img/e-1f436.webp"
+    },
+    {
+     "id": "sp-duck",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A duck.",
+     "audio": "audio/s-duck.mp3",
+     "img": "img/e-1f986.webp"
+    },
+    {
+     "id": "sp-cow",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A cow.",
+     "audio": "audio/s-cow.mp3",
+     "img": "img/e-1f404.webp"
+    },
+    {
+     "id": "sp-snd",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "The dog says woof woof.",
+     "audio": "audio/s-dog-says.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-frog",
+     "emoji": "🐸",
+     "text": "Jump like a frog!",
+     "audio": "audio/t-frog.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-bird",
+     "emoji": "🐦",
+     "text": "Fly like a bird!",
+     "audio": "audio/t-bird.mp3",
+     "move": "fly"
+    },
+    {
+     "id": "t-fish",
+     "emoji": "🐟",
+     "text": "Swim like a fish!",
+     "audio": "audio/t-fish.mp3",
+     "move": "swim"
+    },
+    {
+     "id": "t-duck",
+     "emoji": "🦆",
+     "text": "Walk like a duck!",
+     "audio": "audio/t-duck.mp3",
+     "move": "waddle"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-2",
+     "type": "choice",
+     "prompt": "Where is the cow?",
+     "promptVi": "Con bò đâu?",
+     "audio": "audio/q-cow.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f437.webp"
+      },
+      {
+       "img": "img/e-1f404.webp"
+      },
+      {
+       "img": "img/e-1f414.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "pl-7",
+     "type": "find",
+     "scene": "zoo",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "bird",
+       "img": "img/e-1f426.webp",
+       "audio": "audio/w-bird.mp3",
+       "x": 292,
+       "y": 70,
+       "size": 76,
+       "ask": {
+        "text": "Find the bird!",
+        "audio": "audio/w-bird.mp3"
+       }
+      },
+      {
+       "word": "chicken",
+       "img": "img/e-1f414.webp",
+       "audio": "audio/w-chicken.mp3",
+       "x": 150,
+       "y": 168,
+       "size": 76,
+       "ask": {
+        "text": "Find the chicken!",
+        "audio": "audio/w-chicken.mp3"
+       }
+      },
+      {
+       "word": "cow",
+       "img": "img/e-1f404.webp",
+       "audio": "audio/w-cow.mp3",
+       "x": 272,
+       "y": 166,
+       "size": 76,
+       "ask": {
+        "text": "Find the cow!",
+        "audio": "audio/w-cow.mp3"
+       }
+      },
+      {
+       "word": "cat",
+       "img": "img/e-1f431.webp",
+       "audio": "audio/w-cat.mp3",
+       "x": 200,
+       "y": 252,
+       "size": 76,
+       "ask": {
+        "text": "Find the cat!",
+        "audio": "audio/w-cat.mp3"
+       }
+      },
+      {
+       "word": "dog",
+       "img": "img/e-1f436.webp",
+       "audio": "audio/w-dog.mp3",
+       "x": 84,
+       "y": 262,
+       "size": 76,
+       "ask": {
+        "text": "Find the dog!",
+        "audio": "audio/w-dog.mp3"
+       }
+      },
+      {
+       "word": "pig",
+       "img": "img/e-1f437.webp",
+       "audio": "audio/w-pig.mp3",
+       "x": 304,
+       "y": 268,
+       "size": 76,
+       "ask": {
+        "text": "Find the pig!",
+        "audio": "audio/w-pig.mp3"
+       }
+      },
+      {
+       "word": "duck",
+       "img": "img/e-1f986.webp",
+       "audio": "audio/w-duck.mp3",
+       "x": 45,
+       "y": 346,
+       "size": 76,
+       "ask": {
+        "text": "Find the duck!",
+        "audio": "audio/w-duck.mp3"
+       }
+      },
+      {
+       "word": "fish",
+       "img": "img/e-1f41f.webp",
+       "audio": "audio/w-fish.mp3",
+       "x": 126,
+       "y": 386,
+       "size": 76,
+       "ask": {
+        "text": "Find the fish!",
+        "audio": "audio/w-fish.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f431.webp"
+       },
+       "right": "cat",
+       "audio": "audio/w-cat.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f437.webp"
+       },
+       "right": "pig",
+       "audio": "audio/w-pig.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f426.webp"
+       },
+       "right": "bird",
+       "audio": "audio/w-bird.mp3"
+      }
+     ]
+    },
+    {
+     "id": "pl-6",
+     "type": "sort",
+     "prompt": "Land or water?",
+     "promptVi": "Con vật sống trên cạn hay dưới nước?",
+     "audio": "audio/q-land-water.mp3",
+     "bins": [
+      "🌳 land",
+      "🌊 water"
+     ],
+     "items": [
+      {
+       "img": "img/e-1f404.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f41f.webp",
+       "bin": 1
+      },
+      {
+       "img": "img/e-1f437.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f433.webp",
+       "bin": 1
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "count",
+     "prompt": "How many ducks?",
+     "promptVi": "Có mấy con vịt?",
+     "audio": "audio/q-count-ducks.mp3",
+     "thing": "img/e-1f986.webp",
+     "n": 4,
+     "choices": [
+      3,
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "A big cow.",
+     "promptVi": "Một con bò to.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f437.webp"
+      },
+      {
+       "img": "img/e-1f404.webp"
+      },
+      {
+       "img": "img/e-1f41f.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "I like dogs.",
+     "promptVi": "Con thích chó.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f431.webp"
+      },
+      {
+       "img": "img/e-1f414.webp"
+      },
+      {
+       "img": "img/e-1f436.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I see a cat.",
+     "promptVi": "Con thấy một con mèo.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I",
+      "see",
+      "a cat 🐱"
+     ]
+    }
+   ]
+  }
+ ],
+ "parentTip": "Bố mẹ chơi cùng con: chỉ vào con vật (thật, trong sách hay đồ chơi) và hỏi \"What is it?\" để con đáp \"A cat!\". Cùng bắt chước tiếng kêu: \"The dog says woof woof!\". Chơi \"Walk like a duck\" quanh nhà 2–3 phút."
+}

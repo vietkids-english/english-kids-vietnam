@@ -1,0 +1,434 @@
+{
+ "id": "k-numbers-2",
+ "strand": "A",
+ "level": "k",
+ "title": "Nine, ten!",
+ "titleVi": "Chín, mười!",
+ "emoji": "🔟",
+ "parentTip": "Bố mẹ chơi cùng con: đếm đến mười bằng ngón tay \"one … ten\". Chơi chạy thi, ai về trước thì nói \"I'm first!\".",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-nine",
+     "type": "flashcard",
+     "word": "nine",
+     "vi": "chín",
+     "img": "9️⃣",
+     "audio": "audio/w-nine.mp3"
+    },
+    {
+     "id": "fl-ten",
+     "type": "flashcard",
+     "word": "ten",
+     "vi": "mười",
+     "img": "🔟",
+     "audio": "audio/w-ten.mp3"
+    },
+    {
+     "id": "fl-zero",
+     "type": "flashcard",
+     "word": "zero",
+     "vi": "số không",
+     "img": "0️⃣",
+     "audio": "audio/w-zero.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-zero.mp3",
+     "choices": [
+      {
+       "img": "0️⃣"
+      },
+      {
+       "img": "9️⃣"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-first",
+     "type": "flashcard",
+     "word": "first",
+     "vi": "thứ nhất",
+     "img": "img/e-1f947.webp",
+     "audio": "audio/w-first.mp3"
+    },
+    {
+     "id": "fl-second",
+     "type": "flashcard",
+     "word": "second",
+     "vi": "thứ hai",
+     "img": "img/e-1f948.webp",
+     "audio": "audio/w-second.mp3"
+    },
+    {
+     "id": "fl-third",
+     "type": "flashcard",
+     "word": "third",
+     "vi": "thứ ba",
+     "img": "img/e-1f949.webp",
+     "audio": "audio/w-third.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-second.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f948.webp"
+      },
+      {
+       "img": "img/e-1f947.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-hundred",
+     "type": "flashcard",
+     "word": "hundred",
+     "vi": "một trăm",
+     "img": "💯",
+     "audio": "audio/w-hundred.mp3"
+    },
+    {
+     "id": "fl-count",
+     "type": "flashcard",
+     "word": "count",
+     "vi": "đếm",
+     "img": "🔢",
+     "audio": "audio/w-count.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Nine!",
+     "audio": "audio/s1.mp3",
+     "img": "9️⃣"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Ten!",
+     "audio": "audio/s2.mp3",
+     "img": "🔟"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Count to ten!",
+     "audio": "audio/s3.mp3",
+     "img": "🔢"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I'm first!",
+     "audio": "audio/s4.mp3",
+     "img": "img/e-1f947.webp"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Ten fingers!",
+     "audio": "audio/s5.mp3",
+     "img": "img/e-1f64c.webp"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "🔟",
+     "text": "Jump and count to ten! One, two, three, four, five, six, seven, eight, nine, ten!",
+     "audio": "audio/t1.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🥇",
+     "text": "Run on the spot! Be first!",
+     "audio": "audio/t2.mp3",
+     "move": "waddle"
+    },
+    {
+     "id": "t-3",
+     "emoji": "0️⃣",
+     "text": "Make a big zero with your arms!",
+     "audio": "audio/t3.mp3",
+     "move": "spin"
+    },
+    {
+     "id": "t-4",
+     "emoji": "9️⃣",
+     "text": "Clap and count to nine!",
+     "audio": "audio/t4.mp3",
+     "move": "clap"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "choice",
+     "prompt": "Where is zero?",
+     "promptVi": "Số không đâu?",
+     "audio": "audio/q-where.mp3",
+     "choices": [
+      {
+       "img": "🔢"
+      },
+      {
+       "img": "0️⃣"
+      },
+      {
+       "img": "img/e-1f948.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "pl-2",
+     "type": "find",
+     "scene": "room",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "nine",
+       "img": "9️⃣",
+       "audio": "audio/w-nine.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the nine!",
+        "audio": "audio/w-nine.mp3"
+       }
+      },
+      {
+       "word": "ten",
+       "img": "🔟",
+       "audio": "audio/w-ten.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the ten!",
+        "audio": "audio/w-ten.mp3"
+       }
+      },
+      {
+       "word": "zero",
+       "img": "0️⃣",
+       "audio": "audio/w-zero.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the zero!",
+        "audio": "audio/w-zero.mp3"
+       }
+      },
+      {
+       "word": "first",
+       "img": "img/e-1f947.webp",
+       "audio": "audio/w-first.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the first!",
+        "audio": "audio/w-first.mp3"
+       }
+      },
+      {
+       "word": "second",
+       "img": "img/e-1f948.webp",
+       "audio": "audio/w-second.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the second!",
+        "audio": "audio/w-second.mp3"
+       }
+      },
+      {
+       "word": "third",
+       "img": "img/e-1f949.webp",
+       "audio": "audio/w-third.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the third!",
+        "audio": "audio/w-third.mp3"
+       }
+      },
+      {
+       "word": "hundred",
+       "img": "💯",
+       "audio": "audio/w-hundred.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the hundred!",
+        "audio": "audio/w-hundred.mp3"
+       }
+      },
+      {
+       "word": "count",
+       "img": "🔢",
+       "audio": "audio/w-count.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the count!",
+        "audio": "audio/w-count.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "count",
+     "prompt": "How many sweets? Let's count!",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "img/e-1f36c.webp",
+     "n": 9,
+     "choices": [
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "sort",
+     "prompt": "Few or many?",
+     "promptVi": "Ít hay nhiều?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "🍬 few",
+      "🍬🍬🍬 many"
+     ],
+     "items": [
+      {
+       "img": "img/e-1f41f.webp",
+       "bin": 0
+      },
+      {
+       "img": "🐟🐟🐟🐟🐟",
+       "bin": 1
+      },
+      {
+       "img": "img/e-2b50.webp",
+       "bin": 0
+      },
+      {
+       "img": "⭐⭐⭐⭐⭐⭐",
+       "bin": 1
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "order",
+     "prompt": "Eight, nine, ten!",
+     "promptVi": "Xếp theo thứ tự nhé!",
+     "audio": "audio/q-order.mp3",
+     "words": [
+      "8️⃣",
+      "9️⃣",
+      "🔟"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Nine stars.",
+     "promptVi": "Chín ngôi sao.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "9️⃣"
+      },
+      {
+       "img": "img/e-1f947.webp"
+      },
+      {
+       "img": "💯"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "I'm first.",
+     "promptVi": "Con về nhất.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f947.webp"
+      },
+      {
+       "img": "🔢"
+      },
+      {
+       "img": "img/e-1f948.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I can count.",
+     "promptVi": "Con đếm được.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I",
+      "can",
+      "count 🔢"
+     ]
+    }
+   ]
+  }
+ ]
+}

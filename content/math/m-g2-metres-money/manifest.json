@@ -1,0 +1,139 @@
+{
+  "id": "m-g2-metres-money",
+  "strand": "C",
+  "level": "g2",
+  "title": "Metres and money",
+  "titleVi": "Mét, tiền Việt Nam",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "clock-tower-town",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g2-metres-money",
+  "bytes": 383516,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 567,
+      "sha": "5d98b238a2238981"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 66573,
+      "sha": "e6a7e4e0ca3bfb94"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 13677,
+      "sha": "ddcdabddc7fd58c1"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 12333,
+      "sha": "cf01011816403ef1"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 14637,
+      "sha": "0a5b7f5f9b11e6a0"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 13869,
+      "sha": "80e0cc3f0aebe50f"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 17229,
+      "sha": "ad840af760f197ab"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 12476,
+      "sha": "9b5c59cdf850fd86"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 10748,
+      "sha": "a8a8d9c1e0535509"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 28845,
+      "sha": "718642d810f388d7"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 31341,
+      "sha": "9145311212fee3a2"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 15981,
+      "sha": "5296e6e131f155f0"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 15405,
+      "sha": "458bc764ea275fc7"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 20205,
+      "sha": "97818e9ac2083621"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 31821,
+      "sha": "74fc5f3133cabec6"
+    },
+    {
+      "path": "audio/w-coin.mp3",
+      "bytes": 9452,
+      "sha": "3aaa7a62ced25ba7"
+    },
+    {
+      "path": "audio/w-dong.mp3",
+      "bytes": 9308,
+      "sha": "8e7692a00be90bc4"
+    },
+    {
+      "path": "audio/w-metre.mp3",
+      "bytes": 9884,
+      "sha": "ca6ae8168519e6da"
+    },
+    {
+      "path": "audio/w-note.mp3",
+      "bytes": 9020,
+      "sha": "be526cc07c071b5f"
+    },
+    {
+      "path": "audio/w-price.mp3",
+      "bytes": 10748,
+      "sha": "569e1ab0952ee8d5"
+    },
+    {
+      "path": "img/e-1f4b5.webp",
+      "bytes": 9940,
+      "sha": "fedffb71a9078e9a"
+    },
+    {
+      "path": "img/e-1f4cf.webp",
+      "bytes": 5308,
+      "sha": "8168dcf04e654e36"
+    },
+    {
+      "path": "img/e-1fa99.webp",
+      "bytes": 7938,
+      "sha": "0d3dea2cd4d3e141"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6211,
+      "sha": "ae7c79474cd0f8ed"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,439 @@
+{
+ "id": "k-me-2",
+ "strand": "A",
+ "level": "k",
+ "title": "My feelings",
+ "titleVi": "Cảm xúc của con",
+ "emoji": "😮",
+ "parentTip": "Bố mẹ chơi cùng con: làm nét mặt giận, sợ, buồn ngủ để con đoán \"Angry! Sleepy!\". Hỏi \"How do you feel?\" để con trả lời \"I'm happy!\" hay \"I'm sleepy!\".",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-angry",
+     "type": "flashcard",
+     "word": "angry",
+     "vi": "tức giận",
+     "img": "😠",
+     "audio": "audio/w-angry.mp3"
+    },
+    {
+     "id": "fl-scared",
+     "type": "flashcard",
+     "word": "scared",
+     "vi": "sợ hãi",
+     "img": "😨",
+     "audio": "audio/w-scared.mp3"
+    },
+    {
+     "id": "fl-surprised",
+     "type": "flashcard",
+     "word": "surprised",
+     "vi": "ngạc nhiên",
+     "img": "😮",
+     "audio": "audio/w-surprised.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-scared.mp3",
+     "choices": [
+      {
+       "img": "😮"
+      },
+      {
+       "img": "😨"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-sleepy",
+     "type": "flashcard",
+     "word": "sleepy",
+     "vi": "buồn ngủ",
+     "img": "😴",
+     "audio": "audio/w-sleepy.mp3"
+    },
+    {
+     "id": "fl-silly",
+     "type": "flashcard",
+     "word": "silly",
+     "vi": "ngộ nghĩnh",
+     "img": "🤪",
+     "audio": "audio/w-silly.mp3"
+    },
+    {
+     "id": "fl-excited",
+     "type": "flashcard",
+     "word": "excited",
+     "vi": "háo hức",
+     "img": "🤩",
+     "audio": "audio/w-excited.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-silly.mp3",
+     "choices": [
+      {
+       "img": "🤩"
+      },
+      {
+       "img": "🤪"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-shy",
+     "type": "flashcard",
+     "word": "shy",
+     "vi": "ngại ngùng",
+     "img": "😊",
+     "audio": "audio/w-shy.mp3"
+    },
+    {
+     "id": "fl-crying",
+     "type": "flashcard",
+     "word": "crying",
+     "vi": "đang khóc",
+     "img": "img/e-1f62d.webp",
+     "audio": "audio/w-crying.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I'm angry!",
+     "audio": "audio/s1.mp3",
+     "img": "😠"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I'm scared.",
+     "audio": "audio/s2.mp3",
+     "img": "😨"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Oh! I'm surprised!",
+     "audio": "audio/s3.mp3",
+     "img": "😮"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I'm sleepy.",
+     "audio": "audio/s4.mp3",
+     "img": "😴"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I'm so excited!",
+     "audio": "audio/s5.mp3",
+     "img": "🤩"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "😠",
+     "text": "Stamp your feet! You're angry! Stamp, stamp!",
+     "audio": "audio/t1.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-2",
+     "emoji": "😴",
+     "text": "Yawn and stretch! You're sleepy!",
+     "audio": "audio/t2.mp3",
+     "move": "fly"
+    },
+    {
+     "id": "t-3",
+     "emoji": "🤪",
+     "text": "Make a silly face and spin!",
+     "audio": "audio/t3.mp3",
+     "move": "spin"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🤩",
+     "text": "Clap, clap! You're excited!",
+     "audio": "audio/t4.mp3",
+     "move": "clap"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "choice",
+     "prompt": "Who is surprised?",
+     "promptVi": "Bạn nào ngạc nhiên?",
+     "audio": "audio/q-where.mp3",
+     "choices": [
+      {
+       "img": "😨"
+      },
+      {
+       "img": "😮"
+      },
+      {
+       "img": "🤩"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "pl-2",
+     "type": "count",
+     "prompt": "How many smiley faces?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "😊",
+     "n": 3,
+     "choices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "find",
+     "scene": "room",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "angry",
+       "img": "😠",
+       "audio": "audio/w-angry.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the angry!",
+        "audio": "audio/w-angry.mp3"
+       }
+      },
+      {
+       "word": "scared",
+       "img": "😨",
+       "audio": "audio/w-scared.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the scared!",
+        "audio": "audio/w-scared.mp3"
+       }
+      },
+      {
+       "word": "surprised",
+       "img": "😮",
+       "audio": "audio/w-surprised.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the surprised!",
+        "audio": "audio/w-surprised.mp3"
+       }
+      },
+      {
+       "word": "sleepy",
+       "img": "😴",
+       "audio": "audio/w-sleepy.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the sleepy!",
+        "audio": "audio/w-sleepy.mp3"
+       }
+      },
+      {
+       "word": "silly",
+       "img": "🤪",
+       "audio": "audio/w-silly.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the silly!",
+        "audio": "audio/w-silly.mp3"
+       }
+      },
+      {
+       "word": "excited",
+       "img": "🤩",
+       "audio": "audio/w-excited.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the excited!",
+        "audio": "audio/w-excited.mp3"
+       }
+      },
+      {
+       "word": "shy",
+       "img": "😊",
+       "audio": "audio/w-shy.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the shy!",
+        "audio": "audio/w-shy.mp3"
+       }
+      },
+      {
+       "word": "crying",
+       "img": "img/e-1f62d.webp",
+       "audio": "audio/w-crying.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the crying!",
+        "audio": "audio/w-crying.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "listen",
+     "audio": "audio/w-scared.mp3",
+     "choices": [
+      {
+       "img": "😨"
+      },
+      {
+       "img": "😮"
+      },
+      {
+       "img": "🤪"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "pl-5",
+     "type": "sort",
+     "prompt": "Happy or not happy?",
+     "promptVi": "Vui hay không vui?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "😀 happy",
+      "😢 not happy"
+     ],
+     "items": [
+      {
+       "img": "🤩",
+       "bin": 0
+      },
+      {
+       "img": "😠",
+       "bin": 1
+      },
+      {
+       "img": "😊",
+       "bin": 0
+      },
+      {
+       "img": "😨",
+       "bin": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "I'm sleepy.",
+     "promptVi": "Con buồn ngủ.",
+     "audio": "audio/s4.mp3",
+     "choices": [
+      {
+       "img": "😊"
+      },
+      {
+       "img": "😠"
+      },
+      {
+       "img": "😴"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "I'm shy.",
+     "promptVi": "Con ngại ngùng.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "😊"
+      },
+      {
+       "img": "🤩"
+      },
+      {
+       "img": "🤪"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I'm so angry.",
+     "promptVi": "Con tức lắm.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I'm",
+      "so",
+      "angry 😠"
+     ]
+    }
+   ]
+  }
+ ]
+}

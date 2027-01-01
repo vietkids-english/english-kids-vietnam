@@ -1,0 +1,1633 @@
+{
+ "id": "g4-u8",
+ "lesson": "g4-u8-favourite-subjects",
+ "title": "My favourite subjects",
+ "titleVi": "Môn học yêu thích",
+ "topic": "favorite subjects",
+ "topicVi": "môn học yêu thích",
+ "unitActs": [
+  "math",
+  "english",
+  "science",
+  "geography",
+  "history",
+  "art",
+  "music",
+  "itclass",
+  "pe",
+  "biology",
+  "doctor",
+  "writer",
+  "scientist",
+  "engineer",
+  "astronaut",
+  "singer",
+  "painter",
+  "teacher",
+  "explorer",
+  "nurse",
+  "farmer",
+  "magnet",
+  "telescope",
+  "microscope",
+  "calculator",
+  "storybook",
+  "volcano",
+  "planet",
+  "plant",
+  "butterfly"
+ ],
+ "acts": [
+  {
+   "id": "math",
+   "say": "Math",
+   "vi": "môn Toán",
+   "emoji": "🔢",
+   "cat": "sub",
+   "kw": [
+    "math",
+    "maths",
+    "mathematics"
+   ],
+   "c": "Math is full of number puzzles.",
+   "cVi": "Môn Toán có nhiều câu đố số.",
+   "q": "Do you like counting?",
+   "qVi": "Em có thích đếm không?",
+   "yes": "Great! Count things at home.",
+   "yesVi": "Tuyệt! Em đếm đồ ở nhà nhé.",
+   "no": "That is OK. Try small numbers.",
+   "noVi": "Không sao. Em thử số nhỏ nhé.",
+   "what": "lessons about numbers",
+   "whatVi": "môn học về con số"
+  },
+  {
+   "id": "english",
+   "say": "English",
+   "vi": "môn Tiếng Anh",
+   "emoji": "🔤",
+   "cat": "sub",
+   "kw": [
+    "english"
+   ],
+   "c": "English opens many new stories.",
+   "cVi": "Tiếng Anh mở ra nhiều chuyện mới.",
+   "q": "Do you like English words?",
+   "qVi": "Em có thích từ tiếng Anh không?",
+   "yes": "Me too! Say one today.",
+   "yesVi": "Thầy cũng vậy! Hôm nay nói một từ.",
+   "no": "That is OK. Try one word.",
+   "noVi": "Không sao. Em thử một từ nhé.",
+   "what": "lessons in the English language",
+   "whatVi": "môn học tiếng Anh"
+  },
+  {
+   "id": "science",
+   "say": "Science",
+   "vi": "môn Khoa học",
+   "emoji": "🔬",
+   "cat": "sub",
+   "kw": [
+    "science"
+   ],
+   "c": "Science asks why things happen.",
+   "cVi": "Khoa học hỏi vì sao mọi thứ xảy ra.",
+   "q": "Do you ask why a lot?",
+   "qVi": "Em có hay hỏi tại sao không?",
+   "yes": "Good! Questions help us learn.",
+   "yesVi": "Tốt! Câu hỏi giúp ta học.",
+   "no": "That is OK. Try one today.",
+   "noVi": "Không sao. Hôm nay em thử hỏi.",
+   "what": "lessons about nature",
+   "whatVi": "môn học về tự nhiên"
+  },
+  {
+   "id": "geography",
+   "say": "Geography",
+   "vi": "môn Địa lý",
+   "emoji": "🗺️",
+   "cat": "sub",
+   "kw": [
+    "geography"
+   ],
+   "c": "Geography shows mountains, rivers and seas.",
+   "cVi": "Địa lý cho ta biết núi, sông, biển.",
+   "q": "Do you like maps?",
+   "qVi": "Em có thích bản đồ không?",
+   "yes": "Great! Find Viet Nam on one.",
+   "yesVi": "Tuyệt! Em tìm Việt Nam trên đó.",
+   "no": "That is OK. Look outside, too.",
+   "noVi": "Không sao. Nhìn cảnh bên ngoài nhé.",
+   "what": "lessons about places on Earth",
+   "whatVi": "môn học về các nơi"
+  },
+  {
+   "id": "history",
+   "say": "History",
+   "vi": "môn Lịch sử",
+   "emoji": "📜",
+   "cat": "sub",
+   "kw": [
+    "history"
+   ],
+   "c": "History tells us true old stories.",
+   "cVi": "Lịch sử kể chuyện thật ngày xưa.",
+   "what": "lessons about the past",
+   "whatVi": "môn học về quá khứ"
+  },
+  {
+   "id": "art",
+   "say": "Art",
+   "vi": "môn Mỹ thuật",
+   "emoji": "🎨",
+   "cat": "sub",
+   "kw": [
+    "art",
+    "art class"
+   ],
+   "c": "Art lets us make pretty pictures.",
+   "cVi": "Mỹ thuật cho ta vẽ tranh đẹp.",
+   "q": "Can you draw a star?",
+   "qVi": "Em vẽ được ngôi sao không?",
+   "yes": "Great! Make it bright yellow.",
+   "yesVi": "Giỏi! Em tô vàng tươi nhé.",
+   "no": "Go slowly. Draw five points.",
+   "noVi": "Em vẽ chậm, đủ năm cánh nhé.",
+   "what": "lessons about drawing",
+   "whatVi": "môn học vẽ"
+  },
+  {
+   "id": "music",
+   "say": "Music",
+   "vi": "môn Âm nhạc",
+   "emoji": "🎵",
+   "cat": "sub",
+   "kw": [
+    "music",
+    "music class"
+   ],
+   "c": "Music has songs and beats.",
+   "cVi": "Âm nhạc có bài hát và nhịp.",
+   "q": "Can you hum a song?",
+   "qVi": "Em ngân nga một bài được không?",
+   "yes": "Lovely! I like happy songs.",
+   "yesVi": "Hay quá! Thầy thích bài vui.",
+   "no": "That is OK. Just listen.",
+   "noVi": "Không sao. Em cứ nghe thôi.",
+   "what": "lessons about singing",
+   "whatVi": "môn học hát nhạc"
+  },
+  {
+   "id": "itclass",
+   "say": "IT class",
+   "vi": "môn Tin học",
+   "emoji": "💻",
+   "cat": "sub",
+   "kw": [
+    "it class",
+    "computer class"
+   ],
+   "c": "IT class teaches us about computers.",
+   "cVi": "Giờ Tin học dạy ta về máy tính.",
+   "what": "lessons about computers",
+   "whatVi": "môn học về máy tính"
+  },
+  {
+   "id": "pe",
+   "say": "P.E.",
+   "vi": "môn Thể dục",
+   "emoji": "🤸",
+   "cat": "sub",
+   "kw": [
+    "pe",
+    "p e",
+    "physical education"
+   ],
+   "c": "P.E. makes our bodies move.",
+   "cVi": "Thể dục giúp cơ thể vận động.",
+   "what": "lessons with sports and games",
+   "whatVi": "môn học thể thao"
+  },
+  {
+   "id": "biology",
+   "say": "Biology",
+   "vi": "môn Sinh học",
+   "emoji": "🦋",
+   "cat": "sub",
+   "kw": [
+    "biology"
+   ],
+   "c": "Biology is about living things.",
+   "cVi": "Sinh học nói về sinh vật sống.",
+   "what": "lessons about living things",
+   "whatVi": "môn học về sự sống"
+  },
+  {
+   "id": "doctor",
+   "say": "a doctor",
+   "vi": "bác sĩ",
+   "emoji": "🩺",
+   "cat": "job",
+   "kw": [
+    "doctor*"
+   ],
+   "c": "Doctors help sick people get better.",
+   "cVi": "Bác sĩ giúp người ốm khỏe lại.",
+   "q": "Do you like helping people?",
+   "qVi": "Em có thích giúp người khác không?",
+   "yes": "That is very kind of you.",
+   "yesVi": "Em thật tốt bụng.",
+   "no": "You can start with small help.",
+   "noVi": "Em bắt đầu giúp việc nhỏ nhé.",
+   "what": "a person who helps sick people",
+   "whatVi": "người chữa bệnh"
+  },
+  {
+   "id": "writer",
+   "say": "a writer",
+   "vi": "nhà văn",
+   "emoji": "✍️",
+   "cat": "job",
+   "kw": [
+    "writer*"
+   ],
+   "c": "A writer makes stories with words.",
+   "cVi": "Nhà văn viết truyện bằng chữ.",
+   "q": "Do you like writing stories?",
+   "qVi": "Em có thích viết truyện không?",
+   "yes": "Great! Write three lines today.",
+   "yesVi": "Tuyệt! Hôm nay viết ba dòng nhé.",
+   "no": "That is OK. Tell one instead.",
+   "noVi": "Không sao. Em kể miệng cũng được.",
+   "what": "a person who writes books",
+   "whatVi": "người viết sách"
+  },
+  {
+   "id": "scientist",
+   "say": "a scientist",
+   "vi": "nhà khoa học",
+   "emoji": "🧑‍🔬",
+   "cat": "job",
+   "kw": [
+    "scientist*"
+   ],
+   "c": "A scientist tests many ideas.",
+   "cVi": "Nhà khoa học thử nhiều ý tưởng.",
+   "q": "Do you like testing ideas?",
+   "qVi": "Em có thích thử ý tưởng không?",
+   "yes": "Great! Test them with your teacher.",
+   "yesVi": "Tuyệt! Em làm cùng thầy cô nhé.",
+   "no": "That is OK. Just watch.",
+   "noVi": "Không sao. Em cứ quan sát nhé.",
+   "what": "a person who studies science",
+   "whatVi": "người nghiên cứu khoa học"
+  },
+  {
+   "id": "engineer",
+   "say": "an engineer",
+   "vi": "kỹ sư",
+   "emoji": "👷",
+   "cat": "job",
+   "kw": [
+    "engineer*"
+   ],
+   "c": "An engineer helps build useful things.",
+   "cVi": "Kỹ sư giúp làm ra đồ hữu ích.",
+   "q": "Do you like building things?",
+   "qVi": "Em có thích lắp ráp đồ không?",
+   "yes": "Great! Build with boxes or blocks.",
+   "yesVi": "Tuyệt! Em xếp hộp hay khối nhé.",
+   "no": "That is OK. Draw a bridge.",
+   "noVi": "Không sao. Em vẽ cây cầu nhé.",
+   "what": "a person who plans and builds",
+   "whatVi": "người thiết kế và xây dựng"
+  },
+  {
+   "id": "astronaut",
+   "say": "an astronaut",
+   "vi": "phi hành gia",
+   "emoji": "🧑‍🚀",
+   "cat": "job",
+   "kw": [
+    "astronaut*"
+   ],
+   "c": "An astronaut goes into space.",
+   "cVi": "Phi hành gia bay vào vũ trụ.",
+   "q": "Do you like the night sky?",
+   "qVi": "Em có thích bầu trời đêm không?",
+   "yes": "Me too! Look for bright stars.",
+   "yesVi": "Thầy cũng vậy! Tìm sao sáng nhé.",
+   "no": "That is OK. Day sky is nice.",
+   "noVi": "Không sao. Trời ban ngày cũng đẹp.",
+   "what": "a person who travels in space",
+   "whatVi": "người bay vào không gian"
+  },
+  {
+   "id": "singer",
+   "say": "a singer",
+   "vi": "ca sĩ",
+   "emoji": "🎤",
+   "cat": "job",
+   "kw": [
+    "singer*"
+   ],
+   "c": "A singer shares songs with us.",
+   "cVi": "Ca sĩ hát cho chúng ta nghe.",
+   "what": "a person who sings",
+   "whatVi": "người ca hát"
+  },
+  {
+   "id": "painter",
+   "say": "a painter",
+   "vi": "họa sĩ",
+   "emoji": "👨‍🎨",
+   "cat": "job",
+   "kw": [
+    "painter*"
+   ],
+   "c": "A painter paints with many colors.",
+   "cVi": "Họa sĩ vẽ bằng nhiều màu.",
+   "what": "a person who paints pictures",
+   "whatVi": "người vẽ tranh"
+  },
+  {
+   "id": "teacher",
+   "say": "a teacher",
+   "vi": "thầy cô giáo",
+   "emoji": "👩‍🏫",
+   "cat": "job",
+   "kw": [
+    "teacher*"
+   ],
+   "c": "A teacher helps children learn.",
+   "cVi": "Thầy cô giúp trẻ em học.",
+   "what": "a person who teaches",
+   "whatVi": "người dạy học"
+  },
+  {
+   "id": "explorer",
+   "say": "an explorer",
+   "vi": "nhà thám hiểm",
+   "emoji": "🧭",
+   "cat": "job",
+   "kw": [
+    "explorer*"
+   ],
+   "c": "An explorer finds new places.",
+   "cVi": "Nhà thám hiểm tìm những nơi mới.",
+   "what": "a person who visits unknown places",
+   "whatVi": "người khám phá vùng đất mới"
+  },
+  {
+   "id": "nurse",
+   "say": "a nurse",
+   "vi": "y tá",
+   "emoji": "🧑‍⚕️",
+   "cat": "job",
+   "kw": [
+    "nurse*"
+   ],
+   "c": "A nurse takes care of sick people.",
+   "cVi": "Y tá chăm sóc người ốm.",
+   "what": "a person who cares for sick people",
+   "whatVi": "người chăm sóc người ốm"
+  },
+  {
+   "id": "farmer",
+   "say": "a farmer",
+   "vi": "nông dân",
+   "emoji": "🧑‍🌾",
+   "cat": "job",
+   "kw": [
+    "farmer*"
+   ],
+   "c": "Farmers grow the food we eat.",
+   "cVi": "Nông dân trồng ra thức ăn cho ta.",
+   "what": "a person who grows food",
+   "whatVi": "người trồng ra lương thực"
+  },
+  {
+   "id": "magnet",
+   "say": "a magnet",
+   "vi": "nam châm",
+   "emoji": "🧲",
+   "cat": "thing",
+   "kw": [
+    "magnet*"
+   ],
+   "c": "A magnet pulls some metal things.",
+   "cVi": "Nam châm hút một số đồ kim loại.",
+   "q": "Do you have a magnet?",
+   "qVi": "Em có nam châm không?",
+   "yes": "Cool! Try it with paper clips.",
+   "yesVi": "Hay! Em thử với kẹp giấy nhé.",
+   "no": "That is OK. Ask your teacher.",
+   "noVi": "Không sao. Em hỏi thầy cô nhé.",
+   "what": "it pulls some metals",
+   "whatVi": "vật hút được kim loại"
+  },
+  {
+   "id": "telescope",
+   "say": "a telescope",
+   "vi": "kính thiên văn",
+   "emoji": "🔭",
+   "cat": "thing",
+   "kw": [
+    "telescope*"
+   ],
+   "c": "A telescope shows far stars.",
+   "cVi": "Kính thiên văn cho thấy sao xa.",
+   "q": "Can you see the moon tonight?",
+   "qVi": "Tối nay em thấy mặt trăng không?",
+   "yes": "Lovely! Look at its shape.",
+   "yesVi": "Thích quá! Em ngắm hình dáng nhé.",
+   "no": "That is OK. Look another night.",
+   "noVi": "Không sao. Đêm khác em xem nhé.",
+   "what": "a tool to see far things",
+   "whatVi": "dụng cụ nhìn vật ở xa"
+  },
+  {
+   "id": "microscope",
+   "say": "a microscope",
+   "vi": "kính hiển vi",
+   "emoji": "🔬",
+   "cat": "thing",
+   "kw": [
+    "microscope*"
+   ],
+   "c": "A microscope shows very tiny things.",
+   "cVi": "Kính hiển vi cho thấy vật tí hon.",
+   "what": "a tool to see tiny things",
+   "whatVi": "dụng cụ xem vật rất nhỏ"
+  },
+  {
+   "id": "calculator",
+   "say": "a calculator",
+   "vi": "máy tính bỏ túi",
+   "emoji": "🧮",
+   "cat": "thing",
+   "kw": [
+    "calculator*"
+   ],
+   "c": "A calculator helps us count quickly.",
+   "cVi": "Máy tính bỏ túi giúp tính nhanh.",
+   "what": "a small machine for numbers",
+   "whatVi": "máy nhỏ để tính toán"
+  },
+  {
+   "id": "storybook",
+   "say": "a storybook",
+   "vi": "sách truyện",
+   "emoji": "📖",
+   "cat": "thing",
+   "kw": [
+    "storybook*",
+    "story book*"
+   ],
+   "c": "A storybook takes us to new places.",
+   "cVi": "Sách truyện đưa ta đến nơi mới.",
+   "what": "a book with stories",
+   "whatVi": "sách có nhiều truyện"
+  },
+  {
+   "id": "volcano",
+   "say": "a volcano",
+   "vi": "núi lửa",
+   "emoji": "🌋",
+   "cat": "thing",
+   "kw": [
+    "volcano*"
+   ],
+   "c": "A volcano is a special mountain.",
+   "cVi": "Núi lửa là một ngọn núi đặc biệt.",
+   "what": "a mountain with hot rock inside",
+   "whatVi": "núi có đá nóng bên trong"
+  },
+  {
+   "id": "planet",
+   "say": "a planet",
+   "vi": "hành tinh",
+   "emoji": "🪐",
+   "cat": "thing",
+   "kw": [
+    "planet*"
+   ],
+   "c": "Earth is our home planet.",
+   "cVi": "Trái Đất là hành tinh của chúng ta.",
+   "what": "a big round world in space",
+   "whatVi": "quả cầu lớn trong vũ trụ"
+  },
+  {
+   "id": "plant",
+   "say": "a plant",
+   "vi": "cái cây non",
+   "emoji": "🌱",
+   "cat": "thing",
+   "kw": [
+    "plant",
+    "plants"
+   ],
+   "c": "A plant needs water and light.",
+   "cVi": "Cây cần nước và ánh sáng.",
+   "what": "a small green living thing",
+   "whatVi": "sinh vật nhỏ màu xanh"
+  },
+  {
+   "id": "butterfly",
+   "say": "a butterfly",
+   "vi": "con bướm",
+   "emoji": "🦋",
+   "cat": "thing",
+   "kw": [
+    "butterfly",
+    "butterflies"
+   ],
+   "c": "A butterfly has two pairs of wings.",
+   "cVi": "Bướm có hai đôi cánh.",
+   "what": "an insect with pretty wings",
+   "whatVi": "côn trùng có cánh đẹp"
+  }
+ ],
+ "cats": {},
+ "beats": [
+  {
+   "id": "fav",
+   "q": [
+    {
+     "en": "What is your favorite subject?",
+     "vi": "Em thích môn học nào nhất?"
+    },
+    {
+     "en": "Tell me your favorite subject.",
+     "vi": "Kể thầy môn em thích nhất nhé."
+    }
+   ],
+   "hint": "My favorite subject is ___.",
+   "cat": "sub",
+   "say": "My favorite subject is {a}.",
+   "you": {
+    "en": "Your favorite subject is {a}.",
+    "vi": "em thích nhất {a}."
+   },
+   "open": [
+    "my favorite subject is",
+    "my favorite is",
+    "i like",
+    "i love"
+   ],
+   "any": {
+    "en": "Thank you for telling me!",
+    "vi": "Cảm ơn em đã kể cho thầy!"
+   }
+  },
+  {
+   "id": "why",
+   "q": [
+    {
+     "en": "Why do you like it?",
+     "vi": "Vì sao em thích môn đó?"
+    },
+    {
+     "en": "Tell me why you like it.",
+     "vi": "Nói thầy nghe vì sao nhé."
+    }
+   ],
+   "hint": "Because ___.",
+   "opts": [
+    {
+     "en": "Because it is fun.",
+     "vi": "Vì môn đó vui.",
+     "emoji": "😄",
+     "kw": [
+      "fun",
+      "easy",
+      "interesting"
+     ],
+     "r": {
+      "en": "Fun lessons are the best.",
+      "vi": "Giờ học vui là nhất."
+     }
+    },
+    {
+     "en": "Because I learn new things.",
+     "vi": "Vì em học điều mới.",
+     "emoji": "💡",
+     "kw": [
+      "learn",
+      "new"
+     ],
+     "r": {
+      "en": "New things make us curious.",
+      "vi": "Điều mới làm ta tò mò."
+     }
+    },
+    {
+     "en": "Because I want to be a scientist.",
+     "vi": "Vì em muốn làm nhà khoa học.",
+     "emoji": "🧑‍🔬",
+     "kw": [
+      "want",
+      "scientist"
+     ],
+     "r": {
+      "en": "A nice dream. Keep learning.",
+      "vi": "Ước mơ hay. Em cứ học nhé."
+     }
+    },
+    {
+     "en": "Because I like my teacher.",
+     "vi": "Vì em quý thầy cô.",
+     "emoji": "👩‍🏫",
+     "kw": [
+      "like my teacher",
+      "love my teacher",
+      "kind teacher",
+      "good teacher",
+      "nice teacher"
+     ],
+     "r": {
+      "en": "A kind teacher helps a lot.",
+      "vi": "Thầy cô tốt giúp em nhiều."
+     }
+    }
+   ],
+   "open": [
+    "because",
+    "it is",
+    "i like",
+    "i want"
+   ],
+   "any": {
+    "en": "I see. Thank you!",
+    "vi": "Thầy hiểu rồi. Cảm ơn em!"
+   }
+  },
+  {
+   "id": "job",
+   "q": [
+    {
+     "en": "What do you want to be?",
+     "vi": "Em muốn làm nghề gì?"
+    },
+    {
+     "en": "Think big! What job do you like?",
+     "vi": "Ước lớn nhé! Em thích nghề nào?"
+    }
+   ],
+   "hint": "I want to be ___.",
+   "cat": "job",
+   "say": "I want to be {a}.",
+   "you": {
+    "en": "You want to be {a}.",
+    "vi": "em muốn làm {a}."
+   },
+   "open": [
+    "i want to be",
+    "i would like to be"
+   ],
+   "any": {
+    "en": "Every good job helps people.",
+    "vi": "Nghề tốt nào cũng giúp ích mọi người."
+   }
+  },
+  {
+   "id": "see",
+   "q": [
+    {
+     "en": "In Science, what do you want to see?",
+     "vi": "Giờ Khoa học, em muốn xem gì?"
+    },
+    {
+     "en": "Look and learn! What will you see?",
+     "vi": "Xem và học nào! Em muốn xem gì?"
+    }
+   ],
+   "hint": "I want to see ___.",
+   "cat": "thing",
+   "say": "I want to see {a}.",
+   "you": {
+    "en": "You want to see {a}.",
+    "vi": "em muốn xem {a}."
+   },
+   "open": [
+    "i want to see",
+    "i want to look at",
+    "i like"
+   ],
+   "any": {
+    "en": "That is interesting. Thank you!",
+    "vi": "Thú vị đấy. Cảm ơn em!"
+   }
+  },
+  {
+   "id": "story",
+   "q": [
+    {
+     "en": "Do you like reading storybooks?",
+     "vi": "Em có thích đọc sách truyện không?"
+    },
+    {
+     "en": "Storybooks are fun. Do you like them?",
+     "vi": "Sách truyện hay lắm. Em thích không?"
+    }
+   ],
+   "hint": "Yes, I do. / No, I don't.",
+   "opts": [
+    {
+     "en": "Yes, I do.",
+     "vi": "Em thích.",
+     "emoji": "👍",
+     "kw": [
+      "yes",
+      "like"
+     ],
+     "r": {
+      "en": "Great! Stories are good friends.",
+      "vi": "Tuyệt! Truyện là bạn tốt đấy."
+     }
+    },
+    {
+     "en": "No, I don't.",
+     "vi": "Em không thích.",
+     "emoji": "🙂",
+     "kw": [
+      "no",
+      "not"
+     ],
+     "r": {
+      "en": "That is OK. Try picture stories.",
+      "vi": "Không sao. Em thử truyện tranh nhé."
+     }
+    }
+   ],
+   "open": [
+    "sometimes",
+    "i"
+   ],
+   "any": {
+    "en": "Thank you for telling me.",
+    "vi": "Cảm ơn em đã kể cho thầy."
+   }
+  },
+  {
+   "id": "class",
+   "q": [
+    {
+     "en": "What do you do in Art or Music?",
+     "vi": "Giờ Mỹ thuật, Âm nhạc em làm gì?"
+    },
+    {
+     "en": "Art or Music! What do you do?",
+     "vi": "Mỹ thuật hay Âm nhạc! Em làm gì?"
+    }
+   ],
+   "hint": "I ___.",
+   "opts": [
+    {
+     "en": "I draw pictures.",
+     "vi": "Em vẽ tranh.",
+     "emoji": "✏️",
+     "kw": [
+      "draw*",
+      "picture*"
+     ],
+     "r": {
+      "en": "Nice! Your hands make pictures.",
+      "vi": "Hay quá! Đôi tay em vẽ tranh."
+     }
+    },
+    {
+     "en": "I paint.",
+     "vi": "Em tô màu nước.",
+     "emoji": "🖌️",
+     "kw": [
+      "paint*"
+     ],
+     "r": {
+      "en": "Colors make paper happy.",
+      "vi": "Màu sắc làm giấy vui hẳn."
+     }
+    },
+    {
+     "en": "I sing songs.",
+     "vi": "Em hát.",
+     "emoji": "🎤",
+     "kw": [
+      "sing*",
+      "song*"
+     ],
+     "r": {
+      "en": "Singing is so cheerful.",
+      "vi": "Hát vui tai lắm."
+     }
+    },
+    {
+     "en": "I listen to music.",
+     "vi": "Em nghe nhạc.",
+     "emoji": "🎧",
+     "kw": [
+      "listen*"
+     ],
+     "r": {
+      "en": "Good ears love music.",
+      "vi": "Đôi tai thính rất mê nhạc."
+     }
+    }
+   ],
+   "open": [
+    "i",
+    "we"
+   ],
+   "any": {
+    "en": "Thank you. Enjoy your class.",
+    "vi": "Cảm ơn em. Chúc em học vui."
+   }
+  },
+  {
+   "id": "help",
+   "q": [
+    {
+     "en": "Who helps you learn?",
+     "vi": "Ai giúp em học bài?"
+    },
+    {
+     "en": "When it is hard, who helps?",
+     "vi": "Khi bài khó, ai giúp em?"
+    }
+   ],
+   "hint": "___ helps me.",
+   "opts": [
+    {
+     "en": "My teacher helps me.",
+     "vi": "Thầy cô giúp em.",
+     "emoji": "👩‍🏫",
+     "kw": [
+      "teacher"
+     ],
+     "r": {
+      "en": "Teachers like your questions.",
+      "vi": "Thầy cô thích em hỏi bài."
+     }
+    },
+    {
+     "en": "My family helps me.",
+     "vi": "Gia đình giúp em.",
+     "emoji": "🏠",
+     "kw": [
+      "family",
+      "mom",
+      "dad",
+      "mother",
+      "father",
+      "grandma",
+      "grandpa",
+      "brother",
+      "sister"
+     ],
+     "r": {
+      "en": "Family help is so nice.",
+      "vi": "Được người nhà giúp thật ấm lòng."
+     }
+    },
+    {
+     "en": "I learn with my friends.",
+     "vi": "Em học cùng bạn bè.",
+     "emoji": "🤝",
+     "kw": [
+      "friend*"
+     ],
+     "r": {
+      "en": "Friends can learn together.",
+      "vi": "Bạn bè có thể cùng học."
+     }
+    },
+    {
+     "en": "I learn by myself.",
+     "vi": "Em tự học.",
+     "emoji": "🙋",
+     "kw": [
+      "myself",
+      "nobody",
+      "no one"
+     ],
+     "r": {
+      "en": "You try hard. You can ask, too.",
+      "vi": "Em rất cố gắng. Cứ hỏi nữa nhé."
+     }
+    }
+   ],
+   "open": [
+    "my",
+    "he",
+    "she",
+    "i"
+   ],
+   "any": {
+    "en": "Thank you. Asking for help is good.",
+    "vi": "Cảm ơn em. Biết nhờ giúp là tốt."
+   }
+  },
+  {
+   "id": "tell",
+   "q": [
+    {
+     "en": "Tell me about your favorite subject.",
+     "vi": "Kể thầy nghe về môn em thích nhất."
+    },
+    {
+     "en": "Say two sentences about your subject.",
+     "vi": "Nói hai câu về môn đó nhé."
+    }
+   ],
+   "hint": "My favorite subject is ___. It is fun.",
+   "cat": "sub",
+   "say": "My favorite subject is {a}. It is fun.",
+   "you": {
+    "en": "Your favorite subject is {a}.",
+    "vi": "em thích nhất {a}."
+   },
+   "open": [
+    "my favorite",
+    "i like",
+    "i love",
+    "it is"
+   ],
+   "any": {
+    "en": "Thank you! You told me a lot.",
+    "vi": "Cảm ơn em! Em kể được nhiều lắm."
+   }
+  }
+ ],
+ "askme": [
+  "What is your favorite subject?",
+  "Why do you like English?",
+  "What do you want to be?",
+  "What is a telescope?",
+  "What is a microscope?",
+  "Do you like Science?"
+ ],
+ "faq": [
+  {
+   "q": [
+    "how are you",
+    "how are you today",
+    "are you ok"
+   ],
+   "a": "I am great, thank you! I am happy to talk with you.|Thầy khỏe, cảm ơn em! Thầy vui vì được nói chuyện với em."
+  },
+  {
+   "q": [
+    "what is your name",
+    "who are you"
+   ],
+   "a": "I am Mr. Mia, your English teacher in this app.|Thầy là thầy Mía, thầy dạy tiếng Anh trong app này."
+  },
+  {
+   "q": [
+    "how old are you"
+   ],
+   "a": "I am as old as this app. Ha ha!|Thầy bằng tuổi app này. Ha ha!"
+  },
+  {
+   "q": [
+    "are you a robot",
+    "are you real",
+    "are you a real person",
+    "are you human"
+   ],
+   "a": "I am not a real person. I am a teacher inside this app.|Thầy không phải người thật. Thầy là thầy giáo ở trong app này."
+  },
+  {
+   "q": [
+    "do you like me",
+    "do you love me"
+   ],
+   "a": "I like talking with you. You try hard!|Thầy thích nói chuyện với em. Em rất cố gắng!"
+  },
+  {
+   "q": [
+    "when is your birthday"
+   ],
+   "a": "My birthday is the first day we talk. Today is a good day!|Sinh nhật thầy là ngày đầu tiên mình nói chuyện. Hôm nay cũng là ngày vui!"
+  },
+  {
+   "q": [
+    "can you see me",
+    "do you see me"
+   ],
+   "a": "No, I cannot see you. I only hear your words.|Không, thầy không nhìn thấy em. Thầy chỉ nghe lời em nói."
+  },
+  {
+   "q": [
+    "where are you",
+    "where do you live"
+   ],
+   "a": "I live inside this app. It is a small home!|Thầy sống trong app này. Ngôi nhà nhỏ xíu!"
+  },
+  {
+   "q": [
+    "what do you like",
+    "what do you like doing"
+   ],
+   "a": "I like good questions, like yours!|Thầy thích những câu hỏi hay, như câu của em!"
+  },
+  {
+   "q": [
+    "what is your favorite subject",
+    "what subject do you like"
+   ],
+   "a": "I like English. I love words.|Thầy thích tiếng Anh. Thầy mê từ ngữ."
+  },
+  {
+   "q": [
+    "why do you like english"
+   ],
+   "a": "Because I can talk with you.|Vì thầy được trò chuyện với em."
+  },
+  {
+   "q": [
+    "what do you want to be"
+   ],
+   "a": "I want to be a good teacher.|Thầy muốn làm người thầy tốt."
+  },
+  {
+   "q": [
+    "what is a telescope"
+   ],
+   "a": "It helps us see far stars.|Nó giúp ta nhìn thấy sao ở xa."
+  },
+  {
+   "q": [
+    "what is a microscope"
+   ],
+   "a": "It helps us see tiny things.|Nó giúp ta xem vật tí hon."
+  },
+  {
+   "q": [
+    "do you like science"
+   ],
+   "a": "Yes, I do. I like asking why.|Có chứ. Thầy thích hỏi tại sao."
+  },
+  {
+   "q": [
+    "can i look at the sun"
+   ],
+   "a": "No. Never look at the sun.|Không. Đừng bao giờ nhìn mặt trời."
+  }
+ ],
+ "riddleText": {
+  "ask": {
+   "en": "Listen and guess the word!",
+   "vi": "Nghe rồi đoán từ nhé!"
+  },
+  "chip": "It is {a}.",
+  "hint": "It is ___."
+ },
+ "riddles": [
+  {
+   "a": "doctor",
+   "clues": [
+    {
+     "en": "This person has a job.",
+     "vi": "Đây là một người đi làm."
+    },
+    {
+     "en": "Many work at a hospital.",
+     "vi": "Nhiều người làm ở bệnh viện."
+    },
+    {
+     "en": "They find out why you are sick.",
+     "vi": "Họ khám xem vì sao em ốm."
+    }
+   ]
+  },
+  {
+   "a": "writer",
+   "clues": [
+    {
+     "en": "This person has a job.",
+     "vi": "Đây là một người đi làm."
+    },
+    {
+     "en": "They think of many words.",
+     "vi": "Họ nghĩ ra rất nhiều chữ."
+    },
+    {
+     "en": "They make books for us.",
+     "vi": "Họ làm ra sách cho ta đọc."
+    }
+   ]
+  },
+  {
+   "a": "engineer",
+   "clues": [
+    {
+     "en": "This person has a job.",
+     "vi": "Đây là một người đi làm."
+    },
+    {
+     "en": "They draw plans and think.",
+     "vi": "Họ vẽ bản thiết kế và suy tính."
+    },
+    {
+     "en": "They help make bridges and machines.",
+     "vi": "Họ giúp làm ra cầu và máy móc."
+    }
+   ]
+  },
+  {
+   "a": "astronaut",
+   "clues": [
+    {
+     "en": "This person has a job.",
+     "vi": "Đây là một người đi làm."
+    },
+    {
+     "en": "They wear a very special suit.",
+     "vi": "Họ mặc bộ đồ rất đặc biệt."
+    },
+    {
+     "en": "They work up in space.",
+     "vi": "Họ làm việc trên vũ trụ."
+    }
+   ]
+  },
+  {
+   "a": "painter",
+   "clues": [
+    {
+     "en": "This person has a job.",
+     "vi": "Đây là một người đi làm."
+    },
+    {
+     "en": "They use brushes every day.",
+     "vi": "Ngày nào họ cũng dùng cọ."
+    },
+    {
+     "en": "They make colorful pictures.",
+     "vi": "Họ vẽ những bức tranh nhiều màu."
+    }
+   ]
+  },
+  {
+   "a": "singer",
+   "clues": [
+    {
+     "en": "This person has a job.",
+     "vi": "Đây là một người đi làm."
+    },
+    {
+     "en": "Their voice is very important.",
+     "vi": "Giọng nói của họ rất quan trọng."
+    },
+    {
+     "en": "They sing songs for people.",
+     "vi": "Họ hát cho mọi người nghe."
+    }
+   ]
+  },
+  {
+   "a": "magnet",
+   "clues": [
+    {
+     "en": "It is often small.",
+     "vi": "Nó thường nhỏ."
+    },
+    {
+     "en": "It can stick to some things.",
+     "vi": "Nó dính được vào một số đồ."
+    },
+    {
+     "en": "It pulls iron to it.",
+     "vi": "Nó hút sắt về phía mình."
+    }
+   ]
+  },
+  {
+   "a": "telescope",
+   "clues": [
+    {
+     "en": "It is a tool.",
+     "vi": "Đó là một dụng cụ."
+    },
+    {
+     "en": "It is often long.",
+     "vi": "Nó thường dài."
+    },
+    {
+     "en": "You see far stars with it.",
+     "vi": "Em dùng nó xem sao ở xa."
+    }
+   ]
+  },
+  {
+   "a": "microscope",
+   "clues": [
+    {
+     "en": "It is a tool.",
+     "vi": "Đó là một dụng cụ."
+    },
+    {
+     "en": "Scientists often use it.",
+     "vi": "Nhà khoa học hay dùng nó."
+    },
+    {
+     "en": "It makes tiny things look big.",
+     "vi": "Nó làm vật tí hon trông to ra."
+    }
+   ]
+  },
+  {
+   "a": "calculator",
+   "clues": [
+    {
+     "en": "It is small.",
+     "vi": "Nó nhỏ."
+    },
+    {
+     "en": "It has many buttons.",
+     "vi": "Nó có nhiều nút bấm."
+    },
+    {
+     "en": "It adds numbers very fast.",
+     "vi": "Nó cộng số rất nhanh."
+    }
+   ]
+  },
+  {
+   "a": "volcano",
+   "clues": [
+    {
+     "en": "It is very big.",
+     "vi": "Nó rất to."
+    },
+    {
+     "en": "It looks like a mountain.",
+     "vi": "Nó trông giống ngọn núi."
+    },
+    {
+     "en": "Hot rock can come out.",
+     "vi": "Đá nóng chảy có thể phun ra."
+    }
+   ]
+  },
+  {
+   "a": "planet",
+   "clues": [
+    {
+     "en": "It is very, very big.",
+     "vi": "Nó rất, rất to."
+    },
+    {
+     "en": "It goes around a star.",
+     "vi": "Nó quay quanh một ngôi sao."
+    },
+    {
+     "en": "Earth is one of them.",
+     "vi": "Trái Đất là một trong số đó."
+    }
+   ]
+  }
+ ],
+ "song": {
+  "mp3": "audio/chant.mp3",
+  "lines": [
+   {
+    "en": "What's your favourite subject? Tell me why!",
+    "vi": "Môn bạn thích nhất là gì? Nói mình nghe vì sao!"
+   },
+   {
+    "en": "It's Biology, I see a butterfly!",
+    "vi": "Là môn Sinh học, mình thấy một chú bướm!"
+   },
+   {
+    "en": "What's your favourite subject? Tell me true!",
+    "vi": "Môn bạn thích nhất là gì? Nói thật đi nào!"
+   },
+   {
+    "en": "It's Geography, it's Geography, I love it, do you?",
+    "vi": "Là môn Địa lý, là môn Địa lý, mình mê lắm, còn bạn?"
+   }
+  ]
+ },
+ "story": {
+  "title": "The Telescope Night",
+  "titleVi": "Đêm ngắm kính thiên văn",
+  "start": "a",
+  "pages": {
+   "a": {
+    "img": "🌃🔭",
+    "lines": [
+     {
+      "en": "Tonight, Thu and Ben look at the sky.",
+      "vi": "Tối nay, Thu và Ben ngắm trời."
+     },
+     {
+      "en": "Their teacher, Mr. Lam, has a telescope.",
+      "vi": "Thầy Lâm của hai bạn có kính thiên văn."
+     }
+    ],
+    "q": {
+     "en": "Do they look at the moon or star?",
+     "vi": "Hai bạn ngắm trăng hay ngôi sao?"
+    },
+    "opts": [
+     {
+      "en": "They look at the moon.",
+      "vi": "Hai bạn ngắm mặt trăng.",
+      "emoji": "🌙",
+      "kw": [
+       "moon"
+      ],
+      "to": "b"
+     },
+     {
+      "en": "They look at the star.",
+      "vi": "Hai bạn ngắm ngôi sao sáng.",
+      "emoji": "⭐",
+      "kw": [
+       "star"
+      ],
+      "to": "c"
+     }
+    ]
+   },
+   "b": {
+    "img": "🌙🕳️",
+    "lines": [
+     {
+      "en": "The moon has many round holes.",
+      "vi": "Mặt trăng có nhiều hố tròn."
+     },
+     {
+      "en": "Thu says, “It is so beautiful!”",
+      "vi": "Thu nói: “Đẹp quá đi!”"
+     }
+    ],
+    "q": {
+     "en": "Do they draw or write about it?",
+     "vi": "Hai bạn vẽ hay viết về trăng?"
+    },
+    "opts": [
+     {
+      "en": "They draw the moon.",
+      "vi": "Hai bạn vẽ mặt trăng.",
+      "emoji": "🖍️",
+      "kw": [
+       "draw*"
+      ],
+      "to": "d"
+     },
+     {
+      "en": "They write about the moon.",
+      "vi": "Hai bạn viết về mặt trăng.",
+      "emoji": "✍️",
+      "kw": [
+       "write*",
+       "writing"
+      ],
+      "to": "e"
+     }
+    ]
+   },
+   "c": {
+    "img": "⭐🪐",
+    "lines": [
+     {
+      "en": "The bright star does not blink.",
+      "vi": "Ngôi sao sáng ấy không nhấp nháy."
+     },
+     {
+      "en": "Mr. Lam says, “It is a planet!”",
+      "vi": "Thầy Lâm nói: “Đó là hành tinh!”"
+     }
+    ],
+    "q": {
+     "en": "Do they ask more or count stars?",
+     "vi": "Hai bạn hỏi thêm hay đếm sao?"
+    },
+    "opts": [
+     {
+      "en": "They ask more questions.",
+      "vi": "Hai bạn hỏi thêm.",
+      "emoji": "❓",
+      "kw": [
+       "ask*",
+       "question*"
+      ],
+      "to": "f"
+     },
+     {
+      "en": "They count the stars.",
+      "vi": "Hai bạn đếm sao.",
+      "emoji": "🔢",
+      "kw": [
+       "count*"
+      ],
+      "to": "g"
+     }
+    ]
+   },
+   "d": {
+    "img": "🖍️👵",
+    "lines": [
+     {
+      "en": "Thu draws the moon with all its holes.",
+      "vi": "Thu vẽ mặt trăng đầy đủ các hố."
+     },
+     {
+      "en": "Ben's grandma comes to take him home.",
+      "vi": "Bà của Ben đến đón bạn ấy."
+     }
+    ],
+    "q": {
+     "en": "Do they show Mr. Lam or Grandma?",
+     "vi": "Hai bạn đưa thầy Lâm hay bà xem?"
+    },
+    "opts": [
+     {
+      "en": "They show Mr. Lam.",
+      "vi": "Hai bạn đưa thầy Lâm xem.",
+      "emoji": "👨‍🏫",
+      "kw": [
+       "lam",
+       "teacher"
+      ],
+      "to": "h"
+     },
+     {
+      "en": "They show Grandma.",
+      "vi": "Hai bạn đưa bà xem.",
+      "emoji": "👵",
+      "kw": [
+       "grandma"
+      ],
+      "to": "i"
+     }
+    ]
+   },
+   "e": {
+    "img": "✍️🌙",
+    "lines": [
+     {
+      "en": "Ben writes, “The moon is not flat.”",
+      "vi": "Ben viết: “Mặt trăng không phẳng.”"
+     },
+     {
+      "en": "Thu adds, “It has many holes.”",
+      "vi": "Thu thêm: “Nó có nhiều hố.”"
+     }
+    ],
+    "end": {
+     "en": "Now they have a sky diary. The end.",
+     "vi": "Giờ hai bạn có nhật ký bầu trời. Hết."
+    }
+   },
+   "f": {
+    "img": "🪐💬",
+    "lines": [
+     {
+      "en": "Mr. Lam says, “The planet is Jupiter.”",
+      "vi": "Thầy Lâm nói: “Đó là sao Mộc.”"
+     },
+     {
+      "en": "Thu wants to know more about it.",
+      "vi": "Thu muốn biết thêm về nó."
+     }
+    ],
+    "q": {
+     "en": "Do they read a book or watch?",
+     "vi": "Hai bạn đọc sách hay ngắm tiếp?"
+    },
+    "opts": [
+     {
+      "en": "They read a book.",
+      "vi": "Hai bạn đọc một quyển sách.",
+      "emoji": "📖",
+      "kw": [
+       "read*",
+       "book"
+      ],
+      "to": "j"
+     },
+     {
+      "en": "They watch it longer.",
+      "vi": "Hai bạn ngắm thêm một lúc.",
+      "emoji": "🔭",
+      "kw": [
+       "watch*"
+      ],
+      "to": "k"
+     }
+    ]
+   },
+   "g": {
+    "img": "🌌🔢",
+    "lines": [
+     {
+      "en": "They count: one, two, three, four...",
+      "vi": "Hai bạn đếm: một, hai, ba, bốn..."
+     },
+     {
+      "en": "There are too many stars! They laugh.",
+      "vi": "Nhiều sao quá! Hai bạn bật cười."
+     }
+    ],
+    "end": {
+     "en": "What a wonderful night! The end.",
+     "vi": "Một đêm thật tuyệt! Hết."
+    }
+   },
+   "h": {
+    "img": "👨‍🏫⭐",
+    "lines": [
+     {
+      "en": "Mr. Lam looks at the picture.",
+      "vi": "Thầy Lâm xem bức vẽ."
+     },
+     {
+      "en": "He puts it on the class wall.",
+      "vi": "Thầy dán tranh lên tường lớp."
+     }
+    ],
+    "end": {
+     "en": "Thu is very happy and proud. The end.",
+     "vi": "Thu vui và tự hào lắm. Hết."
+    }
+   },
+   "i": {
+    "img": "👵🌙",
+    "lines": [
+     {
+      "en": "Grandma smiles at the moon picture.",
+      "vi": "Bà mỉm cười ngắm tranh mặt trăng."
+     },
+     {
+      "en": "She looks through the telescope, too.",
+      "vi": "Bà cũng nhìn qua kính thiên văn."
+     }
+    ],
+    "end": {
+     "en": "They all enjoy the moon. The end.",
+     "vi": "Mọi người cùng ngắm trăng thật vui. Hết."
+    }
+   },
+   "j": {
+    "img": "📖🪐",
+    "lines": [
+     {
+      "en": "The book shows Jupiter is very big.",
+      "vi": "Sách cho thấy sao Mộc rất to."
+     },
+     {
+      "en": "Ben says, “I want to learn more!”",
+      "vi": "Ben nói: “Mình muốn học thêm!”"
+     }
+    ],
+    "end": {
+     "en": "Science is fun for both. The end.",
+     "vi": "Cả hai thấy Khoa học thật vui. Hết."
+    }
+   },
+   "k": {
+    "img": "🔭✨",
+    "lines": [
+     {
+      "en": "They see tiny dots near Jupiter.",
+      "vi": "Hai bạn thấy chấm nhỏ cạnh sao Mộc."
+     },
+     {
+      "en": "Mr. Lam says they are its moons.",
+      "vi": "Thầy Lâm bảo đó là mặt trăng của nó."
+     }
+    ],
+    "end": {
+     "en": "Thu wants to be an astronaut. The end.",
+     "vi": "Thu muốn làm phi hành gia. Hết."
+    }
+   }
+  }
+ },
+ "noFix": [
+  "once"
+ ],
+ "fix": [
+  {
+   "key": "want-to-be",
+   "re": "\\bi want (?:be|to) an? (doctor|writer|scientist|singer|painter|teacher|nurse|farmer)\\b",
+   "to": "i want to be a $1",
+   "tip": "Nói muốn làm nghề gì: I want to be a doctor."
+  },
+  {
+   "key": "want-to-be-an",
+   "re": "\\bi want (?:be|to) an? (engineer|explorer|astronaut)\\b",
+   "to": "i want to be an $1",
+   "tip": "Nói muốn làm nghề gì: I want to be an engineer."
+  },
+  {
+   "key": "favorite-is",
+   "re": "\\bmy favorite subject (math|english|science|art|music|history|geography)\\b",
+   "to": "my favorite subject is $1",
+   "tip": "Cần có \"is\": My favorite subject is Art."
+  }
+ ]
+}

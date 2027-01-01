@@ -1,0 +1,82 @@
+[
+ {
+  "id": "soap",
+  "en": "soap",
+  "vi": "xà phòng",
+  "img": "img/e-1f9fc.webp",
+  "audio": "audio/w-soap.mp3",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "toothbrush",
+  "en": "toothbrush",
+  "vi": "bàn chải đánh răng",
+  "img": "img/e-1faa5.webp",
+  "audio": "audio/w-toothbrush.mp3",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "bath",
+  "en": "bath",
+  "vi": "bồn tắm",
+  "img": "img/e-1f6c1.webp",
+  "audio": "audio/w-bath.mp3",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "shower",
+  "en": "shower",
+  "vi": "vòi hoa sen",
+  "img": "🚿",
+  "audio": "audio/w-shower.mp3",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "toilet",
+  "en": "toilet",
+  "vi": "nhà vệ sinh",
+  "img": "img/e-1f6bd.webp",
+  "audio": "audio/w-toilet.mp3",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "doctor",
+  "en": "doctor",
+  "vi": "bác sĩ",
+  "img": "🧑‍⚕️",
+  "audio": "audio/w-doctor.mp3",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "plaster",
+  "en": "plaster",
+  "vi": "băng dán",
+  "img": "img/e-1fa79.webp",
+  "audio": "audio/w-plaster.mp3",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "mask",
+  "en": "mask",
+  "vi": "khẩu trang",
+  "img": "😷",
+  "audio": "audio/w-mask.mp3",
+  "tags": [
+   "body"
+  ]
+ }
+]

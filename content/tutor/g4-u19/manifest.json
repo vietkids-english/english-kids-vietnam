@@ -1,0 +1,34 @@
+{
+  "id": "tutor-g4-u19",
+  "strand": "B",
+  "level": "g4",
+  "title": "Mr. Mia · Unit 19 · The animal world",
+  "titleVi": "Thầy Mía · Lớp 4 Unit 19 · Thế giới động vật",
+  "version": "0.4.1",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Hội thoại rẽ nhánh, đố vui, truyện chọn nhánh và hát theo cho Thầy Mía 2.0 (chạy trong máy). Tự soạn.",
+  "bundle": "v",
+  "path": "tutor/g4-u19",
+  "bytes": 2805318,
+  "files": [
+    {
+      "path": "tutor.json",
+      "bytes": 42751,
+      "sha": "7f05082ab5e26914"
+    },
+    {
+      "path": "v.bin",
+      "bytes": 2752276,
+      "sha": "36eb2eb5a77194d3"
+    },
+    {
+      "path": "v.json",
+      "bytes": 10291,
+      "sha": "b919acb5cf1fd6d6"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

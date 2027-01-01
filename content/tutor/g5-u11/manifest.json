@@ -1,0 +1,34 @@
+{
+  "id": "tutor-g5-u11",
+  "strand": "B",
+  "level": "g5",
+  "title": "Mr. Mia · Unit 11 · Family time",
+  "titleVi": "Thầy Mía · Lớp 5 Unit 11 · Thời gian bên gia đình",
+  "version": "0.4.1",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Hội thoại rẽ nhánh, đố vui, truyện chọn nhánh và hát theo cho Thầy Mía 2.0 (chạy trong máy). Tự soạn.",
+  "bundle": "v",
+  "path": "tutor/g5-u11",
+  "bytes": 2500756,
+  "files": [
+    {
+      "path": "tutor.json",
+      "bytes": 37467,
+      "sha": "26b80cb1073d23a2"
+    },
+    {
+      "path": "v.bin",
+      "bytes": 2455156,
+      "sha": "60d47d2526604a7a"
+    },
+    {
+      "path": "v.json",
+      "bytes": 8133,
+      "sha": "3d50c8027f2ae7d9"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

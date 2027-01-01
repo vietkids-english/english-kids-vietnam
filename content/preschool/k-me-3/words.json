@@ -1,0 +1,82 @@
+[
+ {
+  "id": "walk",
+  "en": "walk",
+  "vi": "đi bộ",
+  "img": "img/e-1f6b6.webp",
+  "audio": "audio/w-walk.mp3",
+  "tags": [
+   "me"
+  ]
+ },
+ {
+  "id": "run",
+  "en": "run",
+  "vi": "chạy",
+  "img": "🏃",
+  "audio": "audio/w-run.mp3",
+  "tags": [
+   "me"
+  ]
+ },
+ {
+  "id": "swim",
+  "en": "swim",
+  "vi": "bơi",
+  "img": "🏊",
+  "audio": "audio/w-swim.mp3",
+  "tags": [
+   "me"
+  ]
+ },
+ {
+  "id": "climb",
+  "en": "climb",
+  "vi": "leo trèo",
+  "img": "🧗",
+  "audio": "audio/w-climb.mp3",
+  "tags": [
+   "me"
+  ]
+ },
+ {
+  "id": "dance",
+  "en": "dance",
+  "vi": "nhảy múa",
+  "img": "img/e-1f483.webp",
+  "audio": "audio/w-dance.mp3",
+  "tags": [
+   "me"
+  ]
+ },
+ {
+  "id": "clap",
+  "en": "clap",
+  "vi": "vỗ tay",
+  "img": "👏",
+  "audio": "audio/w-clap.mp3",
+  "tags": [
+   "me"
+  ]
+ },
+ {
+  "id": "ride-a-bike",
+  "en": "ride a bike",
+  "vi": "đạp xe",
+  "img": "🚴",
+  "audio": "audio/w-ride-a-bike.mp3",
+  "tags": [
+   "me"
+  ]
+ },
+ {
+  "id": "kick",
+  "en": "kick",
+  "vi": "đá bóng",
+  "img": "img/e-26bd.webp",
+  "audio": "audio/w-kick.mp3",
+  "tags": [
+   "me"
+  ]
+ }
+]

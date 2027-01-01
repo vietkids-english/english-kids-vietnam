@@ -1,0 +1,698 @@
+{
+  "id": "g4-u1-my-friends",
+  "strand": "B",
+  "level": "g4",
+  "title": "Unit 1 · My friends",
+  "titleVi": "Lớp 4 · Unit 1 · Bạn bè của em",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Bám tên Unit và từ vựng cơ bản của Tiếng Anh 4 Global Success; lời, hội thoại, chant, bài tập tự soạn (không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.",
+  "path": "english/g4-u1-my-friends",
+  "bytes": 2182122,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 3471,
+      "sha": "9a832691cf5972d7"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 49869,
+      "sha": "dd6715afcb71f830"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 17709,
+      "sha": "d0182ccb1af53e1b"
+    },
+    {
+      "path": "audio/d10.mp3",
+      "bytes": 10029,
+      "sha": "1781896a04363d8d"
+    },
+    {
+      "path": "audio/d11.mp3",
+      "bytes": 11949,
+      "sha": "18e61807e75b795d"
+    },
+    {
+      "path": "audio/d12.mp3",
+      "bytes": 13869,
+      "sha": "55eb88b4f460bf36"
+    },
+    {
+      "path": "audio/d13.mp3",
+      "bytes": 12237,
+      "sha": "685d7a4de96aa237"
+    },
+    {
+      "path": "audio/d14.mp3",
+      "bytes": 10316,
+      "sha": "78b4664d620004f6"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 11373,
+      "sha": "662acf5e51bef7db"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 18957,
+      "sha": "17df52be8ab90a2a"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 19437,
+      "sha": "13d443332dce4fd9"
+    },
+    {
+      "path": "audio/d5.mp3",
+      "bytes": 19053,
+      "sha": "e5798961f4aebcc5"
+    },
+    {
+      "path": "audio/d6.mp3",
+      "bytes": 18285,
+      "sha": "035e35c481c7b350"
+    },
+    {
+      "path": "audio/d7.mp3",
+      "bytes": 13101,
+      "sha": "e74615eea689e2d5"
+    },
+    {
+      "path": "audio/d8.mp3",
+      "bytes": 11469,
+      "sha": "aadd7e49a04b33cd"
+    },
+    {
+      "path": "audio/d9.mp3",
+      "bytes": 13389,
+      "sha": "0d7838eafd1c3342"
+    },
+    {
+      "path": "audio/find-america.mp3",
+      "bytes": 12332,
+      "sha": "8dc11d39ff734ce9"
+    },
+    {
+      "path": "audio/find-australia.mp3",
+      "bytes": 12764,
+      "sha": "17780c6c88ddb5b0"
+    },
+    {
+      "path": "audio/find-canada.mp3",
+      "bytes": 12044,
+      "sha": "fc17278a66d62285"
+    },
+    {
+      "path": "audio/find-china.mp3",
+      "bytes": 11900,
+      "sha": "d668b2370b4390f4"
+    },
+    {
+      "path": "audio/find-france.mp3",
+      "bytes": 11756,
+      "sha": "61998a7751ca9b98"
+    },
+    {
+      "path": "audio/find-italy.mp3",
+      "bytes": 11900,
+      "sha": "b22e430b7ffc5e68"
+    },
+    {
+      "path": "audio/find-japan.mp3",
+      "bytes": 11900,
+      "sha": "6f5f69beee282e3a"
+    },
+    {
+      "path": "audio/find-korea.mp3",
+      "bytes": 11612,
+      "sha": "2ad5bb3750ac9923"
+    },
+    {
+      "path": "audio/find-thailand.mp3",
+      "bytes": 12188,
+      "sha": "aca79d77a0ed6941"
+    },
+    {
+      "path": "audio/find-viet-nam.mp3",
+      "bytes": 12476,
+      "sha": "3c46bfd5f2128ce0"
+    },
+    {
+      "path": "audio/g1.mp3",
+      "bytes": 12332,
+      "sha": "2c3c2967a871662c"
+    },
+    {
+      "path": "audio/g2.mp3",
+      "bytes": 12188,
+      "sha": "5452e3a2bd596ba5"
+    },
+    {
+      "path": "audio/gr1.mp3",
+      "bytes": 18812,
+      "sha": "b0042c504688810b"
+    },
+    {
+      "path": "audio/gr2.mp3",
+      "bytes": 18236,
+      "sha": "c20db96eca57e908"
+    },
+    {
+      "path": "audio/gr3.mp3",
+      "bytes": 17516,
+      "sha": "9222bf2542be0a59"
+    },
+    {
+      "path": "audio/k-asia.mp3",
+      "bytes": 10172,
+      "sha": "4d0ea3cf5bca0b85"
+    },
+    {
+      "path": "audio/k-in-your-textbook.mp3",
+      "bytes": 13628,
+      "sha": "ad899f833b79608c"
+    },
+    {
+      "path": "audio/k-more-words.mp3",
+      "bytes": 11900,
+      "sha": "0408d74d764f8092"
+    },
+    {
+      "path": "audio/k-other-places.mp3",
+      "bytes": 13340,
+      "sha": "d77e93eda41f65dc"
+    },
+    {
+      "path": "audio/k-people.mp3",
+      "bytes": 10604,
+      "sha": "a3d784c8fc4874f4"
+    },
+    {
+      "path": "audio/k-travel.mp3",
+      "bytes": 9884,
+      "sha": "23a362df3fde79b7"
+    },
+    {
+      "path": "audio/l1.mp3",
+      "bytes": 13340,
+      "sha": "b09581c2bb345d67"
+    },
+    {
+      "path": "audio/l2.mp3",
+      "bytes": 13052,
+      "sha": "38fe6b56ba2810c3"
+    },
+    {
+      "path": "audio/l3.mp3",
+      "bytes": 13052,
+      "sha": "85dcb61840d14559"
+    },
+    {
+      "path": "audio/l4.mp3",
+      "bytes": 8397,
+      "sha": "af03b99e8d49cde3"
+    },
+    {
+      "path": "audio/l5.mp3",
+      "bytes": 11181,
+      "sha": "f09658fed3012af2"
+    },
+    {
+      "path": "audio/lq1.mp3",
+      "bytes": 10509,
+      "sha": "cb20850859686f12"
+    },
+    {
+      "path": "audio/lq2.mp3",
+      "bytes": 10989,
+      "sha": "58c56886c0488e49"
+    },
+    {
+      "path": "audio/lq3.mp3",
+      "bytes": 12717,
+      "sha": "739dcbb3342bea28"
+    },
+    {
+      "path": "audio/m1o1.mp3",
+      "bytes": 19821,
+      "sha": "a5fb22e5ad24f71e"
+    },
+    {
+      "path": "audio/m1o2.mp3",
+      "bytes": 18477,
+      "sha": "d7fe9b5d3e6a4e82"
+    },
+    {
+      "path": "audio/m1o3.mp3",
+      "bytes": 18189,
+      "sha": "fd25e813445ab988"
+    },
+    {
+      "path": "audio/m2o1.mp3",
+      "bytes": 12237,
+      "sha": "22086a743f133ca5"
+    },
+    {
+      "path": "audio/m2o2.mp3",
+      "bytes": 11468,
+      "sha": "03142c8554d0d793"
+    },
+    {
+      "path": "audio/m2o3.mp3",
+      "bytes": 15405,
+      "sha": "af607ddc927195eb"
+    },
+    {
+      "path": "audio/n1.mp3",
+      "bytes": 19533,
+      "sha": "9cdcc2381d9bb68c"
+    },
+    {
+      "path": "audio/n2.mp3",
+      "bytes": 17517,
+      "sha": "a4f93558c1aaf4f0"
+    },
+    {
+      "path": "audio/n3.mp3",
+      "bytes": 21453,
+      "sha": "fb5f2e20217d4352"
+    },
+    {
+      "path": "audio/n4.mp3",
+      "bytes": 17805,
+      "sha": "8583e7adf2105fc4"
+    },
+    {
+      "path": "audio/n5.mp3",
+      "bytes": 21357,
+      "sha": "fbed278064680c68"
+    },
+    {
+      "path": "audio/n6.mp3",
+      "bytes": 18669,
+      "sha": "766bf5e762ac5b8f"
+    },
+    {
+      "path": "audio/n7.mp3",
+      "bytes": 23469,
+      "sha": "bc05a8e4f7afa059"
+    },
+    {
+      "path": "audio/o1.mp3",
+      "bytes": 10317,
+      "sha": "c0b052ecb6c96999"
+    },
+    {
+      "path": "audio/o2.mp3",
+      "bytes": 11565,
+      "sha": "6b77f3408c2b8a6c"
+    },
+    {
+      "path": "audio/p-america.mp3",
+      "bytes": 11468,
+      "sha": "a78c23b5c22f5dfc"
+    },
+    {
+      "path": "audio/p-australia.mp3",
+      "bytes": 12620,
+      "sha": "7cc6eca71137d10d"
+    },
+    {
+      "path": "audio/p-britain.mp3",
+      "bytes": 11036,
+      "sha": "8134e879005bcb31"
+    },
+    {
+      "path": "audio/p-italy.mp3",
+      "bytes": 9164,
+      "sha": "7696c1660eb499f0"
+    },
+    {
+      "path": "audio/p-japan.mp3",
+      "bytes": 11756,
+      "sha": "80bbbf0ec824efcc"
+    },
+    {
+      "path": "audio/p-thailand.mp3",
+      "bytes": 9308,
+      "sha": "740335a5f68a1cbf"
+    },
+    {
+      "path": "audio/p-viet-nam.mp3",
+      "bytes": 12476,
+      "sha": "d1933bcd5bbac48a"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 10797,
+      "sha": "ec1a0e35cb924451"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11181,
+      "sha": "cd75750192357ad2"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11469,
+      "sha": "4702ae98b49f071c"
+    },
+    {
+      "path": "audio/r1.mp3",
+      "bytes": 13340,
+      "sha": "65b2e2f4d517d515"
+    },
+    {
+      "path": "audio/r2.mp3",
+      "bytes": 9261,
+      "sha": "29cca28f46eb642a"
+    },
+    {
+      "path": "audio/r3.mp3",
+      "bytes": 12717,
+      "sha": "94d8c2cfa85bd113"
+    },
+    {
+      "path": "audio/r4.mp3",
+      "bytes": 14636,
+      "sha": "8a11db98505eec79"
+    },
+    {
+      "path": "audio/r5.mp3",
+      "bytes": 13869,
+      "sha": "081615b5363a9e75"
+    },
+    {
+      "path": "audio/r6.mp3",
+      "bytes": 14924,
+      "sha": "301ea6f01a6e539a"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 10413,
+      "sha": "667932eba738fa13"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 12476,
+      "sha": "dcdbfefbbdb4f44a"
+    },
+    {
+      "path": "audio/s3.mp3",
+      "bytes": 12909,
+      "sha": "1e18896eaa69b2b9"
+    },
+    {
+      "path": "audio/s4.mp3",
+      "bytes": 10509,
+      "sha": "ff392f36ec1cb927"
+    },
+    {
+      "path": "audio/s5.mp3",
+      "bytes": 12045,
+      "sha": "9eb3da4ac1eded8e"
+    },
+    {
+      "path": "audio/s6.mp3",
+      "bytes": 10413,
+      "sha": "3d652d677363ccad"
+    },
+    {
+      "path": "audio/s7.mp3",
+      "bytes": 12813,
+      "sha": "dda3f3f9a8addc43"
+    },
+    {
+      "path": "audio/s8.mp3",
+      "bytes": 19437,
+      "sha": "3a3269e6c7e9eee8"
+    },
+    {
+      "path": "audio/scene.mp3",
+      "bytes": 18669,
+      "sha": "9057abb2c397138c"
+    },
+    {
+      "path": "audio/w-america.mp3",
+      "bytes": 10892,
+      "sha": "c67fdc47c04c8e77"
+    },
+    {
+      "path": "audio/w-australia.mp3",
+      "bytes": 11900,
+      "sha": "705a7b78fcea1da0"
+    },
+    {
+      "path": "audio/w-best-friend.mp3",
+      "bytes": 12476,
+      "sha": "b619e0537107f70a"
+    },
+    {
+      "path": "audio/w-boy.mp3",
+      "bytes": 8588,
+      "sha": "a5396738417b8711"
+    },
+    {
+      "path": "audio/w-britain.mp3",
+      "bytes": 10172,
+      "sha": "953cfbb05793af48"
+    },
+    {
+      "path": "audio/w-canada.mp3",
+      "bytes": 10604,
+      "sha": "91bfd9fb76fcc5be"
+    },
+    {
+      "path": "audio/w-castle.mp3",
+      "bytes": 10892,
+      "sha": "de9776b9f4c09574"
+    },
+    {
+      "path": "audio/w-china.mp3",
+      "bytes": 10316,
+      "sha": "154b0e1083a83ffe"
+    },
+    {
+      "path": "audio/w-classmate.mp3",
+      "bytes": 11612,
+      "sha": "0919424f2e9accd5"
+    },
+    {
+      "path": "audio/w-flag.mp3",
+      "bytes": 9884,
+      "sha": "1328cda32a8b948d"
+    },
+    {
+      "path": "audio/w-france.mp3",
+      "bytes": 10460,
+      "sha": "af6955cdc1f502ed"
+    },
+    {
+      "path": "audio/w-friend.mp3",
+      "bytes": 10604,
+      "sha": "782698f9b3811f72"
+    },
+    {
+      "path": "audio/w-girl.mp3",
+      "bytes": 10460,
+      "sha": "7fdbbd153d089f1a"
+    },
+    {
+      "path": "audio/w-globe.mp3",
+      "bytes": 9884,
+      "sha": "4ba618c8efc46177"
+    },
+    {
+      "path": "audio/w-italy.mp3",
+      "bytes": 9452,
+      "sha": "fa8fc3d7d87d661b"
+    },
+    {
+      "path": "audio/w-japan.mp3",
+      "bytes": 11036,
+      "sha": "9f8a165fb3030748"
+    },
+    {
+      "path": "audio/w-kimono.mp3",
+      "bytes": 10316,
+      "sha": "6ffde6ffd91ec3fe"
+    },
+    {
+      "path": "audio/w-korea.mp3",
+      "bytes": 11036,
+      "sha": "b72123989367a9ee"
+    },
+    {
+      "path": "audio/w-malaysia.mp3",
+      "bytes": 11036,
+      "sha": "26bd225f5ea544a1"
+    },
+    {
+      "path": "audio/w-map.mp3",
+      "bytes": 8876,
+      "sha": "2e2623769b4dc331"
+    },
+    {
+      "path": "audio/w-passport.mp3",
+      "bytes": 11612,
+      "sha": "e3bff68f0681d1d1"
+    },
+    {
+      "path": "audio/w-plane.mp3",
+      "bytes": 9884,
+      "sha": "5db9acf7fcac6f3c"
+    },
+    {
+      "path": "audio/w-singapore.mp3",
+      "bytes": 10028,
+      "sha": "58a44483b4e62965"
+    },
+    {
+      "path": "audio/w-statue-of-liberty.mp3",
+      "bytes": 14348,
+      "sha": "af45130521bfdcd3"
+    },
+    {
+      "path": "audio/w-sushi.mp3",
+      "bytes": 10748,
+      "sha": "939a3a3d174fff09"
+    },
+    {
+      "path": "audio/w-teacher.mp3",
+      "bytes": 11180,
+      "sha": "f0236b6592c5f04c"
+    },
+    {
+      "path": "audio/w-thailand.mp3",
+      "bytes": 9452,
+      "sha": "62a6be139069c30c"
+    },
+    {
+      "path": "audio/w-viet-nam.mp3",
+      "bytes": 10892,
+      "sha": "ab0014d1560032f6"
+    },
+    {
+      "path": "audio/w-world.mp3",
+      "bytes": 10028,
+      "sha": "35991213e842b6ec"
+    },
+    {
+      "path": "img/d01.webp",
+      "bytes": 60410,
+      "sha": "bde4dcb302d90acb"
+    },
+    {
+      "path": "img/d02.webp",
+      "bytes": 46700,
+      "sha": "f9a60e081fb873fc"
+    },
+    {
+      "path": "img/d03.webp",
+      "bytes": 25724,
+      "sha": "987495c23f6e6474"
+    },
+    {
+      "path": "img/d05.webp",
+      "bytes": 20528,
+      "sha": "f31a427ef2b16ccc"
+    },
+    {
+      "path": "img/d06.webp",
+      "bytes": 71152,
+      "sha": "29be80898888a418"
+    },
+    {
+      "path": "img/d07.webp",
+      "bytes": 41972,
+      "sha": "90f8a58954115b72"
+    },
+    {
+      "path": "img/d08.webp",
+      "bytes": 46458,
+      "sha": "9ceffb70739a9a92"
+    },
+    {
+      "path": "img/d10.webp",
+      "bytes": 66762,
+      "sha": "798e41a9b73311e2"
+    },
+    {
+      "path": "img/d11.webp",
+      "bytes": 47358,
+      "sha": "fcde97fb92f7e3a2"
+    },
+    {
+      "path": "img/e-1f310.webp",
+      "bytes": 14104,
+      "sha": "cd2f6b5dcc486159"
+    },
+    {
+      "path": "img/e-1f363.webp",
+      "bytes": 15882,
+      "sha": "cb7a0cf1fcbea4cb"
+    },
+    {
+      "path": "img/e-1f3f0.webp",
+      "bytes": 8476,
+      "sha": "30a068c03f2f4982"
+    },
+    {
+      "path": "img/e-1f458.webp",
+      "bytes": 9808,
+      "sha": "06744fceb7cbe870"
+    },
+    {
+      "path": "img/e-1f466.webp",
+      "bytes": 15118,
+      "sha": "3ad4e5d3dbc8775b"
+    },
+    {
+      "path": "img/e-1f467.webp",
+      "bytes": 13242,
+      "sha": "88fc45df2979e080"
+    },
+    {
+      "path": "img/e-1f4d7.webp",
+      "bytes": 5530,
+      "sha": "1e88fa6c79680464"
+    },
+    {
+      "path": "img/e-1f5fd.webp",
+      "bytes": 12806,
+      "sha": "b4e6b98bf90be3ab"
+    },
+    {
+      "path": "img/e-1f6c2.webp",
+      "bytes": 11938,
+      "sha": "328fb7cc7c7e1380"
+    },
+    {
+      "path": "img/e-2708.webp",
+      "bytes": 13940,
+      "sha": "5bb3bdccc3acdd34"
+    },
+    {
+      "path": "img/e-2b50.webp",
+      "bytes": 13164,
+      "sha": "6608c1c1185e0cf2"
+    },
+    {
+      "path": "img/t.webp",
+      "bytes": 85102,
+      "sha": "d8bfbceac3b2e637"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 43058,
+      "sha": "e22c76048d5c01b7"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

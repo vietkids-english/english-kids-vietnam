@@ -1,0 +1,1445 @@
+{
+ "id": "g1-u12",
+ "strand": "B",
+ "grade": "g1",
+ "unit": 12,
+ "title": "At the lake",
+ "titleVi": "Ở bên hồ",
+ "emoji": "🍃",
+ "words": [
+  {
+   "word": "lake",
+   "vi": "cái hồ",
+   "img": "img/e-1f3de.webp",
+   "audio": "audio/w-lake.mp3",
+   "tags": [
+    "place"
+   ]
+  },
+  {
+   "word": "leaf",
+   "vi": "chiếc lá",
+   "img": "img/e-1f343.webp",
+   "audio": "audio/w-leaf.mp3",
+   "tags": [
+    "place"
+   ]
+  },
+  {
+   "word": "boat",
+   "vi": "chiếc thuyền",
+   "img": "img/e-26f5.webp",
+   "audio": "audio/w-boat.mp3",
+   "tags": [
+    "place"
+   ]
+  },
+  {
+   "word": "bridge",
+   "vi": "cây cầu",
+   "img": "img/e-1f309.webp",
+   "audio": "audio/w-bridge.mp3",
+   "tags": [
+    "place"
+   ]
+  },
+  {
+   "word": "tree",
+   "vi": "cái cây",
+   "img": "img/e-1f333.webp",
+   "audio": "audio/w-tree.mp3",
+   "tags": [
+    "place"
+   ]
+  },
+  {
+   "word": "flower",
+   "vi": "bông hoa",
+   "img": "img/e-1f338.webp",
+   "audio": "audio/w-flower.mp3",
+   "tags": [
+    "place"
+   ]
+  },
+  {
+   "word": "sun",
+   "vi": "mặt trời",
+   "img": "☀️",
+   "audio": "audio/w-sun.mp3",
+   "tags": [
+    "place"
+   ]
+  },
+  {
+   "word": "lion",
+   "vi": "con sư tử",
+   "img": "img/e-1f981.webp",
+   "audio": "audio/w-lion.mp3",
+   "tags": [
+    "animal"
+   ]
+  },
+  {
+   "word": "duck",
+   "vi": "con vịt",
+   "img": "img/e-1f986.webp",
+   "audio": "audio/w-duck.mp3",
+   "tags": [
+    "animal"
+   ]
+  },
+  {
+   "word": "fish",
+   "vi": "con cá",
+   "img": "img/e-1f41f.webp",
+   "audio": "audio/w-fish.mp3",
+   "tags": [
+    "animal"
+   ]
+  },
+  {
+   "word": "frog",
+   "vi": "con ếch",
+   "img": "img/e-1f438.webp",
+   "audio": "audio/w-frog.mp3",
+   "tags": [
+    "animal"
+   ]
+  },
+  {
+   "word": "swan",
+   "vi": "con thiên nga",
+   "img": "img/e-1f9a2.webp",
+   "audio": "audio/w-swan.mp3",
+   "tags": [
+    "animal"
+   ]
+  },
+  {
+   "word": "bird",
+   "vi": "con chim",
+   "img": "img/e-1f426.webp",
+   "audio": "audio/w-bird.mp3",
+   "tags": [
+    "animal"
+   ]
+  },
+  {
+   "word": "lemon",
+   "vi": "quả chanh",
+   "img": "img/e-1f34b.webp",
+   "audio": "audio/w-lemon.mp3",
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "word": "sandwich",
+   "vi": "bánh mì kẹp",
+   "img": "img/e-1f96a.webp",
+   "audio": "audio/w-sandwich.mp3",
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "word": "apple",
+   "vi": "quả táo",
+   "img": "img/e-1f34e.webp",
+   "audio": "audio/w-apple.mp3",
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "word": "banana",
+   "vi": "quả chuối",
+   "img": "img/e-1f34c.webp",
+   "audio": "audio/w-banana.mp3",
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "word": "cake",
+   "vi": "bánh ngọt",
+   "img": "img/e-1f370.webp",
+   "audio": "audio/w-cake.mp3",
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "word": "ice cream",
+   "vi": "cây kem",
+   "img": "img/e-1f366.webp",
+   "audio": "audio/w-ice-cream.mp3",
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "word": "basket",
+   "vi": "cái giỏ",
+   "img": "🧺",
+   "audio": "audio/w-basket.mp3",
+   "tags": [
+    "things"
+   ]
+  },
+  {
+   "word": "hat",
+   "vi": "cái mũ",
+   "img": "img/e-1f452.webp",
+   "audio": "audio/w-hat.mp3",
+   "tags": [
+    "things"
+   ]
+  },
+  {
+   "word": "ball",
+   "vi": "quả bóng",
+   "img": "img/e-26bd.webp",
+   "audio": "audio/w-ball.mp3",
+   "tags": [
+    "things"
+   ]
+  },
+  {
+   "word": "kite",
+   "vi": "con diều",
+   "img": "img/e-1fa81.webp",
+   "audio": "audio/w-kite.mp3",
+   "tags": [
+    "things"
+   ]
+  },
+  {
+   "word": "juice",
+   "vi": "nước ép",
+   "img": "img/e-1f9c3.webp",
+   "audio": "audio/w-juice.mp3",
+   "tags": [
+    "things"
+   ]
+  },
+  {
+   "word": "water",
+   "vi": "nước",
+   "img": "img/e-1f4a7.webp",
+   "audio": "audio/w-water.mp3",
+   "tags": [
+    "things"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "place",
+   "name": "At the lake",
+   "vi": "Bên hồ",
+   "img": "img/e-1f3de.webp",
+   "audio": "audio/k-at-the-lake.mp3"
+  },
+  {
+   "id": "animal",
+   "name": "Animals",
+   "vi": "Con vật",
+   "img": "img/e-1f986.webp",
+   "audio": "audio/k-animals.mp3"
+  },
+  {
+   "id": "food",
+   "name": "Picnic food",
+   "vi": "Đồ ăn dã ngoại",
+   "img": "img/e-1f96a.webp",
+   "audio": "audio/k-picnic-food.mp3"
+  },
+  {
+   "id": "things",
+   "name": "Things",
+   "vi": "Đồ dùng",
+   "img": "🧺",
+   "audio": "audio/k-things.mp3"
+  }
+ ],
+ "patterns": [
+  "Look at the ___.",
+  "I see a ___.",
+  "I have ___."
+ ],
+ "review": "Đi dạo công viên có hồ hoặc chơi trong sân: chỉ lá, cây, hoa, con vật và nói \"Look at the leaf!\"; cùng con dọn \"picnic\" bằng đồ chơi, hỏi \"What do you have?\" để con đáp \"I have a sandwich.\"",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "L, l, lake so blue!",
+     "L, l, lion, roar for you!",
+     "L, l, leaf, fall down, down!",
+     "L, l, lemon, round and round!"
+    ],
+    "imgs": [
+     "🏞️",
+     "🦁",
+     "🍃",
+     "🍋"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "ma-place",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f3de.webp"
+       },
+       "right": "lake",
+       "audio": "audio/w-lake.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f343.webp"
+       },
+       "right": "leaf",
+       "audio": "audio/w-leaf.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-26f5.webp"
+       },
+       "right": "boat",
+       "audio": "audio/w-boat.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f309.webp"
+       },
+       "right": "bridge",
+       "audio": "audio/w-bridge.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-animal",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f981.webp"
+       },
+       "right": "lion",
+       "audio": "audio/w-lion.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f986.webp"
+       },
+       "right": "duck",
+       "audio": "audio/w-duck.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f41f.webp"
+       },
+       "right": "fish",
+       "audio": "audio/w-fish.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f438.webp"
+       },
+       "right": "frog",
+       "audio": "audio/w-frog.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-food",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f34b.webp"
+       },
+       "right": "lemon",
+       "audio": "audio/w-lemon.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f96a.webp"
+       },
+       "right": "sandwich",
+       "audio": "audio/w-sandwich.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f34e.webp"
+       },
+       "right": "apple",
+       "audio": "audio/w-apple.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f34c.webp"
+       },
+       "right": "banana",
+       "audio": "audio/w-banana.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-things",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🧺"
+       },
+       "right": "basket",
+       "audio": "audio/w-basket.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f452.webp"
+       },
+       "right": "hat",
+       "audio": "audio/w-hat.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-26bd.webp"
+       },
+       "right": "ball",
+       "audio": "audio/w-ball.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1fa81.webp"
+       },
+       "right": "kite",
+       "audio": "audio/w-kite.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-place",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-sun.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f9c3.webp"
+      },
+      {
+       "img": "☀️"
+      },
+      {
+       "img": "img/e-1f981.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-animal",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-swan.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f3de.webp"
+      },
+      {
+       "img": "☀️"
+      },
+      {
+       "img": "img/e-1f9a2.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-food",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-cake.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f370.webp"
+      },
+      {
+       "img": "img/e-1f366.webp"
+      },
+      {
+       "img": "img/e-1f4a7.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-things",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-juice.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f452.webp"
+      },
+      {
+       "img": "img/e-1f9c3.webp"
+      },
+      {
+       "img": "img/e-26bd.webp"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "scene": {
+    "text": "Nam and Mai have a picnic by the lake.",
+    "vi": "Nam và Mai đi dã ngoại bên hồ.",
+    "img": "img/t.webp",
+    "audio": "audio/scene.mp3"
+   },
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Look at the lake!",
+     "vi": "Nhìn cái hồ kìa!",
+     "img": "img/e-1f3de.webp",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "A boat and a bridge!",
+     "vi": "Một chiếc thuyền và một cây cầu!",
+     "img": "img/d01.webp",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I see a duck.",
+     "vi": "Mình thấy một con vịt.",
+     "img": "img/d02.webp",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "A frog on a leaf!",
+     "vi": "Một con ếch trên chiếc lá!",
+     "img": "img/d03.webp",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Fish in the lake!",
+     "vi": "Cá ở dưới hồ!",
+     "img": "img/d04.webp",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "A bird in the tree.",
+     "vi": "Một con chim trên cây.",
+     "img": "img/d05.webp",
+     "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Let's have a picnic!",
+     "vi": "Mình đi dã ngoại nhé!",
+     "img": "🧺",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I have a sandwich.",
+     "vi": "Mình có bánh mì kẹp.",
+     "img": "img/d07.webp",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I have lemon juice.",
+     "vi": "Mình có nước chanh.",
+     "img": "img/d08.webp",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "An apple and a banana?",
+     "vi": "Một quả táo và một quả chuối nhé?",
+     "img": "img/d09.webp",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Cake and ice cream!",
+     "vi": "Bánh ngọt và kem!",
+     "img": "img/d10.webp",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Here you are.",
+     "vi": "Của bạn đây.",
+     "img": "🤲",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Thank you!",
+     "vi": "Cảm ơn bạn!",
+     "img": "🙏",
+     "audio": "audio/d13.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f343.webp"
+      },
+      {
+       "img": "img/e-1f338.webp"
+      },
+      {
+       "img": "img/e-1f333.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f986.webp"
+      },
+      {
+       "img": "img/e-1f426.webp"
+      },
+      {
+       "img": "img/e-1f9a2.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f981.webp"
+      },
+      {
+       "img": "img/e-1f42f.webp"
+      },
+      {
+       "img": "img/e-1f436.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🌙"
+      },
+      {
+       "img": "☁️"
+      },
+      {
+       "img": "☀️"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "img/e-26bd.webp"
+      },
+      {
+       "img": "img/e-1fa81.webp"
+      },
+      {
+       "img": "img/e-1f388.webp"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /l/ – chữ l",
+   "note": "Đầu lưỡi chạm lợi trên: lake, leaf, lemon.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-lake.mp3",
+     "choices": [
+      {
+       "img": "🔴",
+       "text": "red"
+      },
+      {
+       "img": "img/e-1f3de.webp",
+       "text": "lake"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-leaf.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f343.webp",
+       "text": "leaf"
+      },
+      {
+       "img": "🏃",
+       "text": "run"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-run.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f3de.webp",
+       "text": "lake"
+      },
+      {
+       "img": "🏃",
+       "text": "run"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-rabbit.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f430.webp",
+       "text": "rabbit"
+      },
+      {
+       "img": "img/e-1f343.webp",
+       "text": "leaf"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "img/e-1f34b.webp",
+     "audio": "audio/ps-lemon.mp3",
+     "say": "lemon"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "img/e-1f430.webp",
+     "audio": "audio/p-rabbit.mp3",
+     "say": "rabbit"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "img/e-26bd.webp",
+     "audio": "audio/s1.mp3",
+     "say": "Kick the ball!",
+     "promptVi": "Nói: Sút bóng nào!"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "img/e-1f452.webp",
+     "audio": "audio/s2.mp3",
+     "say": "Put on your hat.",
+     "promptVi": "Nói: Đội mũ vào"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "img/e-1f4a7.webp",
+     "audio": "audio/s3.mp3",
+     "say": "Water, please!",
+     "promptVi": "Nói: Cho mình nước!"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "img/e-1f96a.webp",
+     "audio": "audio/s4.mp3",
+     "say": "Sandwiches, please!",
+     "promptVi": "Nói: Cho mình bánh mì kẹp!"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "img/e-1f34b.webp",
+     "audio": "audio/s5.mp3",
+     "say": "A lemon, please.",
+     "promptVi": "Nói: Cho mình một quả chanh"
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-lake",
+     "type": "write",
+     "mode": "letters",
+     "word": "lake",
+     "vi": "cái hồ",
+     "img": "img/e-1f3de.webp",
+     "audio": "audio/w-lake.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-boat",
+     "type": "write",
+     "mode": "letters",
+     "word": "boat",
+     "vi": "chiếc thuyền",
+     "img": "img/e-26f5.webp",
+     "audio": "audio/w-boat.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-duck",
+     "type": "write",
+     "mode": "letters",
+     "word": "duck",
+     "vi": "con vịt",
+     "img": "img/e-1f986.webp",
+     "audio": "audio/w-duck.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-frog",
+     "type": "write",
+     "mode": "letters",
+     "word": "frog",
+     "vi": "con ếch",
+     "img": "img/e-1f438.webp",
+     "audio": "audio/w-frog.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "lake",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "sun",
+       "img": "☀️",
+       "audio": "audio/w-sun.mp3",
+       "x": 70,
+       "y": 60,
+       "size": 62,
+       "ask": {
+        "text": "Find the sun!",
+        "audio": "audio/find-the-sun.mp3"
+       }
+      },
+      {
+       "word": "kite",
+       "img": "img/e-1fa81.webp",
+       "audio": "audio/w-kite.mp3",
+       "x": 280,
+       "y": 68,
+       "size": 62,
+       "ask": {
+        "text": "Find the kite!",
+        "audio": "audio/find-the-kite.mp3"
+       }
+      },
+      {
+       "word": "tree",
+       "img": "img/e-1f333.webp",
+       "audio": "audio/w-tree.mp3",
+       "x": 60,
+       "y": 170,
+       "size": 62,
+       "ask": {
+        "text": "Find the tree!",
+        "audio": "audio/find-the-tree.mp3"
+       }
+      },
+      {
+       "word": "leaf",
+       "img": "img/e-1f343.webp",
+       "audio": "audio/w-leaf.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 62,
+       "ask": {
+        "text": "Find the leaf!",
+        "audio": "audio/find-the-leaf.mp3"
+       }
+      },
+      {
+       "word": "flower",
+       "img": "img/e-1f338.webp",
+       "audio": "audio/w-flower.mp3",
+       "x": 300,
+       "y": 170,
+       "size": 62,
+       "ask": {
+        "text": "Find the flower!",
+        "audio": "audio/find-the-flower.mp3"
+       }
+      },
+      {
+       "word": "boat",
+       "img": "img/e-26f5.webp",
+       "audio": "audio/w-boat.mp3",
+       "x": 75,
+       "y": 282,
+       "size": 62,
+       "ask": {
+        "text": "Find the boat!",
+        "audio": "audio/find-the-boat.mp3"
+       }
+      },
+      {
+       "word": "duck",
+       "img": "img/e-1f986.webp",
+       "audio": "audio/w-duck.mp3",
+       "x": 195,
+       "y": 300,
+       "size": 62,
+       "ask": {
+        "text": "Find the duck!",
+        "audio": "audio/find-the-duck.mp3"
+       }
+      },
+      {
+       "word": "swan",
+       "img": "img/e-1f9a2.webp",
+       "audio": "audio/w-swan.mp3",
+       "x": 300,
+       "y": 278,
+       "size": 62,
+       "ask": {
+        "text": "Find the swan!",
+        "audio": "audio/find-the-swan.mp3"
+       }
+      },
+      {
+       "word": "basket",
+       "img": "🧺",
+       "audio": "audio/w-basket.mp3",
+       "x": 100,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the basket!",
+        "audio": "audio/find-the-basket.mp3"
+       }
+      },
+      {
+       "word": "ice cream",
+       "img": "img/e-1f366.webp",
+       "audio": "audio/w-ice-cream.mp3",
+       "x": 260,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the ice cream!",
+        "audio": "audio/find-the-ice-cream.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Take photos!",
+     "promptVi": "Chụp ảnh nào!",
+     "seller": "👧",
+     "basket": "📷",
+     "stall": [
+      {
+       "word": "duck",
+       "img": "img/e-1f986.webp",
+       "audio": "audio/w-duck.mp3"
+      },
+      {
+       "word": "fish",
+       "img": "img/e-1f41f.webp",
+       "audio": "audio/w-fish.mp3"
+      },
+      {
+       "word": "frog",
+       "img": "img/e-1f438.webp",
+       "audio": "audio/w-frog.mp3"
+      },
+      {
+       "word": "swan",
+       "img": "img/e-1f9a2.webp",
+       "audio": "audio/w-swan.mp3"
+      },
+      {
+       "word": "bird",
+       "img": "img/e-1f426.webp",
+       "audio": "audio/w-bird.mp3"
+      },
+      {
+       "word": "lion",
+       "img": "img/e-1f981.webp",
+       "audio": "audio/w-lion.mp3"
+      },
+      {
+       "word": "boat",
+       "img": "img/e-26f5.webp",
+       "audio": "audio/w-boat.mp3"
+      },
+      {
+       "word": "bridge",
+       "img": "img/e-1f309.webp",
+       "audio": "audio/w-bridge.mp3"
+      },
+      {
+       "word": "tree",
+       "img": "img/e-1f333.webp",
+       "audio": "audio/w-tree.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "Look! A duck and a boat!",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "duck",
+        "boat"
+       ]
+      },
+      {
+       "say": "Look! A frog and a swan!",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "frog",
+        "swan"
+       ]
+      },
+      {
+       "say": "Look! A bird, a bridge and a tree!",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "bird",
+        "bridge",
+        "tree"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Take photos!",
+     "promptVi": "Chụp ảnh nào!",
+     "seller": "👧",
+     "basket": "📷",
+     "stall": [
+      {
+       "word": "lemon",
+       "img": "img/e-1f34b.webp",
+       "audio": "audio/w-lemon.mp3"
+      },
+      {
+       "word": "sandwich",
+       "img": "img/e-1f96a.webp",
+       "audio": "audio/w-sandwich.mp3"
+      },
+      {
+       "word": "apple",
+       "img": "img/e-1f34e.webp",
+       "audio": "audio/w-apple.mp3"
+      },
+      {
+       "word": "cake",
+       "img": "img/e-1f370.webp",
+       "audio": "audio/w-cake.mp3"
+      },
+      {
+       "word": "juice",
+       "img": "img/e-1f9c3.webp",
+       "audio": "audio/w-juice.mp3"
+      },
+      {
+       "word": "basket",
+       "img": "🧺",
+       "audio": "audio/w-basket.mp3"
+      },
+      {
+       "word": "hat",
+       "img": "img/e-1f452.webp",
+       "audio": "audio/w-hat.mp3"
+      },
+      {
+       "word": "ball",
+       "img": "img/e-26bd.webp",
+       "audio": "audio/w-ball.mp3"
+      },
+      {
+       "word": "flower",
+       "img": "img/e-1f338.webp",
+       "audio": "audio/w-flower.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "Look! A lemon and a cake!",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "lemon",
+        "cake"
+       ]
+      },
+      {
+       "say": "Look! An apple and juice!",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "apple",
+        "juice"
+       ]
+      },
+      {
+       "say": "Look! A hat, a ball and a basket!",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "hat",
+        "ball",
+        "basket"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "more": {
+  "kind": "more",
+  "icon": "🌟",
+  "title": "Learn more",
+  "vi": "Học thêm",
+  "note": "Từ mở rộng theo chủ đề của Unit (ngoài sách giáo khoa). Phần thêm, không bắt buộc để xong Unit.",
+  "words": [
+   {
+    "word": "lotus",
+    "vi": "hoa sen",
+    "img": "🪷",
+    "audio": "audio/w-lotus.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "turtle",
+    "vi": "con rùa",
+    "img": "img/e-1f422.webp",
+    "audio": "audio/w-turtle.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "crab",
+    "vi": "con cua",
+    "img": "img/e-1f980.webp",
+    "audio": "audio/w-crab.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "shell",
+    "vi": "vỏ ốc",
+    "img": "img/e-1f41a.webp",
+    "audio": "audio/w-shell.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "fishing rod",
+    "vi": "cần câu",
+    "img": "🎣",
+    "audio": "audio/w-fishing-rod.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "canoe",
+    "vi": "con xuồng",
+    "img": "img/e-1f6f6.webp",
+    "audio": "audio/w-canoe.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "rock",
+    "vi": "hòn đá",
+    "img": "🪨",
+    "audio": "audio/w-rock.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "cloud",
+    "vi": "đám mây",
+    "img": "☁️",
+    "audio": "audio/w-cloud.mp3",
+    "tags": [
+     "more"
+    ]
+   }
+  ],
+  "activities": [
+   {
+    "id": "mo-fc-lotus",
+    "type": "flashcard",
+    "word": "lotus",
+    "vi": "hoa sen",
+    "img": "🪷",
+    "audio": "audio/w-lotus.mp3"
+   },
+   {
+    "id": "mo-fc-turtle",
+    "type": "flashcard",
+    "word": "turtle",
+    "vi": "con rùa",
+    "img": "img/e-1f422.webp",
+    "audio": "audio/w-turtle.mp3"
+   },
+   {
+    "id": "mo-fc-crab",
+    "type": "flashcard",
+    "word": "crab",
+    "vi": "con cua",
+    "img": "img/e-1f980.webp",
+    "audio": "audio/w-crab.mp3"
+   },
+   {
+    "id": "mo-fc-shell",
+    "type": "flashcard",
+    "word": "shell",
+    "vi": "vỏ ốc",
+    "img": "img/e-1f41a.webp",
+    "audio": "audio/w-shell.mp3"
+   },
+   {
+    "id": "mo-fc-fishing-rod",
+    "type": "flashcard",
+    "word": "fishing rod",
+    "vi": "cần câu",
+    "img": "🎣",
+    "audio": "audio/w-fishing-rod.mp3"
+   },
+   {
+    "id": "mo-fc-canoe",
+    "type": "flashcard",
+    "word": "canoe",
+    "vi": "con xuồng",
+    "img": "img/e-1f6f6.webp",
+    "audio": "audio/w-canoe.mp3"
+   },
+   {
+    "id": "mo-fc-rock",
+    "type": "flashcard",
+    "word": "rock",
+    "vi": "hòn đá",
+    "img": "🪨",
+    "audio": "audio/w-rock.mp3"
+   },
+   {
+    "id": "mo-fc-cloud",
+    "type": "flashcard",
+    "word": "cloud",
+    "vi": "đám mây",
+    "img": "☁️",
+    "audio": "audio/w-cloud.mp3"
+   },
+   {
+    "id": "mo-ma",
+    "type": "match",
+    "prompt": "Match.",
+    "promptVi": "Nối hình với từ.",
+    "pairs": [
+     {
+      "left": {
+       "img": "🪷"
+      },
+      "right": "lotus",
+      "audio": "audio/w-lotus.mp3"
+     },
+     {
+      "left": {
+       "img": "img/e-1f422.webp"
+      },
+      "right": "turtle",
+      "audio": "audio/w-turtle.mp3"
+     },
+     {
+      "left": {
+       "img": "img/e-1f980.webp"
+      },
+      "right": "crab",
+      "audio": "audio/w-crab.mp3"
+     },
+     {
+      "left": {
+       "img": "img/e-1f41a.webp"
+      },
+      "right": "shell",
+      "audio": "audio/w-shell.mp3"
+     }
+    ]
+   },
+   {
+    "id": "mo-li-1",
+    "type": "listen",
+    "prompt": "Listen and choose.",
+    "promptVi": "Nghe và chọn hình đúng.",
+    "audio": "audio/w-canoe.mp3",
+    "choices": [
+     {
+      "img": "img/e-1f6f6.webp"
+     },
+     {
+      "img": "🪨"
+     },
+     {
+      "img": "img/e-1f980.webp"
+     }
+    ],
+    "answer": 0
+   },
+   {
+    "id": "mo-li-2",
+    "type": "listen",
+    "prompt": "Listen and choose.",
+    "promptVi": "Nghe và chọn hình đúng.",
+    "audio": "audio/w-cloud.mp3",
+    "choices": [
+     {
+      "img": "☁️"
+     },
+     {
+      "img": "img/e-1f422.webp"
+     },
+     {
+      "img": "🪨"
+     }
+    ],
+    "answer": 0
+   }
+  ]
+ }
+}

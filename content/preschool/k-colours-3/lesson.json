@@ -1,0 +1,450 @@
+{
+ "id": "k-colours-3",
+ "strand": "A",
+ "level": "k",
+ "title": "Colours of nature",
+ "titleVi": "Màu của thiên nhiên",
+ "emoji": "🌻",
+ "parentTip": "Bố mẹ chơi cùng con: đi dạo tìm lá, cỏ, hoa và hỏi \"What colour is the leaf?\". Kể cho con về hoa sen màu hồng trong ao làng.",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-leaf",
+     "type": "flashcard",
+     "word": "leaf",
+     "vi": "chiếc lá",
+     "img": "img/e-1f343.webp",
+     "audio": "audio/w-leaf.mp3"
+    },
+    {
+     "id": "fl-grass",
+     "type": "flashcard",
+     "word": "grass",
+     "vi": "bãi cỏ",
+     "img": "img/e-1f33f.webp",
+     "audio": "audio/w-grass.mp3"
+    },
+    {
+     "id": "fl-tree",
+     "type": "flashcard",
+     "word": "tree",
+     "vi": "cái cây",
+     "img": "img/e-1f333.webp",
+     "audio": "audio/w-tree.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-grass.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f333.webp"
+      },
+      {
+       "img": "img/e-1f33f.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-lotus",
+     "type": "flashcard",
+     "word": "lotus",
+     "vi": "hoa sen",
+     "img": "🪷",
+     "audio": "audio/w-lotus.mp3"
+    },
+    {
+     "id": "fl-sunflower",
+     "type": "flashcard",
+     "word": "sunflower",
+     "vi": "hoa hướng dương",
+     "img": "img/e-1f33b.webp",
+     "audio": "audio/w-sunflower.mp3"
+    },
+    {
+     "id": "fl-rose",
+     "type": "flashcard",
+     "word": "rose",
+     "vi": "hoa hồng",
+     "img": "img/e-1f339.webp",
+     "audio": "audio/w-rose.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-lotus.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f33b.webp"
+      },
+      {
+       "img": "🪷"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-mushroom",
+     "type": "flashcard",
+     "word": "mushroom",
+     "vi": "cây nấm",
+     "img": "img/e-1f344.webp",
+     "audio": "audio/w-mushroom.mp3"
+    },
+    {
+     "id": "fl-sea",
+     "type": "flashcard",
+     "word": "sea",
+     "vi": "biển",
+     "img": "🌊",
+     "audio": "audio/w-sea.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "The leaf is green.",
+     "audio": "audio/s1.mp3",
+     "img": "img/e-1f343.webp"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "The lotus is pink.",
+     "audio": "audio/s2.mp3",
+     "img": "🪷"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "The sunflower is yellow.",
+     "audio": "audio/s3.mp3",
+     "img": "img/e-1f33b.webp"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "The rose is red.",
+     "audio": "audio/s4.mp3",
+     "img": "img/e-1f339.webp"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I see a tree.",
+     "audio": "audio/s5.mp3",
+     "img": "img/e-1f333.webp"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "🌳",
+     "text": "Stand tall like a tree!",
+     "audio": "audio/t1.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🍃",
+     "text": "Fall like a leaf! Down, down!",
+     "audio": "audio/t2.mp3",
+     "move": "spin"
+    },
+    {
+     "id": "t-3",
+     "emoji": "🌻",
+     "text": "Grow like a sunflower! Up, up!",
+     "audio": "audio/t3.mp3",
+     "move": "fly"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🌿",
+     "text": "Walk on the grass! Tiptoe!",
+     "audio": "audio/t4.mp3",
+     "move": "waddle"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "🪷"
+       },
+       "right": "lotus",
+       "audio": "audio/w-lotus.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f33b.webp"
+       },
+       "right": "sunflower",
+       "audio": "audio/w-sunflower.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f339.webp"
+       },
+       "right": "rose",
+       "audio": "audio/w-rose.mp3"
+      }
+     ]
+    },
+    {
+     "id": "pl-2",
+     "type": "find",
+     "scene": "park",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "leaf",
+       "img": "img/e-1f343.webp",
+       "audio": "audio/w-leaf.mp3",
+       "x": 70,
+       "y": 62,
+       "size": 80,
+       "ask": {
+        "text": "Find the leaf!",
+        "audio": "audio/w-leaf.mp3"
+       }
+      },
+      {
+       "word": "grass",
+       "img": "img/e-1f33f.webp",
+       "audio": "audio/w-grass.mp3",
+       "x": 280,
+       "y": 66,
+       "size": 80,
+       "ask": {
+        "text": "Find the grass!",
+        "audio": "audio/w-grass.mp3"
+       }
+      },
+      {
+       "word": "tree",
+       "img": "img/e-1f333.webp",
+       "audio": "audio/w-tree.mp3",
+       "x": 60,
+       "y": 172,
+       "size": 80,
+       "ask": {
+        "text": "Find the tree!",
+        "audio": "audio/w-tree.mp3"
+       }
+      },
+      {
+       "word": "lotus",
+       "img": "🪷",
+       "audio": "audio/w-lotus.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 80,
+       "ask": {
+        "text": "Find the lotus!",
+        "audio": "audio/w-lotus.mp3"
+       }
+      },
+      {
+       "word": "sunflower",
+       "img": "img/e-1f33b.webp",
+       "audio": "audio/w-sunflower.mp3",
+       "x": 300,
+       "y": 172,
+       "size": 80,
+       "ask": {
+        "text": "Find the sunflower!",
+        "audio": "audio/w-sunflower.mp3"
+       }
+      },
+      {
+       "word": "rose",
+       "img": "img/e-1f339.webp",
+       "audio": "audio/w-rose.mp3",
+       "x": 70,
+       "y": 268,
+       "size": 80,
+       "ask": {
+        "text": "Find the rose!",
+        "audio": "audio/w-rose.mp3"
+       }
+      },
+      {
+       "word": "mushroom",
+       "img": "img/e-1f344.webp",
+       "audio": "audio/w-mushroom.mp3",
+       "x": 190,
+       "y": 272,
+       "size": 80,
+       "ask": {
+        "text": "Find the mushroom!",
+        "audio": "audio/w-mushroom.mp3"
+       }
+      },
+      {
+       "word": "sea",
+       "img": "🌊",
+       "audio": "audio/w-sea.mp3",
+       "x": 305,
+       "y": 268,
+       "size": 80,
+       "ask": {
+        "text": "Find the sea!",
+        "audio": "audio/w-sea.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "count",
+     "prompt": "How many mushrooms?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "img/e-1f344.webp",
+     "n": 4,
+     "choices": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "choice",
+     "prompt": "Where is the tree?",
+     "promptVi": "Cái cây đâu?",
+     "audio": "audio/q-where.mp3",
+     "choices": [
+      {
+       "img": "🌊"
+      },
+      {
+       "img": "img/e-1f33b.webp"
+      },
+      {
+       "img": "img/e-1f333.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "pl-5",
+     "type": "sort",
+     "prompt": "Red or yellow?",
+     "promptVi": "Màu đỏ hay màu vàng?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "🔴 red",
+      "🟡 yellow"
+     ],
+     "items": [
+      {
+       "img": "img/e-1f339.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f33b.webp",
+       "bin": 1
+      },
+      {
+       "img": "img/e-1f353.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f34c.webp",
+       "bin": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "A green leaf.",
+     "promptVi": "Một chiếc lá xanh.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f339.webp"
+      },
+      {
+       "img": "img/e-1f343.webp"
+      },
+      {
+       "img": "🪷"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "A red rose.",
+     "promptVi": "Một bông hồng đỏ.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f33f.webp"
+      },
+      {
+       "img": "img/e-1f339.webp"
+      },
+      {
+       "img": "🌊"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I see a mushroom.",
+     "promptVi": "Con thấy một cây nấm.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I",
+      "see",
+      "a mushroom 🍄"
+     ]
+    }
+   ]
+  }
+ ]
+}

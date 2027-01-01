@@ -1,0 +1,88 @@
+{
+  "id": "g5-test4",
+  "strand": "B",
+  "level": "g5",
+  "title": "Test 4 · Units 16–20",
+  "titleVi": "Lớp 5 · Kiểm tra Unit 16–20",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Đề kiểm tra 4 kỹ năng, tự soạn (không chép sách).",
+  "path": "english/g5-test4",
+  "bytes": 153921,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 326,
+      "sha": "7e783b51b8b36ce1"
+    },
+    {
+      "path": "audio/l1.mp3",
+      "bytes": 11277,
+      "sha": "a01388a82b35fc89"
+    },
+    {
+      "path": "audio/l2.mp3",
+      "bytes": 12045,
+      "sha": "aba2fafc0cbca023"
+    },
+    {
+      "path": "audio/l3.mp3",
+      "bytes": 12237,
+      "sha": "4a2b1d2db8c56cee"
+    },
+    {
+      "path": "audio/l4.mp3",
+      "bytes": 13677,
+      "sha": "e8a401c8cc1a5480"
+    },
+    {
+      "path": "audio/l5.mp3",
+      "bytes": 12045,
+      "sha": "56fd141532d7e4cc"
+    },
+    {
+      "path": "audio/r1.mp3",
+      "bytes": 13581,
+      "sha": "16a2aebf3b55d6b0"
+    },
+    {
+      "path": "audio/r2.mp3",
+      "bytes": 8781,
+      "sha": "9a9b6c349af2468d"
+    },
+    {
+      "path": "audio/r3.mp3",
+      "bytes": 11853,
+      "sha": "15de318e8675e1be"
+    },
+    {
+      "path": "audio/r4.mp3",
+      "bytes": 11085,
+      "sha": "3a42f5bdd61bca90"
+    },
+    {
+      "path": "audio/r5.mp3",
+      "bytes": 14541,
+      "sha": "3593bfd50fc2929a"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 10701,
+      "sha": "42c5fb10235d170f"
+    },
+    {
+      "path": "audio/s3.mp3",
+      "bytes": 13965,
+      "sha": "132f17a613964ae6"
+    },
+    {
+      "path": "exam.json",
+      "bytes": 7807,
+      "sha": "c788327a97ee4c5c"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

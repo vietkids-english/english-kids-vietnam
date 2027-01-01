@@ -1,0 +1,139 @@
+{
+  "id": "m-g3-grams-ml",
+  "strand": "C",
+  "level": "g3",
+  "title": "Grams, millilitres, temperature",
+  "titleVi": "Gam, mi-li-lít, nhiệt độ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "multiplication-mountain",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g3-grams-ml",
+  "bytes": 380642,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 618,
+      "sha": "bbb5a54480ac6ec4"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 57069,
+      "sha": "f16d6211a442d512"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 11565,
+      "sha": "09b8f56835eb8b60"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 14924,
+      "sha": "e204a76747a9d9de"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 11853,
+      "sha": "a854dcd06ef63980"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 24909,
+      "sha": "80fdc59c3d8a55e9"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 12044,
+      "sha": "905c6ae0b531c754"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 14204,
+      "sha": "37b86f365f1a9737"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 17372,
+      "sha": "5419337ad0a5c8ae"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 16461,
+      "sha": "bff423e5b447c1be"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 34509,
+      "sha": "34ad0919c6bd8a71"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 18285,
+      "sha": "67441270a98b9b0f"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 13869,
+      "sha": "334208d3ce7f75f4"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 15885,
+      "sha": "199c50e45e80b717"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 30669,
+      "sha": "adc6d1f60846b484"
+    },
+    {
+      "path": "audio/w-cold.mp3",
+      "bytes": 10604,
+      "sha": "99e71313cdd033d2"
+    },
+    {
+      "path": "audio/w-degree-celsius.mp3",
+      "bytes": 14204,
+      "sha": "69d6b38b3863ccba"
+    },
+    {
+      "path": "audio/w-gram.mp3",
+      "bytes": 8444,
+      "sha": "f5511c33f1b11b9e"
+    },
+    {
+      "path": "audio/w-hot.mp3",
+      "bytes": 9164,
+      "sha": "0ccd831ba47e1a07"
+    },
+    {
+      "path": "audio/w-millilitre.mp3",
+      "bytes": 11180,
+      "sha": "3c0eb639c22d8687"
+    },
+    {
+      "path": "audio/w-temperature.mp3",
+      "bytes": 10748,
+      "sha": "21cacb456ee68224"
+    },
+    {
+      "path": "img/e-1f9c3.webp",
+      "bytes": 7758,
+      "sha": "ccbffe0836077627"
+    },
+    {
+      "path": "img/e-1f9ca.webp",
+      "bytes": 8000,
+      "sha": "04bda7e68a7ae13f"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6304,
+      "sha": "2dd34d47678a3c9e"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

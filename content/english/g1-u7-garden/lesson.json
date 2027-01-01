@@ -1,0 +1,1460 @@
+{
+ "id": "g1-u7",
+ "strand": "B",
+ "grade": "g1",
+ "unit": 7,
+ "title": "In the garden",
+ "titleVi": "Trong vườn",
+ "emoji": "🌳",
+ "words": [
+  {
+   "word": "flower",
+   "vi": "bông hoa",
+   "img": "img/e-1f338.webp",
+   "audio": "audio/w-flower.mp3",
+   "tags": [
+    "plant"
+   ]
+  },
+  {
+   "word": "tree",
+   "vi": "cái cây",
+   "img": "img/e-1f333.webp",
+   "audio": "audio/w-tree.mp3",
+   "tags": [
+    "plant"
+   ]
+  },
+  {
+   "word": "grass",
+   "vi": "cỏ",
+   "img": "img/e-1f33f.webp",
+   "audio": "audio/w-grass.mp3",
+   "tags": [
+    "plant"
+   ]
+  },
+  {
+   "word": "leaf",
+   "vi": "chiếc lá",
+   "img": "img/e-1f343.webp",
+   "audio": "audio/w-leaf.mp3",
+   "tags": [
+    "plant"
+   ]
+  },
+  {
+   "word": "rose",
+   "vi": "hoa hồng",
+   "img": "img/e-1f339.webp",
+   "audio": "audio/w-rose.mp3",
+   "tags": [
+    "plant"
+   ]
+  },
+  {
+   "word": "sunflower",
+   "vi": "hoa hướng dương",
+   "img": "img/e-1f33b.webp",
+   "audio": "audio/w-sunflower.mp3",
+   "tags": [
+    "plant"
+   ]
+  },
+  {
+   "word": "goat",
+   "vi": "con dê",
+   "img": "img/e-1f410.webp",
+   "audio": "audio/w-goat.mp3",
+   "tags": [
+    "animal"
+   ]
+  },
+  {
+   "word": "butterfly",
+   "vi": "con bướm",
+   "img": "img/e-1f98b.webp",
+   "audio": "audio/w-butterfly.mp3",
+   "tags": [
+    "animal"
+   ]
+  },
+  {
+   "word": "bee",
+   "vi": "con ong",
+   "img": "img/e-1f41d.webp",
+   "audio": "audio/w-bee.mp3",
+   "tags": [
+    "animal"
+   ]
+  },
+  {
+   "word": "ant",
+   "vi": "con kiến",
+   "img": "img/e-1f41c.webp",
+   "audio": "audio/w-ant.mp3",
+   "tags": [
+    "animal"
+   ]
+  },
+  {
+   "word": "snail",
+   "vi": "con ốc sên",
+   "img": "img/e-1f40c.webp",
+   "audio": "audio/w-snail.mp3",
+   "tags": [
+    "animal"
+   ]
+  },
+  {
+   "word": "frog",
+   "vi": "con ếch",
+   "img": "img/e-1f438.webp",
+   "audio": "audio/w-frog.mp3",
+   "tags": [
+    "animal"
+   ]
+  },
+  {
+   "word": "garden",
+   "vi": "khu vườn",
+   "img": "🏡",
+   "audio": "audio/w-garden.mp3",
+   "tags": [
+    "thing"
+   ]
+  },
+  {
+   "word": "gate",
+   "vi": "cái cổng",
+   "img": "🚪🏡",
+   "audio": "audio/w-gate.mp3",
+   "tags": [
+    "thing"
+   ]
+  },
+  {
+   "word": "bucket",
+   "vi": "cái xô",
+   "img": "img/e-1faa3.webp",
+   "audio": "audio/w-bucket.mp3",
+   "tags": [
+    "thing"
+   ]
+  },
+  {
+   "word": "bench",
+   "vi": "ghế dài",
+   "img": "img/e-1fa91.webp",
+   "audio": "audio/w-bench.mp3",
+   "tags": [
+    "thing"
+   ]
+  },
+  {
+   "word": "kite",
+   "vi": "con diều",
+   "img": "img/e-1fa81.webp",
+   "audio": "audio/w-kite.mp3",
+   "tags": [
+    "thing"
+   ]
+  },
+  {
+   "word": "ball",
+   "vi": "quả bóng",
+   "img": "img/e-26bd.webp",
+   "audio": "audio/w-ball.mp3",
+   "tags": [
+    "thing"
+   ]
+  },
+  {
+   "word": "girl",
+   "vi": "bé gái",
+   "img": "img/e-1f467.webp",
+   "audio": "audio/w-girl.mp3",
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "word": "boy",
+   "vi": "bé trai",
+   "img": "img/e-1f466.webp",
+   "audio": "audio/w-boy.mp3",
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "word": "sun",
+   "vi": "mặt trời",
+   "img": "☀️",
+   "audio": "audio/w-sun.mp3",
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "word": "rain",
+   "vi": "mưa",
+   "img": "🌧️",
+   "audio": "audio/w-rain.mp3",
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "word": "cloud",
+   "vi": "đám mây",
+   "img": "☁️",
+   "audio": "audio/w-cloud.mp3",
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "word": "rainbow",
+   "vi": "cầu vồng",
+   "img": "img/e-1f308.webp",
+   "audio": "audio/w-rainbow.mp3",
+   "tags": [
+    "fun"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "plant",
+   "name": "Plants",
+   "vi": "Cây cối",
+   "img": "img/e-1f331.webp",
+   "audio": "audio/k-plants.mp3"
+  },
+  {
+   "id": "animal",
+   "name": "Garden animals",
+   "vi": "Con vật trong vườn",
+   "img": "img/e-1f41d.webp",
+   "audio": "audio/k-garden-animals.mp3"
+  },
+  {
+   "id": "thing",
+   "name": "Garden things",
+   "vi": "Đồ trong vườn",
+   "img": "🏡",
+   "audio": "audio/k-garden-things.mp3"
+  },
+  {
+   "id": "fun",
+   "name": "People and weather",
+   "vi": "Bạn bè và thời tiết",
+   "img": "☀️",
+   "audio": "audio/k-people-and-weather.mp3"
+  }
+ ],
+ "patterns": [
+  "Look at the ___.",
+  "I see a ___ in the garden.",
+  "A ___ and a ___.",
+  "There's a ___."
+ ],
+ "review": "Ra vườn hoặc công viên cùng con: chỉ hoa, cây, con vật nhỏ và nói \"Look at the …\"; hỏi \"What's this?\" để con gọi tên. Khi trời mưa hay nắng, nhờ con nói \"Rain!\" hoặc \"Sun!\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "G, g, girl at the gate!",
+     "G, g, goat, don't be late!",
+     "G, g, garden, green and bright!",
+     "Goat and girl, say goodnight!"
+    ],
+    "imgs": [
+     "👧",
+     "🐐",
+     "🏡",
+     "🌙"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "ma-plant",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f338.webp"
+       },
+       "right": "flower",
+       "audio": "audio/w-flower.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f333.webp"
+       },
+       "right": "tree",
+       "audio": "audio/w-tree.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f33f.webp"
+       },
+       "right": "grass",
+       "audio": "audio/w-grass.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f343.webp"
+       },
+       "right": "leaf",
+       "audio": "audio/w-leaf.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-animal",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f410.webp"
+       },
+       "right": "goat",
+       "audio": "audio/w-goat.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f98b.webp"
+       },
+       "right": "butterfly",
+       "audio": "audio/w-butterfly.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f41d.webp"
+       },
+       "right": "bee",
+       "audio": "audio/w-bee.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f41c.webp"
+       },
+       "right": "ant",
+       "audio": "audio/w-ant.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-thing",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏡"
+       },
+       "right": "garden",
+       "audio": "audio/w-garden.mp3"
+      },
+      {
+       "left": {
+        "img": "🚪🏡"
+       },
+       "right": "gate",
+       "audio": "audio/w-gate.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1faa3.webp"
+       },
+       "right": "bucket",
+       "audio": "audio/w-bucket.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1fa91.webp"
+       },
+       "right": "bench",
+       "audio": "audio/w-bench.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-fun",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f467.webp"
+       },
+       "right": "girl",
+       "audio": "audio/w-girl.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f466.webp"
+       },
+       "right": "boy",
+       "audio": "audio/w-boy.mp3"
+      },
+      {
+       "left": {
+        "img": "☀️"
+       },
+       "right": "sun",
+       "audio": "audio/w-sun.mp3"
+      },
+      {
+       "left": {
+        "img": "🌧️"
+       },
+       "right": "rain",
+       "audio": "audio/w-rain.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-plant",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-sunflower.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f410.webp"
+      },
+      {
+       "img": "img/e-1f33b.webp"
+      },
+      {
+       "img": "img/e-1f333.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-animal",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-frog.mp3",
+     "choices": [
+      {
+       "img": "img/e-26bd.webp"
+      },
+      {
+       "img": "img/e-1f438.webp"
+      },
+      {
+       "img": "☀️"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-thing",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-ball.mp3",
+     "choices": [
+      {
+       "img": "img/e-1fa91.webp"
+      },
+      {
+       "img": "img/e-26bd.webp"
+      },
+      {
+       "img": "img/e-1f467.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-fun",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-cloud.mp3",
+     "choices": [
+      {
+       "img": "☁️"
+      },
+      {
+       "img": "img/e-1f410.webp"
+      },
+      {
+       "img": "img/e-26bd.webp"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "scene": {
+    "text": "Nam and Mai play in the garden.",
+    "vi": "Nam và Mai chơi trong vườn.",
+    "img": "img/t.webp",
+    "audio": "audio/scene.mp3"
+   },
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Look! The garden gate!",
+     "vi": "Nhìn kìa! Cái cổng vườn!",
+     "img": "🚧",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "A girl is at the gate.",
+     "vi": "Một bạn gái đứng ở cổng.",
+     "img": "img/d01.webp",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Flowers and roses!",
+     "vi": "Hoa và hoa hồng!",
+     "img": "img/d02.webp",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I like sunflowers.",
+     "vi": "Mình thích hoa hướng dương.",
+     "img": "img/d03.webp",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "A goat on the grass!",
+     "vi": "Con dê trên bãi cỏ!",
+     "img": "img/d04.webp",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "A bee and a butterfly!",
+     "vi": "Con ong và con bướm!",
+     "img": "img/d05.webp",
+     "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "A frog under the leaf.",
+     "vi": "Con ếch dưới chiếc lá.",
+     "img": "img/d06.webp",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "A snail and an ant.",
+     "vi": "Con ốc sên và con kiến.",
+     "img": "img/d07.webp",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Look at the big tree!",
+     "vi": "Nhìn cái cây to kìa!",
+     "img": "img/d08.webp",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Mom sits on the bench.",
+     "vi": "Mẹ ngồi trên ghế dài.",
+     "img": "img/e-1fa91.webp",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I have a ball and a kite.",
+     "vi": "Mình có quả bóng và con diều.",
+     "img": "⚽🪁",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "A boy has a bucket.",
+     "vi": "Bạn trai có cái xô.",
+     "img": "👦🪣",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Rain, clouds, then sun!",
+     "vi": "Mưa, mây, rồi nắng!",
+     "img": "🌧️☁️☀️",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Look! A rainbow!",
+     "vi": "Nhìn kìa! Cầu vồng!",
+     "img": "img/d13.webp",
+     "audio": "audio/d14.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f41d.webp"
+      },
+      {
+       "img": "img/e-1f98b.webp"
+      },
+      {
+       "img": "img/e-1f41c.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1faa3.webp"
+      },
+      {
+       "img": "🚧"
+      },
+      {
+       "img": "img/e-1fa91.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f338.webp"
+      },
+      {
+       "img": "img/e-1f33f.webp"
+      },
+      {
+       "img": "img/e-1f343.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f467.webp"
+      },
+      {
+       "img": "img/e-1f466.webp"
+      },
+      {
+       "img": "img/e-1f438.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🌧️"
+      },
+      {
+       "img": "☁️"
+      },
+      {
+       "img": "☀️"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /g/ – chữ g",
+   "note": "Âm /g/ rung ở cổ họng: goat, girl, gate.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-goat.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f431.webp",
+       "text": "cat"
+      },
+      {
+       "img": "img/e-1f410.webp",
+       "text": "goat"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-girl.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f697.webp",
+       "text": "car"
+      },
+      {
+       "img": "img/e-1f467.webp",
+       "text": "girl"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-car.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f410.webp",
+       "text": "goat"
+      },
+      {
+       "img": "img/e-1f697.webp",
+       "text": "car"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-cake.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f467.webp",
+       "text": "girl"
+      },
+      {
+       "img": "img/e-1f370.webp",
+       "text": "cake"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🚧",
+     "audio": "audio/ps-gate.mp3",
+     "say": "gate"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "img/e-1f370.webp",
+     "audio": "audio/p-cake.mp3",
+     "say": "cake"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🚧",
+     "audio": "audio/s1.mp3",
+     "say": "Open the gate.",
+     "promptVi": "Nói: Mở cổng ra"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "img/e-1f339.webp",
+     "audio": "audio/s2.mp3",
+     "say": "I like roses.",
+     "promptVi": "Nói: Mình thích hoa hồng"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "img/e-1f333.webp",
+     "audio": "audio/s3.mp3",
+     "say": "The tree is tall.",
+     "promptVi": "Nói: Cái cây cao"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "img/e-1f41c.webp",
+     "audio": "audio/s4.mp3",
+     "say": "The ant is small.",
+     "promptVi": "Nói: Con kiến bé xíu"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "img/e-1fa81.webp",
+     "audio": "audio/s5.mp3",
+     "say": "Fly, kite, fly!",
+     "promptVi": "Nói: Bay lên nào diều ơi"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "img/e-1f438.webp",
+     "audio": "audio/s6.mp3",
+     "say": "There's a frog.",
+     "promptVi": "Nói: Có một con ếch"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "img/e-1f338.webp",
+     "audio": "audio/s7.mp3",
+     "say": "There's a flower.",
+     "promptVi": "Nói: Có một bông hoa"
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-tree",
+     "type": "write",
+     "mode": "letters",
+     "word": "tree",
+     "vi": "cái cây",
+     "img": "img/e-1f333.webp",
+     "audio": "audio/w-tree.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-grass",
+     "type": "write",
+     "mode": "letters",
+     "word": "grass",
+     "vi": "cỏ",
+     "img": "img/e-1f33f.webp",
+     "audio": "audio/w-grass.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-frog",
+     "type": "write",
+     "mode": "letters",
+     "word": "frog",
+     "vi": "con ếch",
+     "img": "img/e-1f438.webp",
+     "audio": "audio/w-frog.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-sun",
+     "type": "write",
+     "mode": "letters",
+     "word": "sun",
+     "vi": "mặt trời",
+     "img": "☀️",
+     "audio": "audio/w-sun.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "park",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "sun",
+       "img": "☀️",
+       "audio": "audio/w-sun.mp3",
+       "x": 70,
+       "y": 62,
+       "size": 62,
+       "ask": {
+        "text": "Find the sun!",
+        "audio": "audio/find-the-sun.mp3"
+       }
+      },
+      {
+       "word": "rainbow",
+       "img": "img/e-1f308.webp",
+       "audio": "audio/w-rainbow.mp3",
+       "x": 280,
+       "y": 66,
+       "size": 62,
+       "ask": {
+        "text": "Find the rainbow!",
+        "audio": "audio/find-the-rainbow.mp3"
+       }
+      },
+      {
+       "word": "butterfly",
+       "img": "img/e-1f98b.webp",
+       "audio": "audio/w-butterfly.mp3",
+       "x": 60,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the butterfly!",
+        "audio": "audio/find-the-butterfly.mp3"
+       }
+      },
+      {
+       "word": "tree",
+       "img": "img/e-1f333.webp",
+       "audio": "audio/w-tree.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 62,
+       "ask": {
+        "text": "Find the tree!",
+        "audio": "audio/find-the-tree.mp3"
+       }
+      },
+      {
+       "word": "bee",
+       "img": "img/e-1f41d.webp",
+       "audio": "audio/w-bee.mp3",
+       "x": 300,
+       "y": 172,
+       "size": 62,
+       "ask": {
+        "text": "Find the bee!",
+        "audio": "audio/find-the-bee.mp3"
+       }
+      },
+      {
+       "word": "rose",
+       "img": "img/e-1f339.webp",
+       "audio": "audio/w-rose.mp3",
+       "x": 70,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the rose!",
+        "audio": "audio/find-the-rose.mp3"
+       }
+      },
+      {
+       "word": "frog",
+       "img": "img/e-1f438.webp",
+       "audio": "audio/w-frog.mp3",
+       "x": 190,
+       "y": 272,
+       "size": 62,
+       "ask": {
+        "text": "Find the frog!",
+        "audio": "audio/find-the-frog.mp3"
+       }
+      },
+      {
+       "word": "sunflower",
+       "img": "img/e-1f33b.webp",
+       "audio": "audio/w-sunflower.mp3",
+       "x": 305,
+       "y": 268,
+       "size": 62,
+       "ask": {
+        "text": "Find the sunflower!",
+        "audio": "audio/find-the-sunflower.mp3"
+       }
+      },
+      {
+       "word": "snail",
+       "img": "img/e-1f40c.webp",
+       "audio": "audio/w-snail.mp3",
+       "x": 110,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the snail!",
+        "audio": "audio/find-the-snail.mp3"
+       }
+      },
+      {
+       "word": "goat",
+       "img": "img/e-1f410.webp",
+       "audio": "audio/w-goat.mp3",
+       "x": 255,
+       "y": 375,
+       "size": 62,
+       "ask": {
+        "text": "Find the goat!",
+        "audio": "audio/find-the-goat.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Photo, please!",
+     "promptVi": "Nhờ chú chụp ảnh giúp nào!",
+     "seller": "📸",
+     "basket": "🖼️",
+     "stall": [
+      {
+       "word": "flower",
+       "img": "img/e-1f338.webp",
+       "audio": "audio/w-flower.mp3"
+      },
+      {
+       "word": "rose",
+       "img": "img/e-1f339.webp",
+       "audio": "audio/w-rose.mp3"
+      },
+      {
+       "word": "sunflower",
+       "img": "img/e-1f33b.webp",
+       "audio": "audio/w-sunflower.mp3"
+      },
+      {
+       "word": "tree",
+       "img": "img/e-1f333.webp",
+       "audio": "audio/w-tree.mp3"
+      },
+      {
+       "word": "grass",
+       "img": "img/e-1f33f.webp",
+       "audio": "audio/w-grass.mp3"
+      },
+      {
+       "word": "leaf",
+       "img": "img/e-1f343.webp",
+       "audio": "audio/w-leaf.mp3"
+      },
+      {
+       "word": "bucket",
+       "img": "img/e-1faa3.webp",
+       "audio": "audio/w-bucket.mp3"
+      },
+      {
+       "word": "bench",
+       "img": "img/e-1fa91.webp",
+       "audio": "audio/w-bench.mp3"
+      },
+      {
+       "word": "kite",
+       "img": "img/e-1fa81.webp",
+       "audio": "audio/w-kite.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "A flower and a rose, please!",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "flower",
+        "rose"
+       ]
+      },
+      {
+       "say": "A tree and a bucket, please!",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "tree",
+        "bucket"
+       ]
+      },
+      {
+       "say": "A sunflower, a leaf and a kite, please!",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "sunflower",
+        "leaf",
+        "kite"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Photo, please!",
+     "promptVi": "Nhờ chú chụp ảnh giúp nào!",
+     "seller": "📸",
+     "basket": "🖼️",
+     "stall": [
+      {
+       "word": "goat",
+       "img": "img/e-1f410.webp",
+       "audio": "audio/w-goat.mp3"
+      },
+      {
+       "word": "butterfly",
+       "img": "img/e-1f98b.webp",
+       "audio": "audio/w-butterfly.mp3"
+      },
+      {
+       "word": "bee",
+       "img": "img/e-1f41d.webp",
+       "audio": "audio/w-bee.mp3"
+      },
+      {
+       "word": "ant",
+       "img": "img/e-1f41c.webp",
+       "audio": "audio/w-ant.mp3"
+      },
+      {
+       "word": "snail",
+       "img": "img/e-1f40c.webp",
+       "audio": "audio/w-snail.mp3"
+      },
+      {
+       "word": "frog",
+       "img": "img/e-1f438.webp",
+       "audio": "audio/w-frog.mp3"
+      },
+      {
+       "word": "ball",
+       "img": "img/e-26bd.webp",
+       "audio": "audio/w-ball.mp3"
+      },
+      {
+       "word": "rainbow",
+       "img": "img/e-1f308.webp",
+       "audio": "audio/w-rainbow.mp3"
+      },
+      {
+       "word": "sun",
+       "img": "☀️",
+       "audio": "audio/w-sun.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "A bee and a butterfly, please!",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "bee",
+        "butterfly"
+       ]
+      },
+      {
+       "say": "A frog and a snail, please!",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "frog",
+        "snail"
+       ]
+      },
+      {
+       "say": "A goat, an ant and a ball, please!",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "goat",
+        "ant",
+        "ball"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "more": {
+  "kind": "more",
+  "icon": "🌟",
+  "title": "Learn more",
+  "vi": "Học thêm",
+  "note": "Từ mở rộng theo chủ đề của Unit (ngoài sách giáo khoa). Phần thêm, không bắt buộc để xong Unit.",
+  "words": [
+   {
+    "word": "tulip",
+    "vi": "hoa tulip",
+    "img": "img/e-1f337.webp",
+    "audio": "audio/w-tulip.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "cactus",
+    "vi": "cây xương rồng",
+    "img": "🌵",
+    "audio": "audio/w-cactus.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "mushroom",
+    "vi": "cây nấm",
+    "img": "img/e-1f344.webp",
+    "audio": "audio/w-mushroom.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "seed",
+    "vi": "hạt giống",
+    "img": "img/e-1f331.webp",
+    "audio": "audio/w-seed.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "caterpillar",
+    "vi": "con sâu",
+    "img": "🐛",
+    "audio": "audio/w-caterpillar.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "ladybird",
+    "vi": "con bọ rùa",
+    "img": "img/e-1f41e.webp",
+    "audio": "audio/w-ladybird.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "spider",
+    "vi": "con nhện",
+    "img": "img/e-1f577.webp",
+    "audio": "audio/w-spider.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "bird",
+    "vi": "con chim",
+    "img": "img/e-1f426.webp",
+    "audio": "audio/w-bird.mp3",
+    "tags": [
+     "more"
+    ]
+   }
+  ],
+  "activities": [
+   {
+    "id": "mo-fc-tulip",
+    "type": "flashcard",
+    "word": "tulip",
+    "vi": "hoa tulip",
+    "img": "img/e-1f337.webp",
+    "audio": "audio/w-tulip.mp3"
+   },
+   {
+    "id": "mo-fc-cactus",
+    "type": "flashcard",
+    "word": "cactus",
+    "vi": "cây xương rồng",
+    "img": "🌵",
+    "audio": "audio/w-cactus.mp3"
+   },
+   {
+    "id": "mo-fc-mushroom",
+    "type": "flashcard",
+    "word": "mushroom",
+    "vi": "cây nấm",
+    "img": "img/e-1f344.webp",
+    "audio": "audio/w-mushroom.mp3"
+   },
+   {
+    "id": "mo-fc-seed",
+    "type": "flashcard",
+    "word": "seed",
+    "vi": "hạt giống",
+    "img": "img/e-1f331.webp",
+    "audio": "audio/w-seed.mp3"
+   },
+   {
+    "id": "mo-fc-caterpillar",
+    "type": "flashcard",
+    "word": "caterpillar",
+    "vi": "con sâu",
+    "img": "🐛",
+    "audio": "audio/w-caterpillar.mp3"
+   },
+   {
+    "id": "mo-fc-ladybird",
+    "type": "flashcard",
+    "word": "ladybird",
+    "vi": "con bọ rùa",
+    "img": "img/e-1f41e.webp",
+    "audio": "audio/w-ladybird.mp3"
+   },
+   {
+    "id": "mo-fc-spider",
+    "type": "flashcard",
+    "word": "spider",
+    "vi": "con nhện",
+    "img": "img/e-1f577.webp",
+    "audio": "audio/w-spider.mp3"
+   },
+   {
+    "id": "mo-fc-bird",
+    "type": "flashcard",
+    "word": "bird",
+    "vi": "con chim",
+    "img": "img/e-1f426.webp",
+    "audio": "audio/w-bird.mp3"
+   },
+   {
+    "id": "mo-ma",
+    "type": "match",
+    "prompt": "Match.",
+    "promptVi": "Nối hình với từ.",
+    "pairs": [
+     {
+      "left": {
+       "img": "img/e-1f337.webp"
+      },
+      "right": "tulip",
+      "audio": "audio/w-tulip.mp3"
+     },
+     {
+      "left": {
+       "img": "🌵"
+      },
+      "right": "cactus",
+      "audio": "audio/w-cactus.mp3"
+     },
+     {
+      "left": {
+       "img": "img/e-1f344.webp"
+      },
+      "right": "mushroom",
+      "audio": "audio/w-mushroom.mp3"
+     },
+     {
+      "left": {
+       "img": "img/e-1f331.webp"
+      },
+      "right": "seed",
+      "audio": "audio/w-seed.mp3"
+     }
+    ]
+   },
+   {
+    "id": "mo-li-1",
+    "type": "listen",
+    "prompt": "Listen and choose.",
+    "promptVi": "Nghe và chọn hình đúng.",
+    "audio": "audio/w-spider.mp3",
+    "choices": [
+     {
+      "img": "🌵"
+     },
+     {
+      "img": "🐛"
+     },
+     {
+      "img": "img/e-1f577.webp"
+     }
+    ],
+    "answer": 2
+   },
+   {
+    "id": "mo-li-2",
+    "type": "listen",
+    "prompt": "Listen and choose.",
+    "promptVi": "Nghe và chọn hình đúng.",
+    "audio": "audio/w-caterpillar.mp3",
+    "choices": [
+     {
+      "img": "img/e-1f426.webp"
+     },
+     {
+      "img": "img/e-1f337.webp"
+     },
+     {
+      "img": "🐛"
+     }
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,450 @@
+{
+ "id": "k-animals-2",
+ "strand": "A",
+ "level": "k",
+ "title": "At the zoo",
+ "titleVi": "Ở vườn thú",
+ "emoji": "🦁",
+ "parentTip": "Bố mẹ chơi cùng con: giả tiếng con vật (sư tử gầm, khỉ kêu) để con đoán \"Lion! Monkey!\". Khi đi vườn thú, chỉ từng con và hỏi \"What's this?\".",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-lion",
+     "type": "flashcard",
+     "word": "lion",
+     "vi": "con sư tử",
+     "img": "img/e-1f981.webp",
+     "audio": "audio/w-lion.mp3"
+    },
+    {
+     "id": "fl-tiger",
+     "type": "flashcard",
+     "word": "tiger",
+     "vi": "con hổ",
+     "img": "img/e-1f42f.webp",
+     "audio": "audio/w-tiger.mp3"
+    },
+    {
+     "id": "fl-elephant",
+     "type": "flashcard",
+     "word": "elephant",
+     "vi": "con voi",
+     "img": "🐘",
+     "audio": "audio/w-elephant.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-tiger.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f981.webp"
+      },
+      {
+       "img": "img/e-1f42f.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-monkey",
+     "type": "flashcard",
+     "word": "monkey",
+     "vi": "con khỉ",
+     "img": "img/e-1f412.webp",
+     "audio": "audio/w-monkey.mp3"
+    },
+    {
+     "id": "fl-giraffe",
+     "type": "flashcard",
+     "word": "giraffe",
+     "vi": "con hươu cao cổ",
+     "img": "img/e-1f992.webp",
+     "audio": "audio/w-giraffe.mp3"
+    },
+    {
+     "id": "fl-zebra",
+     "type": "flashcard",
+     "word": "zebra",
+     "vi": "con ngựa vằn",
+     "img": "img/e-1f993.webp",
+     "audio": "audio/w-zebra.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-zebra.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f993.webp"
+      },
+      {
+       "img": "img/e-1f412.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-bear",
+     "type": "flashcard",
+     "word": "bear",
+     "vi": "con gấu",
+     "img": "img/e-1f43b.webp",
+     "audio": "audio/w-bear.mp3"
+    },
+    {
+     "id": "fl-crocodile",
+     "type": "flashcard",
+     "word": "crocodile",
+     "vi": "con cá sấu",
+     "img": "img/e-1f40a.webp",
+     "audio": "audio/w-crocodile.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A lion!",
+     "audio": "audio/s1.mp3",
+     "img": "img/e-1f981.webp"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A big elephant!",
+     "audio": "audio/s2.mp3",
+     "img": "🐘"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I see a monkey.",
+     "audio": "audio/s3.mp3",
+     "img": "img/e-1f412.webp"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "The giraffe is tall.",
+     "audio": "audio/s4.mp3",
+     "img": "img/e-1f992.webp"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Roar like a tiger!",
+     "audio": "audio/s5.mp3",
+     "img": "img/e-1f42f.webp"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "🦁",
+     "text": "Shake your head like a lion! Roar!",
+     "audio": "audio/t1.mp3",
+     "move": "spin"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🐘",
+     "text": "Stomp like an elephant! Stomp, stomp!",
+     "audio": "audio/t2.mp3",
+     "move": "waddle"
+    },
+    {
+     "id": "t-3",
+     "emoji": "🐒",
+     "text": "Jump like a monkey! Jump, jump!",
+     "audio": "audio/t3.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🐊",
+     "text": "Snap like a crocodile! Snap, snap!",
+     "audio": "audio/t4.mp3",
+     "move": "clap"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "choice",
+     "prompt": "Where is the elephant?",
+     "promptVi": "Con voi đâu?",
+     "audio": "audio/q-where.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f992.webp"
+      },
+      {
+       "img": "🐘"
+      },
+      {
+       "img": "img/e-1f993.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "pl-2",
+     "type": "sort",
+     "prompt": "Big or small?",
+     "promptVi": "Con to hay con nhỏ?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "🐘 big",
+      "🐭 small"
+     ],
+     "items": [
+      {
+       "img": "img/e-1f992.webp",
+       "bin": 0
+      },
+      {
+       "img": "🐭",
+       "bin": 1
+      },
+      {
+       "img": "img/e-1f43b.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f41c.webp",
+       "bin": 1
+      }
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "count",
+     "prompt": "How many monkeys?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "img/e-1f412.webp",
+     "n": 4,
+     "choices": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "find",
+     "scene": "park",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "lion",
+       "img": "img/e-1f981.webp",
+       "audio": "audio/w-lion.mp3",
+       "x": 70,
+       "y": 62,
+       "size": 80,
+       "ask": {
+        "text": "Find the lion!",
+        "audio": "audio/w-lion.mp3"
+       }
+      },
+      {
+       "word": "tiger",
+       "img": "img/e-1f42f.webp",
+       "audio": "audio/w-tiger.mp3",
+       "x": 280,
+       "y": 66,
+       "size": 80,
+       "ask": {
+        "text": "Find the tiger!",
+        "audio": "audio/w-tiger.mp3"
+       }
+      },
+      {
+       "word": "elephant",
+       "img": "🐘",
+       "audio": "audio/w-elephant.mp3",
+       "x": 60,
+       "y": 172,
+       "size": 80,
+       "ask": {
+        "text": "Find the elephant!",
+        "audio": "audio/w-elephant.mp3"
+       }
+      },
+      {
+       "word": "monkey",
+       "img": "img/e-1f412.webp",
+       "audio": "audio/w-monkey.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 80,
+       "ask": {
+        "text": "Find the monkey!",
+        "audio": "audio/w-monkey.mp3"
+       }
+      },
+      {
+       "word": "giraffe",
+       "img": "img/e-1f992.webp",
+       "audio": "audio/w-giraffe.mp3",
+       "x": 300,
+       "y": 172,
+       "size": 80,
+       "ask": {
+        "text": "Find the giraffe!",
+        "audio": "audio/w-giraffe.mp3"
+       }
+      },
+      {
+       "word": "zebra",
+       "img": "img/e-1f993.webp",
+       "audio": "audio/w-zebra.mp3",
+       "x": 70,
+       "y": 268,
+       "size": 80,
+       "ask": {
+        "text": "Find the zebra!",
+        "audio": "audio/w-zebra.mp3"
+       }
+      },
+      {
+       "word": "bear",
+       "img": "img/e-1f43b.webp",
+       "audio": "audio/w-bear.mp3",
+       "x": 190,
+       "y": 272,
+       "size": 80,
+       "ask": {
+        "text": "Find the bear!",
+        "audio": "audio/w-bear.mp3"
+       }
+      },
+      {
+       "word": "crocodile",
+       "img": "img/e-1f40a.webp",
+       "audio": "audio/w-crocodile.mp3",
+       "x": 305,
+       "y": 268,
+       "size": 80,
+       "ask": {
+        "text": "Find the crocodile!",
+        "audio": "audio/w-crocodile.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f412.webp"
+       },
+       "right": "monkey",
+       "audio": "audio/w-monkey.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f992.webp"
+       },
+       "right": "giraffe",
+       "audio": "audio/w-giraffe.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f993.webp"
+       },
+       "right": "zebra",
+       "audio": "audio/w-zebra.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "A tall giraffe.",
+     "promptVi": "Một con hươu cao cổ cao.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f981.webp"
+      },
+      {
+       "img": "img/e-1f992.webp"
+      },
+      {
+       "img": "img/e-1f412.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "I like monkeys.",
+     "promptVi": "Con thích khỉ.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f42f.webp"
+      },
+      {
+       "img": "img/e-1f43b.webp"
+      },
+      {
+       "img": "img/e-1f412.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I see a lion.",
+     "promptVi": "Con thấy một con sư tử.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I",
+      "see",
+      "a lion 🦁"
+     ]
+    }
+   ]
+  }
+ ]
+}

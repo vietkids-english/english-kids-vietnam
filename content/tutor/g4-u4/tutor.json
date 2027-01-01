@@ -1,0 +1,1676 @@
+{
+ "id": "g4-u4",
+ "lesson": "g4-u4-birthday-party",
+ "title": "My birthday party",
+ "titleVi": "Tiệc sinh nhật của em",
+ "topic": "birthdays",
+ "topicVi": "sinh nhật",
+ "unitActs": [
+  "january",
+  "february",
+  "march",
+  "april",
+  "may",
+  "june",
+  "july",
+  "august",
+  "september",
+  "october",
+  "november",
+  "december",
+  "cake",
+  "juice",
+  "grapes",
+  "water",
+  "lemonade",
+  "pizza",
+  "chips",
+  "jam",
+  "milk",
+  "rice",
+  "fruit",
+  "candy",
+  "balloon",
+  "candle",
+  "present",
+  "partyhat",
+  "invitation",
+  "party",
+  "birthday",
+  "card",
+  "flower"
+ ],
+ "acts": [
+  {
+   "id": "january",
+   "say": "January",
+   "vi": "tháng Một",
+   "emoji": "❄️",
+   "cat": "month",
+   "kw": [
+    "january"
+   ],
+   "c": "January is the first month.",
+   "cVi": "Tháng Một là tháng đầu tiên.",
+   "what": "the first month of the year",
+   "whatVi": "tháng đầu tiên của năm"
+  },
+  {
+   "id": "february",
+   "say": "February",
+   "vi": "tháng Hai",
+   "emoji": "💐",
+   "cat": "month",
+   "kw": [
+    "february"
+   ],
+   "c": "February is the shortest month.",
+   "cVi": "Tháng Hai là tháng ngắn nhất.",
+   "what": "the second month of the year",
+   "whatVi": "tháng thứ hai của năm"
+  },
+  {
+   "id": "march",
+   "say": "March",
+   "vi": "tháng Ba",
+   "emoji": "🌸",
+   "cat": "month",
+   "kw": [
+    "march"
+   ],
+   "c": "March comes after February.",
+   "cVi": "Tháng Ba đến sau tháng Hai.",
+   "what": "the third month of the year",
+   "whatVi": "tháng thứ ba của năm"
+  },
+  {
+   "id": "april",
+   "say": "April",
+   "vi": "tháng Tư",
+   "emoji": "🌧️",
+   "cat": "month",
+   "kw": [
+    "april"
+   ],
+   "c": "April comes after March.",
+   "cVi": "Tháng Tư đến sau tháng Ba.",
+   "what": "the fourth month of the year",
+   "whatVi": "tháng thứ tư của năm"
+  },
+  {
+   "id": "may",
+   "say": "May",
+   "vi": "tháng Năm",
+   "emoji": "🌺",
+   "cat": "month",
+   "kw": [
+    "may"
+   ],
+   "c": "May comes after April.",
+   "cVi": "Tháng Năm đến sau tháng Tư.",
+   "what": "the fifth month of the year",
+   "whatVi": "tháng thứ năm của năm"
+  },
+  {
+   "id": "june",
+   "say": "June",
+   "vi": "tháng Sáu",
+   "emoji": "☀️",
+   "cat": "month",
+   "kw": [
+    "june"
+   ],
+   "c": "June is in the middle.",
+   "cVi": "Tháng Sáu nằm ở giữa năm.",
+   "what": "the sixth month of the year",
+   "whatVi": "tháng thứ sáu của năm"
+  },
+  {
+   "id": "july",
+   "say": "July",
+   "vi": "tháng Bảy",
+   "emoji": "🏖️",
+   "cat": "month",
+   "kw": [
+    "july"
+   ],
+   "c": "July comes after June.",
+   "cVi": "Tháng Bảy đến sau tháng Sáu.",
+   "what": "the seventh month of the year",
+   "whatVi": "tháng thứ bảy của năm"
+  },
+  {
+   "id": "august",
+   "say": "August",
+   "vi": "tháng Tám",
+   "emoji": "🌻",
+   "cat": "month",
+   "kw": [
+    "august"
+   ],
+   "c": "August comes after July.",
+   "cVi": "Tháng Tám đến sau tháng Bảy.",
+   "what": "the eighth month of the year",
+   "whatVi": "tháng thứ tám của năm"
+  },
+  {
+   "id": "september",
+   "say": "September",
+   "vi": "tháng Chín",
+   "emoji": "🎒",
+   "cat": "month",
+   "kw": [
+    "september"
+   ],
+   "c": "School often starts in September.",
+   "cVi": "Năm học thường bắt đầu vào tháng Chín.",
+   "what": "the ninth month of the year",
+   "whatVi": "tháng thứ chín của năm"
+  },
+  {
+   "id": "october",
+   "say": "October",
+   "vi": "tháng Mười",
+   "emoji": "🍂",
+   "cat": "month",
+   "kw": [
+    "october"
+   ],
+   "c": "October comes after September.",
+   "cVi": "Tháng Mười đến sau tháng Chín.",
+   "what": "the tenth month of the year",
+   "whatVi": "tháng thứ mười của năm"
+  },
+  {
+   "id": "november",
+   "say": "November",
+   "vi": "tháng Mười Một",
+   "emoji": "🍁",
+   "cat": "month",
+   "kw": [
+    "november"
+   ],
+   "c": "Teachers' Day is in November.",
+   "cVi": "Ngày Nhà giáo Việt Nam vào tháng Mười Một.",
+   "what": "the eleventh month of the year",
+   "whatVi": "tháng thứ mười một"
+  },
+  {
+   "id": "december",
+   "say": "December",
+   "vi": "tháng Mười Hai",
+   "emoji": "🎄",
+   "cat": "month",
+   "kw": [
+    "december"
+   ],
+   "c": "December is the last month.",
+   "cVi": "Tháng Mười Hai là tháng cuối.",
+   "what": "the last month of the year",
+   "whatVi": "tháng cuối cùng của năm"
+  },
+  {
+   "id": "cake",
+   "say": "some cake",
+   "vi": "bánh ngọt",
+   "emoji": "🍰",
+   "cat": "food",
+   "kw": [
+    "cake",
+    "cakes"
+   ],
+   "c": "Cake is sweet and soft.",
+   "cVi": "Bánh ngọt vừa ngọt vừa mềm.",
+   "q": "Do you like sweet food?",
+   "qVi": "Em có thích đồ ngọt không?",
+   "yes": "Yum! Brush your teeth after.",
+   "yesVi": "Ngon! Ăn xong nhớ đánh răng nhé.",
+   "no": "That is OK. Fruit is nice.",
+   "noVi": "Không sao. Trái cây cũng ngon.",
+   "what": "a sweet baked food",
+   "whatVi": "món bánh nướng ngọt"
+  },
+  {
+   "id": "juice",
+   "say": "some juice",
+   "vi": "nước ép",
+   "emoji": "🧃",
+   "cat": "food",
+   "kw": [
+    "juice"
+   ],
+   "c": "Juice comes from fruit.",
+   "cVi": "Nước ép làm từ trái cây.",
+   "q": "Do you like orange juice?",
+   "qVi": "Em có thích nước cam không?",
+   "yes": "Me too! It is fresh.",
+   "yesVi": "Thầy cũng thích! Mát lắm.",
+   "no": "That is OK. Water is great.",
+   "noVi": "Không sao. Nước lọc rất tốt.",
+   "what": "a drink from fruit",
+   "whatVi": "đồ uống từ trái cây"
+  },
+  {
+   "id": "grapes",
+   "say": "some grapes",
+   "vi": "quả nho",
+   "emoji": "🍇",
+   "cat": "food",
+   "kw": [
+    "grapes",
+    "grape"
+   ],
+   "c": "Grapes are small and round.",
+   "cVi": "Quả nho nhỏ và tròn.",
+   "q": "Do you like green grapes?",
+   "qVi": "Em có thích nho xanh không?",
+   "yes": "Nice! Wash them first.",
+   "yesVi": "Hay đấy! Nhớ rửa trước nhé.",
+   "no": "That is OK. Try other fruit.",
+   "noVi": "Không sao. Em ăn quả khác nhé.",
+   "what": "small round fruit",
+   "whatVi": "loại quả nhỏ tròn"
+  },
+  {
+   "id": "water",
+   "say": "some water",
+   "vi": "nước lọc",
+   "emoji": "💧",
+   "cat": "food",
+   "kw": [
+    "water"
+   ],
+   "c": "Water is good for your body.",
+   "cVi": "Nước lọc tốt cho cơ thể.",
+   "q": "Do you drink water every day?",
+   "qVi": "Ngày nào em cũng uống nước chứ?",
+   "yes": "Great! That keeps you healthy.",
+   "yesVi": "Tuyệt! Như vậy rất khỏe.",
+   "no": "Try to drink some today.",
+   "noVi": "Hôm nay em uống thêm nhé.",
+   "what": "a clear drink with no color",
+   "whatVi": "đồ uống trong, không màu"
+  },
+  {
+   "id": "lemonade",
+   "say": "some lemonade",
+   "vi": "nước chanh",
+   "emoji": "🍋",
+   "cat": "food",
+   "kw": [
+    "lemonade"
+   ],
+   "c": "Lemonade is sweet and sour.",
+   "cVi": "Nước chanh chua chua ngọt ngọt.",
+   "q": "Can you make lemonade?",
+   "qVi": "Em pha nước chanh được không?",
+   "yes": "Wow! You are a good helper.",
+   "yesVi": "Ồ! Em khéo giúp ghê.",
+   "no": "Ask an adult to show you.",
+   "noVi": "Em nhờ người lớn chỉ nhé.",
+   "what": "a drink made with lemons",
+   "whatVi": "đồ uống pha từ chanh"
+  },
+  {
+   "id": "pizza",
+   "say": "some pizza",
+   "vi": "bánh pizza",
+   "emoji": "🍕",
+   "cat": "food",
+   "kw": [
+    "pizza"
+   ],
+   "c": "Pizza is round and warm.",
+   "cVi": "Bánh pizza tròn và ấm.",
+   "q": "Do you know pizza?",
+   "qVi": "Em biết bánh pizza không?",
+   "yes": "Yes! Cheese on top is yummy.",
+   "yesVi": "Vâng! Phô mai bên trên ngon lắm.",
+   "no": "It is flat, round bread.",
+   "noVi": "Đó là bánh dẹt và tròn.",
+   "what": "flat bread with cheese",
+   "whatVi": "bánh dẹt phủ phô mai"
+  },
+  {
+   "id": "chips",
+   "say": "some chips",
+   "vi": "khoai tây chiên",
+   "emoji": "🍟",
+   "cat": "food",
+   "kw": [
+    "chips",
+    "french fries"
+   ],
+   "c": "Chips are made from potatoes.",
+   "cVi": "Khoai chiên làm từ khoai tây.",
+   "what": "fried pieces of potato",
+   "whatVi": "miếng khoai tây chiên"
+  },
+  {
+   "id": "jam",
+   "say": "some jam",
+   "vi": "mứt",
+   "emoji": "🍓",
+   "cat": "food",
+   "kw": [
+    "jam"
+   ],
+   "c": "Jam is nice on bread.",
+   "cVi": "Mứt phết bánh mì rất ngon.",
+   "what": "sweet food made from fruit",
+   "whatVi": "đồ ngọt làm từ trái cây"
+  },
+  {
+   "id": "milk",
+   "say": "some milk",
+   "vi": "sữa",
+   "emoji": "🥛",
+   "cat": "food",
+   "kw": [
+    "milk"
+   ],
+   "c": "Milk helps your bones grow.",
+   "cVi": "Sữa giúp xương em phát triển.",
+   "what": "a white drink",
+   "whatVi": "đồ uống màu trắng"
+  },
+  {
+   "id": "rice",
+   "say": "some rice",
+   "vi": "cơm",
+   "emoji": "🍚",
+   "cat": "food",
+   "kw": [
+    "rice"
+   ],
+   "c": "Rice is a daily food here.",
+   "cVi": "Cơm là món ăn hằng ngày.",
+   "what": "small white grains we eat",
+   "whatVi": "hạt trắng nhỏ ta ăn"
+  },
+  {
+   "id": "fruit",
+   "say": "some fruit",
+   "vi": "trái cây",
+   "emoji": "🍉",
+   "cat": "food",
+   "kw": [
+    "fruit",
+    "fruits"
+   ],
+   "c": "Fruit is sweet and healthy.",
+   "cVi": "Trái cây ngọt và lành mạnh.",
+   "what": "sweet food from plants",
+   "whatVi": "món ngọt từ cây"
+  },
+  {
+   "id": "candy",
+   "say": "some candy",
+   "vi": "kẹo",
+   "emoji": "🍬",
+   "cat": "food",
+   "kw": [
+    "candy",
+    "candies"
+   ],
+   "c": "A little candy is enough.",
+   "cVi": "Ăn ít kẹo thôi là đủ.",
+   "what": "a very sweet little food",
+   "whatVi": "món ăn nhỏ rất ngọt"
+  },
+  {
+   "id": "balloon",
+   "say": "a balloon",
+   "vi": "quả bóng bay",
+   "emoji": "🎈",
+   "cat": "party",
+   "kw": [
+    "balloon*"
+   ],
+   "c": "A balloon is light and round.",
+   "cVi": "Bóng bay nhẹ và tròn.",
+   "q": "Can you blow up a balloon?",
+   "qVi": "Em thổi được bóng bay không?",
+   "yes": "Great! Blow slowly and take breaks.",
+   "yesVi": "Giỏi! Thổi từ từ, nghỉ lấy hơi.",
+   "no": "That is OK. Ask an adult.",
+   "noVi": "Không sao. Em nhờ người lớn nhé.",
+   "what": "a thin bag full of air",
+   "whatVi": "túi mỏng chứa đầy khí"
+  },
+  {
+   "id": "candle",
+   "say": "a candle",
+   "vi": "cây nến",
+   "emoji": "🕯️",
+   "cat": "party",
+   "kw": [
+    "candle",
+    "candles"
+   ],
+   "c": "Only grown-ups should light a candle.",
+   "cVi": "Chỉ người lớn mới nên thắp nến.",
+   "q": "Do you have a wish?",
+   "qVi": "Em có điều ước nào không?",
+   "yes": "Lovely! Keep your wish in mind.",
+   "yesVi": "Hay quá! Em giữ điều ước nhé.",
+   "no": "You can make one today.",
+   "noVi": "Hôm nay em ước thử nhé.",
+   "what": "a stick of wax with light",
+   "whatVi": "que sáp thắp sáng"
+  },
+  {
+   "id": "present",
+   "say": "a present",
+   "vi": "món quà",
+   "emoji": "🎁",
+   "cat": "party",
+   "kw": [
+    "present",
+    "presents",
+    "gift",
+    "gifts"
+   ],
+   "c": "A kind word is a present, too.",
+   "cVi": "Lời tử tế cũng là món quà.",
+   "q": "Do you like making presents?",
+   "qVi": "Em có thích tự làm quà không?",
+   "yes": "Great! Handmade presents are special.",
+   "yesVi": "Tuyệt! Quà tự làm rất quý.",
+   "no": "That is OK. A hug works.",
+   "noVi": "Không sao. Một cái ôm cũng được.",
+   "what": "something you give to someone",
+   "whatVi": "thứ em tặng người khác"
+  },
+  {
+   "id": "partyhat",
+   "say": "a party hat",
+   "vi": "mũ dự tiệc",
+   "emoji": "🥳",
+   "cat": "party",
+   "kw": [
+    "party hat",
+    "party hats",
+    "hat"
+   ],
+   "c": "A party hat is fun to wear.",
+   "cVi": "Đội mũ dự tiệc rất vui.",
+   "q": "Can you make a paper hat?",
+   "qVi": "Em gấp mũ giấy được không?",
+   "yes": "Cool! Color it, too.",
+   "yesVi": "Hay! Em tô màu thêm nhé.",
+   "no": "Ask someone to show you.",
+   "noVi": "Em nhờ ai đó chỉ nhé.",
+   "what": "a funny hat for parties",
+   "whatVi": "chiếc mũ ngộ nghĩnh để dự tiệc"
+  },
+  {
+   "id": "invitation",
+   "say": "an invitation",
+   "vi": "thiệp mời",
+   "emoji": "📨",
+   "cat": "party",
+   "kw": [
+    "invitation*"
+   ],
+   "c": "An invitation asks friends to come.",
+   "cVi": "Thiệp mời rủ bạn đến chơi.",
+   "what": "a note asking people to come",
+   "whatVi": "lời mời mọi người đến"
+  },
+  {
+   "id": "party",
+   "say": "a party",
+   "vi": "bữa tiệc",
+   "emoji": "🎉",
+   "cat": "thing",
+   "kw": [
+    "party",
+    "parties"
+   ],
+   "c": "A party is a happy time.",
+   "cVi": "Bữa tiệc là lúc vui vẻ.",
+   "what": "a fun time with people",
+   "whatVi": "lúc vui bên mọi người"
+  },
+  {
+   "id": "birthday",
+   "say": "a birthday",
+   "vi": "sinh nhật",
+   "emoji": "🎂",
+   "cat": "thing",
+   "kw": [
+    "birthday",
+    "birthdays"
+   ],
+   "c": "Everyone has a birthday.",
+   "cVi": "Ai cũng có ngày sinh nhật.",
+   "what": "the day you were born, each year",
+   "whatVi": "ngày em chào đời, mỗi năm"
+  },
+  {
+   "id": "card",
+   "say": "a card",
+   "vi": "tấm thiệp",
+   "emoji": "💌",
+   "cat": "party",
+   "kw": [
+    "card",
+    "cards"
+   ],
+   "c": "A card can say kind words.",
+   "cVi": "Thiệp gửi được lời tử tế.",
+   "what": "folded paper with a message",
+   "whatVi": "giấy gấp có lời nhắn"
+  },
+  {
+   "id": "flower",
+   "say": "a flower",
+   "vi": "bông hoa",
+   "emoji": "🌷",
+   "cat": "thing",
+   "kw": [
+    "flower",
+    "flowers"
+   ],
+   "c": "A flower makes people smile.",
+   "cVi": "Một bông hoa làm người ta cười.",
+   "what": "the pretty part of a plant",
+   "whatVi": "phần đẹp của cây"
+  }
+ ],
+ "cats": {},
+ "beats": [
+  {
+   "id": "birth",
+   "q": [
+    {
+     "en": "When is your birthday?",
+     "vi": "Sinh nhật em vào khi nào?"
+    },
+    {
+     "en": "Which month is your birthday?",
+     "vi": "Sinh nhật em vào tháng nào?"
+    }
+   ],
+   "hint": "It is in ___.",
+   "cat": "month",
+   "say": "It is in {a}.",
+   "you": {
+    "en": "Your birthday is in {a}.",
+    "vi": "sinh nhật em vào {a}."
+   },
+   "open": [
+    "it is in",
+    "my birthday is in"
+   ],
+   "any": {
+    "en": "Thank you for telling me!",
+    "vi": "Cảm ơn em đã kể cho thầy!"
+   }
+  },
+  {
+   "id": "food",
+   "q": [
+    {
+     "en": "What would you like to eat or drink?",
+     "vi": "Em muốn ăn hay uống gì?"
+    },
+    {
+     "en": "What do you want for a party?",
+     "vi": "Đi tiệc em muốn món gì?"
+    }
+   ],
+   "hint": "I would like some ___.",
+   "cat": "food",
+   "say": "I would like {a}.",
+   "you": {
+    "en": "You would like {a}.",
+    "vi": "em muốn {a}."
+   },
+   "open": [
+    "i would like",
+    "i want",
+    "i like"
+   ],
+   "any": {
+    "en": "Thank you for telling me!",
+    "vi": "Cảm ơn em đã kể cho thầy!"
+   }
+  },
+  {
+   "id": "invite",
+   "q": [
+    {
+     "en": "Who do you want to invite?",
+     "vi": "Em muốn mời ai?"
+    },
+    {
+     "en": "It is your party! Who can come?",
+     "vi": "Tiệc của em! Ai được đến nào?"
+    }
+   ],
+   "hint": "I want to invite ___.",
+   "opts": [
+    {
+     "en": "I want to invite my friends.",
+     "vi": "Em muốn mời các bạn.",
+     "emoji": "🤝",
+     "kw": [
+      "friend",
+      "friends"
+     ],
+     "r": {
+      "en": "Friends make a party fun.",
+      "vi": "Có bạn bè thì tiệc vui."
+     },
+     "next": "game"
+    },
+    {
+     "en": "I want to invite my family.",
+     "vi": "Em muốn mời gia đình.",
+     "emoji": "👨‍👩‍👧",
+     "kw": [
+      "family",
+      "mom",
+      "dad",
+      "grandma",
+      "grandpa"
+     ],
+     "r": {
+      "en": "Family time is very special.",
+      "vi": "Giờ bên gia đình thật quý."
+     }
+    },
+    {
+     "en": "I want to invite my teacher.",
+     "vi": "Em muốn mời thầy cô.",
+     "emoji": "👩‍🏫",
+     "kw": [
+      "teacher"
+     ],
+     "r": {
+      "en": "That is kind of you.",
+      "vi": "Em thật chu đáo."
+     }
+    }
+   ],
+   "open": [
+    "i want",
+    "i would like"
+   ],
+   "any": {
+    "en": "Thank you for telling me.",
+    "vi": "Cảm ơn em đã kể cho thầy."
+   }
+  },
+  {
+   "id": "game",
+   "q": [
+    {
+     "en": "What can you play at the party?",
+     "vi": "Ở tiệc các em chơi gì?"
+    }
+   ],
+   "sub": true,
+   "hint": "We can ___.",
+   "opts": [
+    {
+     "en": "We can play hide and seek.",
+     "vi": "Chúng em chơi trốn tìm.",
+     "emoji": "🙈",
+     "kw": [
+      "hide"
+     ],
+     "r": {
+      "en": "Fun! Hide in safe places.",
+      "vi": "Vui quá! Nhớ trốn chỗ an toàn."
+     }
+    },
+    {
+     "en": "We can sing songs.",
+     "vi": "Chúng em cùng hát.",
+     "emoji": "🎤",
+     "kw": [
+      "sing*",
+      "song*"
+     ],
+     "r": {
+      "en": "Singing together is so happy.",
+      "vi": "Cùng hát vui lắm."
+     }
+    },
+    {
+     "en": "We can dance.",
+     "vi": "Chúng em nhảy múa.",
+     "emoji": "💃",
+     "kw": [
+      "dance*",
+      "dancing"
+     ],
+     "r": {
+      "en": "Dance, dance! What fun!",
+      "vi": "Nhảy nào, nhảy nào! Vui quá!"
+     }
+    }
+   ],
+   "open": [
+    "we",
+    "i"
+   ],
+   "any": {
+    "en": "Sounds fun. Enjoy your game.",
+    "vi": "Nghe vui đấy. Chơi vui nhé."
+   }
+  },
+  {
+   "id": "need",
+   "q": [
+    {
+     "en": "What do we need for a party?",
+     "vi": "Mở tiệc thì mình cần gì?"
+    },
+    {
+     "en": "Let's get ready! What do we need?",
+     "vi": "Chuẩn bị nào! Mình cần gì?"
+    }
+   ],
+   "hint": "We need ___.",
+   "cat": "party",
+   "say": "We need {a}.",
+   "open": [
+    "we need",
+    "we can",
+    "i need"
+   ],
+   "any": {
+    "en": "Thank you for your idea!",
+    "vi": "Cảm ơn ý kiến của em!"
+   }
+  },
+  {
+   "id": "make",
+   "q": [
+    {
+     "en": "What can you make for a friend?",
+     "vi": "Em làm được gì tặng bạn?"
+    },
+    {
+     "en": "For a friend's birthday, what can you make?",
+     "vi": "Sinh nhật bạn, em làm được gì tặng?"
+    }
+   ],
+   "hint": "I can ___.",
+   "opts": [
+    {
+     "en": "I can make a card.",
+     "vi": "Em làm thiệp.",
+     "emoji": "💌",
+     "kw": [
+      "card"
+     ],
+     "r": {
+      "en": "A handmade card is lovely.",
+      "vi": "Thiệp tự làm thật dễ thương."
+     }
+    },
+    {
+     "en": "I can draw a picture.",
+     "vi": "Em vẽ tranh.",
+     "emoji": "🖍️",
+     "kw": [
+      "picture",
+      "draw*"
+     ],
+     "r": {
+      "en": "Your picture is a warm gift.",
+      "vi": "Tranh em vẽ là món quà ấm áp."
+     }
+    },
+    {
+     "en": "I can sing a song.",
+     "vi": "Em hát một bài.",
+     "emoji": "🎶",
+     "kw": [
+      "song",
+      "sing*"
+     ],
+     "r": {
+      "en": "A song is a sweet present.",
+      "vi": "Bài hát là món quà ngọt ngào."
+     }
+    },
+    {
+     "en": "I can give a flower.",
+     "vi": "Em tặng một bông hoa.",
+     "emoji": "🌷",
+     "kw": [
+      "flower*"
+     ],
+     "r": {
+      "en": "Ask before you pick one.",
+      "vi": "Hỏi trước khi hái nhé."
+     }
+    }
+   ],
+   "open": [
+    "i can",
+    "i will",
+    "i make"
+   ],
+   "any": {
+    "en": "Thank you for telling me.",
+    "vi": "Cảm ơn em đã kể cho thầy."
+   }
+  },
+  {
+   "id": "size",
+   "q": [
+    {
+     "en": "Do you like big or small parties?",
+     "vi": "Em thích tiệc to hay nhỏ?"
+    },
+    {
+     "en": "Big party or small party? You choose.",
+     "vi": "Tiệc to hay nhỏ? Em chọn nhé."
+    }
+   ],
+   "hint": "I like ___ parties.",
+   "opts": [
+    {
+     "en": "I like big parties.",
+     "vi": "Em thích tiệc to.",
+     "emoji": "🎊",
+     "kw": [
+      "big"
+     ],
+     "r": {
+      "en": "Big parties are full of laughs.",
+      "vi": "Tiệc to thì đầy tiếng cười."
+     }
+    },
+    {
+     "en": "I like small parties.",
+     "vi": "Em thích tiệc nhỏ.",
+     "emoji": "🧁",
+     "kw": [
+      "small",
+      "little"
+     ],
+     "r": {
+      "en": "Small parties feel warm and cozy.",
+      "vi": "Tiệc nhỏ thật ấm cúng."
+     }
+    },
+    {
+     "en": "I do not like parties.",
+     "vi": "Em không thích tiệc.",
+     "emoji": "🤫",
+     "kw": [
+      "no",
+      "do not like"
+     ],
+     "r": {
+      "en": "That is OK. Quiet days are nice.",
+      "vi": "Không sao. Ngày yên tĩnh cũng hay."
+     }
+    }
+   ],
+   "open": [
+    "i like",
+    "i love"
+   ],
+   "any": {
+    "en": "Thank you for telling me.",
+    "vi": "Cảm ơn em đã kể cho thầy."
+   }
+  },
+  {
+   "id": "wish",
+   "q": [
+    {
+     "en": "What do you do for a friend's birthday?",
+     "vi": "Sinh nhật bạn, em làm gì?"
+    },
+    {
+     "en": "It is your friend's birthday. Now what?",
+     "vi": "Hôm nay sinh nhật bạn. Em làm gì?"
+    }
+   ],
+   "hint": "I ___.",
+   "opts": [
+    {
+     "en": "I say happy birthday.",
+     "vi": "Em nói chúc mừng sinh nhật.",
+     "emoji": "🎂",
+     "kw": [
+      "happy"
+     ],
+     "r": {
+      "en": "Happy birthday! Such kind words.",
+      "vi": "Chúc mừng sinh nhật! Lời thật đẹp."
+     }
+    },
+    {
+     "en": "I give a big hug.",
+     "vi": "Em ôm bạn thật chặt.",
+     "emoji": "🤗",
+     "kw": [
+      "hug*"
+     ],
+     "r": {
+      "en": "A hug can say many things.",
+      "vi": "Cái ôm nói được nhiều điều."
+     }
+    },
+    {
+     "en": "I sing for my friend.",
+     "vi": "Em hát tặng bạn.",
+     "emoji": "🎤",
+     "kw": [
+      "sing*"
+     ],
+     "r": {
+      "en": "What a sweet birthday song!",
+      "vi": "Bài hát sinh nhật ngọt ngào quá!"
+     }
+    }
+   ],
+   "open": [
+    "i"
+   ],
+   "any": {
+    "en": "Thank you for telling me.",
+    "vi": "Cảm ơn em đã kể cho thầy."
+   }
+  },
+  {
+   "id": "tell",
+   "q": [
+    {
+     "en": "Tell me what you want to eat.",
+     "vi": "Kể thầy nghe em muốn ăn gì."
+    },
+    {
+     "en": "It is your party. Tell me more.",
+     "vi": "Tiệc của em đó. Kể thêm đi."
+    }
+   ],
+   "hint": "I want ___. Yum!",
+   "cat": "food",
+   "say": "I want {a}. Yum!",
+   "you": {
+    "en": "You want {a}.",
+    "vi": "em muốn {a}."
+   },
+   "open": [
+    "i want",
+    "i would like",
+    "i like"
+   ],
+   "any": {
+    "en": "Thank you! You told me a lot.",
+    "vi": "Cảm ơn em! Em kể được nhiều lắm."
+   }
+  }
+ ],
+ "askme": [
+  "What would you like to eat?",
+  "What would you like to drink?",
+  "Do you like parties?",
+  "What do you want for your birthday?",
+  "What food do you like?"
+ ],
+ "faq": [
+  {
+   "q": [
+    "how are you",
+    "how are you today",
+    "are you ok"
+   ],
+   "a": "I am great, thank you! I am happy to talk with you.|Thầy khỏe, cảm ơn em! Thầy vui vì được nói chuyện với em."
+  },
+  {
+   "q": [
+    "what is your name",
+    "who are you"
+   ],
+   "a": "I am Mr. Mia, your English teacher in this app.|Thầy là thầy Mía, thầy dạy tiếng Anh trong app này."
+  },
+  {
+   "q": [
+    "how old are you"
+   ],
+   "a": "I am as old as this app. Ha ha!|Thầy bằng tuổi app này. Ha ha!"
+  },
+  {
+   "q": [
+    "are you a robot",
+    "are you real",
+    "are you a real person",
+    "are you human"
+   ],
+   "a": "I am not a real person. I am a teacher inside this app.|Thầy không phải người thật. Thầy là thầy giáo ở trong app này."
+  },
+  {
+   "q": [
+    "do you like me",
+    "do you love me"
+   ],
+   "a": "I like talking with you. You try hard!|Thầy thích nói chuyện với em. Em rất cố gắng!"
+  },
+  {
+   "q": [
+    "when is your birthday"
+   ],
+   "a": "My birthday is the first day we talk. Today is a good day!|Sinh nhật thầy là ngày đầu tiên mình nói chuyện. Hôm nay cũng là ngày vui!"
+  },
+  {
+   "q": [
+    "can you see me",
+    "do you see me"
+   ],
+   "a": "No, I cannot see you. I only hear your words.|Không, thầy không nhìn thấy em. Thầy chỉ nghe lời em nói."
+  },
+  {
+   "q": [
+    "where are you",
+    "where do you live"
+   ],
+   "a": "I live inside this app. It is a small home!|Thầy sống trong app này. Ngôi nhà nhỏ xíu!"
+  },
+  {
+   "q": [
+    "what do you like",
+    "what do you like doing"
+   ],
+   "a": "I like good questions, like yours!|Thầy thích những câu hỏi hay, như câu của em!"
+  },
+  {
+   "q": [
+    "what would you like to eat",
+    "what do you want to eat"
+   ],
+   "a": "Pretend cake, please. Yum, yum!|Cho thầy bánh tưởng tượng. Ngon quá!"
+  },
+  {
+   "q": [
+    "what would you like to drink",
+    "what do you want to drink"
+   ],
+   "a": "Some pretend lemonade, please!|Cho thầy nước chanh tưởng tượng nhé!"
+  },
+  {
+   "q": [
+    "do you like parties"
+   ],
+   "a": "Yes! I like songs and laughs.|Có! Thầy thích hát và tiếng cười."
+  },
+  {
+   "q": [
+    "what do you want for your birthday",
+    "what present do you want"
+   ],
+   "a": "A happy chat with you!|Một buổi trò chuyện vui với em!"
+  },
+  {
+   "q": [
+    "what is your favorite food",
+    "what food do you like"
+   ],
+   "a": "I cannot eat, but cake looks good.|Thầy không ăn được, nhưng bánh trông ngon."
+  },
+  {
+   "q": [
+    "what is your favorite month"
+   ],
+   "a": "I like September. School starts again.|Thầy thích tháng Chín. Lại đi học."
+  }
+ ],
+ "riddleText": {
+  "ask": {
+   "en": "Listen and guess the word!",
+   "vi": "Nghe rồi đoán từ nhé!"
+  },
+  "chip": "It is \"{a}\".",
+  "hint": "It is \"___\"."
+ },
+ "riddles": [
+  {
+   "a": "january",
+   "clues": [
+    {
+     "en": "It is a month.",
+     "vi": "Đó là một tháng."
+    },
+    {
+     "en": "New Year's Day is in it.",
+     "vi": "Tết Dương lịch nằm trong tháng này."
+    },
+    {
+     "en": "It is the first month.",
+     "vi": "Đó là tháng đầu tiên."
+    }
+   ]
+  },
+  {
+   "a": "february",
+   "clues": [
+    {
+     "en": "It is a month.",
+     "vi": "Đó là một tháng."
+    },
+    {
+     "en": "It comes after January.",
+     "vi": "Nó đến sau tháng Một."
+    },
+    {
+     "en": "It is the shortest month.",
+     "vi": "Đó là tháng ngắn nhất."
+    }
+   ]
+  },
+  {
+   "a": "december",
+   "clues": [
+    {
+     "en": "It is a month.",
+     "vi": "Đó là một tháng."
+    },
+    {
+     "en": "It comes after November.",
+     "vi": "Nó đến sau tháng Mười Một."
+    },
+    {
+     "en": "It is the last month.",
+     "vi": "Đó là tháng cuối cùng."
+    }
+   ]
+  },
+  {
+   "a": "cake",
+   "clues": [
+    {
+     "en": "You can eat it.",
+     "vi": "Em ăn được nó."
+    },
+    {
+     "en": "It is sweet and soft.",
+     "vi": "Nó ngọt và mềm."
+    },
+    {
+     "en": "People put candles on it.",
+     "vi": "Người ta cắm nến lên đó."
+    }
+   ]
+  },
+  {
+   "a": "grapes",
+   "clues": [
+    {
+     "en": "They are a kind of fruit.",
+     "vi": "Chúng là một loại trái cây."
+    },
+    {
+     "en": "They are small and round.",
+     "vi": "Chúng nhỏ và tròn."
+    },
+    {
+     "en": "They grow together in big bunches.",
+     "vi": "Chúng mọc thành từng chùm to."
+    }
+   ]
+  },
+  {
+   "a": "lemonade",
+   "clues": [
+    {
+     "en": "You can drink it.",
+     "vi": "Em uống được nó."
+    },
+    {
+     "en": "It is sweet and sour.",
+     "vi": "Nó chua chua ngọt ngọt."
+    },
+    {
+     "en": "You make it with lemons.",
+     "vi": "Em pha nó bằng chanh."
+    }
+   ]
+  },
+  {
+   "a": "water",
+   "clues": [
+    {
+     "en": "You can drink it.",
+     "vi": "Em uống được nó."
+    },
+    {
+     "en": "It has no color.",
+     "vi": "Nó không có màu."
+    },
+    {
+     "en": "Fish swim in it.",
+     "vi": "Cá bơi trong đó."
+    }
+   ]
+  },
+  {
+   "a": "pizza",
+   "clues": [
+    {
+     "en": "You can eat it.",
+     "vi": "Em ăn được nó."
+    },
+    {
+     "en": "It is often round and flat.",
+     "vi": "Nó thường tròn và dẹt."
+    },
+    {
+     "en": "It has cheese on top.",
+     "vi": "Bên trên nó có phô mai."
+    }
+   ]
+  },
+  {
+   "a": "balloon",
+   "clues": [
+    {
+     "en": "It can have many colors.",
+     "vi": "Nó có nhiều màu."
+    },
+    {
+     "en": "It is very light.",
+     "vi": "Nó rất nhẹ."
+    },
+    {
+     "en": "You fill it with air.",
+     "vi": "Em thổi khí vào nó."
+    }
+   ]
+  },
+  {
+   "a": "candle",
+   "clues": [
+    {
+     "en": "It is thin and small.",
+     "vi": "Nó nhỏ và mảnh."
+    },
+    {
+     "en": "It gives a little light.",
+     "vi": "Nó tỏa chút ánh sáng."
+    },
+    {
+     "en": "You blow it out and wish.",
+     "vi": "Em thổi tắt nó rồi ước."
+    }
+   ]
+  },
+  {
+   "a": "present",
+   "clues": [
+    {
+     "en": "It may be big or small.",
+     "vi": "Nó có thể to hoặc nhỏ."
+    },
+    {
+     "en": "It often has pretty paper.",
+     "vi": "Nó thường được gói giấy đẹp."
+    },
+    {
+     "en": "You give it to someone.",
+     "vi": "Em tặng nó cho ai đó."
+    }
+   ]
+  },
+  {
+   "a": "invitation",
+   "clues": [
+    {
+     "en": "It is often made of paper.",
+     "vi": "Nó thường làm bằng giấy."
+    },
+    {
+     "en": "It tells the time and place.",
+     "vi": "Nó ghi giờ và nơi đến."
+    },
+    {
+     "en": "It asks you to come.",
+     "vi": "Nó mời em đến."
+    }
+   ]
+  }
+ ],
+ "song": {
+  "mp3": "audio/chant.mp3",
+  "lines": [
+   {
+    "en": "When's your birthday? When's your birthday?",
+    "vi": "Sinh nhật bạn khi nào? Sinh nhật bạn khi nào?"
+   },
+   {
+    "en": "It's in June, it's in June!",
+    "vi": "Vào tháng Sáu, vào tháng Sáu!"
+   },
+   {
+    "en": "Happy birthday, happy birthday!",
+    "vi": "Chúc mừng sinh nhật, chúc mừng sinh nhật!"
+   },
+   {
+    "en": "Let's eat cake and sing a tune!",
+    "vi": "Cùng ăn bánh và hát một bài nào!"
+   }
+  ]
+ },
+ "story": {
+  "title": "The Surprise for Grandma",
+  "titleVi": "Món quà bất ngờ cho bà",
+  "start": "a",
+  "pages": {
+   "a": {
+    "img": "👵🎂",
+    "lines": [
+     {
+      "en": "Grandma's birthday is in June.",
+      "vi": "Sinh nhật bà vào tháng Sáu."
+     },
+     {
+      "en": "Nina and Sam want to surprise her.",
+      "vi": "Nina và Sam muốn làm bà bất ngờ."
+     }
+    ],
+    "q": {
+     "en": "Do they make a card or food?",
+     "vi": "Hai chị em làm thiệp hay làm món ăn?"
+    },
+    "opts": [
+     {
+      "en": "They make a card.",
+      "vi": "Hai chị em làm thiệp.",
+      "emoji": "💌",
+      "kw": [
+       "card"
+      ],
+      "to": "b"
+     },
+     {
+      "en": "They make some food.",
+      "vi": "Hai chị em làm món ăn.",
+      "emoji": "🍽️",
+      "kw": [
+       "food"
+      ],
+      "to": "c"
+     }
+    ]
+   },
+   "b": {
+    "img": "✂️🖍️",
+    "lines": [
+     {
+      "en": "They find paper and crayons.",
+      "vi": "Hai chị em tìm giấy và bút sáp."
+     },
+     {
+      "en": "Nina folds the paper in half.",
+      "vi": "Nina gấp đôi tờ giấy."
+     }
+    ],
+    "q": {
+     "en": "Do they draw a cake or flowers?",
+     "vi": "Hai chị em vẽ bánh hay vẽ hoa?"
+    },
+    "opts": [
+     {
+      "en": "They draw a cake.",
+      "vi": "Hai chị em vẽ bánh.",
+      "emoji": "🎂",
+      "kw": [
+       "cake"
+      ],
+      "to": "d"
+     },
+     {
+      "en": "They draw flowers.",
+      "vi": "Hai chị em vẽ hoa.",
+      "emoji": "🌷",
+      "kw": [
+       "flower*"
+      ],
+      "to": "e"
+     }
+    ]
+   },
+   "c": {
+    "img": "👩‍🍳🍊",
+    "lines": [
+     {
+      "en": "Mom helps them in the kitchen.",
+      "vi": "Mẹ giúp hai chị em trong bếp."
+     },
+     {
+      "en": "They have eggs and some oranges.",
+      "vi": "Nhà có trứng và mấy quả cam."
+     }
+    ],
+    "q": {
+     "en": "Do they make cake or juice?",
+     "vi": "Cả nhà làm bánh hay làm nước ép?"
+    },
+    "opts": [
+     {
+      "en": "They make a cake.",
+      "vi": "Cả nhà làm bánh.",
+      "emoji": "🍰",
+      "kw": [
+       "cake"
+      ],
+      "to": "f"
+     },
+     {
+      "en": "They make orange juice.",
+      "vi": "Cả nhà làm nước cam.",
+      "emoji": "🧃",
+      "kw": [
+       "juice"
+      ],
+      "to": "g"
+     }
+    ]
+   },
+   "d": {
+    "img": "🎂🕯️",
+    "lines": [
+     {
+      "en": "They draw a big birthday cake.",
+      "vi": "Hai chị em vẽ một bánh sinh nhật to."
+     },
+     {
+      "en": "Now the cake needs candles.",
+      "vi": "Giờ cái bánh cần thêm nến."
+     }
+    ],
+    "q": {
+     "en": "Do they draw one or many?",
+     "vi": "Hai chị em vẽ một hay nhiều nến?"
+    },
+    "opts": [
+     {
+      "en": "They draw one candle.",
+      "vi": "Hai chị em vẽ một cây nến.",
+      "emoji": "1️⃣",
+      "kw": [
+       "one"
+      ],
+      "to": "h"
+     },
+     {
+      "en": "They draw many candles.",
+      "vi": "Hai chị em vẽ nhiều nến.",
+      "emoji": "🕯️",
+      "kw": [
+       "many"
+      ],
+      "to": "i"
+     }
+    ]
+   },
+   "e": {
+    "img": "🌷💌",
+    "lines": [
+     {
+      "en": "Grandma opens the card with flowers.",
+      "vi": "Bà mở tấm thiệp đầy hoa."
+     },
+     {
+      "en": "“These flowers are so pretty,” she says.",
+      "vi": "Bà khen: “Hoa đẹp quá.”"
+     }
+    ],
+    "end": {
+     "en": "She keeps the card. The end.",
+     "vi": "Bà cất giữ tấm thiệp. Hết."
+    }
+   },
+   "f": {
+    "img": "🍰👩",
+    "lines": [
+     {
+      "en": "Mom bakes a small, round cake.",
+      "vi": "Mẹ nướng một cái bánh nhỏ, tròn."
+     },
+     {
+      "en": "It smells very good.",
+      "vi": "Bánh thơm quá."
+     }
+    ],
+    "q": {
+     "en": "Do they add grapes or a candle?",
+     "vi": "Hai chị em thêm nho hay thêm nến?"
+    },
+    "opts": [
+     {
+      "en": "They add grapes.",
+      "vi": "Hai chị em thêm nho.",
+      "emoji": "🍇",
+      "kw": [
+       "grapes"
+      ],
+      "to": "j"
+     },
+     {
+      "en": "They add a candle.",
+      "vi": "Hai chị em thêm nến.",
+      "emoji": "🕯️",
+      "kw": [
+       "candle"
+      ],
+      "to": "k"
+     }
+    ]
+   },
+   "g": {
+    "img": "🧃😊",
+    "lines": [
+     {
+      "en": "Sam and Nina make fresh juice.",
+      "vi": "Sam và Nina làm nước ép tươi."
+     },
+     {
+      "en": "Grandma drinks it and smiles.",
+      "vi": "Bà uống và mỉm cười."
+     }
+    ],
+    "end": {
+     "en": "What a sweet surprise! The end.",
+     "vi": "Một bất ngờ thật ngọt ngào! Hết."
+    }
+   },
+   "h": {
+    "img": "🕯️💌",
+    "lines": [
+     {
+      "en": "Grandma sees one bright candle.",
+      "vi": "Bà thấy một cây nến sáng."
+     },
+     {
+      "en": "“One big wish for me!” she says.",
+      "vi": "Bà nói: “Bà có một điều ước lớn!”"
+     }
+    ],
+    "end": {
+     "en": "Her wish is more hugs. The end.",
+     "vi": "Bà ước được ôm nhiều hơn. Hết."
+    }
+   },
+   "i": {
+    "img": "🕯️😄",
+    "lines": [
+     {
+      "en": "Grandma sees lots of candles.",
+      "vi": "Bà thấy thật nhiều nến."
+     },
+     {
+      "en": "“Am I that old?” She laughs.",
+      "vi": "Bà cười: “Bà già thế cơ à?”"
+     }
+    ],
+    "end": {
+     "en": "Everyone laughs with her. The end.",
+     "vi": "Cả nhà cùng cười với bà. Hết."
+    }
+   },
+   "j": {
+    "img": "🍇🍰",
+    "lines": [
+     {
+      "en": "They put grapes on the cake.",
+      "vi": "Hai chị em xếp nho lên bánh."
+     },
+     {
+      "en": "Grandma says, “This is so sweet!”",
+      "vi": "Bà nói: “Ngọt ngào quá!”"
+     }
+    ],
+    "end": {
+     "en": "They all eat cake together. The end.",
+     "vi": "Cả nhà cùng ăn bánh. Hết."
+    }
+   },
+   "k": {
+    "img": "🕯️👩",
+    "lines": [
+     {
+      "en": "Mom lights one little candle.",
+      "vi": "Mẹ thắp một cây nến nhỏ."
+     },
+     {
+      "en": "Grandma makes a wish and blows.",
+      "vi": "Bà ước rồi thổi nến."
+     }
+    ],
+    "end": {
+     "en": "“Thank you, my dears!” The end.",
+     "vi": "“Cảm ơn các cháu yêu!” Hết."
+    }
+   }
+  }
+ },
+ "noFix": [
+  "once"
+ ],
+ "fix": [
+  {
+   "key": "in-month",
+   "re": "\\b(birthday is|it is) (?:on|at) (january|february|march|april|may|june|july|august|september|october|november|december)\\b",
+   "to": "$1 in $2",
+   "tip": "Trước tên tháng dùng \"in\": in May."
+  },
+  {
+   "key": "would-like-to",
+   "re": "\\bi would like (eat|drink)\\b",
+   "to": "i would like to $1",
+   "tip": "Sau \"would like\" cần có \"to\": I would like to eat cake."
+  }
+ ]
+}

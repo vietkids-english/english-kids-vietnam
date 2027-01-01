@@ -1,0 +1,124 @@
+{
+  "id": "m-k-count10",
+  "strand": "C",
+  "level": "k",
+  "title": "Count to 10",
+  "titleVi": "Đếm đến 10",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "counting-cove",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-k-count10",
+  "bytes": 392250,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 565,
+      "sha": "b03fd201cb8f62fa"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 65709,
+      "sha": "0f2e9ff5a09ea04a"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 13196,
+      "sha": "9e5dd908222a7a2c"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 31437,
+      "sha": "6e264b288835e95d"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 16749,
+      "sha": "1cf8af6349b3c8fb"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 14060,
+      "sha": "6c921a82d6643c98"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 13677,
+      "sha": "dace27370d89146a"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 13772,
+      "sha": "d7a31558acdd13fd"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 13052,
+      "sha": "9b8ecb1e0c22988b"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 14060,
+      "sha": "114c971dbe7f3a03"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 12908,
+      "sha": "b33a41e9d0d35be4"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 16365,
+      "sha": "863a1e492b2c6c00"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 72333,
+      "sha": "e67ba956b8bc782e"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 11900,
+      "sha": "9bd6f5e01d33efec"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 27501,
+      "sha": "f2a7b460ebfbab4f"
+    },
+    {
+      "path": "audio/w-eight.mp3",
+      "bytes": 8444,
+      "sha": "2e03d2d96b61d1b4"
+    },
+    {
+      "path": "audio/w-nine.mp3",
+      "bytes": 10172,
+      "sha": "c47001b68f06d59e"
+    },
+    {
+      "path": "audio/w-seven.mp3",
+      "bytes": 10460,
+      "sha": "cf0b5c4147aaf4e1"
+    },
+    {
+      "path": "audio/w-six.mp3",
+      "bytes": 9596,
+      "sha": "a14066a1197ffe7b"
+    },
+    {
+      "path": "audio/w-ten.mp3",
+      "bytes": 10172,
+      "sha": "2520b5a0d1a5e154"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6122,
+      "sha": "d2899a27840a9a70"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

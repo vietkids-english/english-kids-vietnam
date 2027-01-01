@@ -1,0 +1,82 @@
+[
+ {
+  "id": "notebook",
+  "en": "notebook",
+  "vi": "quyển vở",
+  "img": "img/e-1f4d3.webp",
+  "audio": "audio/w-notebook.mp3",
+  "tags": [
+   "ready"
+  ]
+ },
+ {
+  "id": "homework",
+  "en": "homework",
+  "vi": "bài tập về nhà",
+  "img": "📝",
+  "audio": "audio/w-homework.mp3",
+  "tags": [
+   "ready"
+  ]
+ },
+ {
+  "id": "letters",
+  "en": "letters",
+  "vi": "chữ cái",
+  "img": "🔤",
+  "audio": "audio/w-letters.mp3",
+  "tags": [
+   "ready"
+  ]
+ },
+ {
+  "id": "numbers",
+  "en": "numbers",
+  "vi": "chữ số",
+  "img": "🔢",
+  "audio": "audio/w-numbers.mp3",
+  "tags": [
+   "ready"
+  ]
+ },
+ {
+  "id": "flag",
+  "en": "flag",
+  "vi": "lá cờ",
+  "img": "🚩",
+  "audio": "audio/w-flag.mp3",
+  "tags": [
+   "ready"
+  ]
+ },
+ {
+  "id": "bell",
+  "en": "bell",
+  "vi": "cái chuông",
+  "img": "img/e-1f514.webp",
+  "audio": "audio/w-bell.mp3",
+  "tags": [
+   "ready"
+  ]
+ },
+ {
+  "id": "map",
+  "en": "map",
+  "vi": "bản đồ",
+  "img": "🗺️",
+  "audio": "audio/w-map.mp3",
+  "tags": [
+   "ready"
+  ]
+ },
+ {
+  "id": "uniform",
+  "en": "uniform",
+  "vi": "đồng phục",
+  "img": "img/e-1f454.webp",
+  "audio": "audio/w-uniform.mp3",
+  "tags": [
+   "ready"
+  ]
+ }
+]

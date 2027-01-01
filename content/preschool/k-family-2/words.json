@@ -1,0 +1,82 @@
+[
+ {
+  "id": "house",
+  "en": "house",
+  "vi": "ngôi nhà",
+  "img": "img/e-1f3e0.webp",
+  "audio": "audio/w-house.mp3",
+  "tags": [
+   "family"
+  ]
+ },
+ {
+  "id": "door",
+  "en": "door",
+  "vi": "cửa ra vào",
+  "img": "img/e-1f6aa.webp",
+  "audio": "audio/w-door.mp3",
+  "tags": [
+   "family"
+  ]
+ },
+ {
+  "id": "window",
+  "en": "window",
+  "vi": "cửa sổ",
+  "img": "img/e-1fa9f.webp",
+  "audio": "audio/w-window.mp3",
+  "tags": [
+   "family"
+  ]
+ },
+ {
+  "id": "bed",
+  "en": "bed",
+  "vi": "cái giường",
+  "img": "img/e-1f6cf.webp",
+  "audio": "audio/w-bed.mp3",
+  "tags": [
+   "family"
+  ]
+ },
+ {
+  "id": "sofa",
+  "en": "sofa",
+  "vi": "ghế sofa",
+  "img": "🛋️",
+  "audio": "audio/w-sofa.mp3",
+  "tags": [
+   "family"
+  ]
+ },
+ {
+  "id": "tv",
+  "en": "TV",
+  "vi": "ti vi",
+  "img": "img/e-1f4fa.webp",
+  "audio": "audio/w-tv.mp3",
+  "tags": [
+   "family"
+  ]
+ },
+ {
+  "id": "light",
+  "en": "light",
+  "vi": "cái đèn",
+  "img": "img/e-1f4a1.webp",
+  "audio": "audio/w-light.mp3",
+  "tags": [
+   "family"
+  ]
+ },
+ {
+  "id": "chair",
+  "en": "chair",
+  "vi": "cái ghế",
+  "img": "img/e-1fa91.webp",
+  "audio": "audio/w-chair.mp3",
+  "tags": [
+   "family"
+  ]
+ }
+]

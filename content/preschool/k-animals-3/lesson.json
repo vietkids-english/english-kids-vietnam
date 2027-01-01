@@ -1,0 +1,448 @@
+{
+ "id": "k-animals-3",
+ "strand": "A",
+ "level": "k",
+ "title": "In the countryside",
+ "titleVi": "Ở làng quê",
+ "emoji": "🐃",
+ "parentTip": "Bố mẹ chơi cùng con: ra công viên, bờ ao tìm \"ant, butterfly, frog\" và gọi tên bằng tiếng Anh. Kể cho con nghe con trâu giúp bác nông dân cày ruộng.",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-buffalo",
+     "type": "flashcard",
+     "word": "buffalo",
+     "vi": "con trâu",
+     "img": "img/e-1f403.webp",
+     "audio": "audio/w-buffalo.mp3"
+    },
+    {
+     "id": "fl-frog",
+     "type": "flashcard",
+     "word": "frog",
+     "vi": "con ếch",
+     "img": "img/e-1f438.webp",
+     "audio": "audio/w-frog.mp3"
+    },
+    {
+     "id": "fl-crab",
+     "type": "flashcard",
+     "word": "crab",
+     "vi": "con cua",
+     "img": "img/e-1f980.webp",
+     "audio": "audio/w-crab.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-buffalo.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f403.webp"
+      },
+      {
+       "img": "img/e-1f438.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-turtle",
+     "type": "flashcard",
+     "word": "turtle",
+     "vi": "con rùa",
+     "img": "img/e-1f422.webp",
+     "audio": "audio/w-turtle.mp3"
+    },
+    {
+     "id": "fl-snail",
+     "type": "flashcard",
+     "word": "snail",
+     "vi": "con ốc sên",
+     "img": "img/e-1f40c.webp",
+     "audio": "audio/w-snail.mp3"
+    },
+    {
+     "id": "fl-butterfly",
+     "type": "flashcard",
+     "word": "butterfly",
+     "vi": "con bướm",
+     "img": "img/e-1f98b.webp",
+     "audio": "audio/w-butterfly.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-butterfly.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f98b.webp"
+      },
+      {
+       "img": "img/e-1f40c.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-bee",
+     "type": "flashcard",
+     "word": "bee",
+     "vi": "con ong",
+     "img": "img/e-1f41d.webp",
+     "audio": "audio/w-bee.mp3"
+    },
+    {
+     "id": "fl-ant",
+     "type": "flashcard",
+     "word": "ant",
+     "vi": "con kiến",
+     "img": "img/e-1f41c.webp",
+     "audio": "audio/w-ant.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A buffalo!",
+     "audio": "audio/s1.mp3",
+     "img": "img/e-1f403.webp"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "The frog jumps.",
+     "audio": "audio/s2.mp3",
+     "img": "img/e-1f438.webp"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I see a butterfly.",
+     "audio": "audio/s3.mp3",
+     "img": "img/e-1f98b.webp"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A little ant.",
+     "audio": "audio/s4.mp3",
+     "img": "img/e-1f41c.webp"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Buzz, buzz, bee!",
+     "audio": "audio/s5.mp3",
+     "img": "img/e-1f41d.webp"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "🐸",
+     "text": "Jump like a frog! Jump, jump!",
+     "audio": "audio/t1.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🦋",
+     "text": "Fly like a butterfly!",
+     "audio": "audio/t2.mp3",
+     "move": "fly"
+    },
+    {
+     "id": "t-3",
+     "emoji": "🐢",
+     "text": "Walk slowly like a turtle!",
+     "audio": "audio/t3.mp3",
+     "move": "waddle"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🦀",
+     "text": "Snap like a crab! Snap, snap!",
+     "audio": "audio/t4.mp3",
+     "move": "clap"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "listen",
+     "audio": "audio/w-frog.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f438.webp"
+      },
+      {
+       "img": "img/e-1f41c.webp"
+      },
+      {
+       "img": "img/e-1f98b.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "pl-2",
+     "type": "find",
+     "scene": "lake",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "buffalo",
+       "img": "img/e-1f403.webp",
+       "audio": "audio/w-buffalo.mp3",
+       "x": 70,
+       "y": 60,
+       "size": 80,
+       "ask": {
+        "text": "Find the buffalo!",
+        "audio": "audio/w-buffalo.mp3"
+       }
+      },
+      {
+       "word": "frog",
+       "img": "img/e-1f438.webp",
+       "audio": "audio/w-frog.mp3",
+       "x": 280,
+       "y": 68,
+       "size": 80,
+       "ask": {
+        "text": "Find the frog!",
+        "audio": "audio/w-frog.mp3"
+       }
+      },
+      {
+       "word": "crab",
+       "img": "img/e-1f980.webp",
+       "audio": "audio/w-crab.mp3",
+       "x": 60,
+       "y": 170,
+       "size": 80,
+       "ask": {
+        "text": "Find the crab!",
+        "audio": "audio/w-crab.mp3"
+       }
+      },
+      {
+       "word": "turtle",
+       "img": "img/e-1f422.webp",
+       "audio": "audio/w-turtle.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 80,
+       "ask": {
+        "text": "Find the turtle!",
+        "audio": "audio/w-turtle.mp3"
+       }
+      },
+      {
+       "word": "snail",
+       "img": "img/e-1f40c.webp",
+       "audio": "audio/w-snail.mp3",
+       "x": 300,
+       "y": 170,
+       "size": 80,
+       "ask": {
+        "text": "Find the snail!",
+        "audio": "audio/w-snail.mp3"
+       }
+      },
+      {
+       "word": "butterfly",
+       "img": "img/e-1f98b.webp",
+       "audio": "audio/w-butterfly.mp3",
+       "x": 75,
+       "y": 282,
+       "size": 80,
+       "ask": {
+        "text": "Find the butterfly!",
+        "audio": "audio/w-butterfly.mp3"
+       }
+      },
+      {
+       "word": "bee",
+       "img": "img/e-1f41d.webp",
+       "audio": "audio/w-bee.mp3",
+       "x": 195,
+       "y": 300,
+       "size": 80,
+       "ask": {
+        "text": "Find the bee!",
+        "audio": "audio/w-bee.mp3"
+       }
+      },
+      {
+       "word": "ant",
+       "img": "img/e-1f41c.webp",
+       "audio": "audio/w-ant.mp3",
+       "x": 300,
+       "y": 278,
+       "size": 80,
+       "ask": {
+        "text": "Find the ant!",
+        "audio": "audio/w-ant.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "count",
+     "prompt": "How many ants?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "img/e-1f41c.webp",
+     "n": 5,
+     "choices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "sort",
+     "prompt": "Can it fly?",
+     "promptVi": "Con nào bay được?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "🦋 fly",
+      "🚫 no"
+     ],
+     "items": [
+      {
+       "img": "img/e-1f41d.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f438.webp",
+       "bin": 1
+      },
+      {
+       "img": "img/e-1f426.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f403.webp",
+       "bin": 1
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f422.webp"
+       },
+       "right": "turtle",
+       "audio": "audio/w-turtle.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f40c.webp"
+       },
+       "right": "snail",
+       "audio": "audio/w-snail.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f98b.webp"
+       },
+       "right": "butterfly",
+       "audio": "audio/w-butterfly.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "A little frog.",
+     "promptVi": "Một chú ếch nhỏ.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f403.webp"
+      },
+      {
+       "img": "img/e-1f980.webp"
+      },
+      {
+       "img": "img/e-1f438.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "I like bees.",
+     "promptVi": "Con thích ong.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f41d.webp"
+      },
+      {
+       "img": "img/e-1f41c.webp"
+      },
+      {
+       "img": "img/e-1f403.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I see a crab.",
+     "promptVi": "Con thấy một con cua.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I",
+      "see",
+      "a crab 🦀"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+[
+ {
+  "id": "clock",
+  "en": "clock",
+  "vi": "đồng hồ",
+  "img": "img/e-1f570.webp",
+  "audio": "audio/w-clock.mp3",
+  "tags": [
+   "school"
+  ]
+ },
+ {
+  "id": "computer",
+  "en": "computer",
+  "vi": "máy tính",
+  "img": "img/e-1f4bb.webp",
+  "audio": "audio/w-computer.mp3",
+  "tags": [
+   "school"
+  ]
+ },
+ {
+  "id": "scissors",
+  "en": "scissors",
+  "vi": "cái kéo",
+  "img": "✂️",
+  "audio": "audio/w-scissors.mp3",
+  "tags": [
+   "school"
+  ]
+ },
+ {
+  "id": "piano",
+  "en": "piano",
+  "vi": "đàn piano",
+  "img": "img/e-1f3b9.webp",
+  "audio": "audio/w-piano.mp3",
+  "tags": [
+   "school"
+  ]
+ },
+ {
+  "id": "picture",
+  "en": "picture",
+  "vi": "bức tranh",
+  "img": "img/e-1f5bc.webp",
+  "audio": "audio/w-picture.mp3",
+  "tags": [
+   "school"
+  ]
+ },
+ {
+  "id": "globe",
+  "en": "globe",
+  "vi": "quả địa cầu",
+  "img": "🌏",
+  "audio": "audio/w-globe.mp3",
+  "tags": [
+   "school"
+  ]
+ },
+ {
+  "id": "goldfish",
+  "en": "goldfish",
+  "vi": "cá vàng",
+  "img": "img/e-1f420.webp",
+  "audio": "audio/w-goldfish.mp3",
+  "tags": [
+   "school"
+  ]
+ },
+ {
+  "id": "music",
+  "en": "music",
+  "vi": "âm nhạc",
+  "img": "🎵",
+  "audio": "audio/w-music.mp3",
+  "tags": [
+   "school"
+  ]
+ }
+]

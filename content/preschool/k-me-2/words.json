@@ -1,0 +1,82 @@
+[
+ {
+  "id": "angry",
+  "en": "angry",
+  "vi": "tức giận",
+  "img": "😠",
+  "audio": "audio/w-angry.mp3",
+  "tags": [
+   "me"
+  ]
+ },
+ {
+  "id": "scared",
+  "en": "scared",
+  "vi": "sợ hãi",
+  "img": "😨",
+  "audio": "audio/w-scared.mp3",
+  "tags": [
+   "me"
+  ]
+ },
+ {
+  "id": "surprised",
+  "en": "surprised",
+  "vi": "ngạc nhiên",
+  "img": "😮",
+  "audio": "audio/w-surprised.mp3",
+  "tags": [
+   "me"
+  ]
+ },
+ {
+  "id": "sleepy",
+  "en": "sleepy",
+  "vi": "buồn ngủ",
+  "img": "😴",
+  "audio": "audio/w-sleepy.mp3",
+  "tags": [
+   "me"
+  ]
+ },
+ {
+  "id": "silly",
+  "en": "silly",
+  "vi": "ngộ nghĩnh",
+  "img": "🤪",
+  "audio": "audio/w-silly.mp3",
+  "tags": [
+   "me"
+  ]
+ },
+ {
+  "id": "excited",
+  "en": "excited",
+  "vi": "háo hức",
+  "img": "🤩",
+  "audio": "audio/w-excited.mp3",
+  "tags": [
+   "me"
+  ]
+ },
+ {
+  "id": "shy",
+  "en": "shy",
+  "vi": "ngại ngùng",
+  "img": "😊",
+  "audio": "audio/w-shy.mp3",
+  "tags": [
+   "me"
+  ]
+ },
+ {
+  "id": "crying",
+  "en": "crying",
+  "vi": "đang khóc",
+  "img": "img/e-1f62d.webp",
+  "audio": "audio/w-crying.mp3",
+  "tags": [
+   "me"
+  ]
+ }
+]

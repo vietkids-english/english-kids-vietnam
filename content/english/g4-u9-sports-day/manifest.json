@@ -1,0 +1,773 @@
+{
+  "id": "g4-u9-sports-day",
+  "strand": "B",
+  "level": "g4",
+  "title": "Unit 9 · Our sports day",
+  "titleVi": "Lớp 4 · Unit 9 · Ngày hội thể thao",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Bám tên Unit và từ vựng cơ bản của Tiếng Anh 4 Global Success; lời, hội thoại, chant, bài tập tự soạn (không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.",
+  "path": "english/g4-u9-sports-day",
+  "bytes": 2228934,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 3675,
+      "sha": "a164385d577be12e"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 63597,
+      "sha": "bd1677a0f89fa729"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 10893,
+      "sha": "3e20a353ebc34e94"
+    },
+    {
+      "path": "audio/d10.mp3",
+      "bytes": 17037,
+      "sha": "234b36ed43d0685b"
+    },
+    {
+      "path": "audio/d11.mp3",
+      "bytes": 17133,
+      "sha": "9975eebe6026e1e1"
+    },
+    {
+      "path": "audio/d12.mp3",
+      "bytes": 18381,
+      "sha": "6606920ee881ffcf"
+    },
+    {
+      "path": "audio/d13.mp3",
+      "bytes": 13773,
+      "sha": "e61154b3731d00fd"
+    },
+    {
+      "path": "audio/d14.mp3",
+      "bytes": 10893,
+      "sha": "1f2faf78d7aec931"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 18477,
+      "sha": "e80061d2ed215c21"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 10893,
+      "sha": "833f3cf95ae6c5d5"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 11085,
+      "sha": "31cb656ba2366102"
+    },
+    {
+      "path": "audio/d5.mp3",
+      "bytes": 15213,
+      "sha": "cc55fbdbb40cf4c1"
+    },
+    {
+      "path": "audio/d6.mp3",
+      "bytes": 10989,
+      "sha": "7af0a9887c8b51c8"
+    },
+    {
+      "path": "audio/d7.mp3",
+      "bytes": 21069,
+      "sha": "3208fcbb3424f4a4"
+    },
+    {
+      "path": "audio/d8.mp3",
+      "bytes": 11565,
+      "sha": "a00accf31d6a3c1b"
+    },
+    {
+      "path": "audio/d9.mp3",
+      "bytes": 18573,
+      "sha": "c4fdcc7fa66ad808"
+    },
+    {
+      "path": "audio/find-the-badminton.mp3",
+      "bytes": 13052,
+      "sha": "64af3b2424756f8e"
+    },
+    {
+      "path": "audio/find-the-basketball.mp3",
+      "bytes": 13484,
+      "sha": "d8f8bc69ad92371c"
+    },
+    {
+      "path": "audio/find-the-football.mp3",
+      "bytes": 12188,
+      "sha": "1464bd6b1410dc30"
+    },
+    {
+      "path": "audio/find-the-golf.mp3",
+      "bytes": 11036,
+      "sha": "87aead24d9d1df75"
+    },
+    {
+      "path": "audio/find-the-hockey.mp3",
+      "bytes": 12332,
+      "sha": "61db628a27e858e8"
+    },
+    {
+      "path": "audio/find-the-medal.mp3",
+      "bytes": 11612,
+      "sha": "4e3a47c64f888df4"
+    },
+    {
+      "path": "audio/find-the-stopwatch.mp3",
+      "bytes": 13196,
+      "sha": "426e5634f57c0ca6"
+    },
+    {
+      "path": "audio/find-the-tennis.mp3",
+      "bytes": 11900,
+      "sha": "43e6fe015534b904"
+    },
+    {
+      "path": "audio/find-the-trophy.mp3",
+      "bytes": 12620,
+      "sha": "b023b081a117521f"
+    },
+    {
+      "path": "audio/find-the-volleyball.mp3",
+      "bytes": 12908,
+      "sha": "86f3db519ac627db"
+    },
+    {
+      "path": "audio/g1.mp3",
+      "bytes": 14636,
+      "sha": "72dd624126c735a5"
+    },
+    {
+      "path": "audio/g2.mp3",
+      "bytes": 16652,
+      "sha": "e04c140f6ddffa3a"
+    },
+    {
+      "path": "audio/gr1.mp3",
+      "bytes": 18524,
+      "sha": "da32c0d2b0f0362d"
+    },
+    {
+      "path": "audio/gr2.mp3",
+      "bytes": 17516,
+      "sha": "259520db4376e8ea"
+    },
+    {
+      "path": "audio/gr3.mp3",
+      "bytes": 16940,
+      "sha": "5c01967d424322b7"
+    },
+    {
+      "path": "audio/k-ball-games.mp3",
+      "bytes": 12188,
+      "sha": "7a8ea94287b52e81"
+    },
+    {
+      "path": "audio/k-in-your-textbook.mp3",
+      "bytes": 13628,
+      "sha": "6266c7077081493d"
+    },
+    {
+      "path": "audio/k-more-sports.mp3",
+      "bytes": 12620,
+      "sha": "a5f01c4f05f3e528"
+    },
+    {
+      "path": "audio/k-more-words.mp3",
+      "bytes": 11900,
+      "sha": "07d2df68e640e6fc"
+    },
+    {
+      "path": "audio/k-sports-day.mp3",
+      "bytes": 12476,
+      "sha": "45637e86778cf54e"
+    },
+    {
+      "path": "audio/l1.mp3",
+      "bytes": 12908,
+      "sha": "16aa3a9f9f136515"
+    },
+    {
+      "path": "audio/l2.mp3",
+      "bytes": 14204,
+      "sha": "e1c6180c0fb0c83f"
+    },
+    {
+      "path": "audio/l3.mp3",
+      "bytes": 8973,
+      "sha": "dbe992092921b921"
+    },
+    {
+      "path": "audio/l4.mp3",
+      "bytes": 13628,
+      "sha": "9661e7a2d446ffe9"
+    },
+    {
+      "path": "audio/l5.mp3",
+      "bytes": 12141,
+      "sha": "55991a8f9bea258f"
+    },
+    {
+      "path": "audio/lq1.mp3",
+      "bytes": 12621,
+      "sha": "3e8c900c68e6dc86"
+    },
+    {
+      "path": "audio/lq2.mp3",
+      "bytes": 11565,
+      "sha": "2d32a7f359cfb569"
+    },
+    {
+      "path": "audio/lq3.mp3",
+      "bytes": 11949,
+      "sha": "eee7b321fd4b62c6"
+    },
+    {
+      "path": "audio/m1o1.mp3",
+      "bytes": 15405,
+      "sha": "12cc213a649e59af"
+    },
+    {
+      "path": "audio/m1o2.mp3",
+      "bytes": 17229,
+      "sha": "5fb3fea81e27331e"
+    },
+    {
+      "path": "audio/m1o3.mp3",
+      "bytes": 15885,
+      "sha": "ec0e489b6bd5d12c"
+    },
+    {
+      "path": "audio/m2o1.mp3",
+      "bytes": 12333,
+      "sha": "e234a819893d16df"
+    },
+    {
+      "path": "audio/m2o2.mp3",
+      "bytes": 13677,
+      "sha": "fdafdbf10745ec24"
+    },
+    {
+      "path": "audio/m2o3.mp3",
+      "bytes": 16845,
+      "sha": "9f321db7246d569f"
+    },
+    {
+      "path": "audio/n1.mp3",
+      "bytes": 13581,
+      "sha": "0e8a0b28a3babbf9"
+    },
+    {
+      "path": "audio/n2.mp3",
+      "bytes": 10989,
+      "sha": "dce3fea8f55b2b6c"
+    },
+    {
+      "path": "audio/n3.mp3",
+      "bytes": 11277,
+      "sha": "cebc1dc8a9ec0e35"
+    },
+    {
+      "path": "audio/n4.mp3",
+      "bytes": 10893,
+      "sha": "f4bf9296dea8894b"
+    },
+    {
+      "path": "audio/n5.mp3",
+      "bytes": 13389,
+      "sha": "b5722a6fecb1dcd0"
+    },
+    {
+      "path": "audio/n6.mp3",
+      "bytes": 12717,
+      "sha": "bd926bbeb5779558"
+    },
+    {
+      "path": "audio/n7.mp3",
+      "bytes": 22701,
+      "sha": "e2ff338a1a660afc"
+    },
+    {
+      "path": "audio/o1.mp3",
+      "bytes": 11181,
+      "sha": "6619e1fabd23b575"
+    },
+    {
+      "path": "audio/o2.mp3",
+      "bytes": 13293,
+      "sha": "35dce020d75253db"
+    },
+    {
+      "path": "audio/p-ball.mp3",
+      "bytes": 9596,
+      "sha": "3243ed2ef7b26178"
+    },
+    {
+      "path": "audio/p-box.mp3",
+      "bytes": 10028,
+      "sha": "de9e7f5b3e97b717"
+    },
+    {
+      "path": "audio/p-four.mp3",
+      "bytes": 10172,
+      "sha": "fa6141c63875bd82"
+    },
+    {
+      "path": "audio/p-hot.mp3",
+      "bytes": 10028,
+      "sha": "e5a31cf1020e591d"
+    },
+    {
+      "path": "audio/p-sports.mp3",
+      "bytes": 11324,
+      "sha": "b7e3d2aa2fa824bf"
+    },
+    {
+      "path": "audio/p-top.mp3",
+      "bytes": 9164,
+      "sha": "595984f696add955"
+    },
+    {
+      "path": "audio/p-volleyball.mp3",
+      "bytes": 12044,
+      "sha": "722e9ca5ea72e9af"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 11661,
+      "sha": "7fe98042bfb5519a"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11949,
+      "sha": "a7c69d028e9a92c0"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11373,
+      "sha": "52dd1286e1bba1e1"
+    },
+    {
+      "path": "audio/r1.mp3",
+      "bytes": 14204,
+      "sha": "faf76196dfcf4aec"
+    },
+    {
+      "path": "audio/r2.mp3",
+      "bytes": 14061,
+      "sha": "2f0bde465af3fe2d"
+    },
+    {
+      "path": "audio/r3.mp3",
+      "bytes": 12429,
+      "sha": "05ae327449982159"
+    },
+    {
+      "path": "audio/r4.mp3",
+      "bytes": 17517,
+      "sha": "e9cde453a915d6af"
+    },
+    {
+      "path": "audio/r5.mp3",
+      "bytes": 13293,
+      "sha": "86f9aacbe21bac11"
+    },
+    {
+      "path": "audio/r6.mp3",
+      "bytes": 14349,
+      "sha": "099f76b05415f05f"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 10509,
+      "sha": "68c2be7b8ebac8b4"
+    },
+    {
+      "path": "audio/s10.mp3",
+      "bytes": 11756,
+      "sha": "875c1e7abaad89a2"
+    },
+    {
+      "path": "audio/s11.mp3",
+      "bytes": 8973,
+      "sha": "31a365379b306fbb"
+    },
+    {
+      "path": "audio/s12.mp3",
+      "bytes": 14541,
+      "sha": "fd9225f2fd013def"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 13196,
+      "sha": "7959a9ac85364db2"
+    },
+    {
+      "path": "audio/s3.mp3",
+      "bytes": 8205,
+      "sha": "6be53a3a1324c427"
+    },
+    {
+      "path": "audio/s4.mp3",
+      "bytes": 11853,
+      "sha": "0b0d71fd73278ca0"
+    },
+    {
+      "path": "audio/s5.mp3",
+      "bytes": 12621,
+      "sha": "1c1dc722b3c67700"
+    },
+    {
+      "path": "audio/s6.mp3",
+      "bytes": 11661,
+      "sha": "c8b0b06754b72030"
+    },
+    {
+      "path": "audio/s7.mp3",
+      "bytes": 13005,
+      "sha": "c8e2866e1c105755"
+    },
+    {
+      "path": "audio/s8.mp3",
+      "bytes": 19821,
+      "sha": "0c8217205d072038"
+    },
+    {
+      "path": "audio/s9.mp3",
+      "bytes": 12621,
+      "sha": "c16c61f5a04e4754"
+    },
+    {
+      "path": "audio/scene.mp3",
+      "bytes": 14445,
+      "sha": "1f6d9bcdd283ca35"
+    },
+    {
+      "path": "audio/w-archery.mp3",
+      "bytes": 10316,
+      "sha": "37e48ae24457f8da"
+    },
+    {
+      "path": "audio/w-august.mp3",
+      "bytes": 8732,
+      "sha": "28b853d43383f715"
+    },
+    {
+      "path": "audio/w-badminton.mp3",
+      "bytes": 11468,
+      "sha": "309f9ca139630a89"
+    },
+    {
+      "path": "audio/w-baseball.mp3",
+      "bytes": 10028,
+      "sha": "8f32bb535bb0525d"
+    },
+    {
+      "path": "audio/w-basketball.mp3",
+      "bytes": 11900,
+      "sha": "104d44c47d69e63b"
+    },
+    {
+      "path": "audio/w-coach.mp3",
+      "bytes": 9164,
+      "sha": "0883bbc26d0be514"
+    },
+    {
+      "path": "audio/w-cycling.mp3",
+      "bytes": 10028,
+      "sha": "34a52f1afa45cf31"
+    },
+    {
+      "path": "audio/w-december.mp3",
+      "bytes": 11036,
+      "sha": "69c259313d35fe5f"
+    },
+    {
+      "path": "audio/w-finish-line.mp3",
+      "bytes": 12764,
+      "sha": "0c6b47dfc7d4026b"
+    },
+    {
+      "path": "audio/w-football.mp3",
+      "bytes": 10748,
+      "sha": "739076e4d4ce5e9e"
+    },
+    {
+      "path": "audio/w-golf.mp3",
+      "bytes": 10028,
+      "sha": "4a0e4fe4b8f29d0c"
+    },
+    {
+      "path": "audio/w-gymnastics.mp3",
+      "bytes": 13340,
+      "sha": "aac1b7dadf9425fa"
+    },
+    {
+      "path": "audio/w-hockey.mp3",
+      "bytes": 10460,
+      "sha": "5a2e6acb26120a61"
+    },
+    {
+      "path": "audio/w-july.mp3",
+      "bytes": 8300,
+      "sha": "a67c43f51ccc2b57"
+    },
+    {
+      "path": "audio/w-june.mp3",
+      "bytes": 10028,
+      "sha": "aec42669932570ee"
+    },
+    {
+      "path": "audio/w-karate.mp3",
+      "bytes": 9596,
+      "sha": "8dff2efde29a74e6"
+    },
+    {
+      "path": "audio/w-medal.mp3",
+      "bytes": 9740,
+      "sha": "f000e46e888ed186"
+    },
+    {
+      "path": "audio/w-november.mp3",
+      "bytes": 11612,
+      "sha": "73c56d7b349ac1e0"
+    },
+    {
+      "path": "audio/w-october.mp3",
+      "bytes": 11036,
+      "sha": "e9f733ed47e8eb66"
+    },
+    {
+      "path": "audio/w-rugby.mp3",
+      "bytes": 10316,
+      "sha": "1ff50e0d99928b30"
+    },
+    {
+      "path": "audio/w-running.mp3",
+      "bytes": 10604,
+      "sha": "040e5edb68a08ca5"
+    },
+    {
+      "path": "audio/w-september.mp3",
+      "bytes": 11756,
+      "sha": "b6cb05fd8ab496ec"
+    },
+    {
+      "path": "audio/w-sports-day.mp3",
+      "bytes": 12476,
+      "sha": "cf3e06d9a1fed777"
+    },
+    {
+      "path": "audio/w-stopwatch.mp3",
+      "bytes": 11468,
+      "sha": "2a4a549ad2ca9095"
+    },
+    {
+      "path": "audio/w-swimming.mp3",
+      "bytes": 10604,
+      "sha": "aedd3422b566b7ac"
+    },
+    {
+      "path": "audio/w-table-tennis.mp3",
+      "bytes": 12908,
+      "sha": "3026e85562f161d2"
+    },
+    {
+      "path": "audio/w-team.mp3",
+      "bytes": 10316,
+      "sha": "583382f669febd7a"
+    },
+    {
+      "path": "audio/w-tennis.mp3",
+      "bytes": 10316,
+      "sha": "50cc40f1afa663f2"
+    },
+    {
+      "path": "audio/w-trophy.mp3",
+      "bytes": 11468,
+      "sha": "310a8ab09a3d83b8"
+    },
+    {
+      "path": "audio/w-volleyball.mp3",
+      "bytes": 11180,
+      "sha": "d0e9af3fef7a6a16"
+    },
+    {
+      "path": "img/d03.webp",
+      "bytes": 57112,
+      "sha": "a9cac09ebb59b71c"
+    },
+    {
+      "path": "img/d04.webp",
+      "bytes": 29708,
+      "sha": "44e971dc144589c9"
+    },
+    {
+      "path": "img/d06.webp",
+      "bytes": 50810,
+      "sha": "e11cc14b8ce57503"
+    },
+    {
+      "path": "img/d08.webp",
+      "bytes": 17902,
+      "sha": "f1842b52cba05408"
+    },
+    {
+      "path": "img/d09.webp",
+      "bytes": 55148,
+      "sha": "15e9d91ecc187cee"
+    },
+    {
+      "path": "img/d10.webp",
+      "bytes": 19062,
+      "sha": "df5a827efeaefa0b"
+    },
+    {
+      "path": "img/d11.webp",
+      "bytes": 41048,
+      "sha": "6e880ee27186c974"
+    },
+    {
+      "path": "img/d12.webp",
+      "bytes": 51550,
+      "sha": "242ab708cb8f0753"
+    },
+    {
+      "path": "img/d13.webp",
+      "bytes": 49082,
+      "sha": "63d99080f4dbcf06"
+    },
+    {
+      "path": "img/e-1f33b.webp",
+      "bytes": 18162,
+      "sha": "6e3222b04e001b62"
+    },
+    {
+      "path": "img/e-1f388.webp",
+      "bytes": 7882,
+      "sha": "8c80b6e8091709e6"
+    },
+    {
+      "path": "img/e-1f392.webp",
+      "bytes": 12994,
+      "sha": "8576d2123dd16d25"
+    },
+    {
+      "path": "img/e-1f3be.webp",
+      "bytes": 10418,
+      "sha": "a03e4d56e9da31a3"
+    },
+    {
+      "path": "img/e-1f3c0.webp",
+      "bytes": 5584,
+      "sha": "0cfd69499a6be758"
+    },
+    {
+      "path": "img/e-1f3c6.webp",
+      "bytes": 11312,
+      "sha": "dcce7f951de7b9b7"
+    },
+    {
+      "path": "img/e-1f3d0.webp",
+      "bytes": 12012,
+      "sha": "ba05514ecf063d4b"
+    },
+    {
+      "path": "img/e-1f3d3.webp",
+      "bytes": 7894,
+      "sha": "085f4d7f8db29aed"
+    },
+    {
+      "path": "img/e-1f3d6.webp",
+      "bytes": 13842,
+      "sha": "b91b3a01f50d796d"
+    },
+    {
+      "path": "img/e-1f3f8.webp",
+      "bytes": 35596,
+      "sha": "2ff86fb0dd58edab"
+    },
+    {
+      "path": "img/e-1f45f.webp",
+      "bytes": 4816,
+      "sha": "cba4425a5546c7c5"
+    },
+    {
+      "path": "img/e-1f4d7.webp",
+      "bytes": 5530,
+      "sha": "1e88fa6c79680464"
+    },
+    {
+      "path": "img/e-1f4e6.webp",
+      "bytes": 6346,
+      "sha": "7dcd1aa05f7f000e"
+    },
+    {
+      "path": "img/e-1f938.webp",
+      "bytes": 17988,
+      "sha": "62951e892cdc9004"
+    },
+    {
+      "path": "img/e-1f947.webp",
+      "bytes": 5624,
+      "sha": "290317d93f5d8263"
+    },
+    {
+      "path": "img/e-1f94b.webp",
+      "bytes": 9864,
+      "sha": "dbbc94d78f7fb97e"
+    },
+    {
+      "path": "img/e-1f94e.webp",
+      "bytes": 8080,
+      "sha": "72e974e85a841cd9"
+    },
+    {
+      "path": "img/e-231a.webp",
+      "bytes": 12504,
+      "sha": "cad5fd37db2beee8"
+    },
+    {
+      "path": "img/e-23f0.webp",
+      "bytes": 21232,
+      "sha": "b75cb8e1dd58d76a"
+    },
+    {
+      "path": "img/e-26bd.webp",
+      "bytes": 5356,
+      "sha": "3275c71f96b3e24c"
+    },
+    {
+      "path": "img/e-26be.webp",
+      "bytes": 10372,
+      "sha": "18fe1105720cf0c7"
+    },
+    {
+      "path": "img/e-2b50.webp",
+      "bytes": 13164,
+      "sha": "6608c1c1185e0cf2"
+    },
+    {
+      "path": "img/t.webp",
+      "bytes": 22136,
+      "sha": "241be8d8f56cd375"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 44631,
+      "sha": "655274366c0c840d"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

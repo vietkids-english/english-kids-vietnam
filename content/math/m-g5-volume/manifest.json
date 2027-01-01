@@ -1,0 +1,139 @@
+{
+  "id": "m-g5-volume",
+  "strand": "C",
+  "level": "g5",
+  "title": "Volume",
+  "titleVi": "Thể tích",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "decimal-space-station",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g5-volume",
+  "bytes": 410839,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 622,
+      "sha": "2239aa4a46c67df6"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 57933,
+      "sha": "e967cf5e27779857"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 29133,
+      "sha": "d2cb58bc8d57b257"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 14349,
+      "sha": "f8a132a7f3649b98"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 13773,
+      "sha": "2c1fc9711cbcb6e0"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 10604,
+      "sha": "35e6cac0af3be093"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 12621,
+      "sha": "c06d9ddd03dbdd1b"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 16557,
+      "sha": "65a796e23004359d"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 39789,
+      "sha": "e4c3ada9a45a8309"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 29421,
+      "sha": "50456389f4d66eee"
+    },
+    {
+      "path": "audio/q-nu-3.mp3",
+      "bytes": 28845,
+      "sha": "0fdd40b5daf4798b"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 10701,
+      "sha": "687c9703737b03c8"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 17133,
+      "sha": "c27f31d2124b088e"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 13389,
+      "sha": "6715d5197f5700f3"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 29901,
+      "sha": "48b9294eac3a4633"
+    },
+    {
+      "path": "audio/w-cubic-centimetre.mp3",
+      "bytes": 13916,
+      "sha": "d2d2dc20de1563b0"
+    },
+    {
+      "path": "audio/w-cubic-metre.mp3",
+      "bytes": 12476,
+      "sha": "de086422293032f7"
+    },
+    {
+      "path": "audio/w-height.mp3",
+      "bytes": 9020,
+      "sha": "5f5c6c8fa0c49ea5"
+    },
+    {
+      "path": "audio/w-length.mp3",
+      "bytes": 9452,
+      "sha": "4507cd812b6d76ec"
+    },
+    {
+      "path": "audio/w-volume.mp3",
+      "bytes": 10604,
+      "sha": "d5540849ea185303"
+    },
+    {
+      "path": "audio/w-width.mp3",
+      "bytes": 9740,
+      "sha": "e94d776450d9d675"
+    },
+    {
+      "path": "img/e-1f4e6.webp",
+      "bytes": 6346,
+      "sha": "7dcd1aa05f7f000e"
+    },
+    {
+      "path": "img/e-1f9ca.webp",
+      "bytes": 8000,
+      "sha": "04bda7e68a7ae13f"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6514,
+      "sha": "69da4d3ec49b5274"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

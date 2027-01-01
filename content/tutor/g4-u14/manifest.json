@@ -1,0 +1,34 @@
+{
+  "id": "tutor-g4-u14",
+  "strand": "B",
+  "level": "g4",
+  "title": "Mr. Mia · Unit 14 · Daily activities",
+  "titleVi": "Thầy Mía · Lớp 4 Unit 14 · Hoạt động hằng ngày",
+  "version": "0.4.1",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Hội thoại rẽ nhánh, đố vui, truyện chọn nhánh và hát theo cho Thầy Mía 2.0 (chạy trong máy). Tự soạn.",
+  "bundle": "v",
+  "path": "tutor/g4-u14",
+  "bytes": 2537596,
+  "files": [
+    {
+      "path": "tutor.json",
+      "bytes": 37474,
+      "sha": "2814b0ef58e5881b"
+    },
+    {
+      "path": "v.bin",
+      "bytes": 2490684,
+      "sha": "c910aa3c586da7f4"
+    },
+    {
+      "path": "v.json",
+      "bytes": 9438,
+      "sha": "6d8c250f674bd71a"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

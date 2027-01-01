@@ -1,0 +1,82 @@
+[
+ {
+  "id": "hat",
+  "en": "hat",
+  "vi": "cái mũ",
+  "img": "img/e-1f452.webp",
+  "audio": "audio/w-hat.mp3",
+  "tags": [
+   "weather"
+  ]
+ },
+ {
+  "id": "coat",
+  "en": "coat",
+  "vi": "áo khoác",
+  "img": "img/e-1f9e5.webp",
+  "audio": "audio/w-coat.mp3",
+  "tags": [
+   "weather"
+  ]
+ },
+ {
+  "id": "t-shirt",
+  "en": "T-shirt",
+  "vi": "áo phông",
+  "img": "img/e-1f455.webp",
+  "audio": "audio/w-t-shirt.mp3",
+  "tags": [
+   "weather"
+  ]
+ },
+ {
+  "id": "shorts",
+  "en": "shorts",
+  "vi": "quần đùi",
+  "img": "img/e-1fa73.webp",
+  "audio": "audio/w-shorts.mp3",
+  "tags": [
+   "weather"
+  ]
+ },
+ {
+  "id": "dress",
+  "en": "dress",
+  "vi": "cái váy",
+  "img": "img/e-1f457.webp",
+  "audio": "audio/w-dress.mp3",
+  "tags": [
+   "weather"
+  ]
+ },
+ {
+  "id": "shoes",
+  "en": "shoes",
+  "vi": "đôi giày",
+  "img": "img/e-1f45f.webp",
+  "audio": "audio/w-shoes.mp3",
+  "tags": [
+   "weather"
+  ]
+ },
+ {
+  "id": "socks",
+  "en": "socks",
+  "vi": "đôi tất",
+  "img": "img/e-1f9e6.webp",
+  "audio": "audio/w-socks.mp3",
+  "tags": [
+   "weather"
+  ]
+ },
+ {
+  "id": "scarf",
+  "en": "scarf",
+  "vi": "khăn quàng cổ",
+  "img": "img/e-1f9e3.webp",
+  "audio": "audio/w-scarf.mp3",
+  "tags": [
+   "weather"
+  ]
+ }
+]

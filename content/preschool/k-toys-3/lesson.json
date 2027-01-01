@@ -1,0 +1,439 @@
+{
+ "id": "k-toys-3",
+ "strand": "A",
+ "level": "k",
+ "title": "Things that go",
+ "titleVi": "Xe cộ",
+ "emoji": "🚌",
+ "parentTip": "Bố mẹ chơi cùng con: khi đi đường, chỉ cho con \"bus, motorbike, taxi\". Hỏi \"What's this?\" khi thấy xe, thuyền, máy bay.",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-bus",
+     "type": "flashcard",
+     "word": "bus",
+     "vi": "xe buýt",
+     "img": "img/e-1f68c.webp",
+     "audio": "audio/w-bus.mp3"
+    },
+    {
+     "id": "fl-bike",
+     "type": "flashcard",
+     "word": "bike",
+     "vi": "xe đạp",
+     "img": "img/e-1f6b2.webp",
+     "audio": "audio/w-bike.mp3"
+    },
+    {
+     "id": "fl-motorbike",
+     "type": "flashcard",
+     "word": "motorbike",
+     "vi": "xe máy",
+     "img": "img/e-1f3cd.webp",
+     "audio": "audio/w-motorbike.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-bus.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f6b2.webp"
+      },
+      {
+       "img": "img/e-1f68c.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-taxi",
+     "type": "flashcard",
+     "word": "taxi",
+     "vi": "xe taxi",
+     "img": "img/e-1f695.webp",
+     "audio": "audio/w-taxi.mp3"
+    },
+    {
+     "id": "fl-truck",
+     "type": "flashcard",
+     "word": "truck",
+     "vi": "xe tải",
+     "img": "img/e-1f69a.webp",
+     "audio": "audio/w-truck.mp3"
+    },
+    {
+     "id": "fl-boat",
+     "type": "flashcard",
+     "word": "boat",
+     "vi": "con thuyền",
+     "img": "img/e-26f5.webp",
+     "audio": "audio/w-boat.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-taxi.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f69a.webp"
+      },
+      {
+       "img": "img/e-1f695.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-plane",
+     "type": "flashcard",
+     "word": "plane",
+     "vi": "máy bay",
+     "img": "img/e-2708.webp",
+     "audio": "audio/w-plane.mp3"
+    },
+    {
+     "id": "fl-helicopter",
+     "type": "flashcard",
+     "word": "helicopter",
+     "vi": "máy bay trực thăng",
+     "img": "img/e-1f681.webp",
+     "audio": "audio/w-helicopter.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "The bus is big.",
+     "audio": "audio/s1.mp3",
+     "img": "img/e-1f68c.webp"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I ride my bike.",
+     "audio": "audio/s2.mp3",
+     "img": "img/e-1f6b2.webp"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Daddy's motorbike!",
+     "audio": "audio/s3.mp3",
+     "img": "img/e-1f3cd.webp"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A plane in the sky!",
+     "audio": "audio/s4.mp3",
+     "img": "img/e-2708.webp"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Beep, beep! Taxi!",
+     "audio": "audio/s5.mp3",
+     "img": "img/e-1f695.webp"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "🚌",
+     "text": "The wheels on the bus go round and round!",
+     "audio": "audio/t1.mp3",
+     "move": "spin"
+    },
+    {
+     "id": "t-2",
+     "emoji": "✈️",
+     "text": "Fly like a plane!",
+     "audio": "audio/t2.mp3",
+     "move": "fly"
+    },
+    {
+     "id": "t-3",
+     "emoji": "🚲",
+     "text": "Ride your bike! Pedal, pedal!",
+     "audio": "audio/t3.mp3",
+     "move": "waddle"
+    },
+    {
+     "id": "t-4",
+     "emoji": "⛵",
+     "text": "Row the boat! Row, row!",
+     "audio": "audio/t4.mp3",
+     "move": "swim"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "choice",
+     "prompt": "Where is the motorbike?",
+     "promptVi": "Xe máy đâu?",
+     "audio": "audio/q-where.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f6b2.webp"
+      },
+      {
+       "img": "img/e-1f3cd.webp"
+      },
+      {
+       "img": "img/e-1f68c.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "pl-2",
+     "type": "sort",
+     "prompt": "Road or sky?",
+     "promptVi": "Đi trên đường hay bay trên trời?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "🛣️ road",
+      "☁️ sky"
+     ],
+     "items": [
+      {
+       "img": "img/e-1f68c.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-2708.webp",
+       "bin": 1
+      },
+      {
+       "img": "img/e-1f3cd.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f681.webp",
+       "bin": 1
+      }
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "count",
+     "prompt": "How many taxis?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "img/e-1f695.webp",
+     "n": 3,
+     "choices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "find",
+     "scene": "street",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "bus",
+       "img": "img/e-1f68c.webp",
+       "audio": "audio/w-bus.mp3",
+       "x": 300,
+       "y": 55,
+       "size": 80,
+       "ask": {
+        "text": "Find the bus!",
+        "audio": "audio/w-bus.mp3"
+       }
+      },
+      {
+       "word": "bike",
+       "img": "img/e-1f6b2.webp",
+       "audio": "audio/w-bike.mp3",
+       "x": 60,
+       "y": 168,
+       "size": 80,
+       "ask": {
+        "text": "Find the bike!",
+        "audio": "audio/w-bike.mp3"
+       }
+      },
+      {
+       "word": "motorbike",
+       "img": "img/e-1f3cd.webp",
+       "audio": "audio/w-motorbike.mp3",
+       "x": 180,
+       "y": 164,
+       "size": 80,
+       "ask": {
+        "text": "Find the motorbike!",
+        "audio": "audio/w-motorbike.mp3"
+       }
+      },
+      {
+       "word": "taxi",
+       "img": "img/e-1f695.webp",
+       "audio": "audio/w-taxi.mp3",
+       "x": 300,
+       "y": 168,
+       "size": 80,
+       "ask": {
+        "text": "Find the taxi!",
+        "audio": "audio/w-taxi.mp3"
+       }
+      },
+      {
+       "word": "truck",
+       "img": "img/e-1f69a.webp",
+       "audio": "audio/w-truck.mp3",
+       "x": 75,
+       "y": 272,
+       "size": 80,
+       "ask": {
+        "text": "Find the truck!",
+        "audio": "audio/w-truck.mp3"
+       }
+      },
+      {
+       "word": "boat",
+       "img": "img/e-26f5.webp",
+       "audio": "audio/w-boat.mp3",
+       "x": 200,
+       "y": 272,
+       "size": 80,
+       "ask": {
+        "text": "Find the boat!",
+        "audio": "audio/w-boat.mp3"
+       }
+      },
+      {
+       "word": "plane",
+       "img": "img/e-2708.webp",
+       "audio": "audio/w-plane.mp3",
+       "x": 312,
+       "y": 282,
+       "size": 80,
+       "ask": {
+        "text": "Find the plane!",
+        "audio": "audio/w-plane.mp3"
+       }
+      },
+      {
+       "word": "helicopter",
+       "img": "img/e-1f681.webp",
+       "audio": "audio/w-helicopter.mp3",
+       "x": 60,
+       "y": 380,
+       "size": 80,
+       "ask": {
+        "text": "Find the helicopter!",
+        "audio": "audio/w-helicopter.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "listen",
+     "audio": "audio/w-bike.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f69a.webp"
+      },
+      {
+       "img": "img/e-1f6b2.webp"
+      },
+      {
+       "img": "img/e-26f5.webp"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "A big truck.",
+     "promptVi": "Một chiếc xe tải to.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f69a.webp"
+      },
+      {
+       "img": "img/e-1f695.webp"
+      },
+      {
+       "img": "img/e-1f6b2.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "I see a boat.",
+     "promptVi": "Con thấy một con thuyền.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f68c.webp"
+      },
+      {
+       "img": "img/e-1f69a.webp"
+      },
+      {
+       "img": "img/e-26f5.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I like planes.",
+     "promptVi": "Con thích máy bay.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I",
+      "like",
+      "planes ✈️"
+     ]
+    }
+   ]
+  }
+ ]
+}

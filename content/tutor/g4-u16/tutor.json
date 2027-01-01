@@ -1,0 +1,1645 @@
+{
+ "id": "g4-u16",
+ "lesson": "g4-u16-weather",
+ "title": "Weather",
+ "titleVi": "Thời tiết",
+ "topic": "the weather",
+ "topicVi": "thời tiết",
+ "unitActs": [
+  "sunny",
+  "rainy",
+  "cloudy",
+  "windy",
+  "stormy",
+  "snowy",
+  "hot",
+  "cold",
+  "warm",
+  "cool",
+  "foggy",
+  "umbrella",
+  "raincoat",
+  "boots",
+  "scarf",
+  "gloves",
+  "sun_hat",
+  "thermometer",
+  "rainbow",
+  "snowman",
+  "lightning",
+  "ice",
+  "raindrop",
+  "bakery",
+  "bookshop",
+  "water_park",
+  "supermarket",
+  "sun",
+  "rain",
+  "wind",
+  "snow"
+ ],
+ "acts": [
+  {
+   "id": "sunny",
+   "say": "sunny",
+   "vi": "nắng",
+   "emoji": "☀️",
+   "cat": "w",
+   "kw": [
+    "sunny"
+   ],
+   "c": "Sunny days are bright.",
+   "cVi": "Ngày nắng thì sáng sủa.",
+   "q": "Do you like sunny days?",
+   "qVi": "Em có thích ngày nắng không?",
+   "yes": "Nice! Wear a hat outside.",
+   "yesVi": "Hay đấy! Ra ngoài em đội mũ nhé.",
+   "no": "That is OK. Shade is nice.",
+   "noVi": "Không sao. Bóng râm cũng dễ chịu.",
+   "what": "with a lot of sunshine",
+   "whatVi": "có nhiều ánh nắng"
+  },
+  {
+   "id": "rainy",
+   "say": "rainy",
+   "vi": "mưa",
+   "emoji": "🌧️",
+   "cat": "w",
+   "kw": [
+    "rainy"
+   ],
+   "c": "Rainy days help plants grow.",
+   "cVi": "Ngày mưa giúp cây lớn lên.",
+   "q": "Do you like the sound of rain?",
+   "qVi": "Em có thích tiếng mưa không?",
+   "yes": "Me too! Listen: tap, tap, tap.",
+   "yesVi": "Thầy cũng vậy! Nghe này: tí tách, tí tách.",
+   "no": "That is OK. Rain can be loud.",
+   "noVi": "Không sao. Mưa có lúc ồn lắm.",
+   "what": "with a lot of rain",
+   "whatVi": "có nhiều mưa"
+  },
+  {
+   "id": "cloudy",
+   "say": "cloudy",
+   "vi": "nhiều mây",
+   "emoji": "☁️",
+   "cat": "w",
+   "kw": [
+    "cloudy"
+   ],
+   "c": "Cloudy skies look soft and gray.",
+   "cVi": "Trời nhiều mây trông xám và êm.",
+   "q": "Can you draw a cloud?",
+   "qVi": "Em vẽ được đám mây không?",
+   "yes": "Great! Make it big and soft.",
+   "yesVi": "Tuyệt! Em vẽ to và mềm nhé.",
+   "no": "Try it. Draw some round lines.",
+   "noVi": "Em thử đi. Vẽ vài nét tròn nhé.",
+   "what": "with many clouds in the sky",
+   "whatVi": "bầu trời có nhiều mây"
+  },
+  {
+   "id": "windy",
+   "say": "windy",
+   "vi": "có gió",
+   "emoji": "🌬️",
+   "cat": "w",
+   "kw": [
+    "windy"
+   ],
+   "c": "Windy days are good for kites.",
+   "cVi": "Ngày có gió hợp để thả diều.",
+   "q": "Do you like flying kites?",
+   "qVi": "Em có thích thả diều không?",
+   "yes": "Fun! Fly it far from wires.",
+   "yesVi": "Vui quá! Em thả xa dây điện nhé.",
+   "no": "That is OK. Feel the wind.",
+   "noVi": "Không sao. Em cảm nhận làn gió nhé.",
+   "what": "with a lot of wind",
+   "whatVi": "có nhiều gió"
+  },
+  {
+   "id": "stormy",
+   "say": "stormy",
+   "vi": "có bão",
+   "emoji": "⛈️",
+   "cat": "w",
+   "kw": [
+    "stormy"
+   ],
+   "c": "On stormy days, stay inside.",
+   "cVi": "Ngày có bão, em ở trong nhà nhé.",
+   "what": "with strong wind and heavy rain",
+   "whatVi": "có gió mạnh và mưa to"
+  },
+  {
+   "id": "snowy",
+   "say": "snowy",
+   "vi": "có tuyết",
+   "emoji": "🌨️",
+   "cat": "w",
+   "kw": [
+    "snowy"
+   ],
+   "c": "Snowy places are white and cold.",
+   "cVi": "Nơi có tuyết trắng xóa và lạnh.",
+   "q": "Do you want to see snow?",
+   "qVi": "Em có muốn ngắm tuyết không?",
+   "yes": "Look at snow pictures in books.",
+   "yesVi": "Em xem hình tuyết trong sách nhé.",
+   "no": "That is OK. Warm days are nice.",
+   "noVi": "Không sao. Ngày ấm cũng thích.",
+   "what": "with a lot of snow",
+   "whatVi": "có nhiều tuyết"
+  },
+  {
+   "id": "hot",
+   "say": "hot",
+   "vi": "nóng",
+   "emoji": "🥵",
+   "cat": "w",
+   "kw": [
+    "hot"
+   ],
+   "c": "On hot days, drink water.",
+   "cVi": "Ngày nóng, em nhớ uống nước nhé.",
+   "q": "Are you hot now?",
+   "qVi": "Bây giờ em có nóng không?",
+   "yes": "Drink some water and rest.",
+   "yesVi": "Em uống nước và nghỉ một chút nhé.",
+   "no": "Good. Stay cool and happy.",
+   "noVi": "Tốt. Em cứ mát mẻ, vui vẻ nhé.",
+   "what": "very warm",
+   "whatVi": "rất ấm, oi bức"
+  },
+  {
+   "id": "cold",
+   "say": "cold",
+   "vi": "lạnh",
+   "emoji": "🥶",
+   "cat": "w",
+   "kw": [
+    "cold"
+   ],
+   "c": "On cold days, wear warm clothes.",
+   "cVi": "Ngày lạnh, em mặc ấm nhé.",
+   "q": "Are you cold now?",
+   "qVi": "Bây giờ em có lạnh không?",
+   "yes": "Put on something warm, please.",
+   "yesVi": "Em mặc thêm đồ ấm nhé.",
+   "no": "Good. Stay warm and well.",
+   "noVi": "Tốt. Em giữ ấm và khỏe nhé.",
+   "what": "not warm at all",
+   "whatVi": "không ấm chút nào"
+  },
+  {
+   "id": "warm",
+   "say": "warm",
+   "vi": "ấm áp",
+   "emoji": "🌤️",
+   "cat": "w",
+   "kw": [
+    "warm"
+   ],
+   "c": "Warm days feel very nice.",
+   "cVi": "Ngày ấm áp thật dễ chịu.",
+   "what": "a little hot and nice",
+   "whatVi": "hơi nóng và dễ chịu"
+  },
+  {
+   "id": "cool",
+   "say": "cool",
+   "vi": "mát mẻ",
+   "emoji": "🍃",
+   "cat": "w",
+   "kw": [
+    "cool"
+   ],
+   "c": "Cool weather is good for walking.",
+   "cVi": "Trời mát hợp để đi bộ.",
+   "what": "a little cold and nice",
+   "whatVi": "hơi lạnh và dễ chịu"
+  },
+  {
+   "id": "foggy",
+   "say": "foggy",
+   "vi": "có sương mù",
+   "emoji": "🌫️",
+   "cat": "w",
+   "kw": [
+    "foggy",
+    "fog"
+   ],
+   "c": "In foggy weather, walk carefully.",
+   "cVi": "Trời sương mù, em đi cẩn thận nhé.",
+   "what": "with low clouds near the ground",
+   "whatVi": "có mây thấp gần mặt đất"
+  },
+  {
+   "id": "umbrella",
+   "say": "an umbrella",
+   "vi": "cái ô",
+   "emoji": "☂️",
+   "cat": "thing",
+   "kw": [
+    "umbrella*"
+   ],
+   "c": "An umbrella keeps your head dry.",
+   "cVi": "Cái ô giữ cho đầu em khô.",
+   "q": "Do you have an umbrella?",
+   "qVi": "Em có ô không?",
+   "yes": "Good! Take it on rainy days.",
+   "yesVi": "Tốt! Ngày mưa em mang theo nhé.",
+   "no": "That is OK. Wait inside.",
+   "noVi": "Không sao. Em chờ trong nhà nhé.",
+   "what": "a thing you hold in rain",
+   "whatVi": "vật em cầm khi trời mưa"
+  },
+  {
+   "id": "raincoat",
+   "say": "a raincoat",
+   "vi": "áo mưa",
+   "emoji": "🧥",
+   "cat": "thing",
+   "kw": [
+    "raincoat*",
+    "rain coat*"
+   ],
+   "c": "A raincoat keeps your body dry.",
+   "cVi": "Áo mưa giữ cho người em khô.",
+   "q": "Do you like bright raincoats?",
+   "qVi": "Em có thích áo mưa màu sáng không?",
+   "yes": "Nice! Bright colors are easy to see.",
+   "yesVi": "Hay đấy! Màu sáng thì dễ thấy.",
+   "no": "That is OK. Staying dry matters.",
+   "noVi": "Không sao. Khô ráo mới quan trọng.",
+   "what": "a coat for rainy days",
+   "whatVi": "áo mặc ngày mưa"
+  },
+  {
+   "id": "boots",
+   "say": "boots",
+   "vi": "đôi ủng",
+   "emoji": "👢",
+   "cat": "thing",
+   "kw": [
+    "boots",
+    "boot"
+   ],
+   "c": "Boots keep your feet dry.",
+   "cVi": "Đôi ủng giữ chân em khô.",
+   "what": "strong shoes that cover your feet",
+   "whatVi": "giày chắc che kín bàn chân"
+  },
+  {
+   "id": "scarf",
+   "say": "a scarf",
+   "vi": "khăn quàng",
+   "emoji": "🧣",
+   "cat": "thing",
+   "kw": [
+    "scarf",
+    "scarves"
+   ],
+   "c": "A scarf keeps your neck warm.",
+   "cVi": "Khăn quàng giữ ấm cổ.",
+   "what": "a long cloth for your neck",
+   "whatVi": "mảnh vải dài quàng cổ"
+  },
+  {
+   "id": "gloves",
+   "say": "gloves",
+   "vi": "găng tay",
+   "emoji": "🧤",
+   "cat": "thing",
+   "kw": [
+    "glove*"
+   ],
+   "c": "Gloves keep your hands warm.",
+   "cVi": "Găng tay giữ ấm bàn tay.",
+   "what": "warm things for your hands",
+   "whatVi": "đồ giữ ấm cho bàn tay"
+  },
+  {
+   "id": "sun_hat",
+   "say": "a sun hat",
+   "vi": "mũ che nắng",
+   "emoji": "👒",
+   "cat": "thing",
+   "kw": [
+    "sun hat*",
+    "hat",
+    "hats"
+   ],
+   "c": "A sun hat makes nice shade.",
+   "cVi": "Mũ che nắng tạo bóng râm mát.",
+   "q": "Do you wear a hat outside?",
+   "qVi": "Ra ngoài em có đội mũ không?",
+   "yes": "Well done! It helps a lot.",
+   "yesVi": "Giỏi lắm! Nó giúp ích nhiều đấy.",
+   "no": "Try it on sunny days.",
+   "noVi": "Ngày nắng em thử đội nhé.",
+   "what": "a hat for sunny days",
+   "whatVi": "mũ đội ngày nắng"
+  },
+  {
+   "id": "thermometer",
+   "say": "a thermometer",
+   "vi": "nhiệt kế",
+   "emoji": "🌡️",
+   "cat": "see",
+   "kw": [
+    "thermometer*"
+   ],
+   "c": "A thermometer shows hot or cold.",
+   "cVi": "Nhiệt kế cho biết nóng hay lạnh.",
+   "what": "a tool that shows how warm",
+   "whatVi": "dụng cụ cho biết độ nóng"
+  },
+  {
+   "id": "rainbow",
+   "say": "a rainbow",
+   "vi": "cầu vồng",
+   "emoji": "🌈",
+   "cat": "see",
+   "kw": [
+    "rainbow*"
+   ],
+   "c": "A rainbow has many pretty colors.",
+   "cVi": "Cầu vồng có nhiều màu đẹp.",
+   "q": "Do you like rainbows?",
+   "qVi": "Em có thích cầu vồng không?",
+   "yes": "Me too! Look for one after rain.",
+   "yesVi": "Thầy cũng vậy! Sau mưa em tìm nhé.",
+   "no": "That is OK. Skies are still nice.",
+   "noVi": "Không sao. Bầu trời vẫn đẹp mà.",
+   "what": "colors in the sky after rain",
+   "whatVi": "dải màu trên trời sau mưa"
+  },
+  {
+   "id": "snowman",
+   "say": "a snowman",
+   "vi": "người tuyết",
+   "emoji": "⛄",
+   "cat": "see",
+   "kw": [
+    "snowman",
+    "snowmen",
+    "snow man"
+   ],
+   "c": "A snowman is made of snow.",
+   "cVi": "Người tuyết làm bằng tuyết.",
+   "q": "Can you draw a snowman?",
+   "qVi": "Em vẽ được người tuyết không?",
+   "yes": "Great! Give it a happy face.",
+   "yesVi": "Tuyệt! Em vẽ mặt cười cho nó nhé.",
+   "no": "Start with two big circles.",
+   "noVi": "Em bắt đầu với hai hình tròn to nhé.",
+   "what": "a man shape made of snow",
+   "whatVi": "hình người làm bằng tuyết"
+  },
+  {
+   "id": "lightning",
+   "say": "lightning",
+   "vi": "tia chớp",
+   "emoji": "⚡",
+   "cat": "see",
+   "kw": [
+    "lightning"
+   ],
+   "c": "Lightning is dangerous. Stay inside.",
+   "cVi": "Sét rất nguy hiểm. Ở trong nhà nhé.",
+   "what": "a bright flash in a storm",
+   "whatVi": "ánh chớp sáng trong cơn bão"
+  },
+  {
+   "id": "ice",
+   "say": "ice",
+   "vi": "băng đá",
+   "emoji": "🧊",
+   "cat": "see",
+   "kw": [
+    "ice"
+   ],
+   "c": "Ice is very cold and hard.",
+   "cVi": "Nước đá rất lạnh và cứng.",
+   "what": "very cold, hard water",
+   "whatVi": "nước đông cứng, rất lạnh"
+  },
+  {
+   "id": "raindrop",
+   "say": "a raindrop",
+   "vi": "giọt mưa",
+   "emoji": "💧",
+   "cat": "see",
+   "kw": [
+    "raindrop*",
+    "rain drop*"
+   ],
+   "c": "A raindrop is a tiny bit of water.",
+   "cVi": "Giọt mưa là chút nước nhỏ xíu.",
+   "what": "one small drop of rain",
+   "whatVi": "một giọt mưa nhỏ"
+  },
+  {
+   "id": "bakery",
+   "say": "the bakery",
+   "vi": "tiệm bánh",
+   "emoji": "🥖",
+   "cat": "go",
+   "kw": [
+    "bakery"
+   ],
+   "c": "The bakery smells very good.",
+   "cVi": "Tiệm bánh thơm lắm.",
+   "what": "a shop with bread and cakes",
+   "whatVi": "cửa hàng bán bánh"
+  },
+  {
+   "id": "bookshop",
+   "say": "the bookshop",
+   "vi": "hiệu sách",
+   "emoji": "📚",
+   "cat": "go",
+   "kw": [
+    "bookshop*",
+    "bookstore*",
+    "book shop*"
+   ],
+   "c": "The bookshop has many books.",
+   "cVi": "Hiệu sách có rất nhiều sách.",
+   "what": "a shop with books",
+   "whatVi": "cửa hàng bán sách"
+  },
+  {
+   "id": "water_park",
+   "say": "the water park",
+   "vi": "công viên nước",
+   "emoji": "🛝",
+   "cat": "go",
+   "kw": [
+    "water park*"
+   ],
+   "c": "At the water park, stay with adults.",
+   "cVi": "Ở công viên nước, ở cạnh người lớn.",
+   "what": "a place to play in water",
+   "whatVi": "nơi vui chơi dưới nước"
+  },
+  {
+   "id": "supermarket",
+   "say": "the supermarket",
+   "vi": "siêu thị",
+   "emoji": "🛒",
+   "cat": "go",
+   "kw": [
+    "supermarket*"
+   ],
+   "c": "The supermarket sells many things.",
+   "cVi": "Siêu thị bán rất nhiều thứ.",
+   "what": "a very big shop",
+   "whatVi": "cửa hàng rất to"
+  },
+  {
+   "id": "sun",
+   "say": "the sun",
+   "vi": "mặt trời",
+   "emoji": "🌞",
+   "cat": "sky",
+   "kw": [
+    "sun"
+   ],
+   "c": "The sun gives us light.",
+   "cVi": "Mặt trời cho ta ánh sáng.",
+   "what": "the bright star in our day",
+   "whatVi": "ngôi sao sáng ban ngày"
+  },
+  {
+   "id": "rain",
+   "say": "the rain",
+   "vi": "cơn mưa",
+   "emoji": "☔",
+   "cat": "sky",
+   "kw": [
+    "rain",
+    "rains",
+    "raining"
+   ],
+   "c": "Rain gives water to plants.",
+   "cVi": "Mưa đem nước cho cây cối.",
+   "what": "water falling from clouds",
+   "whatVi": "nước rơi từ mây"
+  },
+  {
+   "id": "wind",
+   "say": "the wind",
+   "vi": "gió",
+   "emoji": "💨",
+   "cat": "sky",
+   "kw": [
+    "wind"
+   ],
+   "c": "The wind moves the leaves.",
+   "cVi": "Gió làm lá cây lay động.",
+   "what": "moving air",
+   "whatVi": "không khí chuyển động"
+  },
+  {
+   "id": "snow",
+   "say": "the snow",
+   "vi": "tuyết",
+   "emoji": "❄️",
+   "cat": "sky",
+   "kw": [
+    "snow",
+    "snows",
+    "snowing",
+    "snowflake*"
+   ],
+   "c": "Snow is white and very cold.",
+   "cVi": "Tuyết trắng và rất lạnh.",
+   "what": "soft white ice from the sky",
+   "whatVi": "băng trắng mềm rơi từ trời"
+  }
+ ],
+ "cats": {},
+ "beats": [
+  {
+   "id": "today",
+   "q": [
+    {
+     "en": "What is the weather like today?",
+     "vi": "Hôm nay thời tiết thế nào?"
+    },
+    {
+     "en": "Look outside. What is the weather like?",
+     "vi": "Nhìn ra ngoài. Thời tiết thế nào?"
+    }
+   ],
+   "hint": "It is ___.",
+   "cat": "w",
+   "say": "It is {a}.",
+   "you": {
+    "en": "The weather was {a}.",
+    "vi": "trời {a}."
+   },
+   "open": [
+    "it is",
+    "today it is",
+    "the weather is"
+   ],
+   "any": {
+    "en": "Thank you for telling me!",
+    "vi": "Cảm ơn em đã kể cho thầy!"
+   }
+  },
+  {
+   "id": "like",
+   "q": [
+    {
+     "en": "What weather do you like?",
+     "vi": "Em thích thời tiết nào?"
+    },
+    {
+     "en": "Tell me. What weather do you like?",
+     "vi": "Kể thầy nghe. Em thích thời tiết nào?"
+    }
+   ],
+   "hint": "I like ___ weather.",
+   "cat": "w",
+   "say": "I like {a} weather.",
+   "you": {
+    "en": "You like {a} weather.",
+    "vi": "em thích trời {a}."
+   },
+   "open": [
+    "i like",
+    "i love",
+    "my favorite"
+   ],
+   "any": {
+    "en": "I see. Thank you!",
+    "vi": "Thầy hiểu rồi. Cảm ơn em!"
+   }
+  },
+  {
+   "id": "take",
+   "q": [
+    {
+     "en": "What do you wear or take outside?",
+     "vi": "Ra ngoài em mặc hay mang gì?"
+    },
+    {
+     "en": "The weather can change. What do you take?",
+     "vi": "Trời có thể đổi. Em mang theo gì?"
+    }
+   ],
+   "hint": "I take ___.",
+   "cat": "thing",
+   "say": "I take {a}.",
+   "you": {
+    "en": "You take {a}.",
+    "vi": "em mang theo {a}."
+   },
+   "open": [
+    "i take",
+    "i wear",
+    "i have",
+    "i bring"
+   ],
+   "any": {
+    "en": "Thank you. Stay safe outside.",
+    "vi": "Cảm ơn em. Ra ngoài nhớ an toàn nhé."
+   }
+  },
+  {
+   "id": "yesterday",
+   "q": [
+    {
+     "en": "What was the weather like yesterday?",
+     "vi": "Hôm qua thời tiết thế nào?"
+    },
+    {
+     "en": "Think about yesterday. What was it like?",
+     "vi": "Nghĩ về hôm qua. Trời thế nào?"
+    }
+   ],
+   "past": true,
+   "hint": "It was ___.",
+   "cat": "w",
+   "say": "It was {a}.",
+   "you": {
+    "en": "Yesterday was {a}.",
+    "vi": "hôm qua trời {a}."
+   },
+   "open": [
+    "it was",
+    "yesterday it was",
+    "yesterday was",
+    "the weather was"
+   ],
+   "any": {
+    "en": "Thank you for remembering!",
+    "vi": "Cảm ơn em đã nhớ lại!"
+   }
+  },
+  {
+   "id": "hotday",
+   "q": [
+    {
+     "en": "What do you do on a hot day?",
+     "vi": "Ngày nóng em làm gì?"
+    },
+    {
+     "en": "It is very hot. What do you do?",
+     "vi": "Trời nóng quá. Em làm gì?"
+    }
+   ],
+   "hint": "I ___.",
+   "opts": [
+    {
+     "en": "I drink water.",
+     "vi": "Em uống nước.",
+     "emoji": "🥤",
+     "kw": [
+      "drink*"
+     ],
+     "r": {
+      "en": "Great! Water is good for you.",
+      "vi": "Tuyệt! Uống nước tốt cho em."
+     }
+    },
+    {
+     "en": "I swim with an adult.",
+     "vi": "Em đi bơi cùng người lớn.",
+     "emoji": "🏊",
+     "kw": [
+      "swim*"
+     ],
+     "r": {
+      "en": "Good! Always swim with an adult.",
+      "vi": "Giỏi! Luôn bơi cùng người lớn nhé."
+     }
+    },
+    {
+     "en": "I stay in the shade.",
+     "vi": "Em ở trong bóng râm.",
+     "emoji": "🌳",
+     "kw": [
+      "shade",
+      "tree",
+      "trees"
+     ],
+     "r": {
+      "en": "Smart! Shade keeps you cool.",
+      "vi": "Khôn đấy! Bóng râm giúp em mát."
+     }
+    },
+    {
+     "en": "I eat ice cream.",
+     "vi": "Em ăn kem.",
+     "emoji": "🍦",
+     "kw": [
+      "ice cream"
+     ],
+     "r": {
+      "en": "Yum! A cold treat.",
+      "vi": "Ngon quá! Một món mát lạnh."
+     }
+    }
+   ],
+   "open": [
+    "i",
+    "we"
+   ],
+   "any": {
+    "en": "Thank you. Drink water, too.",
+    "vi": "Cảm ơn em. Nhớ uống nước nhé."
+   }
+  },
+  {
+   "id": "trip",
+   "q": [
+    {
+     "en": "Do you want to go to the bookshop?",
+     "vi": "Em có muốn đi hiệu sách không?"
+    },
+    {
+     "en": "Pretend! Want to visit the bookshop?",
+     "vi": "Mình giả vờ nhé! Em đi hiệu sách không?"
+    }
+   ],
+   "hint": "Great! Let's go. / Sorry, I can't.",
+   "opts": [
+    {
+     "en": "Great! Let's go.",
+     "vi": "Hay quá! Mình đi thôi.",
+     "emoji": "🚶",
+     "kw": [
+      "yes",
+      "great",
+      "let us go",
+      "sure",
+      "ok"
+     ],
+     "r": {
+      "en": "Let's go! Take an umbrella, too.",
+      "vi": "Đi thôi! Mang theo ô nữa nhé."
+     },
+     "next": "shop"
+    },
+    {
+     "en": "Sorry, I can't.",
+     "vi": "Xin lỗi, em không đi được.",
+     "emoji": "🙅",
+     "kw": [
+      "no",
+      "sorry",
+      "can not",
+      "cannot"
+     ],
+     "r": {
+      "en": "That is OK. Maybe another day.",
+      "vi": "Không sao. Để hôm khác nhé."
+     }
+    }
+   ],
+   "open": [
+    "yes",
+    "no",
+    "sorry",
+    "great",
+    "i want",
+    "i can"
+   ],
+   "any": {
+    "en": "OK. Thank you for your answer.",
+    "vi": "Được rồi. Cảm ơn em đã trả lời."
+   }
+  },
+  {
+   "id": "shop",
+   "q": [
+    {
+     "en": "What do you see in the bookshop?",
+     "vi": "Trong hiệu sách em thấy gì?"
+    }
+   ],
+   "sub": true,
+   "hint": "I see ___.",
+   "opts": [
+    {
+     "en": "I see many books.",
+     "vi": "Em thấy nhiều sách.",
+     "emoji": "📚",
+     "kw": [
+      "book",
+      "books"
+     ],
+     "r": {
+      "en": "Books can tell us about weather.",
+      "vi": "Sách kể ta nghe về thời tiết."
+     }
+    },
+    {
+     "en": "I see pens.",
+     "vi": "Em thấy bút.",
+     "emoji": "🖊️",
+     "kw": [
+      "pen",
+      "pens",
+      "pencil*"
+     ],
+     "r": {
+      "en": "You can draw clouds with them.",
+      "vi": "Em dùng chúng vẽ mây được đấy."
+     }
+    },
+    {
+     "en": "I see a map.",
+     "vi": "Em thấy bản đồ.",
+     "emoji": "🗺️",
+     "kw": [
+      "map*"
+     ],
+     "r": {
+      "en": "A map shows many places.",
+      "vi": "Bản đồ chỉ nhiều nơi."
+     }
+    }
+   ],
+   "open": [
+    "i see",
+    "i can see",
+    "there is",
+    "there are"
+   ],
+   "any": {
+    "en": "Nice pretend trip. Thank you!",
+    "vi": "Chuyến đi tưởng tượng vui quá. Cảm ơn em!"
+   }
+  },
+  {
+   "id": "storm",
+   "q": [
+    {
+     "en": "What do you do in a storm?",
+     "vi": "Khi có bão em làm gì?"
+    },
+    {
+     "en": "A storm is coming. What do you do?",
+     "vi": "Sắp có bão. Em làm gì?"
+    }
+   ],
+   "hint": "I ___.",
+   "opts": [
+    {
+     "en": "I stay at home.",
+     "vi": "Em ở trong nhà.",
+     "emoji": "🏠",
+     "kw": [
+      "stay",
+      "home",
+      "inside"
+     ],
+     "r": {
+      "en": "Good. Stay near an adult.",
+      "vi": "Đúng rồi. Ở gần người lớn nhé."
+     }
+    },
+    {
+     "en": "I close the door.",
+     "vi": "Em đóng cửa.",
+     "emoji": "🚪",
+     "kw": [
+      "close*",
+      "door",
+      "window*"
+     ],
+     "r": {
+      "en": "Good. Ask an adult to help.",
+      "vi": "Tốt. Nhờ người lớn giúp nữa nhé."
+     }
+    },
+    {
+     "en": "I read a book.",
+     "vi": "Em đọc sách.",
+     "emoji": "📖",
+     "kw": [
+      "read*",
+      "book"
+     ],
+     "r": {
+      "en": "A calm idea. Stay inside.",
+      "vi": "Ý hay và bình tĩnh. Ở trong nhà nhé."
+     }
+    }
+   ],
+   "open": [
+    "i",
+    "we"
+   ],
+   "any": {
+    "en": "Stay inside, not under a tree.",
+    "vi": "Hãy ở trong nhà, đừng đứng dưới cây."
+   }
+  },
+  {
+   "id": "tell",
+   "q": [
+    {
+     "en": "Tell me about the weather today.",
+     "vi": "Kể thầy nghe thời tiết hôm nay."
+    },
+    {
+     "en": "Say two sentences about the weather.",
+     "vi": "Nói hai câu về thời tiết."
+    }
+   ],
+   "hint": "It is ___ today. I see the sky.",
+   "cat": "w",
+   "say": "It is {a} today. I see the sky.",
+   "you": {
+    "en": "The weather was {a}.",
+    "vi": "trời {a}."
+   },
+   "open": [
+    "it is",
+    "today it is",
+    "the weather is"
+   ],
+   "any": {
+    "en": "Thank you! You told me well.",
+    "vi": "Cảm ơn em! Em kể hay lắm."
+   }
+  }
+ ],
+ "askme": [
+  "What weather do you like?",
+  "Do you like rain?",
+  "Why do we see a rainbow?",
+  "What do you do in a storm?",
+  "What do you wear when it is cold?"
+ ],
+ "faq": [
+  {
+   "q": [
+    "how are you",
+    "how are you today",
+    "are you ok"
+   ],
+   "a": "I am great, thank you! I am happy to talk with you.|Thầy khỏe, cảm ơn em! Thầy vui vì được nói chuyện với em."
+  },
+  {
+   "q": [
+    "what is your name",
+    "who are you"
+   ],
+   "a": "I am Mr. Mia, your English teacher in this app.|Thầy là thầy Mía, thầy dạy tiếng Anh trong app này."
+  },
+  {
+   "q": [
+    "how old are you"
+   ],
+   "a": "I am as old as this app. Ha ha!|Thầy bằng tuổi app này. Ha ha!"
+  },
+  {
+   "q": [
+    "are you a robot",
+    "are you real",
+    "are you a real person",
+    "are you human"
+   ],
+   "a": "I am not a real person. I am a teacher inside this app.|Thầy không phải người thật. Thầy là thầy giáo ở trong app này."
+  },
+  {
+   "q": [
+    "do you like me",
+    "do you love me"
+   ],
+   "a": "I like talking with you. You try hard!|Thầy thích nói chuyện với em. Em rất cố gắng!"
+  },
+  {
+   "q": [
+    "when is your birthday"
+   ],
+   "a": "My birthday is the first day we talk. Today is a good day!|Sinh nhật thầy là ngày đầu tiên mình nói chuyện. Hôm nay cũng là ngày vui!"
+  },
+  {
+   "q": [
+    "can you see me",
+    "do you see me"
+   ],
+   "a": "No, I cannot see you. I only hear your words.|Không, thầy không nhìn thấy em. Thầy chỉ nghe lời em nói."
+  },
+  {
+   "q": [
+    "where are you",
+    "where do you live"
+   ],
+   "a": "I live inside this app. It is a small home!|Thầy sống trong app này. Ngôi nhà nhỏ xíu!"
+  },
+  {
+   "q": [
+    "what do you like",
+    "what do you like doing"
+   ],
+   "a": "I like good questions, like yours!|Thầy thích những câu hỏi hay, như câu của em!"
+  },
+  {
+   "q": [
+    "what weather do you like",
+    "what is your favorite weather"
+   ],
+   "a": "I like cool days. They feel nice.|Thầy thích ngày mát. Dễ chịu lắm."
+  },
+  {
+   "q": [
+    "do you like rain",
+    "do you like rainy days"
+   ],
+   "a": "Yes. Rain helps the plants.|Có. Mưa giúp cây cối."
+  },
+  {
+   "q": [
+    "why do we see a rainbow",
+    "how is a rainbow made"
+   ],
+   "a": "Sunlight shines through tiny water drops.|Ánh nắng xuyên qua những giọt nước nhỏ."
+  },
+  {
+   "q": [
+    "what do you do in a storm"
+   ],
+   "a": "Stay inside with an adult. Stay calm.|Ở trong nhà với người lớn. Bình tĩnh nhé."
+  },
+  {
+   "q": [
+    "what do you wear when it is cold"
+   ],
+   "a": "A warm coat, a scarf and gloves.|Áo ấm, khăn quàng và găng tay."
+  },
+  {
+   "q": [
+    "how many colors does a rainbow have"
+   ],
+   "a": "We often say seven colors.|Người ta thường nói bảy màu."
+  },
+  {
+   "q": [
+    "is it snowy in vietnam",
+    "does it snow in vietnam"
+   ],
+   "a": "Snow is very rare in Vietnam.|Ở Việt Nam rất hiếm khi có tuyết."
+  }
+ ],
+ "riddleText": {
+  "ask": {
+   "en": "Listen and guess the word!",
+   "vi": "Nghe rồi đoán từ nhé!"
+  },
+  "chip": "The word is \"{a}\".",
+  "hint": "The word is \"___\"."
+ },
+ "riddles": [
+  {
+   "a": "rainbow",
+   "clues": [
+    {
+     "en": "Look up to see me.",
+     "vi": "Ngước lên là thấy."
+    },
+    {
+     "en": "I often come after rain.",
+     "vi": "Thường đến sau mưa."
+    },
+    {
+     "en": "I have many colors in the sky.",
+     "vi": "Có nhiều màu trên trời."
+    }
+   ]
+  },
+  {
+   "a": "thermometer",
+   "clues": [
+    {
+     "en": "I am a small tool.",
+     "vi": "Là một dụng cụ nhỏ."
+    },
+    {
+     "en": "I have many numbers.",
+     "vi": "Có nhiều con số."
+    },
+    {
+     "en": "I show how warm or cold.",
+     "vi": "Cho biết ấm hay lạnh."
+    }
+   ]
+  },
+  {
+   "a": "umbrella",
+   "clues": [
+    {
+     "en": "I help on wet days.",
+     "vi": "Giúp ích ngày ướt át."
+    },
+    {
+     "en": "I can open and close.",
+     "vi": "Mở ra, gập lại được."
+    },
+    {
+     "en": "You hold me over your head.",
+     "vi": "Em cầm che trên đầu."
+    }
+   ]
+  },
+  {
+   "a": "raincoat",
+   "clues": [
+    {
+     "en": "I help on wet days.",
+     "vi": "Giúp ích ngày ướt át."
+    },
+    {
+     "en": "You can wear me.",
+     "vi": "Em mặc được."
+    },
+    {
+     "en": "I cover your body and arms.",
+     "vi": "Che người và tay em."
+    }
+   ]
+  },
+  {
+   "a": "boots",
+   "clues": [
+    {
+     "en": "You wear two of us.",
+     "vi": "Em mang cả đôi."
+    },
+    {
+     "en": "We are good in mud.",
+     "vi": "Đi bùn rất tốt."
+    },
+    {
+     "en": "We cover your feet and ankles.",
+     "vi": "Che bàn chân và cổ chân."
+    }
+   ]
+  },
+  {
+   "a": "gloves",
+   "clues": [
+    {
+     "en": "You wear two of us.",
+     "vi": "Em mang cả đôi."
+    },
+    {
+     "en": "We are good on cold days.",
+     "vi": "Hợp với ngày lạnh."
+    },
+    {
+     "en": "We keep your fingers warm.",
+     "vi": "Giữ ấm các ngón tay."
+    }
+   ]
+  },
+  {
+   "a": "scarf",
+   "clues": [
+    {
+     "en": "I am soft and long.",
+     "vi": "Mềm và dài."
+    },
+    {
+     "en": "I am good on cold days.",
+     "vi": "Hợp với ngày lạnh."
+    },
+    {
+     "en": "You wear me around your neck.",
+     "vi": "Em quàng quanh cổ."
+    }
+   ]
+  },
+  {
+   "a": "snowman",
+   "clues": [
+    {
+     "en": "I am white.",
+     "vi": "Màu trắng."
+    },
+    {
+     "en": "I often have a nose.",
+     "vi": "Thường có cái mũi."
+    },
+    {
+     "en": "Children make me from snow.",
+     "vi": "Trẻ con đắp bằng tuyết."
+    }
+   ]
+  },
+  {
+   "a": "lightning",
+   "clues": [
+    {
+     "en": "I come with dark clouds.",
+     "vi": "Đến cùng mây đen."
+    },
+    {
+     "en": "I am very, very fast.",
+     "vi": "Nhanh ơi là nhanh."
+    },
+    {
+     "en": "I am a flash in storms.",
+     "vi": "Là ánh chớp trong bão."
+    }
+   ]
+  },
+  {
+   "a": "ice",
+   "clues": [
+    {
+     "en": "I am very cold.",
+     "vi": "Rất lạnh."
+    },
+    {
+     "en": "You can see through me.",
+     "vi": "Nhìn xuyên qua được."
+    },
+    {
+     "en": "I am hard water.",
+     "vi": "Là nước cứng lại."
+    }
+   ]
+  },
+  {
+   "a": "foggy",
+   "clues": [
+    {
+     "en": "The air looks white.",
+     "vi": "Không khí trắng mờ."
+    },
+    {
+     "en": "You cannot see far.",
+     "vi": "Em không nhìn được xa."
+    },
+    {
+     "en": "A cloud is near the ground.",
+     "vi": "Mây sà gần mặt đất."
+    }
+   ]
+  },
+  {
+   "a": "windy",
+   "clues": [
+    {
+     "en": "Leaves dance today.",
+     "vi": "Lá cây nhảy múa."
+    },
+    {
+     "en": "Your hair flies.",
+     "vi": "Tóc em bay bay."
+    },
+    {
+     "en": "Kites fly high on these days.",
+     "vi": "Ngày này diều bay cao."
+    }
+   ]
+  }
+ ],
+ "song": {
+  "mp3": "audio/chant.mp3",
+  "lines": [
+   {
+    "en": "What's the weather like? What's the weather like?",
+    "vi": "Thời tiết thế nào? Thời tiết thế nào?"
+   },
+   {
+    "en": "It's sunny, it's sunny, let's ride a bike!",
+    "vi": "Trời nắng, trời nắng, mình đi đạp xe nào!"
+   },
+   {
+    "en": "What's the weather like? Look at the sky!",
+    "vi": "Thời tiết thế nào? Hãy nhìn lên trời!"
+   },
+   {
+    "en": "It's rainy, it's rainy, stay home and dry!",
+    "vi": "Trời mưa, trời mưa, ở nhà cho khô ráo!"
+   }
+  ]
+ },
+ "story": {
+  "title": "The Cloud Who Was Shy",
+  "titleVi": "Đám mây nhút nhát",
+  "start": "a",
+  "pages": {
+   "a": {
+    "img": "☁️🌾",
+    "lines": [
+     {
+      "en": "Puff is a small, shy cloud.",
+      "vi": "Puff là một đám mây nhỏ nhút nhát."
+     },
+     {
+      "en": "It lives over a farm and school.",
+      "vi": "Mây sống trên một nông trại và ngôi trường."
+     }
+    ],
+    "q": {
+     "en": "Does Puff visit the farm or school?",
+     "vi": "Puff ghé nông trại hay ngôi trường?"
+    },
+    "opts": [
+     {
+      "en": "Puff visits the farm.",
+      "vi": "Puff ghé nông trại.",
+      "emoji": "🌾",
+      "kw": [
+       "farm*"
+      ],
+      "to": "b"
+     },
+     {
+      "en": "Puff visits the school.",
+      "vi": "Puff ghé ngôi trường.",
+      "emoji": "🏫",
+      "kw": [
+       "school*"
+      ],
+      "to": "c"
+     }
+    ]
+   },
+   "b": {
+    "img": "🌾🥵",
+    "lines": [
+     {
+      "en": "It is hot. The farm is dry.",
+      "vi": "Trời nóng. Nông trại khô hạn."
+     },
+     {
+      "en": "A farmer, Mr. Tam, looks up.",
+      "vi": "Bác nông dân Tám ngước nhìn lên."
+     }
+    ],
+    "q": {
+     "en": "Does Puff give shade or rain?",
+     "vi": "Puff che bóng mát hay làm mưa?"
+    },
+    "opts": [
+     {
+      "en": "Puff gives shade.",
+      "vi": "Puff che bóng mát.",
+      "emoji": "⛱️",
+      "kw": [
+       "shade"
+      ],
+      "to": "d"
+     },
+     {
+      "en": "Puff gives rain.",
+      "vi": "Puff làm mưa.",
+      "emoji": "🌧️",
+      "kw": [
+       "rain*"
+      ],
+      "to": "e"
+     }
+    ]
+   },
+   "c": {
+    "img": "🏫☀️",
+    "lines": [
+     {
+      "en": "Children play outside in the hot sun.",
+      "vi": "Các bạn nhỏ chơi ngoài nắng nóng."
+     },
+     {
+      "en": "A girl named Mai sees Puff.",
+      "vi": "Một bạn gái tên Mai nhìn thấy Puff."
+     }
+    ],
+    "q": {
+     "en": "Does Puff hide or say hello?",
+     "vi": "Puff trốn đi hay chào hỏi?"
+    },
+    "opts": [
+     {
+      "en": "Puff hides.",
+      "vi": "Puff trốn đi.",
+      "emoji": "🙈",
+      "kw": [
+       "hide*",
+       "hides"
+      ],
+      "to": "f"
+     },
+     {
+      "en": "Puff says hello.",
+      "vi": "Puff chào hỏi.",
+      "emoji": "👋",
+      "kw": [
+       "hello"
+      ],
+      "to": "g"
+     }
+    ]
+   },
+   "d": {
+    "img": "⛱️🌬️",
+    "lines": [
+     {
+      "en": "Mr. Tam rests in Puff's cool shade.",
+      "vi": "Bác Tám nghỉ dưới bóng mát của Puff."
+     },
+     {
+      "en": "Then the wind, Breezy, comes to play.",
+      "vi": "Rồi bạn gió Breezy đến rủ chơi."
+     }
+    ],
+    "q": {
+     "en": "Does Puff stay or play with Breezy?",
+     "vi": "Puff ở lại hay chơi với Breezy?"
+    },
+    "opts": [
+     {
+      "en": "Puff stays.",
+      "vi": "Puff ở lại.",
+      "emoji": "🛑",
+      "kw": [
+       "stay*"
+      ],
+      "to": "h"
+     },
+     {
+      "en": "Puff plays with Breezy.",
+      "vi": "Puff chơi với Breezy.",
+      "emoji": "💨",
+      "kw": [
+       "play*",
+       "breezy"
+      ],
+      "to": "i"
+     }
+    ]
+   },
+   "e": {
+    "img": "🌧️🌱",
+    "lines": [
+     {
+      "en": "Puff rains softly on the dry farm.",
+      "vi": "Puff mưa nhè nhẹ xuống ruộng khô."
+     },
+     {
+      "en": "The little plants drink and grow.",
+      "vi": "Cây non uống nước và lớn lên."
+     }
+    ],
+    "end": {
+     "en": "Mr. Tam says thank you. The end.",
+     "vi": "Bác Tám nói lời cảm ơn. Hết."
+    }
+   },
+   "f": {
+    "img": "🏔️☁️",
+    "lines": [
+     {
+      "en": "Puff hides behind a tall mountain.",
+      "vi": "Puff trốn sau ngọn núi cao."
+     },
+     {
+      "en": "Mai looks and looks for the cloud.",
+      "vi": "Mai tìm mãi đám mây nhỏ."
+     }
+    ],
+    "q": {
+     "en": "Does Puff come out or wait?",
+     "vi": "Puff ló ra hay chờ thêm?"
+    },
+    "opts": [
+     {
+      "en": "Puff comes out.",
+      "vi": "Puff ló ra.",
+      "emoji": "🌤️",
+      "kw": [
+       "come*",
+       "out"
+      ],
+      "to": "j"
+     },
+     {
+      "en": "Puff waits.",
+      "vi": "Puff chờ thêm.",
+      "emoji": "⏳",
+      "kw": [
+       "wait*"
+      ],
+      "to": "k"
+     }
+    ]
+   },
+   "g": {
+    "img": "👋😊",
+    "lines": [
+     {
+      "en": "Mai smiles and waves at Puff.",
+      "vi": "Mai mỉm cười vẫy tay chào Puff."
+     },
+     {
+      "en": "The children play in its cool shade.",
+      "vi": "Các bạn chơi dưới bóng mát của mây."
+     }
+    ],
+    "end": {
+     "en": "Puff has many new friends. The end.",
+     "vi": "Puff có thêm nhiều bạn mới. Hết."
+    }
+   },
+   "h": {
+    "img": "🌾🙂",
+    "lines": [
+     {
+      "en": "Puff stays all afternoon.",
+      "vi": "Puff ở lại suốt buổi chiều."
+     },
+     {
+      "en": "Mr. Tam says, \"Thank you, little cloud!\"",
+      "vi": "Bác Tám nói: \"Cảm ơn mây nhỏ!\""
+     }
+    ],
+    "end": {
+     "en": "Puff is not shy now. The end.",
+     "vi": "Puff hết nhút nhát rồi. Hết."
+    }
+   },
+   "i": {
+    "img": "💨⛰️",
+    "lines": [
+     {
+      "en": "Puff and Breezy fly over the hills.",
+      "vi": "Puff và Breezy bay qua những ngọn đồi."
+     },
+     {
+      "en": "They make a cool day for people.",
+      "vi": "Hai bạn đem ngày mát đến mọi người."
+     }
+    ],
+    "end": {
+     "en": "Puff has a new friend! The end.",
+     "vi": "Puff có một người bạn mới! Hết."
+    }
+   },
+   "j": {
+    "img": "🌤️🖍️",
+    "lines": [
+     {
+      "en": "Puff comes out very slowly.",
+      "vi": "Puff từ từ ló ra."
+     },
+     {
+      "en": "Mai draws a picture of Puff.",
+      "vi": "Mai vẽ một bức tranh về Puff."
+     }
+    ],
+    "end": {
+     "en": "Puff feels happy and brave. The end.",
+     "vi": "Puff thấy vui và can đảm. Hết."
+    }
+   },
+   "k": {
+    "img": "🌇☁️",
+    "lines": [
+     {
+      "en": "Puff waits. The sun goes down.",
+      "vi": "Puff chờ. Mặt trời lặn dần."
+     },
+     {
+      "en": "Puff turns pink. Mai says, \"How beautiful!\"",
+      "vi": "Puff ửng hồng. Mai khen: \"Đẹp quá!\""
+     }
+    ],
+    "end": {
+     "en": "Tomorrow Puff will say hello. The end.",
+     "vi": "Ngày mai Puff sẽ chào bạn. Hết."
+    }
+   }
+  }
+ },
+ "noFix": [
+  "once"
+ ],
+ "fix": [
+  {
+   "key": "it-is",
+   "re": "\\bit (sunny|rainy|cloudy|windy|stormy|snowy|hot|cold|warm|cool)\\b",
+   "to": "it is $1",
+   "tip": "Nói thời tiết cần có \"is\": It is sunny."
+  },
+  {
+   "key": "was-past",
+   "re": "\\bit is (sunny|rainy|cloudy|windy|hot|cold|warm|cool) (yesterday|last weekend)\\b",
+   "to": "it was $1 $2",
+   "tip": "Chuyện đã qua dùng \"was\": It was rainy yesterday."
+  }
+ ]
+}

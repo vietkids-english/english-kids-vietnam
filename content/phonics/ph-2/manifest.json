@@ -1,0 +1,353 @@
+{
+  "id": "ph-2",
+  "strand": "B",
+  "level": "k",
+  "title": "Phonics · Stage 2",
+  "titleVi": "Chữ & âm · Chặng 2 (m d g o c k)",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Phonics tổng hợp kiểu Anh, giọng Mỹ máy Kokoro. Âm dạy trước, tên chữ sau. Lời, từ, bài tự soạn.",
+  "path": "phonics/ph-2",
+  "bytes": 390623,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 708,
+      "sha": "254e0a6b9c6e06a9"
+    },
+    {
+      "path": "audio/b-cap.mp3",
+      "bytes": 3693,
+      "sha": "02bf6d632dc002ef"
+    },
+    {
+      "path": "audio/b-cat.mp3",
+      "bytes": 3501,
+      "sha": "05611a6cc7524793"
+    },
+    {
+      "path": "audio/b-dig.mp3",
+      "bytes": 3309,
+      "sha": "d8b6280200d40748"
+    },
+    {
+      "path": "audio/b-dot.mp3",
+      "bytes": 3309,
+      "sha": "543d5d5caf9863ac"
+    },
+    {
+      "path": "audio/b-kid.mp3",
+      "bytes": 3501,
+      "sha": "7a324296b9347152"
+    },
+    {
+      "path": "audio/b-map.mp3",
+      "bytes": 5037,
+      "sha": "071d7b7bd75c8ef7"
+    },
+    {
+      "path": "audio/b-pig.mp3",
+      "bytes": 3693,
+      "sha": "65fbeae262034ff7"
+    },
+    {
+      "path": "audio/b-pot.mp3",
+      "bytes": 3501,
+      "sha": "1cceedf2480f85af"
+    },
+    {
+      "path": "audio/cue-blend.mp3",
+      "bytes": 6140,
+      "sha": "171f3ac6186b1ce0"
+    },
+    {
+      "path": "audio/cue-hear.mp3",
+      "bytes": 14061,
+      "sha": "69a4d1527eea5d0a"
+    },
+    {
+      "path": "audio/cue-pick.mp3",
+      "bytes": 8685,
+      "sha": "8700f9cbf00912c9"
+    },
+    {
+      "path": "audio/cue-trace.mp3",
+      "bytes": 9837,
+      "sha": "6af5e63be68ad466"
+    },
+    {
+      "path": "audio/s-a.mp3",
+      "bytes": 3501,
+      "sha": "cfde5361593fc2b3"
+    },
+    {
+      "path": "audio/s-c.mp3",
+      "bytes": 1197,
+      "sha": "0dfd1a94d7aaf0d9"
+    },
+    {
+      "path": "audio/s-d.mp3",
+      "bytes": 1581,
+      "sha": "98fc783ba2ed2f4a"
+    },
+    {
+      "path": "audio/s-g.mp3",
+      "bytes": 1389,
+      "sha": "7934bff9bfb797b4"
+    },
+    {
+      "path": "audio/s-i.mp3",
+      "bytes": 3501,
+      "sha": "4ea7bb5e89067a18"
+    },
+    {
+      "path": "audio/s-k.mp3",
+      "bytes": 1197,
+      "sha": "0dfd1a94d7aaf0d9"
+    },
+    {
+      "path": "audio/s-m.mp3",
+      "bytes": 3501,
+      "sha": "548484e1c3da8ac9"
+    },
+    {
+      "path": "audio/s-n.mp3",
+      "bytes": 3309,
+      "sha": "4ad8d1b674b15e85"
+    },
+    {
+      "path": "audio/s-o.mp3",
+      "bytes": 3309,
+      "sha": "68e7d09629534698"
+    },
+    {
+      "path": "audio/s-p.mp3",
+      "bytes": 1389,
+      "sha": "b41b1e79eda99a5f"
+    },
+    {
+      "path": "audio/s-s.mp3",
+      "bytes": 6381,
+      "sha": "9a0813659f02484d"
+    },
+    {
+      "path": "audio/s-t.mp3",
+      "bytes": 1197,
+      "sha": "d075756ce607354f"
+    },
+    {
+      "path": "audio/src-bag.mp3",
+      "bytes": 10316,
+      "sha": "f07ce45b99aff828"
+    },
+    {
+      "path": "audio/src-cup.mp3",
+      "bytes": 9308,
+      "sha": "4c99ae1643368e06"
+    },
+    {
+      "path": "audio/src-dad.mp3",
+      "bytes": 10460,
+      "sha": "cd518db59c756865"
+    },
+    {
+      "path": "audio/src-egg.mp3",
+      "bytes": 9884,
+      "sha": "18ec3f82d327fd1f"
+    },
+    {
+      "path": "audio/src-fish.mp3",
+      "bytes": 10316,
+      "sha": "54386b1e8a7f18af"
+    },
+    {
+      "path": "audio/src-goat.mp3",
+      "bytes": 10316,
+      "sha": "f9b025840a665b9a"
+    },
+    {
+      "path": "audio/src-hen.mp3",
+      "bytes": 9884,
+      "sha": "ecff8db4bb6592d4"
+    },
+    {
+      "path": "audio/src-kite.mp3",
+      "bytes": 9740,
+      "sha": "87d6f8822c264241"
+    },
+    {
+      "path": "audio/src-leg.mp3",
+      "bytes": 10028,
+      "sha": "e8f53d181d1f75f2"
+    },
+    {
+      "path": "audio/src-map.mp3",
+      "bytes": 9740,
+      "sha": "968193568939fd45"
+    },
+    {
+      "path": "audio/src-pot.mp3",
+      "bytes": 10028,
+      "sha": "5159bdaf3c781908"
+    },
+    {
+      "path": "audio/src-run.mp3",
+      "bytes": 9740,
+      "sha": "9a4411a4f59b914c"
+    },
+    {
+      "path": "audio/t-go.mp3",
+      "bytes": 8877,
+      "sha": "b9a146f455c4c465"
+    },
+    {
+      "path": "audio/t-no.mp3",
+      "bytes": 14061,
+      "sha": "e8c377dbc1cb0f93"
+    },
+    {
+      "path": "audio/t-to.mp3",
+      "bytes": 9453,
+      "sha": "84c7bd107da95ca1"
+    },
+    {
+      "path": "audio/w-cag.mp3",
+      "bytes": 4653,
+      "sha": "e8ba1dca04d5e12c"
+    },
+    {
+      "path": "audio/w-cap.mp3",
+      "bytes": 5613,
+      "sha": "932a4767a8432ff4"
+    },
+    {
+      "path": "audio/w-cat.mp3",
+      "bytes": 5805,
+      "sha": "f277cac93be7192b"
+    },
+    {
+      "path": "audio/w-com.mp3",
+      "bytes": 5421,
+      "sha": "b428117d76331135"
+    },
+    {
+      "path": "audio/w-dig.mp3",
+      "bytes": 4845,
+      "sha": "71cc6c17bead5586"
+    },
+    {
+      "path": "audio/w-dop.mp3",
+      "bytes": 4461,
+      "sha": "08c473ab3682005b"
+    },
+    {
+      "path": "audio/w-dot.mp3",
+      "bytes": 5997,
+      "sha": "c1c7dcf3631e4169"
+    },
+    {
+      "path": "audio/w-duck.mp3",
+      "bytes": 4653,
+      "sha": "647253fe052a5307"
+    },
+    {
+      "path": "audio/w-go.mp3",
+      "bytes": 5037,
+      "sha": "32669c8f27c76196"
+    },
+    {
+      "path": "audio/w-goat.mp3",
+      "bytes": 5229,
+      "sha": "0f41ca0804249af4"
+    },
+    {
+      "path": "audio/w-gom.mp3",
+      "bytes": 5229,
+      "sha": "6b0120043d415850"
+    },
+    {
+      "path": "audio/w-gop.mp3",
+      "bytes": 4269,
+      "sha": "da5eb26d95e7ee53"
+    },
+    {
+      "path": "audio/w-kid.mp3",
+      "bytes": 4845,
+      "sha": "ab3c919e45cc6d06"
+    },
+    {
+      "path": "audio/w-kite.mp3",
+      "bytes": 5805,
+      "sha": "d00301074a04d2c9"
+    },
+    {
+      "path": "audio/w-map.mp3",
+      "bytes": 4845,
+      "sha": "d2dee1db9acd4bf5"
+    },
+    {
+      "path": "audio/w-mip.mp3",
+      "bytes": 5805,
+      "sha": "69a1a7a91f3c25f8"
+    },
+    {
+      "path": "audio/w-moon.mp3",
+      "bytes": 5421,
+      "sha": "1947f0d2c6a40691"
+    },
+    {
+      "path": "audio/w-no.mp3",
+      "bytes": 4653,
+      "sha": "c599f088122f44a2"
+    },
+    {
+      "path": "audio/w-nok.mp3",
+      "bytes": 5421,
+      "sha": "f2ca6e1e0f3dc741"
+    },
+    {
+      "path": "audio/w-nop.mp3",
+      "bytes": 5613,
+      "sha": "40136b9a8e15dbee"
+    },
+    {
+      "path": "audio/w-octopus.mp3",
+      "bytes": 6189,
+      "sha": "de624f3ff2194de8"
+    },
+    {
+      "path": "audio/w-pig.mp3",
+      "bytes": 4845,
+      "sha": "6170059b45684d60"
+    },
+    {
+      "path": "audio/w-pim.mp3",
+      "bytes": 5613,
+      "sha": "3f36dfae809eecb9"
+    },
+    {
+      "path": "audio/w-pok.mp3",
+      "bytes": 4461,
+      "sha": "a4ecde3737ae0e7b"
+    },
+    {
+      "path": "audio/w-pot.mp3",
+      "bytes": 5805,
+      "sha": "c3c3066ffc08c937"
+    },
+    {
+      "path": "audio/w-to.mp3",
+      "bytes": 4269,
+      "sha": "4e6cab77b2b65fc4"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 3243,
+      "sha": "bf11ecbcdd7531e1"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

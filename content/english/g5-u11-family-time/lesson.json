@@ -1,0 +1,1940 @@
+{
+ "id": "g5-u11",
+ "strand": "B",
+ "grade": "g5",
+ "unit": 11,
+ "title": "Family time",
+ "titleVi": "Thời gian bên gia đình",
+ "emoji": "👨‍👩‍👧‍👦",
+ "words": [
+  {
+   "word": "cleaned the house",
+   "vi": "đã dọn nhà",
+   "img": "img/e-1f9f9.webp",
+   "audio": "audio/w-cleaned-the-house.mp3",
+   "tags": [
+    "hw"
+   ]
+  },
+  {
+   "word": "mowed the lawn",
+   "vi": "đã cắt cỏ",
+   "img": "img/e-1f33f.webp",
+   "audio": "audio/w-mowed-the-lawn.mp3",
+   "tags": [
+    "hw"
+   ]
+  },
+  {
+   "word": "painted the fence",
+   "vi": "đã sơn hàng rào",
+   "img": "img/e-1f58c.webp",
+   "audio": "audio/w-painted-the-fence.mp3",
+   "tags": [
+    "hw"
+   ]
+  },
+  {
+   "word": "raked leaves",
+   "vi": "đã cào lá",
+   "img": "🍂",
+   "audio": "audio/w-raked-leaves.mp3",
+   "tags": [
+    "hw"
+   ]
+  },
+  {
+   "word": "fixed the bike",
+   "vi": "đã sửa xe đạp",
+   "img": "img/e-1f527.webp",
+   "audio": "audio/w-fixed-the-bike.mp3",
+   "tags": [
+    "hw"
+   ]
+  },
+  {
+   "word": "cooked",
+   "vi": "đã nấu ăn",
+   "img": "🍳",
+   "audio": "audio/w-cooked.mp3",
+   "tags": [
+    "kit"
+   ]
+  },
+  {
+   "word": "made dumplings",
+   "vi": "đã làm bánh xếp",
+   "img": "🥟",
+   "audio": "audio/w-made-dumplings.mp3",
+   "tags": [
+    "kit"
+   ]
+  },
+  {
+   "word": "made soup",
+   "vi": "đã nấu súp",
+   "img": "img/e-1f372.webp",
+   "audio": "audio/w-made-soup.mp3",
+   "tags": [
+    "kit"
+   ]
+  },
+  {
+   "word": "baked a pie",
+   "vi": "đã nướng một cái bánh pie",
+   "img": "img/e-1f967.webp",
+   "audio": "audio/w-baked-a-pie.mp3",
+   "tags": [
+    "kit"
+   ]
+  },
+  {
+   "word": "squeezed oranges",
+   "vi": "đã vắt cam",
+   "img": "img/e-1f34a.webp",
+   "audio": "audio/w-squeezed-oranges.mp3",
+   "tags": [
+    "kit"
+   ]
+  },
+  {
+   "word": "visited my grandparents",
+   "vi": "đã thăm ông bà",
+   "img": "img/e-1f475.webp",
+   "audio": "audio/w-visited-my-grandparents.mp3",
+   "tags": [
+    "out"
+   ]
+  },
+  {
+   "word": "went to the market",
+   "vi": "đã đi chợ",
+   "img": "🧺",
+   "audio": "audio/w-went-to-the-market.mp3",
+   "tags": [
+    "out"
+   ]
+  },
+  {
+   "word": "watched a movie",
+   "vi": "đã xem phim",
+   "img": "🎬",
+   "audio": "audio/w-watched-a-movie.mp3",
+   "tags": [
+    "out"
+   ]
+  },
+  {
+   "word": "went to a wedding",
+   "vi": "đã dự đám cưới",
+   "img": "💒",
+   "audio": "audio/w-went-to-a-wedding.mp3",
+   "tags": [
+    "out"
+   ]
+  },
+  {
+   "word": "went to a concert",
+   "vi": "đã đi xem hòa nhạc",
+   "img": "🎤",
+   "audio": "audio/w-went-to-a-concert.mp3",
+   "tags": [
+    "out"
+   ]
+  },
+  {
+   "word": "together",
+   "vi": "cùng nhau",
+   "img": "🤝",
+   "audio": "audio/w-together.mp3",
+   "tags": [
+    "tm"
+   ]
+  },
+  {
+   "word": "on Saturday",
+   "vi": "vào thứ Bảy",
+   "img": "📅",
+   "audio": "audio/w-on-saturday.mp3",
+   "tags": [
+    "tm"
+   ]
+  },
+  {
+   "word": "on Sunday",
+   "vi": "vào Chủ nhật",
+   "img": "🌞",
+   "audio": "audio/w-on-sunday.mp3",
+   "tags": [
+    "tm"
+   ]
+  },
+  {
+   "word": "in the evening",
+   "vi": "vào buổi tối",
+   "img": "🌆",
+   "audio": "audio/w-in-the-evening.mp3",
+   "tags": [
+    "tm"
+   ]
+  },
+  {
+   "word": "all day",
+   "vi": "cả ngày",
+   "img": "⏳",
+   "audio": "audio/w-all-day.mp3",
+   "tags": [
+    "tm"
+   ]
+  },
+  {
+   "word": "last night",
+   "vi": "tối qua",
+   "img": "🌙",
+   "audio": "audio/w-last-night.mp3",
+   "tags": [
+    "tm"
+   ]
+  },
+  {
+   "word": "buy souvenirs",
+   "vi": "mua quà lưu niệm",
+   "img": "🎁",
+   "audio": "audio/w-buy-souvenirs.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "collect seashells",
+   "vi": "nhặt vỏ sò",
+   "img": "img/e-1f41a.webp",
+   "audio": "audio/w-collect-seashells.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "eat seafood",
+   "vi": "ăn hải sản",
+   "img": "🦐",
+   "audio": "audio/w-eat-seafood.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "take photos",
+   "vi": "chụp ảnh",
+   "img": "img/e-1f4f7.webp",
+   "audio": "audio/w-take-photos.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "walk on the beach",
+   "vi": "đi dạo trên bãi biển",
+   "img": "img/e-1f3d6.webp",
+   "audio": "audio/w-walk-on-the-beach.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "see some interesting places",
+   "vi": "ngắm những nơi thú vị",
+   "img": "🗺️",
+   "audio": "audio/w-see-some-interesting-places.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "take a boat trip around the bay",
+   "vi": "đi thuyền quanh vịnh",
+   "img": "🚤",
+   "audio": "audio/w-take-a-boat-trip-around-the-bay.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "washed the car",
+   "vi": "đã rửa ô tô",
+   "img": "img/e-1f697.webp",
+   "audio": "audio/w-washed-the-car.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "made a salad",
+   "vi": "đã làm sa-lát",
+   "img": "img/e-1f957.webp",
+   "audio": "audio/w-made-a-salad.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "played cards",
+   "vi": "đã chơi bài",
+   "img": "img/e-1f0cf.webp",
+   "audio": "audio/w-played-cards.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "sang karaoke",
+   "vi": "đã hát ka-ra-ô-kê",
+   "img": "🎙️",
+   "audio": "audio/w-sang-karaoke.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "planted flowers",
+   "vi": "đã trồng hoa",
+   "img": "img/e-1f337.webp",
+   "audio": "audio/w-planted-flowers.mp3",
+   "tags": [
+    "ext"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "hw",
+   "name": "Housework",
+   "vi": "Việc nhà",
+   "img": "🏡",
+   "audio": "audio/k-housework.mp3"
+  },
+  {
+   "id": "kit",
+   "name": "In the kitchen",
+   "vi": "Trong bếp",
+   "img": "img/e-1f958.webp",
+   "audio": "audio/k-in-the-kitchen.mp3"
+  },
+  {
+   "id": "out",
+   "name": "Going out",
+   "vi": "Đi chơi",
+   "img": "img/e-1f697.webp",
+   "audio": "audio/k-going-out.mp3"
+  },
+  {
+   "id": "tm",
+   "name": "When",
+   "vi": "Khi nào",
+   "img": "img/e-23f0.webp",
+   "audio": "audio/k-when.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "img/e-1f4d7.webp",
+   "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "img/e-2b50.webp",
+   "audio": "audio/k-more-words.mp3"
+  }
+ ],
+ "patterns": [
+  "What did your family do last weekend? – We ___.",
+  "What did you do with your ___? – I ___.",
+  "Where did ___ go? – They went to ___.",
+  "Did you ___? – Yes, we did. / No, we didn't.",
+  "When did you ___? – We ___ ___."
+ ],
+ "review": "Cuối tuần hỏi con \"What did our family do today?\" để con kể lại.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Family time, family time, together we play!",
+     "We cleaned the house on Saturday!",
+     "We visited Grandma, we cooked a meal!",
+     "Family time is a big, big deal!"
+    ],
+    "imgs": [
+     "👪",
+     "🧹",
+     "👵",
+     "🍳"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "ma-hw",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f9f9.webp"
+       },
+       "right": "cleaned the house",
+       "audio": "audio/w-cleaned-the-house.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f33f.webp"
+       },
+       "right": "mowed the lawn",
+       "audio": "audio/w-mowed-the-lawn.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f58c.webp"
+       },
+       "right": "painted the fence",
+       "audio": "audio/w-painted-the-fence.mp3"
+      },
+      {
+       "left": {
+        "img": "🍂"
+       },
+       "right": "raked leaves",
+       "audio": "audio/w-raked-leaves.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-kit",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🍳"
+       },
+       "right": "cooked",
+       "audio": "audio/w-cooked.mp3"
+      },
+      {
+       "left": {
+        "img": "🥟"
+       },
+       "right": "made dumplings",
+       "audio": "audio/w-made-dumplings.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f372.webp"
+       },
+       "right": "made soup",
+       "audio": "audio/w-made-soup.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f967.webp"
+       },
+       "right": "baked a pie",
+       "audio": "audio/w-baked-a-pie.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-out",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f475.webp"
+       },
+       "right": "visited my grandparents",
+       "audio": "audio/w-visited-my-grandparents.mp3"
+      },
+      {
+       "left": {
+        "img": "🧺"
+       },
+       "right": "went to the market",
+       "audio": "audio/w-went-to-the-market.mp3"
+      },
+      {
+       "left": {
+        "img": "🎬"
+       },
+       "right": "watched a movie",
+       "audio": "audio/w-watched-a-movie.mp3"
+      },
+      {
+       "left": {
+        "img": "💒"
+       },
+       "right": "went to a wedding",
+       "audio": "audio/w-went-to-a-wedding.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-tm",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🤝"
+       },
+       "right": "together",
+       "audio": "audio/w-together.mp3"
+      },
+      {
+       "left": {
+        "img": "📅"
+       },
+       "right": "on Saturday",
+       "audio": "audio/w-on-saturday.mp3"
+      },
+      {
+       "left": {
+        "img": "🌞"
+       },
+       "right": "on Sunday",
+       "audio": "audio/w-on-sunday.mp3"
+      },
+      {
+       "left": {
+        "img": "🌆"
+       },
+       "right": "in the evening",
+       "audio": "audio/w-in-the-evening.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎁"
+       },
+       "right": "buy souvenirs",
+       "audio": "audio/w-buy-souvenirs.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f41a.webp"
+       },
+       "right": "collect seashells",
+       "audio": "audio/w-collect-seashells.mp3"
+      },
+      {
+       "left": {
+        "img": "🦐"
+       },
+       "right": "eat seafood",
+       "audio": "audio/w-eat-seafood.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f4f7.webp"
+       },
+       "right": "take photos",
+       "audio": "audio/w-take-photos.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f3d6.webp"
+       },
+       "right": "walk on the beach",
+       "audio": "audio/w-walk-on-the-beach.mp3"
+      },
+      {
+       "left": {
+        "img": "🗺️"
+       },
+       "right": "see some interesting places",
+       "audio": "audio/w-see-some-interesting-places.mp3"
+      },
+      {
+       "left": {
+        "img": "🚤"
+       },
+       "right": "take a boat trip around the bay",
+       "audio": "audio/w-take-a-boat-trip-around-the-bay.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f697.webp"
+       },
+       "right": "washed the car",
+       "audio": "audio/w-washed-the-car.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f957.webp"
+       },
+       "right": "made a salad",
+       "audio": "audio/w-made-a-salad.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f0cf.webp"
+       },
+       "right": "played cards",
+       "audio": "audio/w-played-cards.mp3"
+      },
+      {
+       "left": {
+        "img": "🎙️"
+       },
+       "right": "sang karaoke",
+       "audio": "audio/w-sang-karaoke.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f337.webp"
+       },
+       "right": "planted flowers",
+       "audio": "audio/w-planted-flowers.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-hw",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-fixed-the-bike.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f697.webp"
+      },
+      {
+       "img": "img/e-1f34a.webp"
+      },
+      {
+       "img": "img/e-1f527.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-kit",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-squeezed-oranges.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f34a.webp"
+      },
+      {
+       "img": "⏳"
+      },
+      {
+       "img": "🤝"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-out",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-went-to-a-concert.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f33f.webp"
+      },
+      {
+       "img": "img/e-1f4f7.webp"
+      },
+      {
+       "img": "🎤"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-tm",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-last-night.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f475.webp"
+      },
+      {
+       "img": "🌙"
+      },
+      {
+       "img": "🤝"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-take-a-boat-trip-around-the-bay.mp3",
+     "choices": [
+      {
+       "img": "🎙️"
+      },
+      {
+       "img": "🗺️"
+      },
+      {
+       "img": "🚤"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-planted-flowers.mp3",
+     "choices": [
+      {
+       "img": "🚤"
+      },
+      {
+       "img": "img/e-1f34a.webp"
+      },
+      {
+       "img": "img/e-1f337.webp"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "scene": {
+    "text": "Nam and Mai talk about last weekend on the school bus.",
+    "vi": "Nam và Mai kể chuyện cuối tuần trước trên xe buýt trường.",
+    "img": "img/t.webp",
+    "audio": "audio/scene.mp3"
+   },
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "What did your family do last weekend, Nam?",
+     "vi": "Cuối tuần trước gia đình bạn làm gì, Nam?",
+     "img": "👪🗓️",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "We went to a wedding on Saturday.",
+     "vi": "Thứ Bảy nhà mình dự đám cưới.",
+     "img": "img/d01.webp",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Wow! What did you do there?",
+     "vi": "Ồ! Bạn làm gì ở đó?",
+     "img": "💒",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "My cousins and I danced together. What did your family do, Mai?",
+     "vi": "Mình và các anh chị em họ cùng nhảy múa. Còn nhà bạn làm gì, Mai?",
+     "img": "img/d03.webp",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "We visited my grandparents on Sunday.",
+     "vi": "Chủ nhật nhà mình thăm ông bà.",
+     "img": "img/d04.webp",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What did you do with your grandma?",
+     "vi": "Bạn làm gì cùng bà?",
+     "img": "img/e-1f475.webp",
+     "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I cooked with her all day.",
+     "vi": "Mình nấu ăn cùng bà cả ngày.",
+     "img": "img/d06.webp",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Did you make dumplings?",
+     "vi": "Bạn có làm bánh xếp không?",
+     "img": "img/d07.webp",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Yes, we made dumplings. Then I made soup.",
+     "vi": "Có, bọn mình làm bánh xếp. Rồi mình nấu súp.",
+     "img": "img/d08.webp",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "My mom baked a pie in the evening.",
+     "vi": "Mẹ mình nướng một cái bánh pie vào buổi tối.",
+     "img": "img/d09.webp",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What did you do last night?",
+     "vi": "Tối qua bạn làm gì?",
+     "img": "🌙",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "We watched a movie last night.",
+     "vi": "Tối qua cả nhà mình xem phim.",
+     "img": "img/d11.webp",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Nice! My dad and I cleaned the house.",
+     "vi": "Hay quá! Mình và bố đã dọn nhà.",
+     "img": "img/d12.webp",
+     "audio": "audio/d13.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f58c.webp"
+      },
+      {
+       "img": "🍂"
+      },
+      {
+       "img": "img/e-1f33f.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f9f9.webp"
+      },
+      {
+       "img": "img/e-1f58c.webp"
+      },
+      {
+       "img": "img/e-1f527.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f9f9.webp"
+      },
+      {
+       "img": "img/e-1f33f.webp"
+      },
+      {
+       "img": "img/e-1f527.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f33f.webp"
+      },
+      {
+       "img": "img/e-1f58c.webp"
+      },
+      {
+       "img": "🍂"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🎤"
+      },
+      {
+       "img": "💒"
+      },
+      {
+       "img": "🎬"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What",
+      "did",
+      "you",
+      "do",
+      "with",
+      "your",
+      "cousins?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "We",
+      "went",
+      "to",
+      "the",
+      "market",
+      "together."
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "My",
+      "dad",
+      "cleaned",
+      "the",
+      "house",
+      "on",
+      "Sunday."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🍳",
+     "sentence": "Mom ___ dinner for us last night.",
+     "choices": [
+      "cook",
+      "cooked"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🧺",
+     "sentence": "What did your family do? We ___ to the market.",
+     "choices": [
+      "went",
+      "go"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🎬",
+     "sentence": "We watched a movie ___ the evening.",
+     "choices": [
+      "on",
+      "in"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /ɪ/ và /i/",
+   "note": "visited /ɪ/, clean /i/.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-visited.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f475.webp",
+       "text": "visited"
+      },
+      {
+       "img": "img/e-1f9f9.webp",
+       "text": "clean"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-film.mp3",
+     "choices": [
+      {
+       "img": "🎬",
+       "text": "film"
+      },
+      {
+       "img": "img/e-1f372.webp",
+       "text": "meal"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-meal.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f475.webp",
+       "text": "visited"
+      },
+      {
+       "img": "img/e-1f372.webp",
+       "text": "meal"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-tea.mp3",
+     "choices": [
+      {
+       "img": "🎬",
+       "text": "film"
+      },
+      {
+       "img": "img/e-1f375.webp",
+       "text": "tea"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🍳",
+     "audio": "audio/p-kitchen.mp3",
+     "say": "kitchen"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "img/e-1f375.webp",
+     "audio": "audio/p-tea.mp3",
+     "say": "tea"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🌞",
+     "audio": "audio/s1.mp3",
+     "say": "What did you do on Sunday?",
+     "promptVi": "Hỏi: Chủ nhật bạn làm gì?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🔧🚲",
+     "audio": "audio/s2.mp3",
+     "say": "I fixed the bike with my uncle.",
+     "promptVi": "Trả lời: Mình sửa xe đạp cùng chú"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🎤🌙",
+     "audio": "audio/s3.mp3",
+     "say": "We went to a concert last night.",
+     "promptVi": "Nói: Tối qua bọn mình đi xem hòa nhạc"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "img/e-1f34a.webp",
+     "audio": "audio/s4.mp3",
+     "say": "I squeezed oranges for my family.",
+     "promptVi": "Nói: Mình vắt cam cho cả nhà"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "👪🤝",
+     "audio": "audio/s5.mp3",
+     "say": "What did your family do together?",
+     "promptVi": "Hỏi: Gia đình bạn cùng nhau làm gì?"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🖌️🍂",
+     "audio": "audio/s6.mp3",
+     "say": "We painted the fence and raked leaves.",
+     "promptVi": "Trả lời: Bọn mình sơn hàng rào và cào lá"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "👨‍👩‍👧❓",
+     "audio": "audio/s7.mp3",
+     "say": "Where did your family go?",
+     "promptVi": "Hỏi: Gia đình bạn đã đi đâu?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "img/e-1f41a.webp",
+     "audio": "audio/s8.mp3",
+     "say": "Did you collect seashells? Yes, we did.",
+     "promptVi": "Hỏi và đáp: Bạn có nhặt vỏ sò không? Có"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "img/e-1f0cf.webp",
+     "audio": "audio/s9.mp3",
+     "say": "Did your family play cards?",
+     "promptVi": "Hỏi: Cả nhà bạn đã chơi bài à?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🎙️",
+     "audio": "audio/s10.mp3",
+     "say": "No. We sang karaoke together.",
+     "promptVi": "Trả lời: Không, cả nhà mình cùng hát ka-ra-ô-kê"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What did your family do last weekend?",
+     "promptVi": "Cuối tuần trước nhà bạn làm gì?",
+     "say": "We cleaned the house.",
+     "accept": [
+      "We made dumplings.",
+      "We went to the market.",
+      "We watched a movie.",
+      "We went to a wedding."
+     ],
+     "frame": "We ___.",
+     "bank": [
+      "cleaned the house",
+      "made dumplings",
+      "went to the market",
+      "watched a movie",
+      "went to a wedding"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What did you do last night?",
+     "promptVi": "Tối qua bạn làm gì?",
+     "say": "I watched a movie.",
+     "accept": [
+      "I cleaned the house.",
+      "I squeezed oranges.",
+      "I cooked with my mom."
+     ],
+     "frame": "I ___.",
+     "bank": [
+      "watched a movie",
+      "cleaned the house",
+      "squeezed oranges",
+      "cooked with my mom"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Việc đang làm lúc đó: was / were + động từ thêm \"ing\". \"when\" = khi.",
+     "title": "Was doing",
+     "img": "🍳",
+     "sentences": [
+      {
+       "text": "I was cooking at six.",
+       "vi": "Lúc sáu giờ mình đang nấu ăn.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "They were painting the fence.",
+       "vi": "Họ đang sơn hàng rào.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "Dad was fixing the bike when I came home.",
+       "vi": "Khi mình về, bố đang sửa xe.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Mum ___ cooking at seven.",
+     "choices": [
+      "were",
+      "was",
+      "is being"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "We were ___ the leaves.",
+     "choices": [
+      "raking",
+      "raked",
+      "rake"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "They ___ cleaning the house.",
+     "choices": [
+      "was",
+      "is",
+      "were"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I was reading ___ he came.",
+     "choices": [
+      "when",
+      "who",
+      "so"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Dad",
+      "was",
+      "mowing",
+      "the",
+      "lawn."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What",
+      "were",
+      "you",
+      "doing?"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Ngoc and Kien",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Kien, what did your family do last weekend?",
+       "vi": "Kiên ơi, cuối tuần trước nhà bạn làm gì?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "We painted the fence on Saturday, Ngoc.",
+       "vi": "Thứ Bảy nhà mình sơn hàng rào, Ngọc ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What did you do on Sunday?",
+       "vi": "Chủ nhật bạn làm gì?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "We went to a concert in the evening.",
+       "vi": "Buổi tối nhà mình đi xem hòa nhạc.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I visited my grandparents.",
+       "vi": "Mình đi thăm ông bà.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "What did you do with your grandpa?",
+       "vi": "Bạn làm gì với ông?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "We raked leaves together.",
+       "vi": "Ông cháu mình cùng cào lá.",
+       "audio": "audio/n7.mp3"
+      },
+      {
+       "text": "That's nice!",
+       "vi": "Hay quá!",
+       "audio": "audio/n8.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What did Kien's family do on Saturday?",
+     "promptVi": "Thứ Bảy nhà Kiên làm gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "They mowed the lawn."
+      },
+      {
+       "text": "They painted the fence."
+      },
+      {
+       "text": "They went to a wedding."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "Where did they go on Sunday evening?",
+     "promptVi": "Tối Chủ nhật họ đi đâu?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "To a concert."
+      },
+      {
+       "text": "To the market."
+      },
+      {
+       "text": "To the cinema."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What did Ngoc do with her grandpa?",
+     "promptVi": "Ngọc làm gì với ông?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3",
+      "audio/n8.mp3"
+     ],
+     "choices": [
+      {
+       "text": "They made soup."
+      },
+      {
+       "text": "They fixed a bike."
+      },
+      {
+       "text": "They raked leaves."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Duc's family weekend",
+     "img": "👨‍👩‍👧‍👦",
+     "sentences": [
+      {
+       "text": "I'm Duc. My family was busy last weekend.",
+       "vi": "Mình là Đức. Cuối tuần trước gia đình mình rất bận.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "On Saturday, we cleaned the house together.",
+       "vi": "Thứ Bảy, cả nhà cùng nhau dọn nhà.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "My dad mowed the lawn.",
+       "vi": "Bố mình cắt cỏ.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "My mom made dumplings.",
+       "vi": "Mẹ mình làm bánh xếp.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "On Sunday, we visited my grandparents.",
+       "vi": "Chủ nhật, cả nhà đi thăm ông bà.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "In the evening, we watched a movie.",
+       "vi": "Buổi tối, cả nhà xem phim.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Duc. My family was busy last weekend.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "On Saturday, we cleaned the house together.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My dad mowed the lawn.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My mom made dumplings.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "On Sunday, we visited my grandparents.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "In the evening, we watched a movie.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What did Duc's dad do?",
+     "promptVi": "Bố của Đức đã làm gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Duc. My family was busy last weekend. On Saturday, we cleaned the house together. My dad mowed the lawn. My mom made dumplings. On Sunday, we visited my grandparents. In the evening, we watched a movie.",
+     "choices": [
+      {
+       "text": "He mowed the lawn."
+      },
+      {
+       "text": "He painted the fence."
+      },
+      {
+       "text": "He fixed the bike."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Who made dumplings?",
+     "promptVi": "Ai đã làm bánh xếp?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Duc. My family was busy last weekend. On Saturday, we cleaned the house together. My dad mowed the lawn. My mom made dumplings. On Sunday, we visited my grandparents. In the evening, we watched a movie.",
+     "choices": [
+      {
+       "text": "Duc's dad."
+      },
+      {
+       "text": "Duc's mom."
+      },
+      {
+       "text": "Duc's grandparents."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What did they do on Sunday?",
+     "promptVi": "Chủ nhật họ đã làm gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Duc. My family was busy last weekend. On Saturday, we cleaned the house together. My dad mowed the lawn. My mom made dumplings. On Sunday, we visited my grandparents. In the evening, we watched a movie.",
+     "choices": [
+      {
+       "text": "They went to a wedding."
+      },
+      {
+       "text": "They went to the market."
+      },
+      {
+       "text": "They visited their grandparents."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-cooked",
+     "type": "write",
+     "mode": "letters",
+     "word": "cooked",
+     "vi": "đã nấu ăn",
+     "img": "🍳",
+     "audio": "audio/w-cooked.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-together",
+     "type": "write",
+     "mode": "letters",
+     "word": "together",
+     "vi": "cùng nhau",
+     "img": "🤝",
+     "audio": "audio/w-together.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "cleaned the house",
+     "vi": "Cuối tuần trước, nhà mình đã ...",
+     "frame": "Last weekend, my family ___.",
+     "accept": [
+      "cleaned the house",
+      "watched a movie",
+      "went to the market",
+      "made dumplings",
+      "visited my grandparents"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "on Saturday",
+     "vi": "Nhà mình dọn nhà ...",
+     "frame": "We cleaned the house ___.",
+     "accept": [
+      "on Saturday",
+      "on Sunday",
+      "in the evening",
+      "last night"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "cooked",
+     "vi": "Mình đã ... với mẹ",
+     "frame": "I ___ with my mom.",
+     "accept": [
+      "cooked",
+      "made soup",
+      "baked a pie",
+      "squeezed oranges",
+      "watched a movie"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Memory box! Put the photo cards in the box.",
+     "promptVi": "Hộp kỷ niệm! Bỏ các thẻ ảnh vào hộp nào.",
+     "seller": "👩",
+     "basket": "📦",
+     "stall": [
+      {
+       "word": "cleaned the house",
+       "img": "img/e-1f9f9.webp",
+       "audio": "audio/w-cleaned-the-house.mp3"
+      },
+      {
+       "word": "mowed the lawn",
+       "img": "img/e-1f33f.webp",
+       "audio": "audio/w-mowed-the-lawn.mp3"
+      },
+      {
+       "word": "painted the fence",
+       "img": "img/e-1f58c.webp",
+       "audio": "audio/w-painted-the-fence.mp3"
+      },
+      {
+       "word": "raked leaves",
+       "img": "🍂",
+       "audio": "audio/w-raked-leaves.mp3"
+      },
+      {
+       "word": "fixed the bike",
+       "img": "img/e-1f527.webp",
+       "audio": "audio/w-fixed-the-bike.mp3"
+      },
+      {
+       "word": "cooked",
+       "img": "🍳",
+       "audio": "audio/w-cooked.mp3"
+      },
+      {
+       "word": "made dumplings",
+       "img": "🥟",
+       "audio": "audio/w-made-dumplings.mp3"
+      },
+      {
+       "word": "made soup",
+       "img": "img/e-1f372.webp",
+       "audio": "audio/w-made-soup.mp3"
+      },
+      {
+       "word": "baked a pie",
+       "img": "img/e-1f967.webp",
+       "audio": "audio/w-baked-a-pie.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "We mowed the lawn and raked leaves.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "mowed the lawn",
+        "raked leaves"
+       ]
+      },
+      {
+       "say": "Dad fixed the bike and painted the fence.",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "fixed the bike",
+        "painted the fence"
+       ]
+      },
+      {
+       "say": "I cooked, made soup, and baked a pie.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "cooked",
+        "made soup",
+        "baked a pie"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Memory box! Put the photo cards in the box.",
+     "promptVi": "Hộp kỷ niệm! Bỏ các thẻ ảnh vào hộp nào.",
+     "seller": "👩",
+     "basket": "📦",
+     "stall": [
+      {
+       "word": "squeezed oranges",
+       "img": "img/e-1f34a.webp",
+       "audio": "audio/w-squeezed-oranges.mp3"
+      },
+      {
+       "word": "visited my grandparents",
+       "img": "img/e-1f475.webp",
+       "audio": "audio/w-visited-my-grandparents.mp3"
+      },
+      {
+       "word": "went to the market",
+       "img": "🧺",
+       "audio": "audio/w-went-to-the-market.mp3"
+      },
+      {
+       "word": "watched a movie",
+       "img": "🎬",
+       "audio": "audio/w-watched-a-movie.mp3"
+      },
+      {
+       "word": "went to a wedding",
+       "img": "💒",
+       "audio": "audio/w-went-to-a-wedding.mp3"
+      },
+      {
+       "word": "went to a concert",
+       "img": "🎤",
+       "audio": "audio/w-went-to-a-concert.mp3"
+      },
+      {
+       "word": "together",
+       "img": "🤝",
+       "audio": "audio/w-together.mp3"
+      },
+      {
+       "word": "on Saturday",
+       "img": "📅",
+       "audio": "audio/w-on-saturday.mp3"
+      },
+      {
+       "word": "in the evening",
+       "img": "🌆",
+       "audio": "audio/w-in-the-evening.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "We visited my grandparents on Saturday.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "visited my grandparents",
+        "on Saturday"
+       ]
+      },
+      {
+       "say": "Mom squeezed oranges and went to the market.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "squeezed oranges",
+        "went to the market"
+       ]
+      },
+      {
+       "say": "We watched a movie together in the evening.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "watched a movie",
+        "together",
+        "in the evening"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

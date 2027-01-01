@@ -1,0 +1,34 @@
+{
+  "id": "tutor-g5-u10",
+  "strand": "B",
+  "level": "g5",
+  "title": "Mr. Mia · Unit 10 · Our school trip",
+  "titleVi": "Thầy Mía · Lớp 5 Unit 10 · Chuyến dã ngoại của trường",
+  "version": "0.4.1",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Hội thoại rẽ nhánh, đố vui, truyện chọn nhánh và hát theo cho Thầy Mía 2.0 (chạy trong máy). Tự soạn.",
+  "bundle": "v",
+  "path": "tutor/g5-u10",
+  "bytes": 2613764,
+  "files": [
+    {
+      "path": "tutor.json",
+      "bytes": 40573,
+      "sha": "e7e32e16f8933d90"
+    },
+    {
+      "path": "v.bin",
+      "bytes": 2564428,
+      "sha": "f5089f459420b86f"
+    },
+    {
+      "path": "v.json",
+      "bytes": 8763,
+      "sha": "38cc3f5f52fbf555"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

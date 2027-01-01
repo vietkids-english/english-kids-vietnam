@@ -1,0 +1,668 @@
+{
+  "id": "g2-u10-zoo",
+  "strand": "B",
+  "level": "g2",
+  "title": "Unit 10 · At the zoo",
+  "titleVi": "Lớp 2 · Unit 10 · Ở vườn thú",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Bám tên Unit và từ vựng cơ bản của Tiếng Anh 2 Global Success; lời, hội thoại, chant, bài tập tự soạn (không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.",
+  "path": "english/g2-u10-zoo",
+  "bytes": 2096644,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 2905,
+      "sha": "3cec1781de7667a9"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 126957,
+      "sha": "5b145c9c0baae856"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 11949,
+      "sha": "d833218c78f6c762"
+    },
+    {
+      "path": "audio/d10.mp3",
+      "bytes": 11565,
+      "sha": "b1c1dbd001497f00"
+    },
+    {
+      "path": "audio/d11.mp3",
+      "bytes": 13773,
+      "sha": "410a3d1f499aa4c9"
+    },
+    {
+      "path": "audio/d12.mp3",
+      "bytes": 11085,
+      "sha": "7ceed0720f77aaf7"
+    },
+    {
+      "path": "audio/d13.mp3",
+      "bytes": 13581,
+      "sha": "efa77f1ac0e359c5"
+    },
+    {
+      "path": "audio/d14.mp3",
+      "bytes": 11949,
+      "sha": "a4d1bc9aa63d2e76"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 11085,
+      "sha": "047f832bbe69770f"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 13772,
+      "sha": "7f5b96db5f26b7a4"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 10701,
+      "sha": "11e0dd916e15b910"
+    },
+    {
+      "path": "audio/d5.mp3",
+      "bytes": 9837,
+      "sha": "f1ede662c869ec3a"
+    },
+    {
+      "path": "audio/d6.mp3",
+      "bytes": 19053,
+      "sha": "f16f93e47183a306"
+    },
+    {
+      "path": "audio/d7.mp3",
+      "bytes": 16461,
+      "sha": "0cbd5dae106e63f4"
+    },
+    {
+      "path": "audio/d8.mp3",
+      "bytes": 12717,
+      "sha": "0205ba9f5a71ed21"
+    },
+    {
+      "path": "audio/d9.mp3",
+      "bytes": 14157,
+      "sha": "a069a97e5c649fe8"
+    },
+    {
+      "path": "audio/find-the-bear.mp3",
+      "bytes": 11036,
+      "sha": "e27b1fb43fb2e910"
+    },
+    {
+      "path": "audio/find-the-elephant.mp3",
+      "bytes": 12908,
+      "sha": "1cfb84e80d334a72"
+    },
+    {
+      "path": "audio/find-the-giraffe.mp3",
+      "bytes": 12332,
+      "sha": "9fbbfece86104705"
+    },
+    {
+      "path": "audio/find-the-hippo.mp3",
+      "bytes": 12188,
+      "sha": "0011dc09434e84f2"
+    },
+    {
+      "path": "audio/find-the-kangaroo.mp3",
+      "bytes": 12476,
+      "sha": "48fa745c878146d4"
+    },
+    {
+      "path": "audio/find-the-monkey.mp3",
+      "bytes": 12476,
+      "sha": "f7003845396b2359"
+    },
+    {
+      "path": "audio/find-the-panda.mp3",
+      "bytes": 12188,
+      "sha": "5806a5d62e60b6ce"
+    },
+    {
+      "path": "audio/find-the-penguin.mp3",
+      "bytes": 11900,
+      "sha": "aaff90eeed28f6e4"
+    },
+    {
+      "path": "audio/find-the-rhino.mp3",
+      "bytes": 12044,
+      "sha": "a6c176bd57c7f070"
+    },
+    {
+      "path": "audio/find-the-zebra.mp3",
+      "bytes": 12188,
+      "sha": "c0c8bd9d2e7d067f"
+    },
+    {
+      "path": "audio/g1.mp3",
+      "bytes": 12476,
+      "sha": "2cc5b0dc794c1b8e"
+    },
+    {
+      "path": "audio/g2.mp3",
+      "bytes": 19532,
+      "sha": "fbe8ec38ef64e6d5"
+    },
+    {
+      "path": "audio/k-animal-food.mp3",
+      "bytes": 12764,
+      "sha": "b326fdead13433dc"
+    },
+    {
+      "path": "audio/k-big-animals.mp3",
+      "bytes": 13340,
+      "sha": "530f1f1f5addd163"
+    },
+    {
+      "path": "audio/k-in-your-textbook.mp3",
+      "bytes": 13628,
+      "sha": "7c7b2ee36b1e5314"
+    },
+    {
+      "path": "audio/k-more-animals.mp3",
+      "bytes": 12620,
+      "sha": "e0ad9798911c15ae"
+    },
+    {
+      "path": "audio/k-zoo-day.mp3",
+      "bytes": 10892,
+      "sha": "a7a3a11fb5150762"
+    },
+    {
+      "path": "audio/l1.mp3",
+      "bytes": 11085,
+      "sha": "fec07537a311d673"
+    },
+    {
+      "path": "audio/l2.mp3",
+      "bytes": 12188,
+      "sha": "abd43883c3c48559"
+    },
+    {
+      "path": "audio/l3.mp3",
+      "bytes": 10029,
+      "sha": "b40b650226963393"
+    },
+    {
+      "path": "audio/l4.mp3",
+      "bytes": 13773,
+      "sha": "503c1103a051506e"
+    },
+    {
+      "path": "audio/l5.mp3",
+      "bytes": 12141,
+      "sha": "f4b4ef6cd63815f7"
+    },
+    {
+      "path": "audio/m1o1.mp3",
+      "bytes": 16653,
+      "sha": "d57b4a8807e552e7"
+    },
+    {
+      "path": "audio/m1o2.mp3",
+      "bytes": 14637,
+      "sha": "0a01b0ab40c89e5a"
+    },
+    {
+      "path": "audio/m1o3.mp3",
+      "bytes": 23181,
+      "sha": "b5d54df994fae3e3"
+    },
+    {
+      "path": "audio/m2o1.mp3",
+      "bytes": 15885,
+      "sha": "4908ab68408081cf"
+    },
+    {
+      "path": "audio/m2o2.mp3",
+      "bytes": 12620,
+      "sha": "e27874b51cdf3caa"
+    },
+    {
+      "path": "audio/m2o3.mp3",
+      "bytes": 19916,
+      "sha": "7234e3bdab94c58c"
+    },
+    {
+      "path": "audio/p-sea.mp3",
+      "bytes": 9740,
+      "sha": "aa93a08ad8525d42"
+    },
+    {
+      "path": "audio/p-six.mp3",
+      "bytes": 10460,
+      "sha": "30fb32fd1436b96a"
+    },
+    {
+      "path": "audio/p-sun.mp3",
+      "bytes": 10028,
+      "sha": "9fa853bf40f41bb2"
+    },
+    {
+      "path": "audio/p-zebra.mp3",
+      "bytes": 11036,
+      "sha": "30fc6f12b687816a"
+    },
+    {
+      "path": "audio/p-zoo.mp3",
+      "bytes": 9884,
+      "sha": "e1858c618217b629"
+    },
+    {
+      "path": "audio/ps-zero.mp3",
+      "bytes": 20589,
+      "sha": "195da5394b934d87"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 10701,
+      "sha": "a338a03a5424c169"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 11661,
+      "sha": "2ead4c31135124d3"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 14060,
+      "sha": "0ef54b83f10f1e0e"
+    },
+    {
+      "path": "audio/r1.mp3",
+      "bytes": 12764,
+      "sha": "87d63bc5178905ee"
+    },
+    {
+      "path": "audio/r2.mp3",
+      "bytes": 11181,
+      "sha": "198bc691fe0248d2"
+    },
+    {
+      "path": "audio/r3.mp3",
+      "bytes": 13485,
+      "sha": "b826bf7a17b776aa"
+    },
+    {
+      "path": "audio/r4.mp3",
+      "bytes": 13005,
+      "sha": "d3b3a1c5fe85adae"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 12045,
+      "sha": "7517b18d52f4c700"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 10989,
+      "sha": "b9510d7c2abad0c8"
+    },
+    {
+      "path": "audio/s3.mp3",
+      "bytes": 11900,
+      "sha": "7b5de1cc62e0efeb"
+    },
+    {
+      "path": "audio/s4.mp3",
+      "bytes": 13052,
+      "sha": "7070f454f1bd1966"
+    },
+    {
+      "path": "audio/s5.mp3",
+      "bytes": 11181,
+      "sha": "14f92b9dacbb19f9"
+    },
+    {
+      "path": "audio/s6.mp3",
+      "bytes": 11661,
+      "sha": "ca6af5499db7bb90"
+    },
+    {
+      "path": "audio/s7.mp3",
+      "bytes": 11756,
+      "sha": "9f6f0ec6a8b250cd"
+    },
+    {
+      "path": "audio/scene.mp3",
+      "bytes": 22892,
+      "sha": "1bc6dee641318b1a"
+    },
+    {
+      "path": "audio/w-apple.mp3",
+      "bytes": 9596,
+      "sha": "9e6626a069f85d40"
+    },
+    {
+      "path": "audio/w-backpack.mp3",
+      "bytes": 11468,
+      "sha": "5dbf632469800cf6"
+    },
+    {
+      "path": "audio/w-bamboo.mp3",
+      "bytes": 10748,
+      "sha": "3113fdac63aad9ec"
+    },
+    {
+      "path": "audio/w-banana.mp3",
+      "bytes": 10172,
+      "sha": "6135757e81c7ac67"
+    },
+    {
+      "path": "audio/w-bear.mp3",
+      "bytes": 9308,
+      "sha": "ad7aa0de97828b51"
+    },
+    {
+      "path": "audio/w-elephant.mp3",
+      "bytes": 10748,
+      "sha": "d646df3c126116ed"
+    },
+    {
+      "path": "audio/w-fish.mp3",
+      "bytes": 9740,
+      "sha": "b90bf6f832a7459e"
+    },
+    {
+      "path": "audio/w-giraffe.mp3",
+      "bytes": 10172,
+      "sha": "36940176dea12755"
+    },
+    {
+      "path": "audio/w-grass.mp3",
+      "bytes": 10604,
+      "sha": "367fc449aa721cc6"
+    },
+    {
+      "path": "audio/w-hippo.mp3",
+      "bytes": 8588,
+      "sha": "af3b57fac0428815"
+    },
+    {
+      "path": "audio/w-honey.mp3",
+      "bytes": 8876,
+      "sha": "455dc578ab251c35"
+    },
+    {
+      "path": "audio/w-kangaroo.mp3",
+      "bytes": 9452,
+      "sha": "d862ecab89f91125"
+    },
+    {
+      "path": "audio/w-leaves.mp3",
+      "bytes": 10892,
+      "sha": "6c4a00399af2faa6"
+    },
+    {
+      "path": "audio/w-meat.mp3",
+      "bytes": 9164,
+      "sha": "42187d5161225faf"
+    },
+    {
+      "path": "audio/w-monkey.mp3",
+      "bytes": 10172,
+      "sha": "2d1b9560903984c5"
+    },
+    {
+      "path": "audio/w-panda.mp3",
+      "bytes": 10460,
+      "sha": "dc65e66cc5ffe767"
+    },
+    {
+      "path": "audio/w-parrot.mp3",
+      "bytes": 10748,
+      "sha": "77514abfdc44b3a0"
+    },
+    {
+      "path": "audio/w-peanuts.mp3",
+      "bytes": 10604,
+      "sha": "bc765428f2ce3579"
+    },
+    {
+      "path": "audio/w-penguin.mp3",
+      "bytes": 10460,
+      "sha": "0119a46b4df85966"
+    },
+    {
+      "path": "audio/w-rhino.mp3",
+      "bytes": 10316,
+      "sha": "a15196e6f86e97c4"
+    },
+    {
+      "path": "audio/w-ticket.mp3",
+      "bytes": 9452,
+      "sha": "dedade1a93937ede"
+    },
+    {
+      "path": "audio/w-tiger.mp3",
+      "bytes": 10748,
+      "sha": "8a61bd04943a1a87"
+    },
+    {
+      "path": "audio/w-zebra.mp3",
+      "bytes": 10748,
+      "sha": "59bda9c37e722a1d"
+    },
+    {
+      "path": "audio/w-zebu.mp3",
+      "bytes": 10604,
+      "sha": "29b9d792d7c30756"
+    },
+    {
+      "path": "audio/w-zero.mp3",
+      "bytes": 9308,
+      "sha": "2de4f063d65dbce3"
+    },
+    {
+      "path": "audio/w-zip.mp3",
+      "bytes": 9308,
+      "sha": "a1b3a1b072874bfd"
+    },
+    {
+      "path": "audio/w-zoo.mp3",
+      "bytes": 8876,
+      "sha": "3c86480d97fea976"
+    },
+    {
+      "path": "audio/w-zookeeper.mp3",
+      "bytes": 11180,
+      "sha": "ce168c79667149bc"
+    },
+    {
+      "path": "img/d03.webp",
+      "bytes": 77614,
+      "sha": "8dd2b6f42bb3f53a"
+    },
+    {
+      "path": "img/d05.webp",
+      "bytes": 20120,
+      "sha": "26147d0324a9eed7"
+    },
+    {
+      "path": "img/d06.webp",
+      "bytes": 64150,
+      "sha": "828d743421c60f34"
+    },
+    {
+      "path": "img/d07.webp",
+      "bytes": 38908,
+      "sha": "888996f648ab7556"
+    },
+    {
+      "path": "img/d08.webp",
+      "bytes": 44616,
+      "sha": "fbd34e99fd867cdc"
+    },
+    {
+      "path": "img/d09.webp",
+      "bytes": 76844,
+      "sha": "b97da494282eb868"
+    },
+    {
+      "path": "img/d10.webp",
+      "bytes": 10890,
+      "sha": "d7a3a39ced1fb0a2"
+    },
+    {
+      "path": "img/d11.webp",
+      "bytes": 31202,
+      "sha": "9dfac8c866d83c42"
+    },
+    {
+      "path": "img/d12.webp",
+      "bytes": 37448,
+      "sha": "88aa28ccfc7688d5"
+    },
+    {
+      "path": "img/e-1f331.webp",
+      "bytes": 20910,
+      "sha": "f2b34a7da1f7bec4"
+    },
+    {
+      "path": "img/e-1f343.webp",
+      "bytes": 9688,
+      "sha": "232f7d9f06ddafaf"
+    },
+    {
+      "path": "img/e-1f34c.webp",
+      "bytes": 10796,
+      "sha": "dbae97ec573628dd"
+    },
+    {
+      "path": "img/e-1f34e.webp",
+      "bytes": 12024,
+      "sha": "bbb62fa77443a023"
+    },
+    {
+      "path": "img/e-1f36f.webp",
+      "bytes": 13044,
+      "sha": "658061e6af50f543"
+    },
+    {
+      "path": "img/e-1f38b.webp",
+      "bytes": 19938,
+      "sha": "c03e744cfd5f5a26"
+    },
+    {
+      "path": "img/e-1f392.webp",
+      "bytes": 12994,
+      "sha": "8576d2123dd16d25"
+    },
+    {
+      "path": "img/e-1f402.webp",
+      "bytes": 17922,
+      "sha": "2a8e69b3acee0de5"
+    },
+    {
+      "path": "img/e-1f407.webp",
+      "bytes": 18390,
+      "sha": "49fba46aad44d072"
+    },
+    {
+      "path": "img/e-1f40a.webp",
+      "bytes": 14246,
+      "sha": "b25675a2d36636e0"
+    },
+    {
+      "path": "img/e-1f412.webp",
+      "bytes": 27206,
+      "sha": "62f8ee00b46859ec"
+    },
+    {
+      "path": "img/e-1f41f.webp",
+      "bytes": 11898,
+      "sha": "f884c5cb7edf4e80"
+    },
+    {
+      "path": "img/e-1f427.webp",
+      "bytes": 10808,
+      "sha": "b0aac3cd9f5429e8"
+    },
+    {
+      "path": "img/e-1f42f.webp",
+      "bytes": 24286,
+      "sha": "c5dbf174fff9ef77"
+    },
+    {
+      "path": "img/e-1f43b.webp",
+      "bytes": 17018,
+      "sha": "9a20007fe68347b8"
+    },
+    {
+      "path": "img/e-1f43c.webp",
+      "bytes": 14274,
+      "sha": "47fcc54b9e0c19ba"
+    },
+    {
+      "path": "img/e-1f43f.webp",
+      "bytes": 19966,
+      "sha": "9e27a62cffc5d35b"
+    },
+    {
+      "path": "img/e-1f4d7.webp",
+      "bytes": 5530,
+      "sha": "1e88fa6c79680464"
+    },
+    {
+      "path": "img/e-1f95c.webp",
+      "bytes": 6302,
+      "sha": "41b9dce454b68a1d"
+    },
+    {
+      "path": "img/e-1f981.webp",
+      "bytes": 24324,
+      "sha": "62d50ab8e08690a1"
+    },
+    {
+      "path": "img/e-1f98f.webp",
+      "bytes": 11448,
+      "sha": "484a4e862835ad6c"
+    },
+    {
+      "path": "img/e-1f992.webp",
+      "bytes": 13934,
+      "sha": "cc08c717ccd1b762"
+    },
+    {
+      "path": "img/e-1f993.webp",
+      "bytes": 22216,
+      "sha": "4f699659b592986f"
+    },
+    {
+      "path": "img/e-1f998.webp",
+      "bytes": 16920,
+      "sha": "9c219ad4d0f72bc1"
+    },
+    {
+      "path": "img/e-1f99b.webp",
+      "bytes": 12404,
+      "sha": "15a68f020baedaf1"
+    },
+    {
+      "path": "img/e-1f99c.webp",
+      "bytes": 9574,
+      "sha": "552060f38b8836cf"
+    },
+    {
+      "path": "img/t.webp",
+      "bytes": 29838,
+      "sha": "20f9a78bae9a2f09"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 29729,
+      "sha": "e49b20be1fb12436"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

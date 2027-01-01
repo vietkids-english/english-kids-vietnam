@@ -1,0 +1,82 @@
+[
+ {
+  "id": "wake-up",
+  "en": "wake up",
+  "vi": "thức dậy",
+  "img": "img/e-23f0.webp",
+  "audio": "audio/w-wake-up.mp3",
+  "tags": [
+   "ready"
+  ]
+ },
+ {
+  "id": "brush-teeth",
+  "en": "brush teeth",
+  "vi": "đánh răng",
+  "img": "img/e-1faa5.webp",
+  "audio": "audio/w-brush-teeth.mp3",
+  "tags": [
+   "ready"
+  ]
+ },
+ {
+  "id": "breakfast",
+  "en": "breakfast",
+  "vi": "bữa sáng",
+  "img": "img/e-1f963.webp",
+  "audio": "audio/w-breakfast.mp3",
+  "tags": [
+   "ready"
+  ]
+ },
+ {
+  "id": "get-dressed",
+  "en": "get dressed",
+  "vi": "mặc quần áo",
+  "img": "img/e-1f455.webp",
+  "audio": "audio/w-get-dressed.mp3",
+  "tags": [
+   "ready"
+  ]
+ },
+ {
+  "id": "wash-hands",
+  "en": "wash hands",
+  "vi": "rửa tay",
+  "img": "img/e-1f9fc.webp",
+  "audio": "audio/w-wash-hands.mp3",
+  "tags": [
+   "ready"
+  ]
+ },
+ {
+  "id": "shoes",
+  "en": "shoes",
+  "vi": "đôi giày",
+  "img": "img/e-1f45f.webp",
+  "audio": "audio/w-shoes.mp3",
+  "tags": [
+   "ready"
+  ]
+ },
+ {
+  "id": "go-to-school",
+  "en": "go to school",
+  "vi": "đi học",
+  "img": "img/e-1f3eb.webp",
+  "audio": "audio/w-go-to-school.mp3",
+  "tags": [
+   "ready"
+  ]
+ },
+ {
+  "id": "lunch-box",
+  "en": "lunch box",
+  "vi": "hộp cơm",
+  "img": "img/e-1f371.webp",
+  "audio": "audio/w-lunch-box.mp3",
+  "tags": [
+   "ready"
+  ]
+ }
+]

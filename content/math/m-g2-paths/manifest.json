@@ -1,0 +1,124 @@
+{
+  "id": "m-g2-paths",
+  "strand": "C",
+  "level": "g2",
+  "title": "Paths and directions",
+  "titleVi": "Đường đi, hướng",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "clock-tower-town",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g2-paths",
+  "bytes": 362102,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 583,
+      "sha": "9822ad2a60c64cee"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 65229,
+      "sha": "edaaf043cd978ab7"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 13389,
+      "sha": "844019b58ed1556b"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 12141,
+      "sha": "ec408788756862a4"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 14445,
+      "sha": "b4dd2d658a68964b"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 11180,
+      "sha": "41c1ee2bfab13557"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 15117,
+      "sha": "047f9639678dc9ce"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 14829,
+      "sha": "f20a780ae5883012"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 11324,
+      "sha": "999ccad5ada7bef0"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 35565,
+      "sha": "5e1443ee709d06bd"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 35853,
+      "sha": "94d9641c5550d165"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 18765,
+      "sha": "6ea8f031da164faa"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 11180,
+      "sha": "142cad2414c5b7b8"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 11036,
+      "sha": "33fef9e9d2dd546c"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 30957,
+      "sha": "4889f661c8a37c82"
+    },
+    {
+      "path": "audio/w-go-straight.mp3",
+      "bytes": 12188,
+      "sha": "20b3b15979068fe1"
+    },
+    {
+      "path": "audio/w-path.mp3",
+      "bytes": 8732,
+      "sha": "1909e5096247e654"
+    },
+    {
+      "path": "audio/w-step.mp3",
+      "bytes": 9740,
+      "sha": "95f9dd019bec64bd"
+    },
+    {
+      "path": "audio/w-turn-left.mp3",
+      "bytes": 12044,
+      "sha": "a2900ec8d91418be"
+    },
+    {
+      "path": "audio/w-turn-right.mp3",
+      "bytes": 11756,
+      "sha": "c2862042009f2aa7"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6049,
+      "sha": "71f7a3a65b602dda"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

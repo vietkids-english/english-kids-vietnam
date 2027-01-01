@@ -1,0 +1,238 @@
+{
+  "id": "k-food-3",
+  "strand": "A",
+  "level": "k",
+  "title": "Yummy food",
+  "titleVi": "Món ngon",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Chủ đề Đồ ăn · bài 3 theo Thông tư 50 (lĩnh vực làm quen tiếng Anh tự chọn). Hình: emoji. Lời, chant, truyện tự soạn. Giọng: Kokoro-82M.",
+  "path": "preschool/k-food-3",
+  "bytes": 599130,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 982,
+      "sha": "69701096e91e738e"
+    },
+    {
+      "path": "audio/done.mp3",
+      "bytes": 16844,
+      "sha": "222fb92e34e24be3"
+    },
+    {
+      "path": "audio/l-move.mp3",
+      "bytes": 70988,
+      "sha": "6195675ddc6c6669"
+    },
+    {
+      "path": "audio/l-words.mp3",
+      "bytes": 87116,
+      "sha": "994cb36749ddd53a"
+    },
+    {
+      "path": "audio/p1.mp3",
+      "bytes": 12188,
+      "sha": "98a94b13241fef6a"
+    },
+    {
+      "path": "audio/p2.mp3",
+      "bytes": 12332,
+      "sha": "dbf4f68ed0653803"
+    },
+    {
+      "path": "audio/p3.mp3",
+      "bytes": 12332,
+      "sha": "19091abe101657f1"
+    },
+    {
+      "path": "audio/q-count.mp3",
+      "bytes": 11612,
+      "sha": "c638154300988347"
+    },
+    {
+      "path": "audio/q-sort.mp3",
+      "bytes": 11756,
+      "sha": "0433db87bdbe0e29"
+    },
+    {
+      "path": "audio/q-where.mp3",
+      "bytes": 10124,
+      "sha": "1f055bc4102508ec"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 11180,
+      "sha": "8c6bb499ae3f575a"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 10028,
+      "sha": "8d2a6684f37835fd"
+    },
+    {
+      "path": "audio/s3.mp3",
+      "bytes": 12332,
+      "sha": "890c2ba15bfa7985"
+    },
+    {
+      "path": "audio/s4.mp3",
+      "bytes": 13052,
+      "sha": "f1a044a387f0aae8"
+    },
+    {
+      "path": "audio/s5.mp3",
+      "bytes": 10892,
+      "sha": "ad60c13d5cc448c8"
+    },
+    {
+      "path": "audio/step-listen.mp3",
+      "bytes": 12620,
+      "sha": "addb490837e84f9a"
+    },
+    {
+      "path": "audio/step-move.mp3",
+      "bytes": 12044,
+      "sha": "d97ed62457d422eb"
+    },
+    {
+      "path": "audio/step-phrase.mp3",
+      "bytes": 15356,
+      "sha": "bcfb97f5141aaa2f"
+    },
+    {
+      "path": "audio/step-play.mp3",
+      "bytes": 12476,
+      "sha": "7f2fbefde0be7529"
+    },
+    {
+      "path": "audio/step-repeat.mp3",
+      "bytes": 9740,
+      "sha": "f4422e9b057b7e6c"
+    },
+    {
+      "path": "audio/t1.mp3",
+      "bytes": 20204,
+      "sha": "2d0a3818364ee5b7"
+    },
+    {
+      "path": "audio/t2.mp3",
+      "bytes": 13292,
+      "sha": "6edb355544fec68c"
+    },
+    {
+      "path": "audio/t3.mp3",
+      "bytes": 13868,
+      "sha": "3866c8218c5ed784"
+    },
+    {
+      "path": "audio/t4.mp3",
+      "bytes": 11852,
+      "sha": "beb69bd6fc647178"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12620,
+      "sha": "c1d669c4b83dcaa6"
+    },
+    {
+      "path": "audio/w-carrot.mp3",
+      "bytes": 9452,
+      "sha": "698470b799dde11c"
+    },
+    {
+      "path": "audio/w-cookie.mp3",
+      "bytes": 9452,
+      "sha": "0433de7677b29c35"
+    },
+    {
+      "path": "audio/w-corn.mp3",
+      "bytes": 9452,
+      "sha": "4e4b2cf4e44fbc40"
+    },
+    {
+      "path": "audio/w-ice-cream.mp3",
+      "bytes": 11468,
+      "sha": "4357b10f44244980"
+    },
+    {
+      "path": "audio/w-juice.mp3",
+      "bytes": 9884,
+      "sha": "99652019e55adfea"
+    },
+    {
+      "path": "audio/w-noodles.mp3",
+      "bytes": 10316,
+      "sha": "75946bd9b309b211"
+    },
+    {
+      "path": "audio/w-soup.mp3",
+      "bytes": 9452,
+      "sha": "b3c47780272db530"
+    },
+    {
+      "path": "audio/w-sweets.mp3",
+      "bytes": 9884,
+      "sha": "3a3774d4fc5fa8a0"
+    },
+    {
+      "path": "img/e-1f33d.webp",
+      "bytes": 11926,
+      "sha": "013e598603f3293c"
+    },
+    {
+      "path": "img/e-1f35c.webp",
+      "bytes": 7574,
+      "sha": "56643f5ce87e22f8"
+    },
+    {
+      "path": "img/e-1f366.webp",
+      "bytes": 5260,
+      "sha": "1a1334f243df110f"
+    },
+    {
+      "path": "img/e-1f36a.webp",
+      "bytes": 11402,
+      "sha": "7843e3f57dde0081"
+    },
+    {
+      "path": "img/e-1f36c.webp",
+      "bytes": 6854,
+      "sha": "1b866069169dd9f6"
+    },
+    {
+      "path": "img/e-1f372.webp",
+      "bytes": 10492,
+      "sha": "7e6ec5d84e666738"
+    },
+    {
+      "path": "img/e-1f955.webp",
+      "bytes": 9458,
+      "sha": "fa4ebf69ab2c0d41"
+    },
+    {
+      "path": "img/e-1f9c3.webp",
+      "bytes": 7758,
+      "sha": "ccbffe0836077627"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 9729,
+      "sha": "fdcc6ac153e574a2"
+    },
+    {
+      "path": "listening.json",
+      "bytes": 278,
+      "sha": "ff2376fbc31a2668"
+    },
+    {
+      "path": "words.json",
+      "bytes": 1209,
+      "sha": "3f99de00af84a0ec"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

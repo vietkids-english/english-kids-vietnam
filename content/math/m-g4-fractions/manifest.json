@@ -1,0 +1,169 @@
+{
+  "id": "m-g4-fractions",
+  "strand": "C",
+  "level": "g4",
+  "title": "Fractions",
+  "titleVi": "Phân số",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "fraction-falls",
+  "note": "Toán tiếng Anh, bám mạch bài Toán Kết nối tri thức (chỉ bám phạm vi, lời và đề tự soạn).",
+  "path": "math/m-g4-fractions",
+  "bytes": 387800,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 690,
+      "sha": "9489cde219dc50f5"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 58029,
+      "sha": "119f7431730541eb"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 21453,
+      "sha": "022ca5c1609311a3"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 9549,
+      "sha": "f66bd067e685aa50"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 11181,
+      "sha": "39b520473cda3cd3"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 11853,
+      "sha": "b9b04b59bd5fa217"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 12141,
+      "sha": "5a688dd6a7ebc5f9"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 12141,
+      "sha": "1eca9f70fecc2cc5"
+    },
+    {
+      "path": "audio/q-ch-3.mp3",
+      "bytes": 13197,
+      "sha": "42efe5f71766cc6a"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 16269,
+      "sha": "d100c2f7fcf87356"
+    },
+    {
+      "path": "audio/q-fi-2.mp3",
+      "bytes": 16941,
+      "sha": "a34ef2e8f9f224ef"
+    },
+    {
+      "path": "audio/q-li-1.mp3",
+      "bytes": 10748,
+      "sha": "6d8f6d07805efa31"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 12909,
+      "sha": "00715f107a0cb50c"
+    },
+    {
+      "path": "audio/q-pr-2.mp3",
+      "bytes": 11757,
+      "sha": "cc1bfa860e8a05d7"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 11756,
+      "sha": "fbba1227d156d028"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 10413,
+      "sha": "a2447c01cac6aed3"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 42093,
+      "sha": "ac8c2e30adb198c3"
+    },
+    {
+      "path": "audio/w-denominator.mp3",
+      "bytes": 12188,
+      "sha": "63b3c161a99ca604"
+    },
+    {
+      "path": "audio/w-fraction.mp3",
+      "bytes": 11324,
+      "sha": "678f65b6141e6bfb"
+    },
+    {
+      "path": "audio/w-numerator.mp3",
+      "bytes": 11900,
+      "sha": "3f68e0551d43f3b5"
+    },
+    {
+      "path": "audio/w-one-half.mp3",
+      "bytes": 11180,
+      "sha": "c07f35d831dec1ab"
+    },
+    {
+      "path": "audio/w-one-quarter.mp3",
+      "bytes": 12476,
+      "sha": "7cb9f04c970d11a2"
+    },
+    {
+      "path": "audio/w-one-third.mp3",
+      "bytes": 11612,
+      "sha": "7d3b47bdcac3d4f3"
+    },
+    {
+      "path": "img/e-1f355.webp",
+      "bytes": 24142,
+      "sha": "b3ada3aa8ff0a572"
+    },
+    {
+      "path": "img/half.svg",
+      "bytes": 350,
+      "sha": "0e8764e505b47ebc"
+    },
+    {
+      "path": "img/quarter.svg",
+      "bytes": 552,
+      "sha": "759a8307908dcb5e"
+    },
+    {
+      "path": "img/third.svg",
+      "bytes": 450,
+      "sha": "cd1eb49c9120e642"
+    },
+    {
+      "path": "img/three-quarters.svg",
+      "bytes": 552,
+      "sha": "0f9954e2311ebb83"
+    },
+    {
+      "path": "img/two-quarters.svg",
+      "bytes": 552,
+      "sha": "fca31c138914793d"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 7402,
+      "sha": "5c1b83ba9ff9f760"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

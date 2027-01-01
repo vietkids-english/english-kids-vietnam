@@ -1,0 +1,124 @@
+{
+  "id": "m-g3-midpoints",
+  "strand": "C",
+  "level": "g3",
+  "title": "Midpoints and grids",
+  "titleVi": "Trung điểm, lưới ô vuông",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "multiplication-mountain",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g3-midpoints",
+  "bytes": 362539,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 580,
+      "sha": "66039fe677fac990"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 57741,
+      "sha": "18f46b4ec5dda4b1"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 18861,
+      "sha": "b350d41ca25521cd"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 11661,
+      "sha": "61149d9f7405e024"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 22605,
+      "sha": "9f8590e54549e678"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 10797,
+      "sha": "1ed3ff2ef42659a5"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 13484,
+      "sha": "e2ef9f2c017396b3"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 17805,
+      "sha": "30ffdcf95dc7ae71"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 10892,
+      "sha": "db1662e4ca667573"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 30381,
+      "sha": "ae1f625245ce3796"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 34509,
+      "sha": "16012faf6dfd1099"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 18381,
+      "sha": "9383a9d155c22288"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 12813,
+      "sha": "b8d9a48fe1c90ee8"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 16173,
+      "sha": "c5b162297244ba04"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 28653,
+      "sha": "a5efab630f302cba"
+    },
+    {
+      "path": "audio/w-grid.mp3",
+      "bytes": 10172,
+      "sha": "1682cdc22bbd51d4"
+    },
+    {
+      "path": "audio/w-line-segment.mp3",
+      "bytes": 13196,
+      "sha": "c5663b6f3a174e1c"
+    },
+    {
+      "path": "audio/w-middle.mp3",
+      "bytes": 8876,
+      "sha": "b70ac86a5c6533f7"
+    },
+    {
+      "path": "audio/w-midpoint.mp3",
+      "bytes": 10028,
+      "sha": "997e8ccc9630a5c3"
+    },
+    {
+      "path": "audio/w-point.mp3",
+      "bytes": 8876,
+      "sha": "e2c61be7b4695dfb"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6055,
+      "sha": "c3cdb73bbe45a697"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

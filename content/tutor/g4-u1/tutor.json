@@ -1,0 +1,1767 @@
+{
+ "id": "g4-u1",
+ "lesson": "g4-u1-my-friends",
+ "title": "My friends",
+ "titleVi": "Bạn bè của em",
+ "topic": "friends around the world",
+ "topicVi": "bạn bè khắp thế giới",
+ "unitActs": [
+  "vietnam",
+  "japan",
+  "malaysia",
+  "thailand",
+  "china",
+  "korea",
+  "america",
+  "britain",
+  "australia",
+  "canada",
+  "france",
+  "italy",
+  "singapore",
+  "globe",
+  "map",
+  "flag",
+  "plane",
+  "passport",
+  "castle",
+  "sushi",
+  "kimono",
+  "statue",
+  "friend",
+  "bestfriend",
+  "boy",
+  "girl",
+  "classmate",
+  "teacher",
+  "laos",
+  "cambodia",
+  "india",
+  "russia"
+ ],
+ "acts": [
+  {
+   "id": "vietnam",
+   "say": "Viet Nam",
+   "vi": "Việt Nam",
+   "emoji": "🇻🇳",
+   "cat": "land",
+   "kw": [
+    "viet nam",
+    "vietnam"
+   ],
+   "c": "Viet Nam has beautiful beaches and mountains.",
+   "cVi": "Việt Nam có biển và núi đẹp.",
+   "q": "Do you like Vietnamese food?",
+   "qVi": "Em có thích món ăn Việt Nam không?",
+   "yes": "Yum! Pho and rice are great.",
+   "yesVi": "Ngon quá! Phở và cơm thật tuyệt.",
+   "no": "That is OK. Fruit is good, too.",
+   "noVi": "Không sao. Trái cây cũng ngon mà.",
+   "what": "a country in Asia",
+   "whatVi": "một nước ở châu Á"
+  },
+  {
+   "id": "japan",
+   "say": "Japan",
+   "vi": "Nhật Bản",
+   "emoji": "🇯🇵",
+   "cat": "land",
+   "kw": [
+    "japan"
+   ],
+   "c": "Japan has many cherry trees.",
+   "cVi": "Nhật Bản có nhiều cây hoa anh đào.",
+   "q": "Do you like pink flowers?",
+   "qVi": "Em có thích hoa màu hồng không?",
+   "yes": "Cherry flowers are pink. So pretty!",
+   "yesVi": "Hoa anh đào màu hồng. Đẹp lắm!",
+   "no": "That is OK. Pick another color.",
+   "noVi": "Không sao. Em chọn màu khác nhé.",
+   "what": "an island country in Asia",
+   "whatVi": "một đảo quốc ở châu Á"
+  },
+  {
+   "id": "malaysia",
+   "say": "Malaysia",
+   "vi": "Ma-lai-xi-a",
+   "emoji": "🇲🇾",
+   "cat": "land",
+   "kw": [
+    "malaysia"
+   ],
+   "c": "Malaysia has two very tall towers.",
+   "cVi": "Ma-lai-xi-a có hai tòa tháp rất cao.",
+   "q": "Do you like tall buildings?",
+   "qVi": "Em có thích nhà cao tầng không?",
+   "yes": "Wow! You can look up high.",
+   "yesVi": "Ồ! Em ngước lên thật cao nhé.",
+   "no": "Small houses are nice, too.",
+   "noVi": "Những ngôi nhà nhỏ cũng đẹp.",
+   "what": "a country in Asia",
+   "whatVi": "một nước ở châu Á"
+  },
+  {
+   "id": "thailand",
+   "say": "Thailand",
+   "vi": "Thái Lan",
+   "emoji": "🇹🇭",
+   "cat": "land",
+   "kw": [
+    "thailand"
+   ],
+   "c": "Thailand has many beautiful temples.",
+   "cVi": "Thái Lan có nhiều ngôi chùa đẹp.",
+   "q": "Do you like elephants?",
+   "qVi": "Em có thích voi không?",
+   "yes": "Thai people love elephants, too!",
+   "yesVi": "Người Thái cũng rất quý voi!",
+   "no": "That is OK. Pick another animal.",
+   "noVi": "Không sao. Em chọn con khác nhé.",
+   "what": "a country in Asia",
+   "whatVi": "một nước ở châu Á"
+  },
+  {
+   "id": "china",
+   "say": "China",
+   "vi": "Trung Quốc",
+   "emoji": "🇨🇳",
+   "cat": "land",
+   "kw": [
+    "china"
+   ],
+   "c": "China has the very long Great Wall.",
+   "cVi": "Trung Quốc có Vạn Lý Trường Thành rất dài.",
+   "q": "Can you draw a panda?",
+   "qVi": "Em vẽ được gấu trúc không?",
+   "yes": "Nice! Make it black and white.",
+   "yesVi": "Hay quá! Em tô đen và trắng nhé.",
+   "no": "Start with a round face.",
+   "noVi": "Em bắt đầu với khuôn mặt tròn nhé.",
+   "what": "a very big country in Asia",
+   "whatVi": "một nước rất lớn ở châu Á"
+  },
+  {
+   "id": "korea",
+   "say": "Korea",
+   "vi": "Hàn Quốc",
+   "emoji": "🇰🇷",
+   "cat": "land",
+   "kw": [
+    "korea",
+    "south korea"
+   ],
+   "c": "Korea is famous for kimchi.",
+   "cVi": "Hàn Quốc nổi tiếng với món kim chi.",
+   "q": "Do you like spicy food?",
+   "qVi": "Em có thích đồ ăn cay không?",
+   "yes": "Wow! Drink some water, too.",
+   "yesVi": "Ồ! Nhớ uống thêm nước nhé.",
+   "no": "That is OK. Mild food is good.",
+   "noVi": "Không sao. Món không cay cũng ngon.",
+   "what": "a country in Asia",
+   "whatVi": "một nước ở châu Á"
+  },
+  {
+   "id": "america",
+   "say": "America",
+   "vi": "nước Mỹ",
+   "emoji": "🇺🇸",
+   "cat": "land",
+   "kw": [
+    "america"
+   ],
+   "c": "America is a very big country.",
+   "cVi": "Nước Mỹ là một nước rất rộng.",
+   "q": "Do you know any American songs?",
+   "qVi": "Em biết bài hát Mỹ nào không?",
+   "yes": "Great! Sing it for your family.",
+   "yesVi": "Tuyệt! Em hát cho cả nhà nghe nhé.",
+   "no": "You can learn an English song.",
+   "noVi": "Em có thể học một bài tiếng Anh.",
+   "what": "a big country in North America",
+   "whatVi": "một nước lớn ở Bắc Mỹ"
+  },
+  {
+   "id": "britain",
+   "say": "Britain",
+   "vi": "nước Anh",
+   "emoji": "🇬🇧",
+   "cat": "land",
+   "kw": [
+    "britain"
+   ],
+   "c": "London is a big city in Britain.",
+   "cVi": "Luân Đôn là thành phố lớn ở nước Anh.",
+   "q": "Do you like rain?",
+   "qVi": "Em có thích mưa không?",
+   "yes": "It often rains there. Take an umbrella!",
+   "yesVi": "Ở đó hay mưa. Nhớ mang ô nhé!",
+   "no": "Sunny days are nice, too.",
+   "noVi": "Ngày nắng cũng đẹp mà.",
+   "what": "an island country in Europe",
+   "whatVi": "một đảo quốc ở châu Âu"
+  },
+  {
+   "id": "australia",
+   "say": "Australia",
+   "vi": "nước Úc",
+   "emoji": "🇦🇺",
+   "cat": "land",
+   "kw": [
+    "australia"
+   ],
+   "c": "Kangaroos live in Australia.",
+   "cVi": "Chuột túi sống ở nước Úc.",
+   "q": "Can you jump like a kangaroo?",
+   "qVi": "Em nhảy như chuột túi được không?",
+   "yes": "Hop, hop! That is fun.",
+   "yesVi": "Nhảy, nhảy! Vui quá.",
+   "no": "That is OK. Draw one instead.",
+   "noVi": "Không sao. Em vẽ một con nhé.",
+   "what": "a country with many kangaroos",
+   "whatVi": "đất nước có nhiều chuột túi"
+  },
+  {
+   "id": "canada",
+   "say": "Canada",
+   "vi": "Ca-na-đa",
+   "emoji": "🇨🇦",
+   "cat": "land",
+   "kw": [
+    "canada"
+   ],
+   "c": "Canada has many trees and lakes.",
+   "cVi": "Ca-na-đa có nhiều cây và hồ.",
+   "q": "Do you like cold days?",
+   "qVi": "Em có thích trời lạnh không?",
+   "yes": "Canada has cold, snowy winters.",
+   "yesVi": "Mùa đông Ca-na-đa lạnh và có tuyết.",
+   "no": "Warm days are lovely, too.",
+   "noVi": "Ngày ấm áp cũng dễ chịu.",
+   "what": "a big country with cold winters",
+   "whatVi": "nước rộng, mùa đông lạnh"
+  },
+  {
+   "id": "france",
+   "say": "France",
+   "vi": "nước Pháp",
+   "emoji": "🇫🇷",
+   "cat": "land",
+   "kw": [
+    "france"
+   ],
+   "c": "The Eiffel Tower is in France.",
+   "cVi": "Tháp Ép-phen ở nước Pháp.",
+   "q": "Do you like bread?",
+   "qVi": "Em có thích bánh mì không?",
+   "yes": "Yum! French bread is famous.",
+   "yesVi": "Ngon! Bánh mì Pháp nổi tiếng lắm.",
+   "no": "That is OK. Rice is great.",
+   "noVi": "Không sao. Cơm cũng tuyệt mà.",
+   "what": "a country in Europe",
+   "whatVi": "một nước ở châu Âu"
+  },
+  {
+   "id": "italy",
+   "say": "Italy",
+   "vi": "nước Ý",
+   "emoji": "🇮🇹",
+   "cat": "land",
+   "kw": [
+    "italy"
+   ],
+   "c": "Italy is famous for pizza.",
+   "cVi": "Nước Ý nổi tiếng với bánh pizza.",
+   "q": "Do you like noodles?",
+   "qVi": "Em có thích mì không?",
+   "yes": "Italy has many kinds of noodles.",
+   "yesVi": "Nước Ý có nhiều loại mì sợi.",
+   "no": "That is OK. Soup is nice.",
+   "noVi": "Không sao. Canh cũng ngon.",
+   "what": "a country shaped like a boot",
+   "whatVi": "nước có hình chiếc ủng"
+  },
+  {
+   "id": "singapore",
+   "say": "Singapore",
+   "vi": "nước Xin-ga-po",
+   "emoji": "🇸🇬",
+   "cat": "land",
+   "kw": [
+    "singapore"
+   ],
+   "c": "Singapore is a small, clean country.",
+   "cVi": "Xin-ga-po là một nước nhỏ và sạch.",
+   "q": "Do you keep your class clean?",
+   "qVi": "Em có giữ lớp học sạch không?",
+   "yes": "Great! Clean places make us happy.",
+   "yesVi": "Tuyệt! Nơi sạch sẽ làm ta vui.",
+   "no": "You can start with one paper.",
+   "noVi": "Em có thể bắt đầu từ một mẩu giấy.",
+   "what": "a small island country in Asia",
+   "whatVi": "một đảo quốc nhỏ ở châu Á"
+  },
+  {
+   "id": "globe",
+   "say": "a globe",
+   "vi": "quả địa cầu",
+   "emoji": "🌐",
+   "cat": "thing",
+   "kw": [
+    "globe"
+   ],
+   "c": "A globe shows the whole world.",
+   "cVi": "Quả địa cầu cho thấy cả thế giới.",
+   "what": "a round model of our world",
+   "whatVi": "mô hình tròn của thế giới"
+  },
+  {
+   "id": "map",
+   "say": "a map",
+   "vi": "bản đồ",
+   "emoji": "🗺️",
+   "cat": "thing",
+   "kw": [
+    "map",
+    "maps"
+   ],
+   "c": "A map helps us find places.",
+   "cVi": "Bản đồ giúp ta tìm các nơi.",
+   "q": "Can you find Viet Nam on a map?",
+   "qVi": "Em tìm được Việt Nam trên bản đồ không?",
+   "yes": "Great! It looks like the letter S.",
+   "yesVi": "Giỏi! Nó cong như chữ S.",
+   "no": "Look for a shape like an S.",
+   "noVi": "Em tìm hình cong chữ S nhé.",
+   "what": "a flat picture of places",
+   "whatVi": "hình vẽ phẳng các nơi"
+  },
+  {
+   "id": "flag",
+   "say": "a flag",
+   "vi": "lá cờ",
+   "emoji": "🚩",
+   "cat": "thing",
+   "kw": [
+    "flag",
+    "flags"
+   ],
+   "c": "Every country has its own flag.",
+   "cVi": "Nước nào cũng có lá cờ riêng.",
+   "q": "Can you draw Viet Nam's flag?",
+   "qVi": "Em vẽ được cờ Việt Nam không?",
+   "yes": "Great! Red with one yellow star.",
+   "yesVi": "Tuyệt! Nền đỏ, một ngôi sao vàng.",
+   "no": "It is red with a yellow star.",
+   "noVi": "Cờ nền đỏ có ngôi sao vàng.",
+   "what": "cloth with colors for a country",
+   "whatVi": "tấm vải màu của một nước"
+  },
+  {
+   "id": "plane",
+   "say": "a plane",
+   "vi": "máy bay",
+   "emoji": "✈️",
+   "cat": "thing",
+   "kw": [
+    "plane*",
+    "airplane*"
+   ],
+   "c": "A plane can fly very high.",
+   "cVi": "Máy bay bay được rất cao.",
+   "q": "Can you make a paper plane?",
+   "qVi": "Em gấp máy bay giấy được không?",
+   "yes": "Cool! Fly it in a safe place.",
+   "yesVi": "Hay! Em phóng ở chỗ an toàn nhé.",
+   "no": "Ask a friend to show you.",
+   "noVi": "Em nhờ bạn chỉ cho nhé.",
+   "what": "a big machine that flies",
+   "whatVi": "cỗ máy lớn biết bay"
+  },
+  {
+   "id": "passport",
+   "say": "a passport",
+   "vi": "hộ chiếu",
+   "emoji": "🛂",
+   "cat": "thing",
+   "kw": [
+    "passport*"
+   ],
+   "c": "A passport is a small book.",
+   "cVi": "Hộ chiếu là một cuốn sổ nhỏ.",
+   "what": "a small book for travel abroad",
+   "whatVi": "cuốn sổ nhỏ để ra nước ngoài"
+  },
+  {
+   "id": "castle",
+   "say": "a castle",
+   "vi": "lâu đài",
+   "emoji": "🏰",
+   "cat": "thing",
+   "kw": [
+    "castle*"
+   ],
+   "c": "A castle has strong, high walls.",
+   "cVi": "Lâu đài có tường cao và chắc.",
+   "q": "Do you like stories about castles?",
+   "qVi": "Em có thích truyện về lâu đài không?",
+   "yes": "Me too! Read one tonight.",
+   "yesVi": "Thầy cũng thích! Tối nay em đọc nhé.",
+   "no": "That is OK. Other stories are fun.",
+   "noVi": "Không sao. Truyện khác cũng hay.",
+   "what": "a big old house with walls",
+   "whatVi": "ngôi nhà cổ lớn có tường bao"
+  },
+  {
+   "id": "sushi",
+   "say": "sushi",
+   "vi": "món su-si",
+   "emoji": "🍣",
+   "cat": "thing",
+   "kw": [
+    "sushi"
+   ],
+   "c": "Sushi is a food from Japan.",
+   "cVi": "Su-si là món ăn của Nhật Bản.",
+   "what": "Japanese food with rice",
+   "whatVi": "món Nhật làm với cơm"
+  },
+  {
+   "id": "kimono",
+   "say": "a kimono",
+   "vi": "áo ki-mô-nô",
+   "emoji": "👘",
+   "cat": "thing",
+   "kw": [
+    "kimono*"
+   ],
+   "c": "A kimono is a Japanese dress.",
+   "cVi": "Ki-mô-nô là trang phục của Nhật.",
+   "what": "long clothes from Japan",
+   "whatVi": "áo dài truyền thống của Nhật"
+  },
+  {
+   "id": "statue",
+   "say": "the Statue of Liberty",
+   "vi": "tượng Nữ thần Tự do",
+   "emoji": "🗽",
+   "cat": "thing",
+   "kw": [
+    "statue of liberty",
+    "statue*"
+   ],
+   "c": "This tall statue is in America.",
+   "cVi": "Bức tượng cao này ở nước Mỹ.",
+   "what": "a very tall statue in America",
+   "whatVi": "bức tượng rất cao ở Mỹ"
+  },
+  {
+   "id": "friend",
+   "say": "a friend",
+   "vi": "người bạn",
+   "emoji": "🤝",
+   "cat": "person",
+   "kw": [
+    "friend",
+    "friends"
+   ],
+   "c": "A good friend is kind to you.",
+   "cVi": "Bạn tốt thì đối xử tử tế.",
+   "q": "Do you play with your friends?",
+   "qVi": "Em có chơi với bạn bè không?",
+   "yes": "Lovely! Playing together is fun.",
+   "yesVi": "Thích quá! Chơi cùng nhau vui lắm.",
+   "no": "You can say hello to someone.",
+   "noVi": "Em thử chào một bạn nhé.",
+   "what": "a person you like to play with",
+   "whatVi": "người em thích chơi cùng"
+  },
+  {
+   "id": "bestfriend",
+   "say": "a best friend",
+   "vi": "bạn thân",
+   "emoji": "💛",
+   "cat": "person",
+   "kw": [
+    "best friend*"
+   ],
+   "c": "A best friend is very special.",
+   "cVi": "Bạn thân thật đặc biệt.",
+   "what": "your closest friend",
+   "whatVi": "người bạn gần gũi nhất"
+  },
+  {
+   "id": "boy",
+   "say": "a boy",
+   "vi": "bạn nam",
+   "emoji": "👦",
+   "cat": "person",
+   "kw": [
+    "boy",
+    "boys"
+   ],
+   "c": "A boy is a male child.",
+   "cVi": "Bạn nam là một bé trai.",
+   "what": "a male child",
+   "whatVi": "một bé trai"
+  },
+  {
+   "id": "girl",
+   "say": "a girl",
+   "vi": "bạn nữ",
+   "emoji": "👧",
+   "cat": "person",
+   "kw": [
+    "girl",
+    "girls"
+   ],
+   "c": "A girl is a female child.",
+   "cVi": "Bạn nữ là một bé gái.",
+   "what": "a female child",
+   "whatVi": "một bé gái"
+  },
+  {
+   "id": "classmate",
+   "say": "a classmate",
+   "vi": "bạn cùng lớp",
+   "emoji": "🎒",
+   "cat": "person",
+   "kw": [
+    "classmate*"
+   ],
+   "c": "Classmates learn in the same class.",
+   "cVi": "Bạn cùng lớp học chung một lớp.",
+   "what": "a person in your class",
+   "whatVi": "bạn học cùng lớp"
+  },
+  {
+   "id": "teacher",
+   "say": "a teacher",
+   "vi": "thầy cô giáo",
+   "emoji": "👩‍🏫",
+   "cat": "person",
+   "kw": [
+    "teacher*"
+   ],
+   "c": "A teacher helps us learn.",
+   "cVi": "Thầy cô giúp chúng ta học.",
+   "what": "a person who teaches",
+   "whatVi": "người dạy học"
+  },
+  {
+   "id": "laos",
+   "say": "Laos",
+   "vi": "nước Lào",
+   "emoji": "🇱🇦",
+   "cat": "land",
+   "kw": [
+    "laos",
+    "lao"
+   ],
+   "c": "Laos is next to Viet Nam.",
+   "cVi": "Nước Lào ở sát Việt Nam.",
+   "what": "a country next to Viet Nam",
+   "whatVi": "nước láng giềng của Việt Nam"
+  },
+  {
+   "id": "cambodia",
+   "say": "Cambodia",
+   "vi": "Cam-pu-chia",
+   "emoji": "🇰🇭",
+   "cat": "land",
+   "kw": [
+    "cambodia"
+   ],
+   "c": "Cambodia has a very old temple.",
+   "cVi": "Cam-pu-chia có ngôi đền rất cổ.",
+   "what": "a country next to Viet Nam",
+   "whatVi": "nước láng giềng của Việt Nam"
+  },
+  {
+   "id": "india",
+   "say": "India",
+   "vi": "Ấn Độ",
+   "emoji": "🇮🇳",
+   "cat": "land",
+   "kw": [
+    "india"
+   ],
+   "c": "India is a very big country.",
+   "cVi": "Ấn Độ là một nước rất rộng.",
+   "what": "a big country in Asia",
+   "whatVi": "một nước lớn ở châu Á"
+  },
+  {
+   "id": "russia",
+   "say": "Russia",
+   "vi": "nước Nga",
+   "emoji": "🇷🇺",
+   "cat": "land",
+   "kw": [
+    "russia"
+   ],
+   "c": "Russia is the biggest country.",
+   "cVi": "Nga là nước rộng nhất.",
+   "what": "the largest country in the world",
+   "whatVi": "nước có diện tích lớn nhất"
+  }
+ ],
+ "cats": {},
+ "beats": [
+  {
+   "id": "from",
+   "q": [
+    {
+     "en": "Where are you from?",
+     "vi": "Em đến từ đâu?"
+    },
+    {
+     "en": "Hello! Where are you from?",
+     "vi": "Chào em! Em đến từ đâu?"
+    }
+   ],
+   "hint": "I am from ___.",
+   "opts": [
+    {
+     "en": "I am from Viet Nam.",
+     "vi": "Em đến từ Việt Nam.",
+     "emoji": "🇻🇳",
+     "kw": [
+      "viet nam",
+      "vietnam"
+     ],
+     "r": {
+      "en": "Viet Nam! Great to meet you.",
+      "vi": "Việt Nam! Rất vui được gặp em."
+     }
+    },
+    {
+     "en": "I am from Japan.",
+     "vi": "Em đến từ Nhật Bản.",
+     "emoji": "🇯🇵",
+     "kw": [
+      "japan"
+     ],
+     "r": {
+      "en": "Japan! Nice to meet you.",
+      "vi": "Nhật Bản! Rất vui được gặp em."
+     }
+    },
+    {
+     "en": "I am from America.",
+     "vi": "Em đến từ nước Mỹ.",
+     "emoji": "🇺🇸",
+     "kw": [
+      "america"
+     ],
+     "r": {
+      "en": "America! Nice to meet you.",
+      "vi": "Nước Mỹ! Rất vui được gặp em."
+     }
+    }
+   ],
+   "open": [
+    "i am from",
+    "i come from",
+    "i live in"
+   ],
+   "any": {
+    "en": "Thank you! Nice to meet you.",
+    "vi": "Cảm ơn em! Rất vui được gặp em."
+   }
+  },
+  {
+   "id": "friend",
+   "q": [
+    {
+     "en": "Let's play. Where is your friend from?",
+     "vi": "Mình chơi nhé. Bạn của em đến từ đâu?"
+    },
+    {
+     "en": "Think of a friend. Where is your friend from?",
+     "vi": "Nghĩ về một người bạn. Bạn ấy từ đâu đến?"
+    }
+   ],
+   "hint": "My friend is from ___.",
+   "cat": "land",
+   "say": "My friend is from {a}.",
+   "you": {
+    "en": "Your friend is from {a}.",
+    "vi": "bạn của em đến từ {a}."
+   },
+   "open": [
+    "my friend is from",
+    "he is from",
+    "she is from"
+   ],
+   "any": {
+    "en": "Thank you for telling me!",
+    "vi": "Cảm ơn em đã kể cho thầy!"
+   }
+  },
+  {
+   "id": "learn",
+   "q": [
+    {
+     "en": "Which country do you want to learn about?",
+     "vi": "Em muốn tìm hiểu về nước nào?"
+    },
+    {
+     "en": "Choose a country to learn about.",
+     "vi": "Em chọn một nước để tìm hiểu nhé."
+    }
+   ],
+   "hint": "I want to learn about ___.",
+   "cat": "land",
+   "say": "I want to learn about {a}.",
+   "you": {
+    "en": "You want to learn about {a}.",
+    "vi": "em muốn tìm hiểu về {a}."
+   },
+   "open": [
+    "i want to learn about",
+    "i want to know about",
+    "i like"
+   ],
+   "any": {
+    "en": "Good idea. Learning is fun.",
+    "vi": "Ý hay đấy. Học thêm thật vui."
+   }
+  },
+  {
+   "id": "map",
+   "q": [
+    {
+     "en": "Do you have a map or globe?",
+     "vi": "Em có bản đồ hay quả địa cầu không?"
+    },
+    {
+     "en": "Do you have a map at home?",
+     "vi": "Ở nhà em có bản đồ không?"
+    }
+   ],
+   "hint": "I have a ___. / No, I do not.",
+   "opts": [
+    {
+     "en": "I have a map.",
+     "vi": "Em có bản đồ.",
+     "emoji": "🗺️",
+     "kw": [
+      "map",
+      "maps"
+     ],
+     "r": {
+      "en": "Great! Find Viet Nam on it.",
+      "vi": "Tuyệt! Em tìm Việt Nam trên đó nhé."
+     }
+    },
+    {
+     "en": "I have a globe.",
+     "vi": "Em có quả địa cầu.",
+     "emoji": "🌐",
+     "kw": [
+      "globe"
+     ],
+     "r": {
+      "en": "Cool! Turn it and look.",
+      "vi": "Hay quá! Em xoay và ngắm nhé."
+     }
+    },
+    {
+     "en": "Yes, I do.",
+     "vi": "Có ạ.",
+     "emoji": "👍",
+     "kw": [
+      "yes"
+     ],
+     "r": {
+      "en": "Good! Look for Viet Nam.",
+      "vi": "Tốt! Em tìm Việt Nam nhé."
+     }
+    },
+    {
+     "en": "No, I do not.",
+     "vi": "Không ạ.",
+     "emoji": "✏️",
+     "kw": [
+      "no",
+      "do not"
+     ],
+     "r": {
+      "en": "That is OK. We can draw one.",
+      "vi": "Không sao. Mình có thể vẽ một cái."
+     }
+    }
+   ],
+   "open": [
+    "i have",
+    "there is",
+    "at school"
+   ],
+   "any": {
+    "en": "Thank you. Maps are fun to see.",
+    "vi": "Cảm ơn em. Xem bản đồ thú vị lắm."
+   }
+  },
+  {
+   "id": "hello",
+   "q": [
+    {
+     "en": "How do you say hello to friends?",
+     "vi": "Em chào bạn bè như thế nào?"
+    },
+    {
+     "en": "You meet a new friend. What now?",
+     "vi": "Em gặp một bạn mới. Em làm gì?"
+    }
+   ],
+   "hint": "I ___.",
+   "opts": [
+    {
+     "en": "I say hello.",
+     "vi": "Em nói hello.",
+     "emoji": "👋",
+     "kw": [
+      "hello"
+     ],
+     "r": {
+      "en": "Hello is a warm word.",
+      "vi": "Hello là một từ thật ấm áp."
+     }
+    },
+    {
+     "en": "I say hi.",
+     "vi": "Em nói hi.",
+     "emoji": "🙋",
+     "kw": [
+      "hi"
+     ],
+     "r": {
+      "en": "Short and friendly. Hi!",
+      "vi": "Ngắn gọn và thân thiện. Hi!"
+     }
+    },
+    {
+     "en": "I smile.",
+     "vi": "Em mỉm cười.",
+     "emoji": "😊",
+     "kw": [
+      "smil*"
+     ],
+     "r": {
+      "en": "A smile is nice for everyone.",
+      "vi": "Nụ cười làm ai cũng vui."
+     },
+     "next": "play"
+    },
+    {
+     "en": "I say my name.",
+     "vi": "Em nói tên mình.",
+     "emoji": "📛",
+     "kw": [
+      "name"
+     ],
+     "r": {
+      "en": "Good! Then ask their name, too.",
+      "vi": "Hay! Rồi em hỏi tên bạn nữa nhé."
+     }
+    }
+   ],
+   "open": [
+    "i",
+    "we"
+   ],
+   "any": {
+    "en": "Thank you. Be friendly and kind.",
+    "vi": "Cảm ơn em. Cứ thân thiện và tử tế nhé."
+   }
+  },
+  {
+   "id": "play",
+   "q": [
+    {
+     "en": "What can you play together?",
+     "vi": "Các em chơi gì cùng nhau được?"
+    }
+   ],
+   "sub": true,
+   "hint": "We can ___.",
+   "opts": [
+    {
+     "en": "We can play football.",
+     "vi": "Chúng em chơi bóng đá.",
+     "emoji": "⚽",
+     "kw": [
+      "football",
+      "soccer"
+     ],
+     "r": {
+      "en": "Football is fun with friends.",
+      "vi": "Đá bóng với bạn thật vui."
+     }
+    },
+    {
+     "en": "We can play hide and seek.",
+     "vi": "Chúng em chơi trốn tìm.",
+     "emoji": "🙈",
+     "kw": [
+      "hide"
+     ],
+     "r": {
+      "en": "Fun! Hide in safe places.",
+      "vi": "Vui quá! Nhớ trốn chỗ an toàn nhé."
+     }
+    },
+    {
+     "en": "We can draw together.",
+     "vi": "Chúng em cùng vẽ.",
+     "emoji": "🎨",
+     "kw": [
+      "draw*"
+     ],
+     "r": {
+      "en": "Nice! Draw your two flags.",
+      "vi": "Hay đấy! Hai bạn vẽ hai lá cờ nhé."
+     }
+    }
+   ],
+   "open": [
+    "we can",
+    "we play",
+    "i can"
+   ],
+   "any": {
+    "en": "Sounds good. Have fun together.",
+    "vi": "Nghe hay đấy. Chúc các em chơi vui."
+   }
+  },
+  {
+   "id": "bfriend",
+   "q": [
+    {
+     "en": "Is your best friend a boy or girl?",
+     "vi": "Bạn thân của em là nam hay nữ?"
+    },
+    {
+     "en": "Tell me. A boy or a girl?",
+     "vi": "Kể thầy nghe. Bạn nam hay bạn nữ?"
+    }
+   ],
+   "hint": "My best friend is a ___.",
+   "opts": [
+    {
+     "en": "My best friend is a boy.",
+     "vi": "Bạn thân của em là nam.",
+     "emoji": "👦",
+     "kw": [
+      "boy"
+     ],
+     "r": {
+      "en": "Nice! Be a good friend to him.",
+      "vi": "Hay quá! Em đối tốt với bạn ấy nhé."
+     }
+    },
+    {
+     "en": "My best friend is a girl.",
+     "vi": "Bạn thân của em là nữ.",
+     "emoji": "👧",
+     "kw": [
+      "girl"
+     ],
+     "r": {
+      "en": "Nice! Be a good friend to her.",
+      "vi": "Hay quá! Em đối tốt với bạn ấy nhé."
+     }
+    },
+    {
+     "en": "I have many good friends.",
+     "vi": "Em có nhiều bạn tốt.",
+     "emoji": "👫",
+     "kw": [
+      "many",
+      "all"
+     ],
+     "r": {
+      "en": "Wonderful! Many friends, much fun.",
+      "vi": "Tuyệt! Nhiều bạn, nhiều niềm vui."
+     }
+    }
+   ],
+   "open": [
+    "my best friend is",
+    "he is",
+    "she is",
+    "my friend"
+   ],
+   "any": {
+    "en": "Thank you for telling me.",
+    "vi": "Cảm ơn em đã kể cho thầy."
+   }
+  },
+  {
+   "id": "viet",
+   "q": [
+    {
+     "en": "What do you like about Viet Nam?",
+     "vi": "Em thích điều gì ở Việt Nam?"
+    },
+    {
+     "en": "Viet Nam is great. What do you like?",
+     "vi": "Việt Nam tuyệt lắm. Em thích gì nào?"
+    }
+   ],
+   "hint": "I like ___.",
+   "opts": [
+    {
+     "en": "I like the food.",
+     "vi": "Em thích món ăn.",
+     "emoji": "🍜",
+     "kw": [
+      "food",
+      "pho",
+      "rice"
+     ],
+     "r": {
+      "en": "Yum! The food is so good.",
+      "vi": "Ngon! Món ăn ngon lắm."
+     }
+    },
+    {
+     "en": "I like the beaches.",
+     "vi": "Em thích bãi biển.",
+     "emoji": "🏖️",
+     "kw": [
+      "beach*",
+      "sea"
+     ],
+     "r": {
+      "en": "The sea is blue and wide.",
+      "vi": "Biển xanh và rộng."
+     }
+    },
+    {
+     "en": "I like the people.",
+     "vi": "Em thích con người.",
+     "emoji": "🤗",
+     "kw": [
+      "people"
+     ],
+     "r": {
+      "en": "Kind people make a warm home.",
+      "vi": "Người tốt làm nên mái nhà ấm."
+     }
+    },
+    {
+     "en": "I like Tet.",
+     "vi": "Em thích Tết.",
+     "emoji": "🌸",
+     "kw": [
+      "tet",
+      "new year"
+     ],
+     "r": {
+      "en": "Tet is a happy family time.",
+      "vi": "Tết là lúc gia đình vui vẻ."
+     }
+    }
+   ],
+   "open": [
+    "i like",
+    "i love"
+   ],
+   "any": {
+    "en": "Thank you. Viet Nam is special.",
+    "vi": "Cảm ơn em. Việt Nam thật đặc biệt."
+   }
+  },
+  {
+   "id": "tell",
+   "q": [
+    {
+     "en": "Tell me about you and your friend.",
+     "vi": "Kể thầy nghe về em và bạn em."
+    },
+    {
+     "en": "Say two sentences about a friend.",
+     "vi": "Nói hai câu về một người bạn nhé."
+    }
+   ],
+   "hint": "I have a friend from ___. We ___.",
+   "cat": "land",
+   "say": "I have a friend from {a}. We play.",
+   "you": {
+    "en": "You have a friend from {a}.",
+    "vi": "em có một người bạn đến từ {a}."
+   },
+   "open": [
+    "i have",
+    "i am",
+    "my friend",
+    "we"
+   ],
+   "any": {
+    "en": "Thank you! You told me a lot.",
+    "vi": "Cảm ơn em! Em kể được nhiều lắm."
+   }
+  }
+ ],
+ "askme": [
+  "Where are you from?",
+  "Which country do you like?",
+  "Do you have a friend?",
+  "What is a globe?",
+  "What is the biggest country?"
+ ],
+ "faq": [
+  {
+   "q": [
+    "how are you",
+    "how are you today",
+    "are you ok"
+   ],
+   "a": "I am great, thank you! I am happy to talk with you.|Thầy khỏe, cảm ơn em! Thầy vui vì được nói chuyện với em."
+  },
+  {
+   "q": [
+    "what is your name",
+    "who are you"
+   ],
+   "a": "I am Mr. Mia, your English teacher in this app.|Thầy là thầy Mía, thầy dạy tiếng Anh trong app này."
+  },
+  {
+   "q": [
+    "how old are you"
+   ],
+   "a": "I am as old as this app. Ha ha!|Thầy bằng tuổi app này. Ha ha!"
+  },
+  {
+   "q": [
+    "are you a robot",
+    "are you real",
+    "are you a real person",
+    "are you human"
+   ],
+   "a": "I am not a real person. I am a teacher inside this app.|Thầy không phải người thật. Thầy là thầy giáo ở trong app này."
+  },
+  {
+   "q": [
+    "do you like me",
+    "do you love me"
+   ],
+   "a": "I like talking with you. You try hard!|Thầy thích nói chuyện với em. Em rất cố gắng!"
+  },
+  {
+   "q": [
+    "when is your birthday"
+   ],
+   "a": "My birthday is the first day we talk. Today is a good day!|Sinh nhật thầy là ngày đầu tiên mình nói chuyện. Hôm nay cũng là ngày vui!"
+  },
+  {
+   "q": [
+    "can you see me",
+    "do you see me"
+   ],
+   "a": "No, I cannot see you. I only hear your words.|Không, thầy không nhìn thấy em. Thầy chỉ nghe lời em nói."
+  },
+  {
+   "q": [
+    "where are you",
+    "where do you live"
+   ],
+   "a": "I live inside this app. It is a small home!|Thầy sống trong app này. Ngôi nhà nhỏ xíu!"
+  },
+  {
+   "q": [
+    "what do you like",
+    "what do you like doing"
+   ],
+   "a": "I like good questions, like yours!|Thầy thích những câu hỏi hay, như câu của em!"
+  },
+  {
+   "q": [
+    "where are you from"
+   ],
+   "a": "I am from this little app!|Thầy đến từ cái app nhỏ này!"
+  },
+  {
+   "q": [
+    "which country do you like",
+    "what country do you like"
+   ],
+   "a": "I like every country. All are special.|Nước nào thầy cũng thích. Nước nào cũng đặc biệt."
+  },
+  {
+   "q": [
+    "who is your friend",
+    "do you have a friend"
+   ],
+   "a": "You are my English friend here!|Ở đây em là bạn tiếng Anh của thầy!"
+  },
+  {
+   "q": [
+    "what is a globe"
+   ],
+   "a": "A round model of our world.|Là mô hình tròn của thế giới."
+  },
+  {
+   "q": [
+    "how do you say hello in japanese"
+   ],
+   "a": "In Japan, people say “Konnichiwa”.|Ở Nhật, người ta nói “Konnichiwa”."
+  },
+  {
+   "q": [
+    "what is the biggest country",
+    "which country is the biggest"
+   ],
+   "a": "Russia is the biggest country.|Nga là nước rộng nhất."
+  }
+ ],
+ "riddleText": {
+  "ask": {
+   "en": "Listen and guess the word!",
+   "vi": "Nghe rồi đoán từ nhé!"
+  },
+  "chip": "It is {a}.",
+  "hint": "It is ___."
+ },
+ "riddles": [
+  {
+   "a": "vietnam",
+   "clues": [
+    {
+     "en": "It is a country in Asia.",
+     "vi": "Đó là một nước ở châu Á."
+    },
+    {
+     "en": "People eat pho here.",
+     "vi": "Người ở đây ăn phở."
+    },
+    {
+     "en": "Its red flag has one yellow star.",
+     "vi": "Cờ đỏ của nước này có một sao vàng."
+    }
+   ]
+  },
+  {
+   "a": "japan",
+   "clues": [
+    {
+     "en": "It is a country of islands.",
+     "vi": "Đó là một đảo quốc."
+    },
+    {
+     "en": "It has many pink cherry trees.",
+     "vi": "Nơi đó có nhiều anh đào hồng."
+    },
+    {
+     "en": "Its white flag has a red circle.",
+     "vi": "Cờ trắng của nước này có vòng tròn đỏ."
+    }
+   ]
+  },
+  {
+   "a": "china",
+   "clues": [
+    {
+     "en": "It is a very big country.",
+     "vi": "Đó là một nước rất lớn."
+    },
+    {
+     "en": "Pandas live in its forests.",
+     "vi": "Gấu trúc sống trong rừng nước này."
+    },
+    {
+     "en": "It has the Great Wall.",
+     "vi": "Nước này có Vạn Lý Trường Thành."
+    }
+   ]
+  },
+  {
+   "a": "australia",
+   "clues": [
+    {
+     "en": "It is very far and sunny.",
+     "vi": "Nước này ở xa và nhiều nắng."
+    },
+    {
+     "en": "Koalas live here.",
+     "vi": "Gấu túi sống ở đây."
+    },
+    {
+     "en": "Many kangaroos jump here.",
+     "vi": "Nhiều chuột túi nhảy ở đây."
+    }
+   ]
+  },
+  {
+   "a": "canada",
+   "clues": [
+    {
+     "en": "It is a very big country.",
+     "vi": "Đó là một nước rất rộng."
+    },
+    {
+     "en": "It has cold, snowy winters.",
+     "vi": "Mùa đông ở đó lạnh và nhiều tuyết."
+    },
+    {
+     "en": "Its flag has a red leaf.",
+     "vi": "Cờ nước này có chiếc lá đỏ."
+    }
+   ]
+  },
+  {
+   "a": "italy",
+   "clues": [
+    {
+     "en": "It is a country in Europe.",
+     "vi": "Đó là một nước ở châu Âu."
+    },
+    {
+     "en": "Pizza comes from here.",
+     "vi": "Bánh pizza ra đời ở đây."
+    },
+    {
+     "en": "It looks like a boot.",
+     "vi": "Nó trông giống chiếc ủng."
+    }
+   ]
+  },
+  {
+   "a": "france",
+   "clues": [
+    {
+     "en": "It is a country in Europe.",
+     "vi": "Đó là một nước ở châu Âu."
+    },
+    {
+     "en": "Its flag is blue, white, red.",
+     "vi": "Cờ nước này màu xanh, trắng, đỏ."
+    },
+    {
+     "en": "The Eiffel Tower is there.",
+     "vi": "Tháp Ép-phen ở đó."
+    }
+   ]
+  },
+  {
+   "a": "globe",
+   "clues": [
+    {
+     "en": "It is round like a ball.",
+     "vi": "Nó tròn như quả bóng."
+    },
+    {
+     "en": "You can turn it.",
+     "vi": "Em có thể xoay nó."
+    },
+    {
+     "en": "It shows the whole world.",
+     "vi": "Nó cho thấy cả thế giới."
+    }
+   ]
+  },
+  {
+   "a": "plane",
+   "clues": [
+    {
+     "en": "It is very big.",
+     "vi": "Nó rất to."
+    },
+    {
+     "en": "It has two wings.",
+     "vi": "Nó có hai cánh."
+    },
+    {
+     "en": "People fly inside it.",
+     "vi": "Người ta ngồi trong đó bay đi."
+    }
+   ]
+  },
+  {
+   "a": "passport",
+   "clues": [
+    {
+     "en": "It is small and flat.",
+     "vi": "Nó nhỏ và mỏng."
+    },
+    {
+     "en": "Your photo is inside it.",
+     "vi": "Ảnh của em ở bên trong."
+    },
+    {
+     "en": "You need it to visit countries.",
+     "vi": "Em cần nó khi ra nước ngoài."
+    }
+   ]
+  },
+  {
+   "a": "castle",
+   "clues": [
+    {
+     "en": "It is very big and old.",
+     "vi": "Nó rất to và cổ."
+    },
+    {
+     "en": "It has high stone walls.",
+     "vi": "Nó có tường đá cao."
+    },
+    {
+     "en": "Kings lived in it.",
+     "vi": "Vua từng sống trong đó."
+    }
+   ]
+  },
+  {
+   "a": "teacher",
+   "clues": [
+    {
+     "en": "This person works at school.",
+     "vi": "Người này làm việc ở trường."
+    },
+    {
+     "en": "This person reads with you.",
+     "vi": "Người này đọc bài cùng em."
+    },
+    {
+     "en": "This person gives you lessons.",
+     "vi": "Người này dạy bài cho em."
+    }
+   ]
+  }
+ ],
+ "song": {
+  "mp3": "audio/chant.mp3",
+  "lines": [
+   {
+    "en": "Where are you from? Where are you from?",
+    "vi": "Bạn đến từ đâu? Bạn đến từ đâu?"
+   },
+   {
+    "en": "I'm from Viet Nam, come, come, come!",
+    "vi": "Mình đến từ Việt Nam, lại đây, lại đây nào!"
+   },
+   {
+    "en": "Where is she from? Where is she from?",
+    "vi": "Bạn ấy đến từ đâu? Bạn ấy đến từ đâu?"
+   },
+   {
+    "en": "She's from Japan, and here she comes!",
+    "vi": "Bạn ấy đến từ Nhật Bản, và bạn ấy đang tới đây!"
+   }
+  ]
+ },
+ "story": {
+  "title": "The Lost Flag",
+  "titleVi": "Lá cờ bị lạc",
+  "start": "a",
+  "pages": {
+   "a": {
+    "img": "🏫🎌",
+    "lines": [
+     {
+      "en": "Yui is a new girl from Japan.",
+      "vi": "Yui là bạn nữ mới đến từ Nhật Bản."
+     },
+     {
+      "en": "Oh no! Yui's flag is lost. Mai helps.",
+      "vi": "Ôi không! Cờ của Yui bị mất. Mai giúp bạn."
+     }
+    ],
+    "q": {
+     "en": "Do Mai and Yui look inside or outside?",
+     "vi": "Mai và Yui tìm trong nhà hay ngoài sân?"
+    },
+    "opts": [
+     {
+      "en": "They look inside.",
+      "vi": "Hai bạn tìm trong nhà.",
+      "emoji": "🚪",
+      "kw": [
+       "inside"
+      ],
+      "to": "b"
+     },
+     {
+      "en": "They look outside.",
+      "vi": "Hai bạn tìm ngoài sân.",
+      "emoji": "🌤️",
+      "kw": [
+       "outside"
+      ],
+      "to": "c"
+     }
+    ]
+   },
+   "b": {
+    "img": "📦🪑",
+    "lines": [
+     {
+      "en": "They look around the classroom.",
+      "vi": "Hai bạn nhìn quanh lớp học."
+     },
+     {
+      "en": "They see a box and a desk.",
+      "vi": "Hai bạn thấy một cái hộp và cái bàn."
+     }
+    ],
+    "q": {
+     "en": "Do they open the box or desk?",
+     "vi": "Hai bạn mở hộp hay mở ngăn bàn?"
+    },
+    "opts": [
+     {
+      "en": "They open the box.",
+      "vi": "Hai bạn mở cái hộp.",
+      "emoji": "📦",
+      "kw": [
+       "box"
+      ],
+      "to": "d"
+     },
+     {
+      "en": "They open the desk.",
+      "vi": "Hai bạn mở ngăn bàn.",
+      "emoji": "🪑",
+      "kw": [
+       "desk"
+      ],
+      "to": "e"
+     }
+    ]
+   },
+   "c": {
+    "img": "🌳🧒",
+    "lines": [
+     {
+      "en": "Outside, they see a big tree.",
+      "vi": "Ngoài sân, hai bạn thấy một cây to."
+     },
+     {
+      "en": "A boy named Nam is there too.",
+      "vi": "Có một bạn trai tên Nam ở đó."
+     }
+    ],
+    "q": {
+     "en": "Do they ask Nam or check the tree?",
+     "vi": "Hai bạn hỏi Nam hay xem cái cây?"
+    },
+    "opts": [
+     {
+      "en": "They ask Nam.",
+      "vi": "Hai bạn hỏi Nam.",
+      "emoji": "🙋",
+      "kw": [
+       "ask"
+      ],
+      "to": "f"
+     },
+     {
+      "en": "They check the tree.",
+      "vi": "Hai bạn xem cái cây.",
+      "emoji": "🌳",
+      "kw": [
+       "tree"
+      ],
+      "to": "g"
+     }
+    ]
+   },
+   "d": {
+    "img": "🗺️❓",
+    "lines": [
+     {
+      "en": "The box has maps, but no flag.",
+      "vi": "Trong hộp có bản đồ, không có cờ."
+     },
+     {
+      "en": "Their teacher, Ms. Lan, walks in.",
+      "vi": "Cô Lan, cô giáo của hai bạn, bước vào."
+     }
+    ],
+    "q": {
+     "en": "Do they ask Ms. Lan or draw?",
+     "vi": "Hai bạn hỏi cô Lan hay tự vẽ?"
+    },
+    "opts": [
+     {
+      "en": "They ask Ms. Lan.",
+      "vi": "Hai bạn hỏi cô Lan.",
+      "emoji": "👩‍🏫",
+      "kw": [
+       "ask"
+      ],
+      "to": "h"
+     },
+     {
+      "en": "They draw a flag.",
+      "vi": "Hai bạn vẽ một lá cờ.",
+      "emoji": "🖍️",
+      "kw": [
+       "draw*"
+      ],
+      "to": "i"
+     }
+    ]
+   },
+   "e": {
+    "img": "🪑🇯🇵",
+    "lines": [
+     {
+      "en": "The flag is inside the desk!",
+      "vi": "Lá cờ nằm trong ngăn bàn!"
+     },
+     {
+      "en": "Yui is very happy.",
+      "vi": "Yui vui lắm."
+     }
+    ],
+    "end": {
+     "en": "Now every country has a flag. The end.",
+     "vi": "Giờ nước nào cũng có cờ. Hết."
+    }
+   },
+   "f": {
+    "img": "🚪🚩",
+    "lines": [
+     {
+      "en": "Nam says, “I saw it near the gate.”",
+      "vi": "Nam nói: “Mình thấy nó gần cổng.”"
+     },
+     {
+      "en": "The flag is there! Nam has a map.",
+      "vi": "Cờ ở đó thật! Nam có một tấm bản đồ."
+     }
+    ],
+    "q": {
+     "en": "Does Nam hold the flag or map?",
+     "vi": "Nam cầm lá cờ hay tấm bản đồ?"
+    },
+    "opts": [
+     {
+      "en": "Nam carries the flag.",
+      "vi": "Nam cầm lá cờ.",
+      "emoji": "🇯🇵",
+      "kw": [
+       "flag"
+      ],
+      "to": "j"
+     },
+     {
+      "en": "Nam carries a map.",
+      "vi": "Nam cầm tấm bản đồ.",
+      "emoji": "🗺️",
+      "kw": [
+       "map"
+      ],
+      "to": "k"
+     }
+    ]
+   },
+   "g": {
+    "img": "🌳🚩",
+    "lines": [
+     {
+      "en": "The flag is on a low branch!",
+      "vi": "Lá cờ mắc trên một cành thấp!"
+     },
+     {
+      "en": "The wind blew it there.",
+      "vi": "Gió đã thổi nó lên đó."
+     }
+    ],
+    "end": {
+     "en": "Mai gets it down safely. The end.",
+     "vi": "Mai lấy cờ xuống an toàn. Hết."
+    }
+   },
+   "h": {
+    "img": "👩‍🏫👜",
+    "lines": [
+     {
+      "en": "Ms. Lan has the flag in her bag.",
+      "vi": "Cô Lan cất lá cờ trong túi."
+     },
+     {
+      "en": "She says, “I cleaned it for you!”",
+      "vi": "Cô nói: “Cô giặt sạch cờ cho em đấy!”"
+     }
+    ],
+    "end": {
+     "en": "The flag goes up. Yui smiles! The end.",
+     "vi": "Cờ được treo lên. Yui cười tươi! Hết."
+    }
+   },
+   "i": {
+    "img": "🖍️🇯🇵",
+    "lines": [
+     {
+      "en": "Mai and Yui draw a new flag.",
+      "vi": "Mai và Yui vẽ một lá cờ mới."
+     },
+     {
+      "en": "It is white with a red circle.",
+      "vi": "Cờ nền trắng, có vòng tròn đỏ."
+     }
+    ],
+    "end": {
+     "en": "Their flag is ready for school! The end.",
+     "vi": "Lá cờ của hai bạn đã sẵn sàng! Hết."
+    }
+   },
+   "j": {
+    "img": "🇯🇵🤝",
+    "lines": [
+     {
+      "en": "Nam holds the flag up high.",
+      "vi": "Nam giơ cao lá cờ."
+     },
+     {
+      "en": "Yui says, “Thank you, my friend!”",
+      "vi": "Yui nói: “Cảm ơn bạn của mình!”"
+     }
+    ],
+    "end": {
+     "en": "Now they are all friends. The end.",
+     "vi": "Giờ cả ba là bạn của nhau. Hết."
+    }
+   },
+   "k": {
+    "img": "🗺️📍",
+    "lines": [
+     {
+      "en": "Nam shows Japan on a big map.",
+      "vi": "Nam chỉ Nhật Bản trên bản đồ lớn."
+     },
+     {
+      "en": "Yui shows them her home town.",
+      "vi": "Yui chỉ cho các bạn quê mình."
+     }
+    ],
+    "end": {
+     "en": "They learn and laugh together. The end.",
+     "vi": "Các bạn cùng học và cười vui. Hết."
+    }
+   }
+  }
+ },
+ "noFix": [
+  "once"
+ ],
+ "fix": [
+  {
+   "key": "i-am-from",
+   "re": "\\bi from\\b",
+   "to": "i am from",
+   "tip": "Nói mình đến từ đâu cần có \"am\": I am from Viet Nam."
+  },
+  {
+   "key": "is-from",
+   "re": "\\b(he|she) from\\b",
+   "to": "$1 is from",
+   "tip": "Nói bạn khác đến từ đâu cần có \"is\": She is from Japan."
+  }
+ ]
+}

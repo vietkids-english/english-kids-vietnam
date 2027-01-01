@@ -1,0 +1,1690 @@
+{
+ "id": "g4-u15",
+ "lesson": "g4-u15-family-weekend",
+ "title": "My family's weekend",
+ "titleVi": "Cuối tuần của gia đình em",
+ "topic": "family weekends",
+ "topicVi": "cuối tuần của gia đình",
+ "unitActs": [
+  "shopping",
+  "swimming",
+  "cinema",
+  "zoo",
+  "park",
+  "camping",
+  "hiking",
+  "fishing",
+  "boating",
+  "picnic",
+  "cookies",
+  "boardgames",
+  "movie",
+  "grandma",
+  "cookmeals",
+  "tennis",
+  "yoga",
+  "cycling",
+  "stayhome",
+  "football",
+  "market",
+  "watchtv",
+  "tent",
+  "popcorn",
+  "ticket",
+  "backpack",
+  "camera"
+ ],
+ "acts": [
+  {
+   "id": "shopping",
+   "say": "go shopping",
+   "vi": "đi mua sắm",
+   "emoji": "🛍️",
+   "cat": "do",
+   "kw": [
+    "go shopping",
+    "shopping"
+   ],
+   "c": "Shopping can be a family trip.",
+   "cVi": "Đi mua sắm có thể là dịp cả nhà đi chơi.",
+   "q": "Do you carry the bags?",
+   "qVi": "Em có xách túi giúp không?",
+   "yes": "What a helpful child you are!",
+   "yesVi": "Em giúp đỡ giỏi quá!",
+   "no": "That is OK. Help choose fruit.",
+   "noVi": "Không sao. Em giúp chọn trái cây nhé.",
+   "what": "to buy things",
+   "whatVi": "đi mua đồ"
+  },
+  {
+   "id": "swimming",
+   "say": "go swimming",
+   "vi": "đi bơi",
+   "emoji": "🏊",
+   "cat": "do",
+   "kw": [
+    "go swimming",
+    "swimming"
+   ],
+   "c": "Always swim with an adult.",
+   "cVi": "Luôn đi bơi cùng người lớn nhé.",
+   "q": "Can you swim?",
+   "qVi": "Em có biết bơi không?",
+   "yes": "Good! Stay close to adults.",
+   "yesVi": "Giỏi! Em nhớ ở gần người lớn.",
+   "no": "You can learn with an adult.",
+   "noVi": "Em có thể học cùng người lớn.",
+   "what": "to move in water for fun",
+   "whatVi": "bơi trong nước cho vui"
+  },
+  {
+   "id": "cinema",
+   "say": "go to the cinema",
+   "vi": "đi xem phim ở rạp",
+   "emoji": "🎦",
+   "cat": "do",
+   "kw": [
+    "cinema*"
+   ],
+   "c": "A cinema has a very big screen.",
+   "cVi": "Rạp phim có màn hình rất to.",
+   "q": "Do you like funny movies?",
+   "qVi": "Em có thích phim hài không?",
+   "yes": "Me too! Laughing is great.",
+   "yesVi": "Thầy cũng vậy! Cười sảng khoái lắm.",
+   "no": "That is OK. Pick other movies.",
+   "noVi": "Không sao. Em chọn phim khác nhé.",
+   "what": "to see a film on a big screen",
+   "whatVi": "xem phim trên màn ảnh rộng"
+  },
+  {
+   "id": "zoo",
+   "say": "go to the zoo",
+   "vi": "đi vườn thú",
+   "emoji": "🦁",
+   "cat": "do",
+   "kw": [
+    "zoo",
+    "zoos"
+   ],
+   "c": "A zoo has many kinds of animals.",
+   "cVi": "Vườn thú có nhiều loài vật.",
+   "q": "Do you like big animals?",
+   "qVi": "Em có thích con vật to không?",
+   "yes": "Wow! Elephants are very big.",
+   "yesVi": "Ồ! Voi to lắm đó.",
+   "no": "Small animals are cute, too.",
+   "noVi": "Con vật nhỏ cũng dễ thương.",
+   "what": "to visit a place with animals",
+   "whatVi": "đến nơi nuôi nhiều con vật"
+  },
+  {
+   "id": "park",
+   "say": "go to the park",
+   "vi": "đi công viên",
+   "emoji": "🏞️",
+   "cat": "do",
+   "kw": [
+    "park",
+    "parks"
+   ],
+   "c": "Parks have trees and fresh air.",
+   "cVi": "Công viên có cây và không khí mát.",
+   "q": "Do you like running there?",
+   "qVi": "Em có thích chạy ở đó không?",
+   "yes": "Great! Run and have fun.",
+   "yesVi": "Tuyệt! Em chạy chơi vui nhé.",
+   "no": "That is OK. Walk and look.",
+   "noVi": "Không sao. Em đi dạo ngắm cảnh.",
+   "what": "to visit a green place",
+   "whatVi": "đến nơi có nhiều cây xanh"
+  },
+  {
+   "id": "camping",
+   "say": "go camping",
+   "vi": "đi cắm trại",
+   "emoji": "🏕️",
+   "cat": "do",
+   "kw": [
+    "camping",
+    "go camp"
+   ],
+   "c": "Camping means sleeping in a tent.",
+   "cVi": "Cắm trại là ngủ trong lều.",
+   "q": "Do you like looking at stars?",
+   "qVi": "Em có thích ngắm sao không?",
+   "yes": "Me too! Stars are beautiful.",
+   "yesVi": "Thầy cũng vậy! Sao đẹp lắm.",
+   "no": "That is OK. Clouds are nice.",
+   "noVi": "Không sao. Mây cũng đẹp.",
+   "what": "to stay outside in a tent",
+   "whatVi": "ngủ ngoài trời trong lều"
+  },
+  {
+   "id": "hiking",
+   "say": "go hiking",
+   "vi": "đi bộ đường dài",
+   "emoji": "🥾",
+   "cat": "do",
+   "kw": [
+    "hiking",
+    "go hike"
+   ],
+   "c": "Take water when you go hiking.",
+   "cVi": "Đi bộ đường dài nhớ mang nước.",
+   "q": "Do you like walking far?",
+   "qVi": "Em có thích đi bộ xa không?",
+   "yes": "Great! Your legs are strong.",
+   "yesVi": "Tuyệt! Đôi chân em khỏe quá.",
+   "no": "That is OK. Short walks count.",
+   "noVi": "Không sao. Đi ngắn cũng tốt.",
+   "what": "to take a long walk",
+   "whatVi": "đi bộ một quãng dài"
+  },
+  {
+   "id": "fishing",
+   "say": "go fishing",
+   "vi": "đi câu cá",
+   "emoji": "🎣",
+   "cat": "do",
+   "kw": [
+    "fishing",
+    "go fish"
+   ],
+   "c": "Fishing needs a lot of patience.",
+   "cVi": "Câu cá cần rất kiên nhẫn.",
+   "q": "Can you wait quietly?",
+   "qVi": "Em có chờ yên lặng được không?",
+   "yes": "Wow! You can wait for fish.",
+   "yesVi": "Ồ! Em chờ cá được đó.",
+   "no": "That is OK. Waiting is hard.",
+   "noVi": "Không sao. Chờ đợi khó thật.",
+   "what": "to try to catch fish",
+   "whatVi": "tìm cách bắt cá"
+  },
+  {
+   "id": "boating",
+   "say": "go boating",
+   "vi": "đi chèo thuyền",
+   "emoji": "🚣",
+   "cat": "do",
+   "kw": [
+    "boating",
+    "go boat"
+   ],
+   "c": "Wear a life jacket on boats.",
+   "cVi": "Đi thuyền nhớ mặc áo phao.",
+   "what": "to ride in a small boat",
+   "whatVi": "đi chơi bằng thuyền nhỏ"
+  },
+  {
+   "id": "picnic",
+   "say": "have a picnic",
+   "vi": "đi dã ngoại",
+   "emoji": "🧺",
+   "cat": "do",
+   "kw": [
+    "picnic*"
+   ],
+   "c": "A picnic is a meal outside.",
+   "cVi": "Dã ngoại là ăn uống ngoài trời.",
+   "q": "Do you like eating outside?",
+   "qVi": "Em có thích ăn ngoài trời không?",
+   "yes": "Me too! Food tastes great outside.",
+   "yesVi": "Thầy cũng vậy! Ăn ngoài trời ngon hơn.",
+   "no": "That is OK. Home meals are nice.",
+   "noVi": "Không sao. Ăn ở nhà cũng ngon.",
+   "what": "to eat a meal outside",
+   "whatVi": "ăn một bữa ngoài trời"
+  },
+  {
+   "id": "cookies",
+   "say": "bake cookies",
+   "vi": "nướng bánh quy",
+   "emoji": "🍪",
+   "cat": "do",
+   "kw": [
+    "bake cookies",
+    "baking cookies",
+    "bake cookie"
+   ],
+   "c": "Cookies are small, sweet treats.",
+   "cVi": "Bánh quy là món ngọt nhỏ xinh.",
+   "q": "Do you like sweet food?",
+   "qVi": "Em có thích đồ ngọt không?",
+   "yes": "Yum! Just a little is nice.",
+   "yesVi": "Ngon! Ăn một ít thôi nhé.",
+   "no": "That is OK. Fruit is great.",
+   "noVi": "Không sao. Trái cây tuyệt lắm.",
+   "what": "to make cookies in an oven",
+   "whatVi": "làm bánh quy bằng lò nướng"
+  },
+  {
+   "id": "boardgames",
+   "say": "play board games",
+   "vi": "chơi cờ bàn",
+   "emoji": "🎲",
+   "cat": "do",
+   "kw": [
+    "board games",
+    "board game"
+   ],
+   "c": "Board games are fun for families.",
+   "cVi": "Cờ bàn cả nhà chơi rất vui.",
+   "q": "Do you like winning games?",
+   "qVi": "Em có thích thắng trò chơi không?",
+   "yes": "Winning is fun. Playing is, too!",
+   "yesVi": "Thắng thì vui. Chơi cũng vui!",
+   "no": "That is OK. Just play together.",
+   "noVi": "Không sao. Cứ chơi cùng nhau.",
+   "what": "to play games on a board",
+   "whatVi": "chơi trò chơi trên bàn cờ"
+  },
+  {
+   "id": "movie",
+   "say": "watch a movie",
+   "vi": "xem phim",
+   "emoji": "🎬",
+   "cat": "do",
+   "kw": [
+    "watch movie",
+    "watching movie",
+    "watch movies",
+    "movie",
+    "movies"
+   ],
+   "c": "A good movie tells a story.",
+   "cVi": "Một bộ phim hay kể một câu chuyện.",
+   "q": "Do you like cartoons?",
+   "qVi": "Em có thích phim hoạt hình không?",
+   "yes": "Me too! They are colorful.",
+   "yesVi": "Thầy cũng vậy! Nhiều màu vui mắt.",
+   "no": "That is OK. Books are fun.",
+   "noVi": "Không sao. Sách cũng thú vị.",
+   "what": "to look at a film",
+   "whatVi": "xem một bộ phim"
+  },
+  {
+   "id": "grandma",
+   "say": "visit Grandma",
+   "vi": "thăm bà",
+   "emoji": "👵",
+   "cat": "do",
+   "kw": [
+    "visit grandma*",
+    "visit my grandma*",
+    "visit grandmother*",
+    "go to grandma*"
+   ],
+   "c": "A visit makes grandmas very happy.",
+   "cVi": "Được thăm, bà sẽ vui lắm.",
+   "q": "Do you like her stories?",
+   "qVi": "Em có thích nghe bà kể chuyện không?",
+   "yes": "How nice! Listen to them well.",
+   "yesVi": "Hay quá! Em chăm chú nghe nhé.",
+   "no": "That is OK. A hug helps.",
+   "noVi": "Không sao. Một cái ôm là đủ.",
+   "what": "to go and see your grandma",
+   "whatVi": "đến thăm bà"
+  },
+  {
+   "id": "cookmeals",
+   "say": "cook meals",
+   "vi": "nấu cơm",
+   "emoji": "🍲",
+   "cat": "do",
+   "kw": [
+    "cook meals",
+    "cooking meals"
+   ],
+   "c": "Cooking together can be fun.",
+   "cVi": "Cùng nhau nấu cơm có thể rất vui.",
+   "what": "to make food to eat",
+   "whatVi": "làm đồ ăn"
+  },
+  {
+   "id": "tennis",
+   "say": "play tennis",
+   "vi": "chơi quần vợt",
+   "emoji": "🎾",
+   "cat": "do",
+   "kw": [
+    "tennis"
+   ],
+   "c": "Tennis uses a racket and ball.",
+   "cVi": "Quần vợt dùng vợt và bóng.",
+   "what": "a game with a racket",
+   "whatVi": "môn thể thao dùng vợt"
+  },
+  {
+   "id": "yoga",
+   "say": "do yoga",
+   "vi": "tập yoga",
+   "emoji": "🧘",
+   "cat": "do",
+   "kw": [
+    "yoga"
+   ],
+   "c": "Yoga helps you stretch and relax.",
+   "cVi": "Yoga giúp em giãn người, thư giãn.",
+   "what": "slow stretching exercise",
+   "whatVi": "bài tập kéo giãn chậm rãi"
+  },
+  {
+   "id": "cycling",
+   "say": "go cycling",
+   "vi": "đi đạp xe",
+   "emoji": "🚴",
+   "cat": "do",
+   "kw": [
+    "cycling",
+    "go cycle",
+    "ride bike",
+    "ride bikes"
+   ],
+   "c": "Wear a helmet when cycling.",
+   "cVi": "Đạp xe nhớ đội mũ bảo hiểm.",
+   "q": "Can you ride a bike?",
+   "qVi": "Em có biết đi xe đạp không?",
+   "yes": "Great! Ride where it is safe.",
+   "yesVi": "Giỏi! Em đi chỗ an toàn nhé.",
+   "no": "That is OK. Walking is fun.",
+   "noVi": "Không sao. Đi bộ cũng vui.",
+   "what": "to ride a bike",
+   "whatVi": "đi xe đạp"
+  },
+  {
+   "id": "stayhome",
+   "say": "stay home",
+   "vi": "ở nhà",
+   "emoji": "🏠",
+   "cat": "do",
+   "kw": [
+    "stay home",
+    "stay at home",
+    "stay in"
+   ],
+   "c": "Staying home can be very happy.",
+   "cVi": "Ở nhà cũng có thể rất vui.",
+   "what": "not to go out",
+   "whatVi": "không ra ngoài"
+  },
+  {
+   "id": "football",
+   "say": "play football",
+   "vi": "chơi bóng đá",
+   "emoji": "⚽",
+   "cat": "do",
+   "kw": [
+    "football",
+    "soccer"
+   ],
+   "c": "Football is a team game.",
+   "cVi": "Bóng đá là môn chơi đồng đội.",
+   "what": "a game with a ball",
+   "whatVi": "môn chơi với quả bóng"
+  },
+  {
+   "id": "market",
+   "say": "go to the market",
+   "vi": "đi chợ",
+   "emoji": "🥬",
+   "cat": "do",
+   "kw": [
+    "market*"
+   ],
+   "c": "Markets have fresh fruit and vegetables.",
+   "cVi": "Chợ có rau quả tươi.",
+   "what": "to visit a place selling food",
+   "whatVi": "đến nơi bán đồ ăn"
+  },
+  {
+   "id": "watchtv",
+   "say": "watch TV",
+   "vi": "xem ti vi",
+   "emoji": "📺",
+   "cat": "do",
+   "kw": [
+    "watch tv",
+    "watching tv",
+    "tv"
+   ],
+   "c": "Rest your eyes after TV.",
+   "cVi": "Xem ti vi xong nhớ nghỉ mắt.",
+   "what": "to look at TV shows",
+   "whatVi": "xem chương trình trên ti vi"
+  },
+  {
+   "id": "tent",
+   "say": "a tent",
+   "vi": "một cái lều",
+   "emoji": "⛺",
+   "cat": "thing",
+   "kw": [
+    "tent",
+    "tents"
+   ],
+   "c": "A tent is a little cloth house.",
+   "cVi": "Lều như ngôi nhà vải nhỏ.",
+   "q": "Can you make a blanket tent?",
+   "qVi": "Em làm lều bằng chăn được không?",
+   "yes": "Fun! Ask an adult first.",
+   "yesVi": "Vui đó! Nhớ xin phép người lớn.",
+   "no": "You can draw a tent instead.",
+   "noVi": "Em vẽ một cái lều cũng được.",
+   "what": "a cloth house for camping",
+   "whatVi": "nhà bằng vải để cắm trại"
+  },
+  {
+   "id": "popcorn",
+   "say": "popcorn",
+   "vi": "bắp rang",
+   "emoji": "🍿",
+   "cat": "thing",
+   "kw": [
+    "popcorn",
+    "pop corn"
+   ],
+   "c": "Popcorn jumps and goes pop!",
+   "cVi": "Bắp rang nổ lách tách!",
+   "what": "corn that pops when hot",
+   "whatVi": "hạt bắp nổ khi nóng"
+  },
+  {
+   "id": "ticket",
+   "say": "a ticket",
+   "vi": "một cái vé",
+   "emoji": "🎫",
+   "cat": "thing",
+   "kw": [
+    "ticket",
+    "tickets"
+   ],
+   "c": "You show a ticket to enter.",
+   "cVi": "Em đưa vé để được vào.",
+   "what": "a paper that lets you in",
+   "whatVi": "tờ giấy cho phép em vào"
+  },
+  {
+   "id": "backpack",
+   "say": "a backpack",
+   "vi": "một cái ba lô",
+   "emoji": "🎒",
+   "cat": "thing",
+   "kw": [
+    "backpack*",
+    "back pack"
+   ],
+   "c": "A backpack holds many things.",
+   "cVi": "Ba lô đựng được nhiều thứ.",
+   "what": "a bag on your back",
+   "whatVi": "túi đeo sau lưng"
+  },
+  {
+   "id": "camera",
+   "say": "a camera",
+   "vi": "một cái máy ảnh",
+   "emoji": "📷",
+   "cat": "thing",
+   "kw": [
+    "camera*"
+   ],
+   "c": "A camera takes nice pictures.",
+   "cVi": "Máy ảnh chụp ảnh đẹp.",
+   "what": "a thing that takes pictures",
+   "whatVi": "đồ vật để chụp ảnh"
+  }
+ ],
+ "cats": {},
+ "beats": [
+  {
+   "id": "do",
+   "q": [
+    {
+     "en": "What does your family do at weekends?",
+     "vi": "Cuối tuần nhà em làm gì?"
+    },
+    {
+     "en": "It is Saturday. What do you do?",
+     "vi": "Hôm nay thứ Bảy. Nhà em làm gì?"
+    }
+   ],
+   "hint": "We ___.",
+   "cat": "do",
+   "say": "We {a}.",
+   "you": {
+    "en": "At weekends, you {a}.",
+    "vi": "cuối tuần, em và gia đình {a}."
+   },
+   "open": [
+    "we",
+    "i",
+    "my family"
+   ],
+   "any": {
+    "en": "Thank you for telling me!",
+    "vi": "Cảm ơn em đã kể cho thầy!"
+   }
+  },
+  {
+   "id": "with",
+   "q": [
+    {
+     "en": "Who is with you at weekends?",
+     "vi": "Cuối tuần ai ở bên em?"
+    },
+    {
+     "en": "Think of Sunday. Who is there?",
+     "vi": "Nghĩ về Chủ nhật. Có ai ở đó?"
+    }
+   ],
+   "hint": "My ___ is with me.",
+   "opts": [
+    {
+     "en": "My family is with me.",
+     "vi": "Gia đình ở bên em.",
+     "emoji": "👨‍👩‍👧",
+     "kw": [
+      "family",
+      "mom",
+      "dad",
+      "parents"
+     ],
+     "r": {
+      "en": "Family time is special.",
+      "vi": "Thời gian bên gia đình thật quý."
+     }
+    },
+    {
+     "en": "My friends are with me.",
+     "vi": "Bạn bè ở bên em.",
+     "emoji": "🧑‍🤝‍🧑",
+     "kw": [
+      "friend*"
+     ],
+     "r": {
+      "en": "Friends make weekends fun.",
+      "vi": "Có bạn cuối tuần vui hơn."
+     }
+    },
+    {
+     "en": "My grandparents are with me.",
+     "vi": "Ông bà ở bên em.",
+     "emoji": "👵",
+     "kw": [
+      "grandparents",
+      "grandma*",
+      "grandpa*"
+     ],
+     "r": {
+      "en": "Grandparents have great stories.",
+      "vi": "Ông bà có nhiều chuyện hay."
+     }
+    },
+    {
+     "en": "I am alone.",
+     "vi": "Em ở một mình.",
+     "emoji": "🧸",
+     "kw": [
+      "alone",
+      "myself"
+     ],
+     "r": {
+      "en": "OK. Ask an adult when needed.",
+      "vi": "Ừ. Cần gì em hỏi người lớn nhé."
+     }
+    }
+   ],
+   "open": [
+    "my",
+    "i am"
+   ],
+   "any": {
+    "en": "Thank you. Every family is different.",
+    "vi": "Cảm ơn em. Mỗi gia đình mỗi khác."
+   }
+  },
+  {
+   "id": "home",
+   "q": [
+    {
+     "en": "What do you like doing on Sundays?",
+     "vi": "Chủ nhật em thích làm gì?"
+    },
+    {
+     "en": "Sunday at home. What is fun?",
+     "vi": "Chủ nhật ở nhà. Gì vui nhỉ?"
+    }
+   ],
+   "hint": "I like ___.",
+   "opts": [
+    {
+     "en": "I like cooking.",
+     "vi": "Em thích nấu ăn.",
+     "emoji": "🍳",
+     "kw": [
+      "cook*"
+     ],
+     "r": {
+      "en": "Yum! Cook with an adult.",
+      "vi": "Ngon! Nấu cùng người lớn nhé."
+     }
+    },
+    {
+     "en": "I like playing.",
+     "vi": "Em thích chơi.",
+     "emoji": "🧸",
+     "kw": [
+      "play*"
+     ],
+     "r": {
+      "en": "Playing makes Sundays happy.",
+      "vi": "Được chơi thì Chủ nhật vui lắm."
+     }
+    },
+    {
+     "en": "I like cleaning.",
+     "vi": "Em thích dọn dẹp.",
+     "emoji": "🧹",
+     "kw": [
+      "clean*"
+     ],
+     "r": {
+      "en": "A clean home feels great.",
+      "vi": "Nhà sạch thật dễ chịu."
+     }
+    },
+    {
+     "en": "I like resting.",
+     "vi": "Em thích nghỉ ngơi.",
+     "emoji": "😌",
+     "kw": [
+      "rest*",
+      "sleep*"
+     ],
+     "r": {
+      "en": "Rest is good for you.",
+      "vi": "Nghỉ ngơi rất tốt cho em."
+     }
+    }
+   ],
+   "open": [
+    "i like",
+    "i love"
+   ],
+   "any": {
+    "en": "Thank you. Sundays can be fun.",
+    "vi": "Cảm ơn em. Chủ nhật vui mà."
+   }
+  },
+  {
+   "id": "take",
+   "q": [
+    {
+     "en": "What do you take on a picnic?",
+     "vi": "Đi dã ngoại em mang gì?"
+    },
+    {
+     "en": "Pack a picnic bag. What goes in?",
+     "vi": "Xếp túi dã ngoại. Bỏ gì vào?"
+    }
+   ],
+   "hint": "We take ___.",
+   "opts": [
+    {
+     "en": "We take water.",
+     "vi": "Nhà em mang nước.",
+     "emoji": "💧",
+     "kw": [
+      "water"
+     ],
+     "r": {
+      "en": "Smart! Drink water often.",
+      "vi": "Khéo quá! Em nhớ uống nước nhé."
+     }
+    },
+    {
+     "en": "We take fruit.",
+     "vi": "Nhà em mang trái cây.",
+     "emoji": "🍉",
+     "kw": [
+      "fruit*",
+      "banana*",
+      "apple*"
+     ],
+     "r": {
+      "en": "Yum! Fruit is fresh and sweet.",
+      "vi": "Ngon! Trái cây tươi và ngọt."
+     }
+    },
+    {
+     "en": "We take a hat.",
+     "vi": "Nhà em mang mũ.",
+     "emoji": "👒",
+     "kw": [
+      "hat",
+      "hats"
+     ],
+     "r": {
+      "en": "Good! Hats keep the sun away.",
+      "vi": "Tốt! Mũ che nắng."
+     }
+    },
+    {
+     "en": "We take a ball.",
+     "vi": "Nhà em mang bóng.",
+     "emoji": "⚽",
+     "kw": [
+      "ball",
+      "balls"
+     ],
+     "r": {
+      "en": "Great! You can play together.",
+      "vi": "Tuyệt! Cả nhà chơi cùng nhau."
+     }
+    }
+   ],
+   "open": [
+    "we",
+    "i"
+   ],
+   "any": {
+    "en": "Thank you. That is good to take.",
+    "vi": "Cảm ơn em. Mang theo hay đấy."
+   }
+  },
+  {
+   "id": "like",
+   "q": [
+    {
+     "en": "Do you like camping or movies?",
+     "vi": "Em thích cắm trại hay xem phim?"
+    },
+    {
+     "en": "A tent or a movie? Choose.",
+     "vi": "Lều trại hay phim? Em chọn nhé."
+    }
+   ],
+   "hint": "I like ___.",
+   "opts": [
+    {
+     "en": "I like camping.",
+     "vi": "Em thích cắm trại.",
+     "emoji": "🏕️",
+     "kw": [
+      "camping",
+      "tent"
+     ],
+     "r": {
+      "en": "Nice! The night sky is pretty.",
+      "vi": "Hay! Bầu trời đêm đẹp lắm."
+     }
+    },
+    {
+     "en": "I like movies.",
+     "vi": "Em thích xem phim.",
+     "emoji": "🎬",
+     "kw": [
+      "movie*",
+      "cinema",
+      "film*"
+     ],
+     "r": {
+      "en": "Nice! Stories on screens are fun.",
+      "vi": "Hay! Chuyện trên màn hình vui lắm."
+     }
+    },
+    {
+     "en": "I like both.",
+     "vi": "Em thích cả hai.",
+     "emoji": "😄",
+     "kw": [
+      "both"
+     ],
+     "r": {
+      "en": "Two fun things! Lovely.",
+      "vi": "Hai thứ đều vui! Thích quá."
+     }
+    },
+    {
+     "en": "I do not like them.",
+     "vi": "Em không thích cả hai.",
+     "emoji": "🙂",
+     "kw": [
+      "no",
+      "neither"
+     ],
+     "r": {
+      "en": "That is OK. Choose your own fun.",
+      "vi": "Không sao. Em chọn niềm vui riêng."
+     }
+    }
+   ],
+   "open": [
+    "i like",
+    "i love"
+   ],
+   "any": {
+    "en": "I see. Thank you.",
+    "vi": "Thầy hiểu rồi. Cảm ơn em."
+   }
+  },
+  {
+   "id": "want",
+   "q": [
+    {
+     "en": "What do you want to do together?",
+     "vi": "Em muốn cả nhà làm gì cùng nhau?"
+    },
+    {
+     "en": "Make a wish. What can you do?",
+     "vi": "Ước một điều. Cả nhà làm gì?"
+    }
+   ],
+   "hint": "We want to ___.",
+   "cat": "do",
+   "say": "We want to {a}.",
+   "open": [
+    "we want to",
+    "i want to",
+    "we"
+   ],
+   "any": {
+    "en": "That is a nice wish.",
+    "vi": "Điều ước hay đấy."
+   }
+  },
+  {
+   "id": "happy",
+   "q": [
+    {
+     "en": "What makes a weekend happy?",
+     "vi": "Điều gì làm cuối tuần vui?"
+    },
+    {
+     "en": "Think of a happy day. Why?",
+     "vi": "Nghĩ về một ngày vui. Vì sao?"
+    }
+   ],
+   "hint": "___ makes me happy.",
+   "opts": [
+    {
+     "en": "Playing together.",
+     "vi": "Cùng nhau chơi.",
+     "emoji": "⚽",
+     "kw": [
+      "playing",
+      "play*",
+      "game*"
+     ],
+     "r": {
+      "en": "Playing together makes warm memories.",
+      "vi": "Cùng chơi để lại kỷ niệm đẹp."
+     }
+    },
+    {
+     "en": "Good food.",
+     "vi": "Đồ ăn ngon.",
+     "emoji": "🍲",
+     "kw": [
+      "food"
+     ],
+     "r": {
+      "en": "Good food and good company!",
+      "vi": "Ăn ngon lại có bạn cùng!"
+     }
+    },
+    {
+     "en": "A long sleep.",
+     "vi": "Ngủ một giấc dài.",
+     "emoji": "😴",
+     "kw": [
+      "sleep*"
+     ],
+     "r": {
+      "en": "Sleep helps you feel fresh.",
+      "vi": "Ngủ giúp em tỉnh táo."
+     }
+    },
+    {
+     "en": "Being with family.",
+     "vi": "Ở bên gia đình.",
+     "emoji": "👨‍👩‍👧",
+     "kw": [
+      "family",
+      "mom",
+      "dad"
+     ],
+     "r": {
+      "en": "That is a sweet answer.",
+      "vi": "Câu trả lời ấm áp quá."
+     }
+    }
+   ],
+   "open": [
+    "because",
+    "being",
+    "i"
+   ],
+   "any": {
+    "en": "Thank you. Happy days matter.",
+    "vi": "Cảm ơn em. Ngày vui đáng quý."
+   }
+  },
+  {
+   "id": "tell",
+   "q": [
+    {
+     "en": "Tell me about your weekend.",
+     "vi": "Kể thầy nghe cuối tuần của em."
+    },
+    {
+     "en": "Say two things about your weekend.",
+     "vi": "Nói hai điều về cuối tuần."
+    }
+   ],
+   "hint": "At the weekend, we ___.",
+   "cat": "do",
+   "say": "At the weekend, we {a}. It is fun.",
+   "you": {
+    "en": "At weekends, you {a}.",
+    "vi": "cuối tuần, em và gia đình {a}."
+   },
+   "open": [
+    "at the weekend",
+    "we",
+    "i",
+    "on"
+   ],
+   "any": {
+    "en": "Thank you! That was good talking.",
+    "vi": "Cảm ơn em! Em nói hay lắm."
+   }
+  }
+ ],
+ "askme": [
+  "What do you do at weekends?",
+  "Can you swim?",
+  "What is camping?",
+  "What is a picnic?",
+  "Do you like movies?"
+ ],
+ "faq": [
+  {
+   "q": [
+    "how are you",
+    "how are you today",
+    "are you ok"
+   ],
+   "a": "I am great, thank you! I am happy to talk with you.|Thầy khỏe, cảm ơn em! Thầy vui vì được nói chuyện với em."
+  },
+  {
+   "q": [
+    "what is your name",
+    "who are you"
+   ],
+   "a": "I am Mr. Mia, your English teacher in this app.|Thầy là thầy Mía, thầy dạy tiếng Anh trong app này."
+  },
+  {
+   "q": [
+    "how old are you"
+   ],
+   "a": "I am as old as this app. Ha ha!|Thầy bằng tuổi app này. Ha ha!"
+  },
+  {
+   "q": [
+    "are you a robot",
+    "are you real",
+    "are you a real person",
+    "are you human"
+   ],
+   "a": "I am not a real person. I am a teacher inside this app.|Thầy không phải người thật. Thầy là thầy giáo ở trong app này."
+  },
+  {
+   "q": [
+    "do you like me",
+    "do you love me"
+   ],
+   "a": "I like talking with you. You try hard!|Thầy thích nói chuyện với em. Em rất cố gắng!"
+  },
+  {
+   "q": [
+    "when is your birthday"
+   ],
+   "a": "My birthday is the first day we talk. Today is a good day!|Sinh nhật thầy là ngày đầu tiên mình nói chuyện. Hôm nay cũng là ngày vui!"
+  },
+  {
+   "q": [
+    "can you see me",
+    "do you see me"
+   ],
+   "a": "No, I cannot see you. I only hear your words.|Không, thầy không nhìn thấy em. Thầy chỉ nghe lời em nói."
+  },
+  {
+   "q": [
+    "where are you",
+    "where do you live"
+   ],
+   "a": "I live inside this app. It is a small home!|Thầy sống trong app này. Ngôi nhà nhỏ xíu!"
+  },
+  {
+   "q": [
+    "what do you like",
+    "what do you like doing"
+   ],
+   "a": "I like good questions, like yours!|Thầy thích những câu hỏi hay, như câu của em!"
+  },
+  {
+   "q": [
+    "what do you do at the weekend",
+    "what do you do at weekends"
+   ],
+   "a": "I wait here to talk with you.|Thầy chờ ở đây để nói chuyện với em."
+  },
+  {
+   "q": [
+    "can you swim",
+    "do you go swimming"
+   ],
+   "a": "No. Apps and water do not mix!|Không. App mà gặp nước là hỏng!"
+  },
+  {
+   "q": [
+    "what is camping"
+   ],
+   "a": "Camping is sleeping outside in a tent.|Cắm trại là ngủ ngoài trời trong lều."
+  },
+  {
+   "q": [
+    "what is a picnic"
+   ],
+   "a": "A picnic is a meal outside.|Dã ngoại là ăn một bữa ngoài trời."
+  },
+  {
+   "q": [
+    "do you like movies",
+    "do you like films"
+   ],
+   "a": "I like any story with a happy end.|Thầy thích chuyện nào kết thúc vui."
+  },
+  {
+   "q": [
+    "do you have a family"
+   ],
+   "a": "No. But I have good students!|Không. Nhưng thầy có học trò ngoan!"
+  },
+  {
+   "q": [
+    "where do you go on sundays"
+   ],
+   "a": "I stay inside this app.|Thầy ở trong app này."
+  }
+ ],
+ "riddleText": {
+  "ask": {
+   "en": "Listen and guess the word!",
+   "vi": "Nghe rồi đoán từ nhé!"
+  },
+  "chip": "It is \"{a}\".",
+  "hint": "It is \"___\"."
+ },
+ "riddles": [
+  {
+   "a": "tent",
+   "clues": [
+    {
+     "en": "It is made of cloth.",
+     "vi": "Nó làm bằng vải."
+    },
+    {
+     "en": "People take it outside.",
+     "vi": "Người ta mang nó ra ngoài trời."
+    },
+    {
+     "en": "You can sleep inside it.",
+     "vi": "Em có thể ngủ bên trong."
+    }
+   ]
+  },
+  {
+   "a": "popcorn",
+   "clues": [
+    {
+     "en": "It is a kind of food.",
+     "vi": "Đó là một món ăn."
+    },
+    {
+     "en": "It is small and light.",
+     "vi": "Nó nhỏ và nhẹ."
+    },
+    {
+     "en": "Yellow seeds jump in a hot pan.",
+     "vi": "Hạt vàng nhảy tanh tách trong chảo nóng."
+    }
+   ]
+  },
+  {
+   "a": "ticket",
+   "clues": [
+    {
+     "en": "It is small and thin.",
+     "vi": "Nó nhỏ và mỏng."
+    },
+    {
+     "en": "It is often made of paper.",
+     "vi": "Nó thường làm bằng giấy."
+    },
+    {
+     "en": "You show it to go in.",
+     "vi": "Em đưa nó ra để được vào."
+    }
+   ]
+  },
+  {
+   "a": "backpack",
+   "clues": [
+    {
+     "en": "It holds your things.",
+     "vi": "Nó đựng đồ của em."
+    },
+    {
+     "en": "It has two straps.",
+     "vi": "Nó có hai quai."
+    },
+    {
+     "en": "You carry it on your back.",
+     "vi": "Em đeo nó sau lưng."
+    }
+   ]
+  },
+  {
+   "a": "camera",
+   "clues": [
+    {
+     "en": "You hold it in your hands.",
+     "vi": "Em cầm nó trên tay."
+    },
+    {
+     "en": "It has a little round glass.",
+     "vi": "Nó có một mắt kính tròn nhỏ."
+    },
+    {
+     "en": "It takes pictures.",
+     "vi": "Nó chụp ảnh."
+    }
+   ]
+  },
+  {
+   "a": "swimming",
+   "clues": [
+    {
+     "en": "It is a sport.",
+     "vi": "Đó là một môn thể thao."
+    },
+    {
+     "en": "Your arms and legs move a lot.",
+     "vi": "Tay chân em cử động nhiều."
+    },
+    {
+     "en": "You do it in a pool.",
+     "vi": "Em làm ở hồ bơi."
+    }
+   ]
+  },
+  {
+   "a": "fishing",
+   "clues": [
+    {
+     "en": "You sit near water.",
+     "vi": "Em ngồi gần nước."
+    },
+    {
+     "en": "You need to be very patient.",
+     "vi": "Em cần thật kiên nhẫn."
+    },
+    {
+     "en": "You use a long rod.",
+     "vi": "Em dùng một chiếc cần dài."
+    }
+   ]
+  },
+  {
+   "a": "zoo",
+   "clues": [
+    {
+     "en": "You visit this place.",
+     "vi": "Em đến thăm nơi này."
+    },
+    {
+     "en": "Many animals live there.",
+     "vi": "Nhiều con vật sống ở đó."
+    },
+    {
+     "en": "You see lions and giraffes there.",
+     "vi": "Em thấy sư tử và hươu cao cổ ở đó."
+    }
+   ]
+  },
+  {
+   "a": "cinema",
+   "clues": [
+    {
+     "en": "It is a place with many seats.",
+     "vi": "Đó là nơi có nhiều ghế."
+    },
+    {
+     "en": "It gets dark inside.",
+     "vi": "Bên trong tối đi."
+    },
+    {
+     "en": "You watch a very big screen.",
+     "vi": "Em xem một màn hình rất to."
+    }
+   ]
+  },
+  {
+   "a": "picnic",
+   "clues": [
+    {
+     "en": "It is a kind of meal.",
+     "vi": "Đó là một kiểu bữa ăn."
+    },
+    {
+     "en": "You have it outside.",
+     "vi": "Em ăn ngoài trời."
+    },
+    {
+     "en": "You often sit on a mat.",
+     "vi": "Em thường ngồi trên tấm trải."
+    }
+   ]
+  },
+  {
+   "a": "boardgames",
+   "clues": [
+    {
+     "en": "You can do it indoors.",
+     "vi": "Em làm được trong nhà."
+    },
+    {
+     "en": "Family or friends join you.",
+     "vi": "Người nhà hoặc bạn bè chơi cùng."
+    },
+    {
+     "en": "You move little pieces on squares.",
+     "vi": "Em di chuyển quân trên các ô."
+    }
+   ]
+  },
+  {
+   "a": "cycling",
+   "clues": [
+    {
+     "en": "It is fun outside.",
+     "vi": "Ngoài trời làm thì vui."
+    },
+    {
+     "en": "You should wear a helmet.",
+     "vi": "Em nên đội mũ bảo hiểm."
+    },
+    {
+     "en": "You ride on two wheels.",
+     "vi": "Em đi trên hai bánh xe."
+    }
+   ]
+  }
+ ],
+ "song": {
+  "mp3": "audio/chant.mp3",
+  "lines": [
+   {
+    "en": "At the weekend, what do we do?",
+    "vi": "Cuối tuần, chúng mình làm gì nhỉ?"
+   },
+   {
+    "en": "We go fishing, we go camping too!",
+    "vi": "Chúng mình đi câu cá, đi cắm trại nữa!"
+   },
+   {
+    "en": "Go to the cinema, go shopping, hooray!",
+    "vi": "Đi xem phim, đi mua sắm, hoan hô!"
+   },
+   {
+    "en": "Weekend, weekend, family day!",
+    "vi": "Cuối tuần, cuối tuần, ngày của cả nhà!"
+   }
+  ]
+ },
+ "story": {
+  "title": "The Rainy Picnic",
+  "titleVi": "Buổi dã ngoại ngày mưa",
+  "start": "a",
+  "pages": {
+   "a": {
+    "img": "🧺🌧️",
+    "lines": [
+     {
+      "en": "Vy and Uncle Tu plan a picnic.",
+      "vi": "Vy và chú Tú định đi dã ngoại."
+     },
+     {
+      "en": "Oh no! It starts to rain.",
+      "vi": "Ôi không! Trời đổ mưa."
+     }
+    ],
+    "q": {
+     "en": "Do they eat inside or wait?",
+     "vi": "Hai chú cháu ăn trong nhà hay đợi?"
+    },
+    "opts": [
+     {
+      "en": "They eat inside.",
+      "vi": "Hai chú cháu ăn trong nhà.",
+      "emoji": "🏠",
+      "kw": [
+       "inside"
+      ],
+      "to": "b"
+     },
+     {
+      "en": "They wait for the sun.",
+      "vi": "Hai chú cháu đợi nắng lên.",
+      "emoji": "⏳",
+      "kw": [
+       "wait*"
+      ],
+      "to": "c"
+     }
+    ]
+   },
+   "b": {
+    "img": "🧺🍪",
+    "lines": [
+     {
+      "en": "They put a mat on the floor.",
+      "vi": "Hai chú cháu trải chiếu xuống sàn."
+     },
+     {
+      "en": "They have fruit and a board game.",
+      "vi": "Họ có trái cây và một bộ cờ."
+     }
+    ],
+    "q": {
+     "en": "Do they play a game or bake?",
+     "vi": "Hai chú cháu chơi cờ hay làm bánh?"
+    },
+    "opts": [
+     {
+      "en": "They play the game.",
+      "vi": "Hai chú cháu chơi cờ.",
+      "emoji": "🎲",
+      "kw": [
+       "play*",
+       "game"
+      ],
+      "to": "d"
+     },
+     {
+      "en": "They bake cookies.",
+      "vi": "Hai chú cháu nướng bánh.",
+      "emoji": "🍪",
+      "kw": [
+       "bake*",
+       "cookie*"
+      ],
+      "to": "e"
+     }
+    ]
+   },
+   "c": {
+    "img": "☁️🪟",
+    "lines": [
+     {
+      "en": "They sit by the window and wait.",
+      "vi": "Hai chú cháu ngồi chờ bên cửa sổ."
+     },
+     {
+      "en": "Vy has paper and an old blanket.",
+      "vi": "Vy có giấy và một chiếc chăn cũ."
+     }
+    ],
+    "q": {
+     "en": "Draw the rain or make a tent?",
+     "vi": "Vẽ mưa hay làm lều?"
+    },
+    "opts": [
+     {
+      "en": "Vy draws the rain.",
+      "vi": "Vy vẽ mưa.",
+      "emoji": "🖍️",
+      "kw": [
+       "draw*"
+      ],
+      "to": "f"
+     },
+     {
+      "en": "They make a tent.",
+      "vi": "Hai chú cháu làm lều.",
+      "emoji": "⛺",
+      "kw": [
+       "tent"
+      ],
+      "to": "g"
+     }
+    ]
+   },
+   "d": {
+    "img": "🎲🚪",
+    "lines": [
+     {
+      "en": "Then Mrs. Lan, their neighbor, says hello.",
+      "vi": "Rồi cô Lan hàng xóm sang chào."
+     },
+     {
+      "en": "She has a bag of sweet mangoes.",
+      "vi": "Cô mang một túi xoài ngọt."
+     }
+    ],
+    "q": {
+     "en": "Do they play more or eat mangoes?",
+     "vi": "Họ chơi tiếp hay ăn xoài?"
+    },
+    "opts": [
+     {
+      "en": "They play with Mrs. Lan.",
+      "vi": "Họ chơi cùng cô Lan.",
+      "emoji": "🎲",
+      "kw": [
+       "play*"
+      ],
+      "to": "h"
+     },
+     {
+      "en": "They eat the mangoes.",
+      "vi": "Họ ăn xoài.",
+      "emoji": "🥭",
+      "kw": [
+       "mango*"
+      ],
+      "to": "i"
+     }
+    ]
+   },
+   "e": {
+    "img": "🍪😋",
+    "lines": [
+     {
+      "en": "Uncle Tu uses the hot oven.",
+      "vi": "Chú Tú dùng lò nướng nóng."
+     },
+     {
+      "en": "Vy makes little round cookies.",
+      "vi": "Vy nặn những chiếc bánh tròn nhỏ."
+     }
+    ],
+    "end": {
+     "en": "A sweet picnic on the floor! The end.",
+     "vi": "Dã ngoại ngọt ngào trên sàn nhà! Hết."
+    }
+   },
+   "f": {
+    "img": "🖍️🌈",
+    "lines": [
+     {
+      "en": "Vy draws clouds and many raindrops.",
+      "vi": "Vy vẽ mây và nhiều giọt mưa."
+     },
+     {
+      "en": "Then a rainbow comes out!",
+      "vi": "Rồi cầu vồng hiện ra!"
+     }
+    ],
+    "q": {
+     "en": "Go outside or draw the rainbow?",
+     "vi": "Ra ngoài hay vẽ cầu vồng?"
+    },
+    "opts": [
+     {
+      "en": "They go outside.",
+      "vi": "Hai chú cháu ra ngoài.",
+      "emoji": "🌳",
+      "kw": [
+       "outside"
+      ],
+      "to": "j"
+     },
+     {
+      "en": "Vy draws the rainbow.",
+      "vi": "Vy vẽ cầu vồng.",
+      "emoji": "🌈",
+      "kw": [
+       "draw*",
+       "rainbow"
+      ],
+      "to": "k"
+     }
+    ]
+   },
+   "g": {
+    "img": "⛺🔦",
+    "lines": [
+     {
+      "en": "The blanket goes over two chairs.",
+      "vi": "Chiếc chăn phủ lên hai cái ghế."
+     },
+     {
+      "en": "They have their picnic inside the tent.",
+      "vi": "Hai chú cháu ăn trong lều."
+     }
+    ],
+    "end": {
+     "en": "It is the best camping day! The end.",
+     "vi": "Ngày cắm trại vui nhất! Hết."
+    }
+   },
+   "h": {
+    "img": "🎲😄",
+    "lines": [
+     {
+      "en": "Mrs. Lan wins, and everyone laughs.",
+      "vi": "Cô Lan thắng, cả nhà cười vang."
+     },
+     {
+      "en": "Vy wants to play again.",
+      "vi": "Vy muốn chơi lại."
+     }
+    ],
+    "end": {
+     "en": "Rainy days can be fun. The end.",
+     "vi": "Ngày mưa cũng vui lắm. Hết."
+    }
+   },
+   "i": {
+    "img": "🥭🍽️",
+    "lines": [
+     {
+      "en": "They wash the sweet mangoes.",
+      "vi": "Họ rửa những quả xoài ngọt."
+     },
+     {
+      "en": "Mrs. Lan cuts them very carefully.",
+      "vi": "Cô Lan cắt xoài rất cẩn thận."
+     }
+    ],
+    "end": {
+     "en": "Sharing makes food taste better. The end.",
+     "vi": "Chia sẻ làm món ăn ngon hơn. Hết."
+    }
+   },
+   "j": {
+    "img": "🌳🌈",
+    "lines": [
+     {
+      "en": "The grass is wet and green.",
+      "vi": "Cỏ ướt và xanh mướt."
+     },
+     {
+      "en": "They see the rainbow over the trees.",
+      "vi": "Hai chú cháu ngắm cầu vồng trên cây."
+     }
+    ],
+    "end": {
+     "en": "What a lovely surprise! The end.",
+     "vi": "Bất ngờ đáng yêu quá! Hết."
+    }
+   },
+   "k": {
+    "img": "🌈🖼️",
+    "lines": [
+     {
+      "en": "Vy colors the rainbow with care.",
+      "vi": "Vy tô cầu vồng thật cẩn thận."
+     },
+     {
+      "en": "Uncle Tu puts it on the wall.",
+      "vi": "Chú Tú dán tranh lên tường."
+     }
+    ],
+    "end": {
+     "en": "The picture makes the room bright. The end.",
+     "vi": "Bức tranh làm căn phòng sáng lên. Hết."
+    }
+   }
+  }
+ },
+ "noFix": [
+  "once"
+ ],
+ "fix": [
+  {
+   "key": "go-ing",
+   "re": "\\bgo (?:to )?(camp|hike|fish|boat)\\b",
+   "to": "go $1ing",
+   "tip": "Sau \"go\" thêm \"ing\": go fishing."
+  },
+  {
+   "key": "go-swim",
+   "re": "\\bgo (?:to )?swim\\b",
+   "to": "go swimming",
+   "tip": "Sau \"go\" thêm \"ing\": go swimming."
+  },
+  {
+   "key": "go-shop",
+   "re": "\\bgo (?:to )?shop\\b",
+   "to": "go shopping",
+   "tip": "Sau \"go\" thêm \"ing\": go shopping."
+  },
+  {
+   "key": "go-cycle",
+   "re": "\\bgo (?:to )?cycle\\b",
+   "to": "go cycling",
+   "tip": "Sau \"go\" thêm \"ing\": go cycling."
+  },
+  {
+   "key": "goes",
+   "re": "\\b(he|she) go to\\b",
+   "to": "$1 goes to",
+   "tip": "Với he, she dùng \"goes\": He goes to the park."
+  }
+ ]
+}

@@ -1,0 +1,823 @@
+{
+  "id": "g5-u14-staying-healthy",
+  "strand": "B",
+  "level": "g5",
+  "title": "Unit 14 · Staying healthy",
+  "titleVi": "Lớp 5 · Unit 14 · Giữ gìn sức khỏe",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Bám tên Unit và từ vựng cơ bản của Tiếng Anh 5 Global Success; lời, hội thoại, chant, bài tập tự soạn (không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.",
+  "path": "english/g5-u14-staying-healthy",
+  "bytes": 2528629,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 3847,
+      "sha": "a5e3c1e732127b2c"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 62157,
+      "sha": "12d231caa6bed5b7"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 18477,
+      "sha": "64064dbe0f680b34"
+    },
+    {
+      "path": "audio/d10.mp3",
+      "bytes": 21549,
+      "sha": "0c32d607a698c1ab"
+    },
+    {
+      "path": "audio/d11.mp3",
+      "bytes": 10509,
+      "sha": "7f5793075a97cfec"
+    },
+    {
+      "path": "audio/d12.mp3",
+      "bytes": 10317,
+      "sha": "85f873201ed01270"
+    },
+    {
+      "path": "audio/d13.mp3",
+      "bytes": 15021,
+      "sha": "c18232b75f3840b0"
+    },
+    {
+      "path": "audio/d14.mp3",
+      "bytes": 18477,
+      "sha": "d2a40e09312069e8"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 14637,
+      "sha": "eaec54d5532575fa"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 12621,
+      "sha": "a91ce4badb060f46"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 11277,
+      "sha": "4091162e1cf247c5"
+    },
+    {
+      "path": "audio/d5.mp3",
+      "bytes": 18765,
+      "sha": "bab9fafe98782216"
+    },
+    {
+      "path": "audio/d6.mp3",
+      "bytes": 16461,
+      "sha": "c89598854f0dfbf1"
+    },
+    {
+      "path": "audio/d7.mp3",
+      "bytes": 22509,
+      "sha": "7593f89703f8ae70"
+    },
+    {
+      "path": "audio/d8.mp3",
+      "bytes": 10989,
+      "sha": "3687057353979ebc"
+    },
+    {
+      "path": "audio/d9.mp3",
+      "bytes": 12045,
+      "sha": "03d997964d0f43e9"
+    },
+    {
+      "path": "audio/find-the-avocado.mp3",
+      "bytes": 13196,
+      "sha": "286e54abb8c6d127"
+    },
+    {
+      "path": "audio/find-the-kiwi.mp3",
+      "bytes": 11756,
+      "sha": "3c255866732e6f67"
+    },
+    {
+      "path": "audio/find-the-nuts.mp3",
+      "bytes": 11612,
+      "sha": "38340d6e634f24e1"
+    },
+    {
+      "path": "audio/find-the-oatmeal.mp3",
+      "bytes": 12188,
+      "sha": "3dc344f529dc9bc0"
+    },
+    {
+      "path": "audio/find-the-pear.mp3",
+      "bytes": 11756,
+      "sha": "c1d1722b98678c1d"
+    },
+    {
+      "path": "audio/find-the-pineapple.mp3",
+      "bytes": 13052,
+      "sha": "00ef62745b3fc8c1"
+    },
+    {
+      "path": "audio/find-the-salad.mp3",
+      "bytes": 12332,
+      "sha": "8bf0d07a6b4a74aa"
+    },
+    {
+      "path": "audio/g1.mp3",
+      "bytes": 14780,
+      "sha": "efccc5a8c59b031f"
+    },
+    {
+      "path": "audio/g2.mp3",
+      "bytes": 18380,
+      "sha": "4ad0a2ff00383941"
+    },
+    {
+      "path": "audio/gr1.mp3",
+      "bytes": 19532,
+      "sha": "a5dc5a82426ed71c"
+    },
+    {
+      "path": "audio/gr2.mp3",
+      "bytes": 18956,
+      "sha": "51ebd455a03aed56"
+    },
+    {
+      "path": "audio/gr3.mp3",
+      "bytes": 18956,
+      "sha": "aca392fecdc73df9"
+    },
+    {
+      "path": "audio/k-eat-well.mp3",
+      "bytes": 10172,
+      "sha": "245512640546f1d3"
+    },
+    {
+      "path": "audio/k-good-habits.mp3",
+      "bytes": 12332,
+      "sha": "cfc7dd565e624227"
+    },
+    {
+      "path": "audio/k-how-often.mp3",
+      "bytes": 12044,
+      "sha": "f865f8f2277bd2b8"
+    },
+    {
+      "path": "audio/k-in-your-textbook.mp3",
+      "bytes": 13628,
+      "sha": "a43028d041680d41"
+    },
+    {
+      "path": "audio/k-more-words.mp3",
+      "bytes": 11900,
+      "sha": "99ce5163f50af53d"
+    },
+    {
+      "path": "audio/k-not-healthy.mp3",
+      "bytes": 12188,
+      "sha": "3b3bd071a0e5ed9a"
+    },
+    {
+      "path": "audio/l1.mp3",
+      "bytes": 11565,
+      "sha": "58f7f7e1d0717df2"
+    },
+    {
+      "path": "audio/l2.mp3",
+      "bytes": 12813,
+      "sha": "58d314960c9484e3"
+    },
+    {
+      "path": "audio/l3.mp3",
+      "bytes": 11181,
+      "sha": "8ba54376505dea51"
+    },
+    {
+      "path": "audio/l4.mp3",
+      "bytes": 14253,
+      "sha": "159dc6a8e35e1bcd"
+    },
+    {
+      "path": "audio/l5.mp3",
+      "bytes": 12429,
+      "sha": "45b984f0f4750a77"
+    },
+    {
+      "path": "audio/lq1.mp3",
+      "bytes": 14157,
+      "sha": "567ba76ba589215a"
+    },
+    {
+      "path": "audio/lq2.mp3",
+      "bytes": 15021,
+      "sha": "02927e808d9499f4"
+    },
+    {
+      "path": "audio/lq3.mp3",
+      "bytes": 13293,
+      "sha": "700d2f94b04fe94a"
+    },
+    {
+      "path": "audio/m1o1.mp3",
+      "bytes": 11757,
+      "sha": "5ba7319e61202ca3"
+    },
+    {
+      "path": "audio/m1o2.mp3",
+      "bytes": 16653,
+      "sha": "661c7885d23b1d13"
+    },
+    {
+      "path": "audio/m1o3.mp3",
+      "bytes": 15501,
+      "sha": "32509ae2e97698f4"
+    },
+    {
+      "path": "audio/m2o1.mp3",
+      "bytes": 15309,
+      "sha": "18c037961ee9155f"
+    },
+    {
+      "path": "audio/m2o2.mp3",
+      "bytes": 13485,
+      "sha": "2269a5f632daa57b"
+    },
+    {
+      "path": "audio/m2o3.mp3",
+      "bytes": 16653,
+      "sha": "9a6df40d8827572f"
+    },
+    {
+      "path": "audio/n1.mp3",
+      "bytes": 15309,
+      "sha": "ea319a6e103e46c9"
+    },
+    {
+      "path": "audio/n2.mp3",
+      "bytes": 17901,
+      "sha": "c056679b75ce14d8"
+    },
+    {
+      "path": "audio/n3.mp3",
+      "bytes": 13677,
+      "sha": "b79e60dbb7062234"
+    },
+    {
+      "path": "audio/n4.mp3",
+      "bytes": 17037,
+      "sha": "2991d6d3fe3e99d1"
+    },
+    {
+      "path": "audio/n5.mp3",
+      "bytes": 15789,
+      "sha": "21e1816a5eeb4fa5"
+    },
+    {
+      "path": "audio/n6.mp3",
+      "bytes": 10605,
+      "sha": "ef110f5298897a60"
+    },
+    {
+      "path": "audio/n7.mp3",
+      "bytes": 17709,
+      "sha": "56fbf6316382d42a"
+    },
+    {
+      "path": "audio/n8.mp3",
+      "bytes": 19533,
+      "sha": "1572dc98a4ad364b"
+    },
+    {
+      "path": "audio/o1.mp3",
+      "bytes": 11853,
+      "sha": "d03a4506cd0e4a05"
+    },
+    {
+      "path": "audio/o2.mp3",
+      "bytes": 15501,
+      "sha": "2163240054489143"
+    },
+    {
+      "path": "audio/p-healthy.mp3",
+      "bytes": 10460,
+      "sha": "7c4dbe5d74498397"
+    },
+    {
+      "path": "audio/p-help.mp3",
+      "bytes": 10316,
+      "sha": "9b0813951d9ef247"
+    },
+    {
+      "path": "audio/p-home.mp3",
+      "bytes": 10028,
+      "sha": "96da48fe36736355"
+    },
+    {
+      "path": "audio/p-mouth.mp3",
+      "bytes": 10028,
+      "sha": "6db1284ee4ff261e"
+    },
+    {
+      "path": "audio/p-teeth.mp3",
+      "bytes": 10460,
+      "sha": "89c847ea91194944"
+    },
+    {
+      "path": "audio/p-thin.mp3",
+      "bytes": 9884,
+      "sha": "fff7d372616fdfa7"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 16845,
+      "sha": "5cb17d2c1d3e6bb6"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13869,
+      "sha": "5e75bb0d581e6ac4"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 11853,
+      "sha": "ec2daa710f52ecc8"
+    },
+    {
+      "path": "audio/r1.mp3",
+      "bytes": 15981,
+      "sha": "b97f96456ba4348b"
+    },
+    {
+      "path": "audio/r2.mp3",
+      "bytes": 16845,
+      "sha": "7082d2282c27cce3"
+    },
+    {
+      "path": "audio/r3.mp3",
+      "bytes": 15405,
+      "sha": "ed323895d7e7b841"
+    },
+    {
+      "path": "audio/r4.mp3",
+      "bytes": 14829,
+      "sha": "6dc8ac65aeba182f"
+    },
+    {
+      "path": "audio/r5.mp3",
+      "bytes": 12717,
+      "sha": "4b87c3b6f744c8d8"
+    },
+    {
+      "path": "audio/r6.mp3",
+      "bytes": 14349,
+      "sha": "cb580eb697a5f955"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 11661,
+      "sha": "0bf85b4498707c81"
+    },
+    {
+      "path": "audio/s10.mp3",
+      "bytes": 11180,
+      "sha": "e192170ac4e0e42c"
+    },
+    {
+      "path": "audio/s11.mp3",
+      "bytes": 11373,
+      "sha": "a75acc577943b6e7"
+    },
+    {
+      "path": "audio/s12.mp3",
+      "bytes": 18957,
+      "sha": "b7f989fb28bd87f8"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 11949,
+      "sha": "8f02201ab075aef6"
+    },
+    {
+      "path": "audio/s3.mp3",
+      "bytes": 13773,
+      "sha": "9bc110c5c0118287"
+    },
+    {
+      "path": "audio/s4.mp3",
+      "bytes": 13581,
+      "sha": "80e1e2cf0b1623f3"
+    },
+    {
+      "path": "audio/s5.mp3",
+      "bytes": 12045,
+      "sha": "54fe1743b0c27bb4"
+    },
+    {
+      "path": "audio/s6.mp3",
+      "bytes": 11565,
+      "sha": "43c30e2980b347bb"
+    },
+    {
+      "path": "audio/s7.mp3",
+      "bytes": 10797,
+      "sha": "b1ce6232716e4ced"
+    },
+    {
+      "path": "audio/s8.mp3",
+      "bytes": 13052,
+      "sha": "be90d28e703e712f"
+    },
+    {
+      "path": "audio/s9.mp3",
+      "bytes": 12045,
+      "sha": "71486387cac4aaa3"
+    },
+    {
+      "path": "audio/scene.mp3",
+      "bytes": 22317,
+      "sha": "4f29bf5e6405be4d"
+    },
+    {
+      "path": "audio/w-avocado.mp3",
+      "bytes": 10316,
+      "sha": "9d26f4cc76d8b8fa"
+    },
+    {
+      "path": "audio/w-brush-my-teeth.mp3",
+      "bytes": 13196,
+      "sha": "1fe420e0c0c129a8"
+    },
+    {
+      "path": "audio/w-brush-teeth.mp3",
+      "bytes": 12188,
+      "sha": "33fbf1b08f8f44ea"
+    },
+    {
+      "path": "audio/w-do-morning-exercise.mp3",
+      "bytes": 15932,
+      "sha": "ad056390bfce38ee"
+    },
+    {
+      "path": "audio/w-do-yoga.mp3",
+      "bytes": 11180,
+      "sha": "7bb778d66507f0d1"
+    },
+    {
+      "path": "audio/w-drink-fresh-juice.mp3",
+      "bytes": 13052,
+      "sha": "e9520999b0746f90"
+    },
+    {
+      "path": "audio/w-drink-milk.mp3",
+      "bytes": 11324,
+      "sha": "8b1b3d2f76be8730"
+    },
+    {
+      "path": "audio/w-eat-healthy-food.mp3",
+      "bytes": 13916,
+      "sha": "d0f8874078a28f3e"
+    },
+    {
+      "path": "audio/w-eat-vegetables.mp3",
+      "bytes": 13916,
+      "sha": "6d52963d4365fe70"
+    },
+    {
+      "path": "audio/w-every-day.mp3",
+      "bytes": 12044,
+      "sha": "bdd5d09b7d3b4f2c"
+    },
+    {
+      "path": "audio/w-every-morning.mp3",
+      "bytes": 12476,
+      "sha": "723e6ec7d9ecb8c2"
+    },
+    {
+      "path": "audio/w-fast-food.mp3",
+      "bytes": 11612,
+      "sha": "fb43a76d97a2981f"
+    },
+    {
+      "path": "audio/w-fresh-fruit.mp3",
+      "bytes": 11324,
+      "sha": "146a1c813d56b15c"
+    },
+    {
+      "path": "audio/w-go-to-bed-early.mp3",
+      "bytes": 16076,
+      "sha": "42fe80b58d7fd386"
+    },
+    {
+      "path": "audio/w-healthy-food.mp3",
+      "bytes": 12908,
+      "sha": "5da0719d06952f59"
+    },
+    {
+      "path": "audio/w-kiwi.mp3",
+      "bytes": 9020,
+      "sha": "b13f9dcbd2562b5b"
+    },
+    {
+      "path": "audio/w-nuts.mp3",
+      "bytes": 8588,
+      "sha": "f44aaccb897c060c"
+    },
+    {
+      "path": "audio/w-oatmeal.mp3",
+      "bytes": 9020,
+      "sha": "c2e6e5bea0774343"
+    },
+    {
+      "path": "audio/w-once-a-week.mp3",
+      "bytes": 11036,
+      "sha": "cf122313a56c6a18"
+    },
+    {
+      "path": "audio/w-pear.mp3",
+      "bytes": 9596,
+      "sha": "6501b016a0a24b59"
+    },
+    {
+      "path": "audio/w-pineapple.mp3",
+      "bytes": 11612,
+      "sha": "203e997062c62561"
+    },
+    {
+      "path": "audio/w-play-sports.mp3",
+      "bytes": 12764,
+      "sha": "b7ff8cae9862026c"
+    },
+    {
+      "path": "audio/w-salad.mp3",
+      "bytes": 10172,
+      "sha": "d635fd872acf7b80"
+    },
+    {
+      "path": "audio/w-sit-all-day.mp3",
+      "bytes": 11612,
+      "sha": "ae7f6c4e11d394e9"
+    },
+    {
+      "path": "audio/w-skip-breakfast.mp3",
+      "bytes": 13052,
+      "sha": "03444ab3fefce1ab"
+    },
+    {
+      "path": "audio/w-sometimes.mp3",
+      "bytes": 12044,
+      "sha": "6ccca749186d4f0b"
+    },
+    {
+      "path": "audio/w-stay-up-late.mp3",
+      "bytes": 12332,
+      "sha": "5fda1ef970616753"
+    },
+    {
+      "path": "audio/w-sugary-drinks.mp3",
+      "bytes": 13052,
+      "sha": "504d102719c39bf3"
+    },
+    {
+      "path": "audio/w-take-a-walk.mp3",
+      "bytes": 12044,
+      "sha": "8e7d1de6f9655d4e"
+    },
+    {
+      "path": "audio/w-three-times-a-day.mp3",
+      "bytes": 16940,
+      "sha": "e5aef6ccdd820f70"
+    },
+    {
+      "path": "audio/w-three-times-a-week.mp3",
+      "bytes": 16508,
+      "sha": "de726e57e53ee1a3"
+    },
+    {
+      "path": "audio/w-twice-a-day.mp3",
+      "bytes": 13052,
+      "sha": "960b2a60b3cdad6d"
+    },
+    {
+      "path": "audio/w-twice-a-week.mp3",
+      "bytes": 12620,
+      "sha": "8e41decbf45279c1"
+    },
+    {
+      "path": "audio/w-vegetables.mp3",
+      "bytes": 11900,
+      "sha": "84ff64ae54fc97a1"
+    },
+    {
+      "path": "audio/w-wash-my-hands.mp3",
+      "bytes": 13916,
+      "sha": "090d90633137220f"
+    },
+    {
+      "path": "img/d01.webp",
+      "bytes": 69170,
+      "sha": "cb954661278d8f79"
+    },
+    {
+      "path": "img/d03.webp",
+      "bytes": 98726,
+      "sha": "70bcc433033fa81b"
+    },
+    {
+      "path": "img/d04.webp",
+      "bytes": 33590,
+      "sha": "4c47999477762470"
+    },
+    {
+      "path": "img/d05.webp",
+      "bytes": 59124,
+      "sha": "9c6f89c9123f339b"
+    },
+    {
+      "path": "img/d06.webp",
+      "bytes": 28496,
+      "sha": "1785451a8626aae4"
+    },
+    {
+      "path": "img/d07.webp",
+      "bytes": 41362,
+      "sha": "e72aaf4976b00975"
+    },
+    {
+      "path": "img/d09.webp",
+      "bytes": 24418,
+      "sha": "f905f7b8107e80a7"
+    },
+    {
+      "path": "img/d11.webp",
+      "bytes": 38438,
+      "sha": "2ef6dc8f97675ef4"
+    },
+    {
+      "path": "img/d12.webp",
+      "bytes": 45994,
+      "sha": "388b884ec09c694c"
+    },
+    {
+      "path": "img/e-1f304.webp",
+      "bytes": 7376,
+      "sha": "0b2d488261152043"
+    },
+    {
+      "path": "img/e-1f34d.webp",
+      "bytes": 14246,
+      "sha": "edc4567d7320889f"
+    },
+    {
+      "path": "img/e-1f350.webp",
+      "bytes": 9648,
+      "sha": "9b8fcc085c50637f"
+    },
+    {
+      "path": "img/e-1f353.webp",
+      "bytes": 3434,
+      "sha": "826c0a3db58054d1"
+    },
+    {
+      "path": "img/e-1f354.webp",
+      "bytes": 7104,
+      "sha": "c76a2942fa9adcb8"
+    },
+    {
+      "path": "img/e-1f371.webp",
+      "bytes": 12996,
+      "sha": "7d7aa1274683dbd1"
+    },
+    {
+      "path": "img/e-1f37d.webp",
+      "bytes": 8970,
+      "sha": "48a8cec761fa5297"
+    },
+    {
+      "path": "img/e-1f3e0.webp",
+      "bytes": 15970,
+      "sha": "514e6d8c44dc9a6f"
+    },
+    {
+      "path": "img/e-1f4d7.webp",
+      "bytes": 5530,
+      "sha": "1e88fa6c79680464"
+    },
+    {
+      "path": "img/e-1f6b6.webp",
+      "bytes": 9690,
+      "sha": "afb34f9f7f56d4d3"
+    },
+    {
+      "path": "img/e-1f938.webp",
+      "bytes": 17988,
+      "sha": "62951e892cdc9004"
+    },
+    {
+      "path": "img/e-1f951.webp",
+      "bytes": 8686,
+      "sha": "60a165165465edc1"
+    },
+    {
+      "path": "img/e-1f955.webp",
+      "bytes": 9458,
+      "sha": "fa4ebf69ab2c0d41"
+    },
+    {
+      "path": "img/e-1f957.webp",
+      "bytes": 10936,
+      "sha": "71866e5aeafafa6a"
+    },
+    {
+      "path": "img/e-1f95b.webp",
+      "bytes": 7966,
+      "sha": "98d48e2703af386d"
+    },
+    {
+      "path": "img/e-1f95c.webp",
+      "bytes": 6302,
+      "sha": "41b9dce454b68a1d"
+    },
+    {
+      "path": "img/e-1f95d.webp",
+      "bytes": 20966,
+      "sha": "f2c72a84ef4c35d5"
+    },
+    {
+      "path": "img/e-1f963.webp",
+      "bytes": 6742,
+      "sha": "ac989bf39fb9a9de"
+    },
+    {
+      "path": "img/e-1f964.webp",
+      "bytes": 10358,
+      "sha": "ac5c1c793ac3ecd0"
+    },
+    {
+      "path": "img/e-1f966.webp",
+      "bytes": 11312,
+      "sha": "ae78fedede0e5fba"
+    },
+    {
+      "path": "img/e-1f96c.webp",
+      "bytes": 18182,
+      "sha": "dc04606db4200da5"
+    },
+    {
+      "path": "img/e-1f989.webp",
+      "bytes": 20942,
+      "sha": "8ebf4394ffcc37ea"
+    },
+    {
+      "path": "img/e-1f9c3.webp",
+      "bytes": 7758,
+      "sha": "ccbffe0836077627"
+    },
+    {
+      "path": "img/e-1f9cd.webp",
+      "bytes": 6958,
+      "sha": "196607a7338adccb"
+    },
+    {
+      "path": "img/e-1f9d8.webp",
+      "bytes": 15188,
+      "sha": "2c1876a841ff8136"
+    },
+    {
+      "path": "img/e-1f9fc.webp",
+      "bytes": 6606,
+      "sha": "ceac77e5a497db5d"
+    },
+    {
+      "path": "img/e-1faa5.webp",
+      "bytes": 3604,
+      "sha": "99bad293a2c3ce4a"
+    },
+    {
+      "path": "img/e-26bd.webp",
+      "bytes": 5356,
+      "sha": "3275c71f96b3e24c"
+    },
+    {
+      "path": "img/e-2b50.webp",
+      "bytes": 13164,
+      "sha": "6608c1c1185e0cf2"
+    },
+    {
+      "path": "img/t.webp",
+      "bytes": 61842,
+      "sha": "6f0b48921fd56a5c"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 46127,
+      "sha": "2e8b18e9dbc57e1f"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

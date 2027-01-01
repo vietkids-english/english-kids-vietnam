@@ -1,0 +1,450 @@
+{
+ "id": "k-festivals-3",
+ "strand": "A",
+ "level": "k",
+ "title": "Christmas",
+ "titleVi": "Giáng sinh",
+ "emoji": "🎄",
+ "parentTip": "Bố mẹ chơi cùng con: dịp Noel, chỉ cây thông, ông già Noel và nói \"Merry Christmas!\". Cùng hát \"Jingle bells\".",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-christmas-tree",
+     "type": "flashcard",
+     "word": "Christmas tree",
+     "vi": "cây thông Noel",
+     "img": "🎄",
+     "audio": "audio/w-christmas-tree.mp3"
+    },
+    {
+     "id": "fl-santa",
+     "type": "flashcard",
+     "word": "Santa",
+     "vi": "ông già Noel",
+     "img": "🎅",
+     "audio": "audio/w-santa.mp3"
+    },
+    {
+     "id": "fl-reindeer",
+     "type": "flashcard",
+     "word": "reindeer",
+     "vi": "con tuần lộc",
+     "img": "img/e-1f98c.webp",
+     "audio": "audio/w-reindeer.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-christmas-tree.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f98c.webp"
+      },
+      {
+       "img": "🎄"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-bell",
+     "type": "flashcard",
+     "word": "bell",
+     "vi": "cái chuông",
+     "img": "img/e-1f514.webp",
+     "audio": "audio/w-bell.mp3"
+    },
+    {
+     "id": "fl-snowman",
+     "type": "flashcard",
+     "word": "snowman",
+     "vi": "người tuyết",
+     "img": "img/e-26c4.webp",
+     "audio": "audio/w-snowman.mp3"
+    },
+    {
+     "id": "fl-angel",
+     "type": "flashcard",
+     "word": "angel",
+     "vi": "thiên thần",
+     "img": "👼",
+     "audio": "audio/w-angel.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-bell.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f514.webp"
+      },
+      {
+       "img": "img/e-26c4.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-stocking",
+     "type": "flashcard",
+     "word": "stocking",
+     "vi": "chiếc tất Noel",
+     "img": "img/e-1f9e6.webp",
+     "audio": "audio/w-stocking.mp3"
+    },
+    {
+     "id": "fl-snow",
+     "type": "flashcard",
+     "word": "snow",
+     "vi": "tuyết",
+     "img": "❄️",
+     "audio": "audio/w-snow.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Merry Christmas!",
+     "audio": "audio/s1.mp3",
+     "img": "🎄"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Ho, ho, ho! Santa!",
+     "audio": "audio/s2.mp3",
+     "img": "🎅"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Jingle bells!",
+     "audio": "audio/s3.mp3",
+     "img": "img/e-1f514.webp"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A big snowman!",
+     "audio": "audio/s4.mp3",
+     "img": "img/e-26c4.webp"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A little angel.",
+     "audio": "audio/s5.mp3",
+     "img": "👼"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "🦌",
+     "text": "Run like a reindeer!",
+     "audio": "audio/t1.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🔔",
+     "text": "Ring the bell! Ding, dong!",
+     "audio": "audio/t2.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-3",
+     "emoji": "⛄",
+     "text": "Roll a big snowball! Round and round!",
+     "audio": "audio/t3.mp3",
+     "move": "spin"
+    },
+    {
+     "id": "t-4",
+     "emoji": "👼",
+     "text": "Fly like an angel!",
+     "audio": "audio/t4.mp3",
+     "move": "fly"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "choice",
+     "prompt": "Where is the reindeer?",
+     "promptVi": "Con tuần lộc đâu?",
+     "audio": "audio/q-where.mp3",
+     "choices": [
+      {
+       "img": "❄️"
+      },
+      {
+       "img": "img/e-1f98c.webp"
+      },
+      {
+       "img": "🎅"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "pl-2",
+     "type": "find",
+     "scene": "street",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "Christmas tree",
+       "img": "🎄",
+       "audio": "audio/w-christmas-tree.mp3",
+       "x": 300,
+       "y": 55,
+       "size": 80,
+       "ask": {
+        "text": "Find the Christmas tree!",
+        "audio": "audio/w-christmas-tree.mp3"
+       }
+      },
+      {
+       "word": "Santa",
+       "img": "🎅",
+       "audio": "audio/w-santa.mp3",
+       "x": 60,
+       "y": 168,
+       "size": 80,
+       "ask": {
+        "text": "Find the Santa!",
+        "audio": "audio/w-santa.mp3"
+       }
+      },
+      {
+       "word": "reindeer",
+       "img": "img/e-1f98c.webp",
+       "audio": "audio/w-reindeer.mp3",
+       "x": 180,
+       "y": 164,
+       "size": 80,
+       "ask": {
+        "text": "Find the reindeer!",
+        "audio": "audio/w-reindeer.mp3"
+       }
+      },
+      {
+       "word": "bell",
+       "img": "img/e-1f514.webp",
+       "audio": "audio/w-bell.mp3",
+       "x": 300,
+       "y": 168,
+       "size": 80,
+       "ask": {
+        "text": "Find the bell!",
+        "audio": "audio/w-bell.mp3"
+       }
+      },
+      {
+       "word": "snowman",
+       "img": "img/e-26c4.webp",
+       "audio": "audio/w-snowman.mp3",
+       "x": 75,
+       "y": 272,
+       "size": 80,
+       "ask": {
+        "text": "Find the snowman!",
+        "audio": "audio/w-snowman.mp3"
+       }
+      },
+      {
+       "word": "angel",
+       "img": "👼",
+       "audio": "audio/w-angel.mp3",
+       "x": 200,
+       "y": 272,
+       "size": 80,
+       "ask": {
+        "text": "Find the angel!",
+        "audio": "audio/w-angel.mp3"
+       }
+      },
+      {
+       "word": "stocking",
+       "img": "img/e-1f9e6.webp",
+       "audio": "audio/w-stocking.mp3",
+       "x": 312,
+       "y": 282,
+       "size": 80,
+       "ask": {
+        "text": "Find the stocking!",
+        "audio": "audio/w-stocking.mp3"
+       }
+      },
+      {
+       "word": "snow",
+       "img": "❄️",
+       "audio": "audio/w-snow.mp3",
+       "x": 60,
+       "y": 380,
+       "size": 80,
+       "ask": {
+        "text": "Find the snow!",
+        "audio": "audio/w-snow.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "count",
+     "prompt": "How many bells?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "img/e-1f514.webp",
+     "n": 4,
+     "choices": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f514.webp"
+       },
+       "right": "bell",
+       "audio": "audio/w-bell.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-26c4.webp"
+       },
+       "right": "snowman",
+       "audio": "audio/w-snowman.mp3"
+      },
+      {
+       "left": {
+        "img": "👼"
+       },
+       "right": "angel",
+       "audio": "audio/w-angel.mp3"
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "sort",
+     "prompt": "Christmas or birthday?",
+     "promptVi": "Giáng sinh hay sinh nhật?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "🎄 Christmas",
+      "🎂 birthday"
+     ],
+     "items": [
+      {
+       "img": "🎅",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f973.webp",
+       "bin": 1
+      },
+      {
+       "img": "img/e-26c4.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f56f.webp",
+       "bin": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "I see Santa.",
+     "promptVi": "Con thấy ông già Noel.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "🎅"
+      },
+      {
+       "img": "img/e-26c4.webp"
+      },
+      {
+       "img": "img/e-1f98c.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "A Christmas tree.",
+     "promptVi": "Một cây thông Noel.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "❄️"
+      },
+      {
+       "img": "img/e-1f514.webp"
+      },
+      {
+       "img": "🎄"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I see a reindeer.",
+     "promptVi": "Con thấy một con tuần lộc.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I",
+      "see",
+      "a reindeer 🦌"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+  "id": "k-me-2",
+  "strand": "A",
+  "level": "k",
+  "title": "My feelings",
+  "titleVi": "Cảm xúc của con",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Chủ đề Bản thân · bài 2 theo Thông tư 50 (lĩnh vực làm quen tiếng Anh tự chọn). Hình: emoji. Lời, chant, truyện tự soạn. Giọng: Kokoro-82M.",
+  "path": "preschool/k-me-2",
+  "bytes": 548887,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 955,
+      "sha": "2962de5d68e53d9c"
+    },
+    {
+      "path": "audio/done.mp3",
+      "bytes": 16940,
+      "sha": "1ba5a8e12c9041ef"
+    },
+    {
+      "path": "audio/l-move.mp3",
+      "bytes": 74828,
+      "sha": "24c118eb21a0e55b"
+    },
+    {
+      "path": "audio/l-words.mp3",
+      "bytes": 88652,
+      "sha": "176d8bbdee9c9c79"
+    },
+    {
+      "path": "audio/p2.mp3",
+      "bytes": 10748,
+      "sha": "dec7de395314c504"
+    },
+    {
+      "path": "audio/p3.mp3",
+      "bytes": 12476,
+      "sha": "b6278cf34cc95b0a"
+    },
+    {
+      "path": "audio/q-count.mp3",
+      "bytes": 12332,
+      "sha": "74aeb3a2173f2c89"
+    },
+    {
+      "path": "audio/q-sort.mp3",
+      "bytes": 10892,
+      "sha": "a5ba8d16ed30f295"
+    },
+    {
+      "path": "audio/q-where.mp3",
+      "bytes": 12188,
+      "sha": "eccdb216876a6620"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 9884,
+      "sha": "55c16c7b20c7cbfb"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 10172,
+      "sha": "97c91cff4d9bb086"
+    },
+    {
+      "path": "audio/s3.mp3",
+      "bytes": 11756,
+      "sha": "3d89027e6c027c52"
+    },
+    {
+      "path": "audio/s4.mp3",
+      "bytes": 10604,
+      "sha": "368eb17021e3a82b"
+    },
+    {
+      "path": "audio/s5.mp3",
+      "bytes": 11756,
+      "sha": "326efaaf6b2691b8"
+    },
+    {
+      "path": "audio/step-listen.mp3",
+      "bytes": 12620,
+      "sha": "edc4d86362ed2a24"
+    },
+    {
+      "path": "audio/step-move.mp3",
+      "bytes": 12044,
+      "sha": "d17113ae636e85a6"
+    },
+    {
+      "path": "audio/step-phrase.mp3",
+      "bytes": 15356,
+      "sha": "81ef825e679385ca"
+    },
+    {
+      "path": "audio/step-play.mp3",
+      "bytes": 12476,
+      "sha": "26ac5fe15883d11d"
+    },
+    {
+      "path": "audio/step-repeat.mp3",
+      "bytes": 9740,
+      "sha": "f2c09f4af3550fdc"
+    },
+    {
+      "path": "audio/t1.mp3",
+      "bytes": 28268,
+      "sha": "076a1f9d6af690c3"
+    },
+    {
+      "path": "audio/t2.mp3",
+      "bytes": 18380,
+      "sha": "c3de911d56512f1c"
+    },
+    {
+      "path": "audio/t3.mp3",
+      "bytes": 13196,
+      "sha": "12256df93116619c"
+    },
+    {
+      "path": "audio/t4.mp3",
+      "bytes": 17420,
+      "sha": "acf0e8d67da8888b"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 12764,
+      "sha": "2048509e271ee3cf"
+    },
+    {
+      "path": "audio/w-angry.mp3",
+      "bytes": 9740,
+      "sha": "c96983bd83aeca0d"
+    },
+    {
+      "path": "audio/w-crying.mp3",
+      "bytes": 9740,
+      "sha": "e3a1bbd9effb9ac9"
+    },
+    {
+      "path": "audio/w-excited.mp3",
+      "bytes": 10748,
+      "sha": "dce998540f78cd91"
+    },
+    {
+      "path": "audio/w-scared.mp3",
+      "bytes": 10172,
+      "sha": "7aa1fec9129a2b62"
+    },
+    {
+      "path": "audio/w-shy.mp3",
+      "bytes": 9164,
+      "sha": "d1692bf47464acf9"
+    },
+    {
+      "path": "audio/w-silly.mp3",
+      "bytes": 9740,
+      "sha": "fd78f3b1c85debc0"
+    },
+    {
+      "path": "audio/w-sleepy.mp3",
+      "bytes": 10748,
+      "sha": "b026166595bd0c77"
+    },
+    {
+      "path": "audio/w-surprised.mp3",
+      "bytes": 11468,
+      "sha": "6117cd38be1a3222"
+    },
+    {
+      "path": "img/e-1f62d.webp",
+      "bytes": 11212,
+      "sha": "890e636fb269c0bc"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 8282,
+      "sha": "5f0f73174b8c14a5"
+    },
+    {
+      "path": "listening.json",
+      "bytes": 290,
+      "sha": "b08ba01cd2696a5f"
+    },
+    {
+      "path": "words.json",
+      "bytes": 1136,
+      "sha": "5dd2ea39d5d3444e"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

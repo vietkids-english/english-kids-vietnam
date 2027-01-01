@@ -1,0 +1,169 @@
+{
+  "id": "m-g2-time",
+  "strand": "C",
+  "level": "g2",
+  "title": "Telling the time",
+  "titleVi": "Xem đồng hồ: giờ đúng, giờ rưỡi",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "clock-tower-town",
+  "note": "Toán tiếng Anh, bám mạch bài Toán Kết nối tri thức (chỉ bám phạm vi, lời và đề tự soạn).",
+  "path": "math/m-g2-time",
+  "bytes": 444685,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 545,
+      "sha": "81c913a19606f136"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 50925,
+      "sha": "7df9ecedf1f5e405"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 11565,
+      "sha": "32ea8d567b4fb994"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 13628,
+      "sha": "d1ba9152cce01cc1"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 12476,
+      "sha": "98d356136d85c56b"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 15981,
+      "sha": "eb142e5c6942fcb2"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 11181,
+      "sha": "1f2dfcf90b4eb578"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 12476,
+      "sha": "c16969aad0a068fd"
+    },
+    {
+      "path": "audio/q-li-1.mp3",
+      "bytes": 12908,
+      "sha": "c57a92871a599dc0"
+    },
+    {
+      "path": "audio/q-li-2.mp3",
+      "bytes": 13293,
+      "sha": "e14815541460c502"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 14061,
+      "sha": "8c4c9d958928c750"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 13196,
+      "sha": "83d8c359923555ad"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 11661,
+      "sha": "d42131c86d50832b"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 35469,
+      "sha": "f0fc579362bdcf5b"
+    },
+    {
+      "path": "audio/w-clock.mp3",
+      "bytes": 10316,
+      "sha": "150bf1e3e120ade9"
+    },
+    {
+      "path": "audio/w-half-past.mp3",
+      "bytes": 11612,
+      "sha": "48e2591544d27d60"
+    },
+    {
+      "path": "audio/w-hour.mp3",
+      "bytes": 9308,
+      "sha": "4bcee3cf77ff8a1e"
+    },
+    {
+      "path": "audio/w-minute.mp3",
+      "bytes": 8732,
+      "sha": "52ecceafc7d38e30"
+    },
+    {
+      "path": "audio/w-o-clock.mp3",
+      "bytes": 10460,
+      "sha": "d523177485296046"
+    },
+    {
+      "path": "img/e-1f551.webp",
+      "bytes": 10934,
+      "sha": "9c08c74d1163b4f1"
+    },
+    {
+      "path": "img/e-1f552.webp",
+      "bytes": 12058,
+      "sha": "012fd4143ab5f27b"
+    },
+    {
+      "path": "img/e-1f554.webp",
+      "bytes": 20960,
+      "sha": "e3af5f240df13c6f"
+    },
+    {
+      "path": "img/e-1f555.webp",
+      "bytes": 15356,
+      "sha": "62f874c8d2be6771"
+    },
+    {
+      "path": "img/e-1f557.webp",
+      "bytes": 16106,
+      "sha": "5693c6062959eaef"
+    },
+    {
+      "path": "img/e-1f558.webp",
+      "bytes": 10626,
+      "sha": "bc772880872706fc"
+    },
+    {
+      "path": "img/e-1f55f.webp",
+      "bytes": 14694,
+      "sha": "ffdf1cffff6dd098"
+    },
+    {
+      "path": "img/e-1f561.webp",
+      "bytes": 11766,
+      "sha": "8faff8af111c5aaa"
+    },
+    {
+      "path": "img/e-1f564.webp",
+      "bytes": 27910,
+      "sha": "1e3c201df353da02"
+    },
+    {
+      "path": "img/e-1f570.webp",
+      "bytes": 18200,
+      "sha": "f62416f97f95d44d"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6282,
+      "sha": "91f743ca73c2bc34"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

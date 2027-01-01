@@ -1,0 +1,238 @@
+{
+  "id": "k-animals-2",
+  "strand": "A",
+  "level": "k",
+  "title": "At the zoo",
+  "titleVi": "Ở vườn thú",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Chủ đề Con vật · bài 2 theo Thông tư 50 (lĩnh vực làm quen tiếng Anh tự chọn). Hình: emoji. Lời, chant, truyện tự soạn. Giọng: Kokoro-82M.",
+  "path": "preschool/k-animals-2",
+  "bytes": 702631,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 983,
+      "sha": "b942df9048f42e30"
+    },
+    {
+      "path": "audio/done.mp3",
+      "bytes": 16940,
+      "sha": "c54d4fb07d79320c"
+    },
+    {
+      "path": "audio/l-move.mp3",
+      "bytes": 78188,
+      "sha": "0075207902bf10da"
+    },
+    {
+      "path": "audio/l-words.mp3",
+      "bytes": 88652,
+      "sha": "1fa399005bef1033"
+    },
+    {
+      "path": "audio/p1.mp3",
+      "bytes": 12476,
+      "sha": "953c7abd9211cb19"
+    },
+    {
+      "path": "audio/p2.mp3",
+      "bytes": 13196,
+      "sha": "725bb16697666541"
+    },
+    {
+      "path": "audio/p3.mp3",
+      "bytes": 9356,
+      "sha": "44fd41c88a2846b1"
+    },
+    {
+      "path": "audio/q-count.mp3",
+      "bytes": 12044,
+      "sha": "c4cc735a41e0cb57"
+    },
+    {
+      "path": "audio/q-sort.mp3",
+      "bytes": 11036,
+      "sha": "c76d46e7db5e908a"
+    },
+    {
+      "path": "audio/q-where.mp3",
+      "bytes": 10988,
+      "sha": "f7a5e2f33a981c09"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 9596,
+      "sha": "e342137c1ebc9c68"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 11756,
+      "sha": "a55d9f937fd3f77f"
+    },
+    {
+      "path": "audio/s3.mp3",
+      "bytes": 9740,
+      "sha": "68db2e1b1eb1ef35"
+    },
+    {
+      "path": "audio/s4.mp3",
+      "bytes": 10604,
+      "sha": "4496db7d8a999953"
+    },
+    {
+      "path": "audio/s5.mp3",
+      "bytes": 10028,
+      "sha": "1758b0b34f7f3e8c"
+    },
+    {
+      "path": "audio/step-listen.mp3",
+      "bytes": 12620,
+      "sha": "ebaa887bd2e43906"
+    },
+    {
+      "path": "audio/step-move.mp3",
+      "bytes": 12044,
+      "sha": "d49612a185cc8be2"
+    },
+    {
+      "path": "audio/step-phrase.mp3",
+      "bytes": 15356,
+      "sha": "7e57728642c2fe41"
+    },
+    {
+      "path": "audio/step-play.mp3",
+      "bytes": 12476,
+      "sha": "d89b63e69b9546ae"
+    },
+    {
+      "path": "audio/step-repeat.mp3",
+      "bytes": 9740,
+      "sha": "ea0a1412a946513b"
+    },
+    {
+      "path": "audio/t1.mp3",
+      "bytes": 19436,
+      "sha": "8ed032d76779f418"
+    },
+    {
+      "path": "audio/t2.mp3",
+      "bytes": 21164,
+      "sha": "c4a44e573909282e"
+    },
+    {
+      "path": "audio/t3.mp3",
+      "bytes": 19628,
+      "sha": "753a70879f25ec86"
+    },
+    {
+      "path": "audio/t4.mp3",
+      "bytes": 21356,
+      "sha": "05d2de9606fd1298"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 11468,
+      "sha": "0398dcfc3c7756c3"
+    },
+    {
+      "path": "audio/w-bear.mp3",
+      "bytes": 9308,
+      "sha": "3a4faf0508e57f58"
+    },
+    {
+      "path": "audio/w-crocodile.mp3",
+      "bytes": 11036,
+      "sha": "47925931e2b66b20"
+    },
+    {
+      "path": "audio/w-elephant.mp3",
+      "bytes": 10172,
+      "sha": "1ca1426ac18ce6f6"
+    },
+    {
+      "path": "audio/w-giraffe.mp3",
+      "bytes": 10028,
+      "sha": "bafc10cd949f5996"
+    },
+    {
+      "path": "audio/w-lion.mp3",
+      "bytes": 9884,
+      "sha": "d3dbd2d5f7ea2fce"
+    },
+    {
+      "path": "audio/w-monkey.mp3",
+      "bytes": 10172,
+      "sha": "b82e33e3ad08833a"
+    },
+    {
+      "path": "audio/w-tiger.mp3",
+      "bytes": 9884,
+      "sha": "7962962551380563"
+    },
+    {
+      "path": "audio/w-zebra.mp3",
+      "bytes": 10172,
+      "sha": "2919813e2bc84bf3"
+    },
+    {
+      "path": "img/e-1f40a.webp",
+      "bytes": 14246,
+      "sha": "b25675a2d36636e0"
+    },
+    {
+      "path": "img/e-1f412.webp",
+      "bytes": 27206,
+      "sha": "62f8ee00b46859ec"
+    },
+    {
+      "path": "img/e-1f41c.webp",
+      "bytes": 7362,
+      "sha": "00279a1973bc307d"
+    },
+    {
+      "path": "img/e-1f42f.webp",
+      "bytes": 24286,
+      "sha": "c5dbf174fff9ef77"
+    },
+    {
+      "path": "img/e-1f43b.webp",
+      "bytes": 17018,
+      "sha": "9a20007fe68347b8"
+    },
+    {
+      "path": "img/e-1f981.webp",
+      "bytes": 24324,
+      "sha": "62d50ab8e08690a1"
+    },
+    {
+      "path": "img/e-1f992.webp",
+      "bytes": 13934,
+      "sha": "cc08c717ccd1b762"
+    },
+    {
+      "path": "img/e-1f993.webp",
+      "bytes": 22216,
+      "sha": "4f699659b592986f"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 8976,
+      "sha": "da49a2dcea8448fc"
+    },
+    {
+      "path": "listening.json",
+      "bytes": 285,
+      "sha": "d8353b2040a74273"
+    },
+    {
+      "path": "words.json",
+      "bytes": 1251,
+      "sha": "0b88dd83120380f8"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

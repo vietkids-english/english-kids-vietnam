@@ -1,0 +1,124 @@
+{
+  "id": "m-g4-add-fractions",
+  "strand": "C",
+  "level": "g4",
+  "title": "Adding and subtracting fractions",
+  "titleVi": "Cộng, trừ phân số",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "fraction-falls",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g4-add-fractions",
+  "bytes": 358487,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 597,
+      "sha": "a699f45a1f972067"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 56397,
+      "sha": "a2fd2655c7adab1c"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 12909,
+      "sha": "f8a12258544e119b"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 32493,
+      "sha": "c54908d791dd9baa"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 13485,
+      "sha": "9068815a47180597"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 18093,
+      "sha": "ee967523149f2e4f"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 16365,
+      "sha": "b494cf0154eb5709"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 16845,
+      "sha": "69a8cc4f8db82eb6"
+    },
+    {
+      "path": "audio/q-ch-3.mp3",
+      "bytes": 14636,
+      "sha": "01d9caac6dd0b9ff"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 13869,
+      "sha": "d264e8d735a6ab88"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 25965,
+      "sha": "25bc883d5757a93d"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 13389,
+      "sha": "fe8389e0fd8c7fdd"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 17037,
+      "sha": "9cda2442c8cd2f74"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 13869,
+      "sha": "0d23d46f747ad6e6"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 25485,
+      "sha": "70087f0d5f5294a6"
+    },
+    {
+      "path": "audio/w-denominator.mp3",
+      "bytes": 12188,
+      "sha": "63b3c161a99ca604"
+    },
+    {
+      "path": "audio/w-fraction.mp3",
+      "bytes": 11324,
+      "sha": "ac4043d8ac85e648"
+    },
+    {
+      "path": "audio/w-numerator.mp3",
+      "bytes": 11900,
+      "sha": "c0f420840fe2d657"
+    },
+    {
+      "path": "audio/w-same-denominator.mp3",
+      "bytes": 14060,
+      "sha": "0c46dbd839bbd9cf"
+    },
+    {
+      "path": "audio/w-simplify.mp3",
+      "bytes": 11036,
+      "sha": "9aa614eb2810b597"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6545,
+      "sha": "7b504350e0d8bbae"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

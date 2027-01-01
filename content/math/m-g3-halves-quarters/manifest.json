@@ -1,0 +1,129 @@
+{
+  "id": "m-g3-halves-quarters",
+  "strand": "C",
+  "level": "g3",
+  "title": "Halves, thirds, quarters",
+  "titleVi": "Một phần hai, ba, tư",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "multiplication-mountain",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g3-halves-quarters",
+  "bytes": 338280,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 577,
+      "sha": "48b8652628fb2c47"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 69549,
+      "sha": "d484aff88da97ab2"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 16845,
+      "sha": "218e0a19aab4fa7f"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 13485,
+      "sha": "ea98ee2a44972e28"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 12717,
+      "sha": "4323c207fcb2cd0f"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 10316,
+      "sha": "869062a82b81502d"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 28173,
+      "sha": "2c937d45282ee725"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 13293,
+      "sha": "9707203dfe654ee3"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 12909,
+      "sha": "5753b897b10325e9"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 11373,
+      "sha": "b82d10c786914650"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 13869,
+      "sha": "cc2571756b250063"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 15981,
+      "sha": "bef9cbd3f6205039"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 14157,
+      "sha": "900531e24be7f64d"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 12429,
+      "sha": "70ecd38c3dd64bc0"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 26349,
+      "sha": "350d950095f02b6f"
+    },
+    {
+      "path": "audio/w-equal-parts.mp3",
+      "bytes": 13052,
+      "sha": "5142c94024ba73cc"
+    },
+    {
+      "path": "audio/w-half.mp3",
+      "bytes": 9020,
+      "sha": "1968a03bf29a0a27"
+    },
+    {
+      "path": "audio/w-quarter.mp3",
+      "bytes": 10604,
+      "sha": "4d016baa23e11b63"
+    },
+    {
+      "path": "audio/w-third.mp3",
+      "bytes": 10172,
+      "sha": "88543ad0a2ecbf2c"
+    },
+    {
+      "path": "audio/w-whole.mp3",
+      "bytes": 9596,
+      "sha": "93f0cb006519c872"
+    },
+    {
+      "path": "img/e-1f370.webp",
+      "bytes": 7768,
+      "sha": "d85141703ab1d1f5"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6046,
+      "sha": "8cb754435001ca72"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

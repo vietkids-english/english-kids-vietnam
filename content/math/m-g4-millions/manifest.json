@@ -1,0 +1,124 @@
+{
+  "id": "m-g4-millions",
+  "strand": "C",
+  "level": "g4",
+  "title": "Big numbers to millions",
+  "titleVi": "Số có nhiều chữ số, lớp triệu",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "fraction-falls",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g4-millions",
+  "bytes": 358847,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 589,
+      "sha": "eb8de47185dd0b81"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 65997,
+      "sha": "bc75a65735076b06"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 25581,
+      "sha": "9e474a92a78634a6"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 17037,
+      "sha": "cd5ded522f6ca801"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 13677,
+      "sha": "0bf6301ee21a8196"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 13628,
+      "sha": "3ca7dae69a8cf806"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 16845,
+      "sha": "bba7a5c5bb6349af"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 27021,
+      "sha": "380014fe15bcb255"
+    },
+    {
+      "path": "audio/q-ch-3.mp3",
+      "bytes": 12476,
+      "sha": "b5c11812e55bd0c0"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 11756,
+      "sha": "72b62a5ba06915cd"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 14541,
+      "sha": "a6a1cfdb651a6788"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 13293,
+      "sha": "4fb9e69e91064380"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 18093,
+      "sha": "f22c844d412c71ee"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 13677,
+      "sha": "1fec0522f8d4c029"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 33357,
+      "sha": "59d201088568c5c5"
+    },
+    {
+      "path": "audio/w-digit.mp3",
+      "bytes": 8156,
+      "sha": "0a57c55d1cff49f9"
+    },
+    {
+      "path": "audio/w-hundred-thousand.mp3",
+      "bytes": 13340,
+      "sha": "53f6a827d6e22ac2"
+    },
+    {
+      "path": "audio/w-million.mp3",
+      "bytes": 10460,
+      "sha": "81284c66d603a7c0"
+    },
+    {
+      "path": "audio/w-place-value.mp3",
+      "bytes": 12476,
+      "sha": "c0e73e0718793ae4"
+    },
+    {
+      "path": "audio/w-round.mp3",
+      "bytes": 10316,
+      "sha": "e0798a27e8b81ae1"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6531,
+      "sha": "a708af5b6a4af8d4"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,82 @@
+[
+ {
+  "id": "black",
+  "en": "black",
+  "vi": "màu đen",
+  "img": "⚫",
+  "audio": "audio/w-black.mp3",
+  "tags": [
+   "colours"
+  ]
+ },
+ {
+  "id": "white",
+  "en": "white",
+  "vi": "màu trắng",
+  "img": "⚪",
+  "audio": "audio/w-white.mp3",
+  "tags": [
+   "colours"
+  ]
+ },
+ {
+  "id": "brown",
+  "en": "brown",
+  "vi": "màu nâu",
+  "img": "🟤",
+  "audio": "audio/w-brown.mp3",
+  "tags": [
+   "colours"
+  ]
+ },
+ {
+  "id": "paint",
+  "en": "paint",
+  "vi": "màu vẽ",
+  "img": "img/e-1f3a8.webp",
+  "audio": "audio/w-paint.mp3",
+  "tags": [
+   "colours"
+  ]
+ },
+ {
+  "id": "brush",
+  "en": "brush",
+  "vi": "cây cọ",
+  "img": "img/e-1f58c.webp",
+  "audio": "audio/w-brush.mp3",
+  "tags": [
+   "colours"
+  ]
+ },
+ {
+  "id": "paper",
+  "en": "paper",
+  "vi": "tờ giấy",
+  "img": "📄",
+  "audio": "audio/w-paper.mp3",
+  "tags": [
+   "colours"
+  ]
+ },
+ {
+  "id": "draw",
+  "en": "draw",
+  "vi": "vẽ",
+  "img": "img/e-1f58d.webp",
+  "audio": "audio/w-draw.mp3",
+  "tags": [
+   "colours"
+  ]
+ },
+ {
+  "id": "picture",
+  "en": "picture",
+  "vi": "bức tranh",
+  "img": "img/e-1f5bc.webp",
+  "audio": "audio/w-picture.mp3",
+  "tags": [
+   "colours"
+  ]
+ }
+]

@@ -1,0 +1,263 @@
+{
+  "id": "k-festivals",
+  "strand": "A",
+  "level": "k",
+  "title": "Festivals",
+  "titleVi": "Lễ hội",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Chủ đề Lễ hội theo Thông tư 50 (lĩnh vực làm quen tiếng Anh tự chọn). Hình: emoji. Lời, chant, truyện tự soạn. Giọng: Kokoro-82M.",
+  "path": "preschool/k-festivals",
+  "bytes": 848512,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 1155,
+      "sha": "497ddbd759d3c81c"
+    },
+    {
+      "path": "audio/done.mp3",
+      "bytes": 18861,
+      "sha": "98a4c4e6e3d70db5"
+    },
+    {
+      "path": "audio/h1.mp3",
+      "bytes": 15596,
+      "sha": "5ea40df8ffdaa5a2"
+    },
+    {
+      "path": "audio/h2.mp3",
+      "bytes": 12236,
+      "sha": "bf56069876782755"
+    },
+    {
+      "path": "audio/h3.mp3",
+      "bytes": 15980,
+      "sha": "73ef175323254c47"
+    },
+    {
+      "path": "audio/h4.mp3",
+      "bytes": 17516,
+      "sha": "dbb30cc682504ebc"
+    },
+    {
+      "path": "audio/h5.mp3",
+      "bytes": 16268,
+      "sha": "65b843ca6521e870"
+    },
+    {
+      "path": "audio/l-chant.mp3",
+      "bytes": 68589,
+      "sha": "ca6423c803ff9cc4"
+    },
+    {
+      "path": "audio/l-move.mp3",
+      "bytes": 68589,
+      "sha": "40df5bbc4df3123c"
+    },
+    {
+      "path": "audio/l-story.mp3",
+      "bytes": 112461,
+      "sha": "cc17c3bf9a6eefa1"
+    },
+    {
+      "path": "audio/l-words.mp3",
+      "bytes": 79437,
+      "sha": "4b757f1630a70466"
+    },
+    {
+      "path": "audio/p1.mp3",
+      "bytes": 12620,
+      "sha": "3461a371774e28f8"
+    },
+    {
+      "path": "audio/p2.mp3",
+      "bytes": 9836,
+      "sha": "37932967ccfb6073"
+    },
+    {
+      "path": "audio/p3.mp3",
+      "bytes": 12620,
+      "sha": "0c5349d9c84b414c"
+    },
+    {
+      "path": "audio/q-count.mp3",
+      "bytes": 12908,
+      "sha": "222c7cbdfbab39ba"
+    },
+    {
+      "path": "audio/q-sort.mp3",
+      "bytes": 12188,
+      "sha": "d38728343a3cf835"
+    },
+    {
+      "path": "audio/q-where.mp3",
+      "bytes": 10893,
+      "sha": "4168b356f155e124"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 11612,
+      "sha": "6e96b74f22b54a01"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 10460,
+      "sha": "d30c4666b268d960"
+    },
+    {
+      "path": "audio/s3.mp3",
+      "bytes": 8589,
+      "sha": "6d99f324f384fdbb"
+    },
+    {
+      "path": "audio/s4.mp3",
+      "bytes": 10892,
+      "sha": "6cf0c7cd7befc485"
+    },
+    {
+      "path": "audio/s5.mp3",
+      "bytes": 11900,
+      "sha": "20197086a0899a9c"
+    },
+    {
+      "path": "audio/step-listen.mp3",
+      "bytes": 12476,
+      "sha": "187959533955a873"
+    },
+    {
+      "path": "audio/step-move.mp3",
+      "bytes": 11756,
+      "sha": "2b477b64443a6ef7"
+    },
+    {
+      "path": "audio/step-phrase.mp3",
+      "bytes": 15356,
+      "sha": "8fad79210957db94"
+    },
+    {
+      "path": "audio/step-play.mp3",
+      "bytes": 11756,
+      "sha": "047828efbbc7bca6"
+    },
+    {
+      "path": "audio/step-repeat.mp3",
+      "bytes": 10221,
+      "sha": "13d42bcc558fe6be"
+    },
+    {
+      "path": "audio/t1.mp3",
+      "bytes": 11469,
+      "sha": "67ac972a2a96289a"
+    },
+    {
+      "path": "audio/t2.mp3",
+      "bytes": 25197,
+      "sha": "39b97456baa5faf1"
+    },
+    {
+      "path": "audio/t3.mp3",
+      "bytes": 19821,
+      "sha": "3868920f541eab0a"
+    },
+    {
+      "path": "audio/t4.mp3",
+      "bytes": 12237,
+      "sha": "3a0eebd3f0df78e5"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 11756,
+      "sha": "25a5134799973cd1"
+    },
+    {
+      "path": "audio/w-firework.mp3",
+      "bytes": 11036,
+      "sha": "3f894b654d2307e4"
+    },
+    {
+      "path": "audio/w-flower.mp3",
+      "bytes": 10748,
+      "sha": "92a10b4124bbf947"
+    },
+    {
+      "path": "audio/w-lantern.mp3",
+      "bytes": 10604,
+      "sha": "88e36c77dc359abf"
+    },
+    {
+      "path": "audio/w-lucky-money.mp3",
+      "bytes": 12188,
+      "sha": "97708f9cdfa86c1a"
+    },
+    {
+      "path": "audio/w-moon.mp3",
+      "bytes": 9596,
+      "sha": "0cf0bfdc769d838d"
+    },
+    {
+      "path": "audio/w-mooncake.mp3",
+      "bytes": 11756,
+      "sha": "bcd946965f87502c"
+    },
+    {
+      "path": "audio/w-star.mp3",
+      "bytes": 10460,
+      "sha": "e390cca0b912b452"
+    },
+    {
+      "path": "img/e-1f338.webp",
+      "bytes": 9180,
+      "sha": "b67778e7d7e69743"
+    },
+    {
+      "path": "img/e-1f386.webp",
+      "bytes": 16736,
+      "sha": "4c889488894fd71a"
+    },
+    {
+      "path": "img/e-1f389.webp",
+      "bytes": 7344,
+      "sha": "effdcb4985a32ead"
+    },
+    {
+      "path": "img/e-1f3ee.webp",
+      "bytes": 6152,
+      "sha": "591cfcfbf5484f4d"
+    },
+    {
+      "path": "img/e-1f96e.webp",
+      "bytes": 10402,
+      "sha": "02d695d40ef24b13"
+    },
+    {
+      "path": "img/e-1f9e7.webp",
+      "bytes": 5030,
+      "sha": "073db8b7df5c583c"
+    },
+    {
+      "path": "img/e-2b50.webp",
+      "bytes": 13164,
+      "sha": "6608c1c1185e0cf2"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 9187,
+      "sha": "d4c702c765b7bb11"
+    },
+    {
+      "path": "listening.json",
+      "bytes": 562,
+      "sha": "3ef0eaefe591d7ca"
+    },
+    {
+      "path": "words.json",
+      "bytes": 1116,
+      "sha": "4e20f699bf2e29ae"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

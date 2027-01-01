@@ -1,0 +1,208 @@
+{
+  "id": "k-numbers-3",
+  "strand": "A",
+  "level": "k",
+  "title": "Shapes",
+  "titleVi": "Hình khối",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Chủ đề Số đếm · bài 3 theo Thông tư 50 (lĩnh vực làm quen tiếng Anh tự chọn). Hình: emoji. Lời, chant, truyện tự soạn. Giọng: Kokoro-82M.",
+  "path": "preschool/k-numbers-3",
+  "bytes": 523858,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 949,
+      "sha": "d552c53c754c4332"
+    },
+    {
+      "path": "audio/done.mp3",
+      "bytes": 16940,
+      "sha": "7390edd39d4ffec4"
+    },
+    {
+      "path": "audio/l-move.mp3",
+      "bytes": 70220,
+      "sha": "ee959cf7a1610630"
+    },
+    {
+      "path": "audio/l-words.mp3",
+      "bytes": 75212,
+      "sha": "43599aee0ea5e3ef"
+    },
+    {
+      "path": "audio/p1.mp3",
+      "bytes": 11756,
+      "sha": "bce84866ccd0f1b0"
+    },
+    {
+      "path": "audio/p2.mp3",
+      "bytes": 11756,
+      "sha": "21c8ada2a3607d76"
+    },
+    {
+      "path": "audio/p3.mp3",
+      "bytes": 9164,
+      "sha": "b01632b667d2befd"
+    },
+    {
+      "path": "audio/q-count.mp3",
+      "bytes": 13052,
+      "sha": "3717ee5d5fb121b8"
+    },
+    {
+      "path": "audio/q-sort.mp3",
+      "bytes": 10892,
+      "sha": "85ebd4d5d7ea9f04"
+    },
+    {
+      "path": "audio/q-where.mp3",
+      "bytes": 11852,
+      "sha": "430c4b2097024320"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 9884,
+      "sha": "c5c508c859ac4abd"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 9596,
+      "sha": "b8f0de385818bedd"
+    },
+    {
+      "path": "audio/s3.mp3",
+      "bytes": 11036,
+      "sha": "69921e016ef73cae"
+    },
+    {
+      "path": "audio/s4.mp3",
+      "bytes": 10748,
+      "sha": "959d400ada7f18cb"
+    },
+    {
+      "path": "audio/s5.mp3",
+      "bytes": 12044,
+      "sha": "2730b9f34386bf11"
+    },
+    {
+      "path": "audio/step-listen.mp3",
+      "bytes": 12620,
+      "sha": "3ffd462a7c50c173"
+    },
+    {
+      "path": "audio/step-move.mp3",
+      "bytes": 12044,
+      "sha": "f5e28e65db6de7f2"
+    },
+    {
+      "path": "audio/step-phrase.mp3",
+      "bytes": 15356,
+      "sha": "91b4f9e02e695c9e"
+    },
+    {
+      "path": "audio/step-play.mp3",
+      "bytes": 12476,
+      "sha": "ab60f8dfe19b72f3"
+    },
+    {
+      "path": "audio/step-repeat.mp3",
+      "bytes": 9740,
+      "sha": "743a859568b4a865"
+    },
+    {
+      "path": "audio/t1.mp3",
+      "bytes": 11660,
+      "sha": "0e84058e7bfc3c85"
+    },
+    {
+      "path": "audio/t2.mp3",
+      "bytes": 13484,
+      "sha": "8b887382b1b7cf47"
+    },
+    {
+      "path": "audio/t3.mp3",
+      "bytes": 19340,
+      "sha": "993dbbb09a29fb05"
+    },
+    {
+      "path": "audio/t4.mp3",
+      "bytes": 17324,
+      "sha": "b2a9a2c264c4bd8a"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 11036,
+      "sha": "4542a765d89b6498"
+    },
+    {
+      "path": "audio/w-arrow.mp3",
+      "bytes": 9740,
+      "sha": "a2e889155e6ddaaf"
+    },
+    {
+      "path": "audio/w-circle.mp3",
+      "bytes": 10028,
+      "sha": "bc40fb7e49cdb72e"
+    },
+    {
+      "path": "audio/w-diamond.mp3",
+      "bytes": 10028,
+      "sha": "82dadc6c38190c65"
+    },
+    {
+      "path": "audio/w-heart.mp3",
+      "bytes": 9308,
+      "sha": "63b1e35e02f9a503"
+    },
+    {
+      "path": "audio/w-square.mp3",
+      "bytes": 10172,
+      "sha": "7be1af7a848a518a"
+    },
+    {
+      "path": "audio/w-star.mp3",
+      "bytes": 9596,
+      "sha": "e233e24e38a2287e"
+    },
+    {
+      "path": "audio/w-triangle.mp3",
+      "bytes": 11180,
+      "sha": "eaf3c9a521c3c69f"
+    },
+    {
+      "path": "img/e-1f34a.webp",
+      "bytes": 5704,
+      "sha": "d9da33b3cd840a67"
+    },
+    {
+      "path": "img/e-26bd.webp",
+      "bytes": 5356,
+      "sha": "3275c71f96b3e24c"
+    },
+    {
+      "path": "img/e-2b50.webp",
+      "bytes": 13164,
+      "sha": "6608c1c1185e0cf2"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 8098,
+      "sha": "5fc191e37bf8f9aa"
+    },
+    {
+      "path": "listening.json",
+      "bytes": 277,
+      "sha": "07a970cb6ed2645e"
+    },
+    {
+      "path": "words.json",
+      "bytes": 1026,
+      "sha": "88b4df04222cf99e"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

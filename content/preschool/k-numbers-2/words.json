@@ -1,0 +1,82 @@
+[
+ {
+  "id": "nine",
+  "en": "nine",
+  "vi": "chín",
+  "img": "9️⃣",
+  "audio": "audio/w-nine.mp3",
+  "tags": [
+   "numbers"
+  ]
+ },
+ {
+  "id": "ten",
+  "en": "ten",
+  "vi": "mười",
+  "img": "🔟",
+  "audio": "audio/w-ten.mp3",
+  "tags": [
+   "numbers"
+  ]
+ },
+ {
+  "id": "zero",
+  "en": "zero",
+  "vi": "số không",
+  "img": "0️⃣",
+  "audio": "audio/w-zero.mp3",
+  "tags": [
+   "numbers"
+  ]
+ },
+ {
+  "id": "first",
+  "en": "first",
+  "vi": "thứ nhất",
+  "img": "img/e-1f947.webp",
+  "audio": "audio/w-first.mp3",
+  "tags": [
+   "numbers"
+  ]
+ },
+ {
+  "id": "second",
+  "en": "second",
+  "vi": "thứ hai",
+  "img": "img/e-1f948.webp",
+  "audio": "audio/w-second.mp3",
+  "tags": [
+   "numbers"
+  ]
+ },
+ {
+  "id": "third",
+  "en": "third",
+  "vi": "thứ ba",
+  "img": "img/e-1f949.webp",
+  "audio": "audio/w-third.mp3",
+  "tags": [
+   "numbers"
+  ]
+ },
+ {
+  "id": "hundred",
+  "en": "hundred",
+  "vi": "một trăm",
+  "img": "💯",
+  "audio": "audio/w-hundred.mp3",
+  "tags": [
+   "numbers"
+  ]
+ },
+ {
+  "id": "count",
+  "en": "count",
+  "vi": "đếm",
+  "img": "🔢",
+  "audio": "audio/w-count.mp3",
+  "tags": [
+   "numbers"
+  ]
+ }
+]

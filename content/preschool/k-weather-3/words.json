@@ -1,0 +1,82 @@
+[
+ {
+  "id": "spring",
+  "en": "spring",
+  "vi": "mùa xuân",
+  "img": "img/e-1f338.webp",
+  "audio": "audio/w-spring.mp3",
+  "tags": [
+   "weather"
+  ]
+ },
+ {
+  "id": "summer",
+  "en": "summer",
+  "vi": "mùa hè",
+  "img": "img/e-1f3d6.webp",
+  "audio": "audio/w-summer.mp3",
+  "tags": [
+   "weather"
+  ]
+ },
+ {
+  "id": "autumn",
+  "en": "autumn",
+  "vi": "mùa thu",
+  "img": "🍂",
+  "audio": "audio/w-autumn.mp3",
+  "tags": [
+   "weather"
+  ]
+ },
+ {
+  "id": "winter",
+  "en": "winter",
+  "vi": "mùa đông",
+  "img": "img/e-26c4.webp",
+  "audio": "audio/w-winter.mp3",
+  "tags": [
+   "weather"
+  ]
+ },
+ {
+  "id": "snow",
+  "en": "snow",
+  "vi": "tuyết",
+  "img": "❄️",
+  "audio": "audio/w-snow.mp3",
+  "tags": [
+   "weather"
+  ]
+ },
+ {
+  "id": "storm",
+  "en": "storm",
+  "vi": "cơn bão",
+  "img": "⛈️",
+  "audio": "audio/w-storm.mp3",
+  "tags": [
+   "weather"
+  ]
+ },
+ {
+  "id": "rainbow",
+  "en": "rainbow",
+  "vi": "cầu vồng",
+  "img": "img/e-1f308.webp",
+  "audio": "audio/w-rainbow.mp3",
+  "tags": [
+   "weather"
+  ]
+ },
+ {
+  "id": "ice",
+  "en": "ice",
+  "vi": "đá lạnh",
+  "img": "img/e-1f9ca.webp",
+  "audio": "audio/w-ice.mp3",
+  "tags": [
+   "weather"
+  ]
+ }
+]

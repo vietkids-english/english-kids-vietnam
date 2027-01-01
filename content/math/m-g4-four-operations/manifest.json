@@ -1,0 +1,124 @@
+{
+  "id": "m-g4-four-operations",
+  "strand": "C",
+  "level": "g4",
+  "title": "Four operations",
+  "titleVi": "Bốn phép tính",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "fraction-falls",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g4-four-operations",
+  "bytes": 376575,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 594,
+      "sha": "0a9dfc1e8497121a"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 66093,
+      "sha": "17f085b9d5761900"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 13389,
+      "sha": "2d5770f80fcc3d0a"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 33069,
+      "sha": "ffbee287f1e554fb"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 13389,
+      "sha": "065929772358da76"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 28077,
+      "sha": "347d61f039666fbf"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 18861,
+      "sha": "81b4ff7a2e946e39"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 13965,
+      "sha": "19e40d36e6346808"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 15405,
+      "sha": "364fe05527962e9c"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 16461,
+      "sha": "39aea30f60c455d2"
+    },
+    {
+      "path": "audio/q-nu-3.mp3",
+      "bytes": 22317,
+      "sha": "cd2a9752dd9c6605"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 11373,
+      "sha": "06a137e609b19314"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 11373,
+      "sha": "f6773cd715744131"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 20877,
+      "sha": "309c14a8f0ba3090"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 27117,
+      "sha": "121874f012faee48"
+    },
+    {
+      "path": "audio/w-addition.mp3",
+      "bytes": 10316,
+      "sha": "4f43e190968fa723"
+    },
+    {
+      "path": "audio/w-brackets.mp3",
+      "bytes": 11756,
+      "sha": "acbe49da7caf1f4a"
+    },
+    {
+      "path": "audio/w-division.mp3",
+      "bytes": 10460,
+      "sha": "7975f26c10326ba6"
+    },
+    {
+      "path": "audio/w-multiplication.mp3",
+      "bytes": 13052,
+      "sha": "ecbf4693befbd7ec"
+    },
+    {
+      "path": "audio/w-subtraction.mp3",
+      "bytes": 12620,
+      "sha": "1c6d7e18f7c7fd28"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6011,
+      "sha": "7a5c6ecdc461b208"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

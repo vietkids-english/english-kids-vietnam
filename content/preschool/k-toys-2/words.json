@@ -1,0 +1,82 @@
+[
+ {
+  "id": "robot",
+  "en": "robot",
+  "vi": "rô-bốt",
+  "img": "img/e-1f916.webp",
+  "audio": "audio/w-robot.mp3",
+  "tags": [
+   "toys"
+  ]
+ },
+ {
+  "id": "drum",
+  "en": "drum",
+  "vi": "cái trống",
+  "img": "🥁",
+  "audio": "audio/w-drum.mp3",
+  "tags": [
+   "toys"
+  ]
+ },
+ {
+  "id": "balloon",
+  "en": "balloon",
+  "vi": "quả bóng bay",
+  "img": "img/e-1f388.webp",
+  "audio": "audio/w-balloon.mp3",
+  "tags": [
+   "toys"
+  ]
+ },
+ {
+  "id": "puzzle",
+  "en": "puzzle",
+  "vi": "trò ghép hình",
+  "img": "🧩",
+  "audio": "audio/w-puzzle.mp3",
+  "tags": [
+   "toys"
+  ]
+ },
+ {
+  "id": "yo-yo",
+  "en": "yo-yo",
+  "vi": "con yo-yo",
+  "img": "img/e-1fa80.webp",
+  "audio": "audio/w-yo-yo.mp3",
+  "tags": [
+   "toys"
+  ]
+ },
+ {
+  "id": "bubbles",
+  "en": "bubbles",
+  "vi": "bong bóng xà phòng",
+  "img": "🫧",
+  "audio": "audio/w-bubbles.mp3",
+  "tags": [
+   "toys"
+  ]
+ },
+ {
+  "id": "slide",
+  "en": "slide",
+  "vi": "cầu trượt",
+  "img": "img/e-1f6dd.webp",
+  "audio": "audio/w-slide.mp3",
+  "tags": [
+   "toys"
+  ]
+ },
+ {
+  "id": "rocket",
+  "en": "rocket",
+  "vi": "tên lửa đồ chơi",
+  "img": "🚀",
+  "audio": "audio/w-rocket.mp3",
+  "tags": [
+   "toys"
+  ]
+ }
+]

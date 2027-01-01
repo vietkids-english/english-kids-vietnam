@@ -1,0 +1,72 @@
+{
+  "id": "k-animals-demo",
+  "strand": "A",
+  "level": "k",
+  "title": "Animals (gói thử)",
+  "titleVi": "Con vật",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001"
+  ],
+  "note": "Gói thử cho M4: hình tự vẽ, âm thanh là tiếng chuông thử thay cho giọng đọc.",
+  "path": "preschool/k-animals-demo",
+  "bytes": 306578,
+  "files": [
+    {
+      "path": "audio/bird.mp3",
+      "bytes": 13863,
+      "sha": "cf38f52f12b35d38"
+    },
+    {
+      "path": "audio/cat.mp3",
+      "bytes": 8377,
+      "sha": "359fcf30ed3152b6"
+    },
+    {
+      "path": "audio/dog.mp3",
+      "bytes": 12609,
+      "sha": "a74f39e09e7c11f6"
+    },
+    {
+      "path": "audio/fish.mp3",
+      "bytes": 12609,
+      "sha": "bc5b372edbcd0d9b"
+    },
+    {
+      "path": "audio/listen-1.mp3",
+      "bytes": 255548,
+      "sha": "335dd9e99e485a2d"
+    },
+    {
+      "path": "img/bird.svg",
+      "bytes": 677,
+      "sha": "e242e8af6a253e30"
+    },
+    {
+      "path": "img/cat.svg",
+      "bytes": 751,
+      "sha": "f51c82f2b12edd13"
+    },
+    {
+      "path": "img/dog.svg",
+      "bytes": 793,
+      "sha": "0f66117e97c13484"
+    },
+    {
+      "path": "img/fish.svg",
+      "bytes": 731,
+      "sha": "022dccd36882b82c"
+    },
+    {
+      "path": "listening.json",
+      "bytes": 123,
+      "sha": "d61cebdab162d69a"
+    },
+    {
+      "path": "words.json",
+      "bytes": 497,
+      "sha": "8d6c33ccbd383638"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

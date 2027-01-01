@@ -1,0 +1,16 @@
+[
+ {
+  "id": "ch-words",
+  "title": "Let's paint! Words",
+  "titleVi": "Từ bài cùng tô vẽ",
+  "audio": "audio/l-words.mp3",
+  "level": 1
+ },
+ {
+  "id": "ch-move",
+  "title": "Let's Move",
+  "titleVi": "Vận động theo lệnh",
+  "audio": "audio/l-move.mp3",
+  "level": 1
+ }
+]

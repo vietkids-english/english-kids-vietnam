@@ -1,0 +1,450 @@
+{
+ "id": "k-family-2",
+ "strand": "A",
+ "level": "k",
+ "title": "My house",
+ "titleVi": "Ngôi nhà",
+ "emoji": "🏠",
+ "parentTip": "Bố mẹ chơi cùng con: đi quanh nhà chỉ \"door, window, bed, TV\" để con gọi tên. Trước khi ngủ nói \"Turn off the light. Good night!\".",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-house",
+     "type": "flashcard",
+     "word": "house",
+     "vi": "ngôi nhà",
+     "img": "img/e-1f3e0.webp",
+     "audio": "audio/w-house.mp3"
+    },
+    {
+     "id": "fl-door",
+     "type": "flashcard",
+     "word": "door",
+     "vi": "cửa ra vào",
+     "img": "img/e-1f6aa.webp",
+     "audio": "audio/w-door.mp3"
+    },
+    {
+     "id": "fl-window",
+     "type": "flashcard",
+     "word": "window",
+     "vi": "cửa sổ",
+     "img": "img/e-1fa9f.webp",
+     "audio": "audio/w-window.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-window.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f3e0.webp"
+      },
+      {
+       "img": "img/e-1fa9f.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-bed",
+     "type": "flashcard",
+     "word": "bed",
+     "vi": "cái giường",
+     "img": "img/e-1f6cf.webp",
+     "audio": "audio/w-bed.mp3"
+    },
+    {
+     "id": "fl-sofa",
+     "type": "flashcard",
+     "word": "sofa",
+     "vi": "ghế sofa",
+     "img": "🛋️",
+     "audio": "audio/w-sofa.mp3"
+    },
+    {
+     "id": "fl-tv",
+     "type": "flashcard",
+     "word": "TV",
+     "vi": "ti vi",
+     "img": "img/e-1f4fa.webp",
+     "audio": "audio/w-tv.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-tv.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f4fa.webp"
+      },
+      {
+       "img": "🛋️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-light",
+     "type": "flashcard",
+     "word": "light",
+     "vi": "cái đèn",
+     "img": "img/e-1f4a1.webp",
+     "audio": "audio/w-light.mp3"
+    },
+    {
+     "id": "fl-chair",
+     "type": "flashcard",
+     "word": "chair",
+     "vi": "cái ghế",
+     "img": "img/e-1fa91.webp",
+     "audio": "audio/w-chair.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "This is my house.",
+     "audio": "audio/s1.mp3",
+     "img": "img/e-1f3e0.webp"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Open the door.",
+     "audio": "audio/s2.mp3",
+     "img": "img/e-1f6aa.webp"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Look out of the window.",
+     "audio": "audio/s3.mp3",
+     "img": "img/e-1fa9f.webp"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Time for bed.",
+     "audio": "audio/s4.mp3",
+     "img": "img/e-1f6cf.webp"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Turn on the light.",
+     "audio": "audio/s5.mp3",
+     "img": "img/e-1f4a1.webp"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "🚪",
+     "text": "Knock on the door! Knock, knock!",
+     "audio": "audio/t1.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🪟",
+     "text": "Open the window wide!",
+     "audio": "audio/t2.mp3",
+     "move": "fly"
+    },
+    {
+     "id": "t-3",
+     "emoji": "🛏️",
+     "text": "Wake up and stretch! Up, up!",
+     "audio": "audio/t3.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🏠",
+     "text": "Walk around the house!",
+     "audio": "audio/t4.mp3",
+     "move": "waddle"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "choice",
+     "prompt": "Where is the window?",
+     "promptVi": "Cửa sổ đâu?",
+     "audio": "audio/q-where.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f6cf.webp"
+      },
+      {
+       "img": "img/e-1fa9f.webp"
+      },
+      {
+       "img": "img/e-1f3e0.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "pl-2",
+     "type": "find",
+     "scene": "room",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "house",
+       "img": "img/e-1f3e0.webp",
+       "audio": "audio/w-house.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the house!",
+        "audio": "audio/w-house.mp3"
+       }
+      },
+      {
+       "word": "door",
+       "img": "img/e-1f6aa.webp",
+       "audio": "audio/w-door.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the door!",
+        "audio": "audio/w-door.mp3"
+       }
+      },
+      {
+       "word": "window",
+       "img": "img/e-1fa9f.webp",
+       "audio": "audio/w-window.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the window!",
+        "audio": "audio/w-window.mp3"
+       }
+      },
+      {
+       "word": "bed",
+       "img": "img/e-1f6cf.webp",
+       "audio": "audio/w-bed.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the bed!",
+        "audio": "audio/w-bed.mp3"
+       }
+      },
+      {
+       "word": "sofa",
+       "img": "🛋️",
+       "audio": "audio/w-sofa.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the sofa!",
+        "audio": "audio/w-sofa.mp3"
+       }
+      },
+      {
+       "word": "TV",
+       "img": "img/e-1f4fa.webp",
+       "audio": "audio/w-tv.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the TV!",
+        "audio": "audio/w-tv.mp3"
+       }
+      },
+      {
+       "word": "light",
+       "img": "img/e-1f4a1.webp",
+       "audio": "audio/w-light.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the light!",
+        "audio": "audio/w-light.mp3"
+       }
+      },
+      {
+       "word": "chair",
+       "img": "img/e-1fa91.webp",
+       "audio": "audio/w-chair.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the chair!",
+        "audio": "audio/w-chair.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "sort",
+     "prompt": "Sleep or sit?",
+     "promptVi": "Để ngủ hay để ngồi?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "🛏️ sleep",
+      "🪑 sit"
+     ],
+     "items": [
+      {
+       "img": "😴",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1fa91.webp",
+       "bin": 1
+      },
+      {
+       "img": "🌙",
+       "bin": 0
+      },
+      {
+       "img": "🛋️",
+       "bin": 1
+      }
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "count",
+     "prompt": "How many windows?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "img/e-1fa9f.webp",
+     "n": 4,
+     "choices": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f6cf.webp"
+       },
+       "right": "bed",
+       "audio": "audio/w-bed.mp3"
+      },
+      {
+       "left": {
+        "img": "🛋️"
+       },
+       "right": "sofa",
+       "audio": "audio/w-sofa.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f4fa.webp"
+       },
+       "right": "TV",
+       "audio": "audio/w-tv.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "My bed.",
+     "promptVi": "Giường của con.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f6cf.webp"
+      },
+      {
+       "img": "🛋️"
+      },
+      {
+       "img": "img/e-1f4fa.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "A big window.",
+     "promptVi": "Một cái cửa sổ to.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f3e0.webp"
+      },
+      {
+       "img": "img/e-1fa9f.webp"
+      },
+      {
+       "img": "🛋️"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I see a sofa.",
+     "promptVi": "Con thấy cái ghế sofa.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I",
+      "see",
+      "a sofa 🛋️"
+     ]
+    }
+   ]
+  }
+ ]
+}

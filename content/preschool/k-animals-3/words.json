@@ -1,0 +1,82 @@
+[
+ {
+  "id": "buffalo",
+  "en": "buffalo",
+  "vi": "con trâu",
+  "img": "img/e-1f403.webp",
+  "audio": "audio/w-buffalo.mp3",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "frog",
+  "en": "frog",
+  "vi": "con ếch",
+  "img": "img/e-1f438.webp",
+  "audio": "audio/w-frog.mp3",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "crab",
+  "en": "crab",
+  "vi": "con cua",
+  "img": "img/e-1f980.webp",
+  "audio": "audio/w-crab.mp3",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "turtle",
+  "en": "turtle",
+  "vi": "con rùa",
+  "img": "img/e-1f422.webp",
+  "audio": "audio/w-turtle.mp3",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "snail",
+  "en": "snail",
+  "vi": "con ốc sên",
+  "img": "img/e-1f40c.webp",
+  "audio": "audio/w-snail.mp3",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "butterfly",
+  "en": "butterfly",
+  "vi": "con bướm",
+  "img": "img/e-1f98b.webp",
+  "audio": "audio/w-butterfly.mp3",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "bee",
+  "en": "bee",
+  "vi": "con ong",
+  "img": "img/e-1f41d.webp",
+  "audio": "audio/w-bee.mp3",
+  "tags": [
+   "animals"
+  ]
+ },
+ {
+  "id": "ant",
+  "en": "ant",
+  "vi": "con kiến",
+  "img": "img/e-1f41c.webp",
+  "audio": "audio/w-ant.mp3",
+  "tags": [
+   "animals"
+  ]
+ }
+]

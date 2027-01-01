@@ -1,0 +1,1591 @@
+{
+ "id": "g4-u10",
+ "lesson": "g4-u10-summer-holiday",
+ "title": "Our summer holiday",
+ "titleVi": "Kỳ nghỉ hè của chúng mình",
+ "topic": "last summer",
+ "topicVi": "mùa hè năm ngoái",
+ "unitActs": [
+  "beach",
+  "countryside",
+  "city",
+  "campsite",
+  "island",
+  "mountains",
+  "lake",
+  "zoo",
+  "home",
+  "bay",
+  "swim_sea",
+  "visit_grandparents",
+  "seafood_eat",
+  "fish_go",
+  "sandcastle",
+  "photos_take",
+  "play_friends",
+  "help_family",
+  "sunglasses",
+  "swimsuit",
+  "sunscreen",
+  "icecream",
+  "watermelon",
+  "shell",
+  "crab",
+  "coconut",
+  "umbrella"
+ ],
+ "acts": [
+  {
+   "id": "beach",
+   "say": "at the beach",
+   "vi": "ở bãi biển",
+   "emoji": "🏖️",
+   "cat": "place",
+   "kw": [
+    "beach",
+    "beaches"
+   ],
+   "c": "A beach has sand and waves.",
+   "cVi": "Bãi biển có cát và sóng.",
+   "q": "Do you like playing with sand?",
+   "qVi": "Em có thích nghịch cát không?",
+   "yes": "Fun! Sand is great to shape.",
+   "yesVi": "Vui quá! Cát nặn hình rất thích.",
+   "no": "That is OK. Water play is fun.",
+   "noVi": "Không sao. Chơi nước cũng vui.",
+   "what": "sandy land next to the sea",
+   "whatVi": "bãi cát sát biển"
+  },
+  {
+   "id": "countryside",
+   "say": "in the countryside",
+   "vi": "ở nông thôn",
+   "emoji": "🌾",
+   "cat": "place",
+   "kw": [
+    "countryside",
+    "country side"
+   ],
+   "c": "The countryside has many green fields.",
+   "cVi": "Nông thôn có nhiều cánh đồng xanh.",
+   "q": "Do you like green fields?",
+   "qVi": "Em có thích đồng xanh không?",
+   "yes": "Me too! They look so fresh.",
+   "yesVi": "Thầy cũng vậy! Trông mát mắt lắm.",
+   "no": "That is OK. Parks are nice.",
+   "noVi": "Không sao. Công viên cũng đẹp.",
+   "what": "land with farms and fields",
+   "whatVi": "vùng có ruộng và trang trại"
+  },
+  {
+   "id": "city",
+   "say": "in the city",
+   "vi": "ở thành phố",
+   "emoji": "🏙️",
+   "cat": "place",
+   "kw": [
+    "city",
+    "cities"
+   ],
+   "c": "A city has many busy streets.",
+   "cVi": "Thành phố có nhiều phố đông đúc.",
+   "what": "a very big town",
+   "whatVi": "một đô thị rất lớn"
+  },
+  {
+   "id": "campsite",
+   "say": "at the campsite",
+   "vi": "ở khu cắm trại",
+   "emoji": "🏕️",
+   "cat": "place",
+   "kw": [
+    "campsite*",
+    "camp site*",
+    "camping"
+   ],
+   "c": "We sleep in tents at campsites.",
+   "cVi": "Ở khu cắm trại ta ngủ lều.",
+   "q": "Do you like tents?",
+   "qVi": "Em có thích lều không?",
+   "yes": "Great! A tent is cozy.",
+   "yesVi": "Tuyệt! Trong lều ấm cúng lắm.",
+   "no": "That is OK. Beds are nice.",
+   "noVi": "Không sao. Giường cũng êm mà.",
+   "what": "a place for tents",
+   "whatVi": "chỗ dựng lều"
+  },
+  {
+   "id": "island",
+   "say": "on an island",
+   "vi": "trên một hòn đảo",
+   "emoji": "🏝️",
+   "cat": "place",
+   "kw": [
+    "island*"
+   ],
+   "c": "An island has water all around.",
+   "cVi": "Đảo có nước bao quanh.",
+   "what": "land with water around it",
+   "whatVi": "đất có nước vây quanh"
+  },
+  {
+   "id": "mountains",
+   "say": "in the mountains",
+   "vi": "trên vùng núi",
+   "emoji": "⛰️",
+   "cat": "place",
+   "kw": [
+    "mountain*"
+   ],
+   "c": "Mountains are very high land.",
+   "cVi": "Núi là vùng đất rất cao.",
+   "q": "Do you like climbing hills?",
+   "qVi": "Em có thích leo đồi không?",
+   "yes": "Great! Go up with adults.",
+   "yesVi": "Tuyệt! Em đi cùng người lớn nhé.",
+   "no": "That is OK. Look from below.",
+   "noVi": "Không sao. Đứng dưới ngắm cũng được.",
+   "what": "very high land",
+   "whatVi": "vùng đất rất cao"
+  },
+  {
+   "id": "lake",
+   "say": "at the lake",
+   "vi": "ở bên hồ",
+   "emoji": "🛶",
+   "cat": "place",
+   "kw": [
+    "lake",
+    "lakes"
+   ],
+   "c": "A lake has water and fish.",
+   "cVi": "Hồ có nước và cá.",
+   "what": "a big area of water",
+   "whatVi": "vùng nước rộng"
+  },
+  {
+   "id": "zoo",
+   "say": "at the zoo",
+   "vi": "ở vườn thú",
+   "emoji": "🦒",
+   "cat": "place",
+   "kw": [
+    "zoo"
+   ],
+   "c": "We can see animals at zoos.",
+   "cVi": "Ta xem được thú ở vườn thú.",
+   "q": "Do you like animals?",
+   "qVi": "Em có thích con vật không?",
+   "yes": "Me too! Watch them quietly.",
+   "yesVi": "Thầy cũng vậy! Ngắm nhẹ nhàng nhé.",
+   "no": "That is OK. Plants are nice.",
+   "noVi": "Không sao. Cây cối cũng hay.",
+   "what": "a place with many animals",
+   "whatVi": "nơi có nhiều con vật"
+  },
+  {
+   "id": "home",
+   "say": "at home",
+   "vi": "ở nhà",
+   "emoji": "🏠",
+   "cat": "place",
+   "kw": [
+    "home",
+    "house"
+   ],
+   "c": "Home can be a happy place.",
+   "cVi": "Ở nhà cũng có thể rất vui.",
+   "q": "Do you help at home?",
+   "qVi": "Em có giúp việc nhà không?",
+   "yes": "Good job! You are very helpful.",
+   "yesVi": "Giỏi lắm! Em được việc quá.",
+   "no": "You can start with small things.",
+   "noVi": "Em bắt đầu từ việc nhỏ nhé.",
+   "what": "the place where you live",
+   "whatVi": "nơi em sống"
+  },
+  {
+   "id": "bay",
+   "say": "at the bay",
+   "vi": "ở bên vịnh",
+   "emoji": "⛵",
+   "cat": "place",
+   "kw": [
+    "bay"
+   ],
+   "c": "A bay is calm sea water.",
+   "cVi": "Vịnh là vùng biển khá lặng.",
+   "what": "sea with land around part",
+   "whatVi": "biển được đất ôm một phần"
+  },
+  {
+   "id": "swim_sea",
+   "say": "swam in the sea",
+   "vi": "đã bơi ở biển",
+   "emoji": "🏊",
+   "cat": "did",
+   "kw": [
+    "swam",
+    "swim"
+   ],
+   "c": "Swimming is safer with an adult.",
+   "cVi": "Bơi có người lớn thì an toàn hơn.",
+   "q": "Can you move arms like a swimmer?",
+   "qVi": "Em làm động tác bơi được không?",
+   "yes": "Splash, splash! Great moves.",
+   "yesVi": "Tõm, tõm! Động tác đẹp lắm.",
+   "no": "Try it: one arm, two arms.",
+   "noVi": "Em thử nhé: một tay, hai tay.",
+   "what": "moved in sea water",
+   "whatVi": "đã bơi dưới biển"
+  },
+  {
+   "id": "visit_grandparents",
+   "say": "visited Grandma and Grandpa",
+   "vi": "đã thăm ông bà",
+   "emoji": "👵",
+   "cat": "did",
+   "kw": [
+    "visited",
+    "visit",
+    "grandparents",
+    "grandma and grandpa"
+   ],
+   "c": "Visits make grandparents very happy.",
+   "cVi": "Được thăm, ông bà vui lắm.",
+   "q": "Do you like family stories?",
+   "qVi": "Em thích chuyện gia đình không?",
+   "yes": "Lovely! Listen to them well.",
+   "yesVi": "Hay quá! Em nhớ lắng nghe nhé.",
+   "no": "That is OK. Try other stories.",
+   "noVi": "Không sao. Em nghe truyện khác nhé.",
+   "what": "went to see grandma and grandpa",
+   "whatVi": "đã đến thăm ông bà"
+  },
+  {
+   "id": "seafood_eat",
+   "say": "ate seafood",
+   "vi": "đã ăn hải sản",
+   "emoji": "🦐",
+   "cat": "did",
+   "kw": [
+    "seafood"
+   ],
+   "c": "Seafood comes from the sea.",
+   "cVi": "Hải sản đến từ biển.",
+   "what": "had fish or shrimp to eat",
+   "whatVi": "đã ăn cá, tôm"
+  },
+  {
+   "id": "fish_go",
+   "say": "went fishing",
+   "vi": "đã đi câu cá",
+   "emoji": "🎣",
+   "cat": "did",
+   "kw": [
+    "fishing",
+    "went fishing"
+   ],
+   "c": "Fishing needs time and quiet.",
+   "cVi": "Câu cá cần kiên nhẫn và yên lặng.",
+   "q": "Can you wait quietly?",
+   "qVi": "Em ngồi chờ yên được không?",
+   "yes": "Great! Quiet helps when fishing.",
+   "yesVi": "Giỏi! Đi câu cần yên lặng.",
+   "no": "That is OK. Waiting is hard.",
+   "noVi": "Không sao. Chờ đợi khó thật.",
+   "what": "tried to catch fish",
+   "whatVi": "đã đi bắt cá"
+  },
+  {
+   "id": "sandcastle",
+   "say": "built a sandcastle",
+   "vi": "đã xây lâu đài cát",
+   "emoji": "🏰",
+   "cat": "did",
+   "kw": [
+    "sandcastle*",
+    "sand castle*"
+   ],
+   "c": "A sandcastle is made of sand.",
+   "cVi": "Lâu đài cát làm bằng cát.",
+   "what": "made a castle with sand",
+   "whatVi": "đã đắp lâu đài bằng cát"
+  },
+  {
+   "id": "photos_take",
+   "say": "took photos",
+   "vi": "đã chụp ảnh",
+   "emoji": "📸",
+   "cat": "did",
+   "kw": [
+    "photos",
+    "photo",
+    "took photos"
+   ],
+   "c": "Photos help us remember happy days.",
+   "cVi": "Ảnh giúp ta nhớ ngày vui.",
+   "q": "Do you like looking at photos?",
+   "qVi": "Em có thích xem ảnh không?",
+   "yes": "Me too! Old photos are fun.",
+   "yesVi": "Thầy cũng vậy! Ảnh cũ vui lắm.",
+   "no": "That is OK. You can draw.",
+   "noVi": "Không sao. Em vẽ cũng được.",
+   "what": "made pictures with a camera",
+   "whatVi": "đã chụp hình"
+  },
+  {
+   "id": "play_friends",
+   "say": "played with friends",
+   "vi": "đã chơi với bạn",
+   "emoji": "🤸",
+   "cat": "did",
+   "kw": [
+    "played with",
+    "play with"
+   ],
+   "c": "Playing with friends is fun.",
+   "cVi": "Chơi với bạn thật vui.",
+   "q": "Do you play outside?",
+   "qVi": "Em có chơi ngoài trời không?",
+   "yes": "Great! Play somewhere safe.",
+   "yesVi": "Tuyệt! Em chơi chỗ an toàn nhé.",
+   "no": "Inside games are fun, too.",
+   "noVi": "Trò chơi trong nhà cũng vui.",
+   "what": "had fun with friends",
+   "whatVi": "đã vui chơi cùng bạn"
+  },
+  {
+   "id": "help_family",
+   "say": "helped at home",
+   "vi": "đã giúp việc nhà",
+   "emoji": "🧹",
+   "cat": "did",
+   "kw": [
+    "helped",
+    "help family"
+   ],
+   "c": "Helping your family is kind.",
+   "cVi": "Giúp gia đình là việc tốt.",
+   "q": "Can you wash the dishes?",
+   "qVi": "Em rửa bát được không?",
+   "yes": "Wow! That is a big help.",
+   "yesVi": "Ồ! Giúp được nhiều lắm đấy.",
+   "no": "Try folding clothes first.",
+   "noVi": "Em thử gấp quần áo trước nhé.",
+   "what": "did jobs with family",
+   "whatVi": "đã làm việc cùng gia đình"
+  },
+  {
+   "id": "sunglasses",
+   "say": "a pair of sunglasses",
+   "vi": "cái kính râm",
+   "emoji": "🕶️",
+   "cat": "thing",
+   "kw": [
+    "sunglasses",
+    "pair of sunglasses"
+   ],
+   "c": "Sunglasses help our eyes outside.",
+   "cVi": "Kính râm giúp mắt khi ra nắng.",
+   "what": "dark glasses for sunny days",
+   "whatVi": "kính tối màu ngày nắng"
+  },
+  {
+   "id": "swimsuit",
+   "say": "a swimsuit",
+   "vi": "bộ đồ bơi",
+   "emoji": "🩱",
+   "cat": "thing",
+   "kw": [
+    "swimsuit*",
+    "swim suit*"
+   ],
+   "c": "We wear a swimsuit to swim.",
+   "cVi": "Ta mặc đồ bơi khi bơi.",
+   "what": "clothes for swimming",
+   "whatVi": "quần áo để bơi"
+  },
+  {
+   "id": "sunscreen",
+   "say": "sunscreen",
+   "vi": "kem chống nắng",
+   "emoji": "🧴",
+   "cat": "thing",
+   "kw": [
+    "sunscreen",
+    "sun cream"
+   ],
+   "c": "Sunscreen helps protect your skin.",
+   "cVi": "Kem chống nắng giúp bảo vệ da.",
+   "what": "cream against the sun",
+   "whatVi": "kem bôi chống nắng"
+  },
+  {
+   "id": "icecream",
+   "say": "ice cream",
+   "vi": "cây kem",
+   "emoji": "🍦",
+   "cat": "thing",
+   "kw": [
+    "ice cream*"
+   ],
+   "c": "Ice cream is cold and sweet.",
+   "cVi": "Kem lạnh và ngọt.",
+   "q": "Do you like cold food?",
+   "qVi": "Em có thích đồ lạnh không?",
+   "yes": "Yum! Eat it slowly.",
+   "yesVi": "Ngon! Em ăn từ từ nhé.",
+   "no": "That is OK. Warm food, then.",
+   "noVi": "Không sao. Vậy ăn món ấm.",
+   "what": "a cold, sweet food",
+   "whatVi": "món lạnh và ngọt"
+  },
+  {
+   "id": "watermelon",
+   "say": "a watermelon",
+   "vi": "quả dưa hấu",
+   "emoji": "🍉",
+   "cat": "thing",
+   "kw": [
+    "watermelon*",
+    "water melon*"
+   ],
+   "c": "A watermelon has lots of water.",
+   "cVi": "Dưa hấu có rất nhiều nước.",
+   "q": "Do you like watermelon?",
+   "qVi": "Em có thích dưa hấu không?",
+   "yes": "Me too! It is so juicy.",
+   "yesVi": "Thầy cũng vậy! Mọng nước lắm.",
+   "no": "That is OK. Bananas are good.",
+   "noVi": "Không sao. Chuối cũng ngon.",
+   "what": "a big juicy summer fruit",
+   "whatVi": "quả to mọng mùa hè"
+  },
+  {
+   "id": "shell",
+   "say": "a shell",
+   "vi": "vỏ sò",
+   "emoji": "🐚",
+   "cat": "thing",
+   "kw": [
+    "shell",
+    "shells",
+    "sea shell*"
+   ],
+   "c": "A shell comes from sea animals.",
+   "cVi": "Vỏ sò là của loài vật biển.",
+   "what": "the hard home of sea animals",
+   "whatVi": "nhà cứng của con vật biển"
+  },
+  {
+   "id": "crab",
+   "say": "a crab",
+   "vi": "con cua",
+   "emoji": "🦀",
+   "cat": "thing",
+   "kw": [
+    "crab",
+    "crabs"
+   ],
+   "c": "A crab often walks sideways.",
+   "cVi": "Cua thường bò ngang.",
+   "what": "a sea animal with claws",
+   "whatVi": "con vật có hai càng"
+  },
+  {
+   "id": "coconut",
+   "say": "a coconut",
+   "vi": "quả dừa",
+   "emoji": "🥥",
+   "cat": "thing",
+   "kw": [
+    "coconut*"
+   ],
+   "c": "A coconut has water inside.",
+   "cVi": "Quả dừa có nước bên trong.",
+   "what": "a hard fruit with water inside",
+   "whatVi": "quả cứng có nước bên trong"
+  },
+  {
+   "id": "umbrella",
+   "say": "a beach umbrella",
+   "vi": "cái ô che nắng",
+   "emoji": "⛱️",
+   "cat": "thing",
+   "kw": [
+    "beach umbrella*",
+    "umbrella*"
+   ],
+   "c": "A beach umbrella gives cool shade.",
+   "cVi": "Ô bãi biển cho bóng mát.",
+   "what": "a big umbrella for sand",
+   "whatVi": "ô lớn cắm trên cát"
+  }
+ ],
+ "cats": {},
+ "beats": [
+  {
+   "id": "where",
+   "q": [
+    {
+     "en": "Where were you last summer?",
+     "vi": "Hè năm ngoái em ở đâu?"
+    },
+    {
+     "en": "Think of last summer. Where were you?",
+     "vi": "Nhớ hè năm ngoái. Em ở đâu?"
+    }
+   ],
+   "past": true,
+   "hint": "I was ___.",
+   "cat": "place",
+   "say": "I was {a}.",
+   "you": {
+    "en": "You were {a}.",
+    "vi": "em đã {a}."
+   },
+   "open": [
+    "i was",
+    "last summer i was"
+   ],
+   "any": {
+    "en": "Thank you for telling me!",
+    "vi": "Cảm ơn em đã kể cho thầy!"
+   }
+  },
+  {
+   "id": "did",
+   "q": [
+    {
+     "en": "What did you do there?",
+     "vi": "Ở đó em đã làm gì?"
+    },
+    {
+     "en": "Tell me. What did you do?",
+     "vi": "Kể thầy nghe. Em đã làm gì?"
+    }
+   ],
+   "past": true,
+   "hint": "I ___.",
+   "cat": "did",
+   "say": "I {a}.",
+   "you": {
+    "en": "You {a}.",
+    "vi": "em {a}."
+   },
+   "open": [
+    "i",
+    "we"
+   ],
+   "any": {
+    "en": "Thank you for sharing.",
+    "vi": "Cảm ơn em đã chia sẻ."
+   }
+  },
+  {
+   "id": "who",
+   "q": [
+    {
+     "en": "Who was with you?",
+     "vi": "Ai đã ở cùng em?"
+    },
+    {
+     "en": "Were you with family or friends?",
+     "vi": "Em ở cùng nhà hay bạn?"
+    }
+   ],
+   "past": true,
+   "hint": "I was with ___.",
+   "opts": [
+    {
+     "en": "I was with my family.",
+     "vi": "Em ở cùng gia đình.",
+     "emoji": "👨‍👩‍👧",
+     "kw": [
+      "family",
+      "mom",
+      "mother",
+      "dad",
+      "father",
+      "parents",
+      "sister",
+      "brother"
+     ],
+     "r": {
+      "en": "Family time is warm.",
+      "vi": "Ở bên gia đình thật ấm áp."
+     }
+    },
+    {
+     "en": "I was with my friends.",
+     "vi": "Em ở cùng bạn bè.",
+     "emoji": "🤝",
+     "kw": [
+      "friend*"
+     ],
+     "r": {
+      "en": "Friends make days fun.",
+      "vi": "Bạn bè làm ngày vui hơn."
+     }
+    },
+    {
+     "en": "I was with my grandparents.",
+     "vi": "Em ở cùng ông bà.",
+     "emoji": "👵",
+     "kw": [
+      "grandparents",
+      "grandma",
+      "grandpa",
+      "grandmother",
+      "grandfather"
+     ],
+     "r": {
+      "en": "Grandparents have many good stories.",
+      "vi": "Ông bà có nhiều chuyện hay."
+     }
+    },
+    {
+     "en": "I was by myself.",
+     "vi": "Em ở một mình.",
+     "emoji": "🙂",
+     "kw": [
+      "myself",
+      "alone"
+     ],
+     "r": {
+      "en": "I see. Stay safe, always.",
+      "vi": "Thầy hiểu. Luôn giữ an toàn nhé."
+     }
+    }
+   ],
+   "open": [
+    "i was",
+    "with",
+    "my"
+   ],
+   "any": {
+    "en": "Thank you for telling me.",
+    "vi": "Cảm ơn em đã kể cho thầy."
+   }
+  },
+  {
+   "id": "weather",
+   "q": [
+    {
+     "en": "Was it hot or cool?",
+     "vi": "Trời nóng hay mát?"
+    },
+    {
+     "en": "How was the weather there?",
+     "vi": "Thời tiết ở đó thế nào?"
+    }
+   ],
+   "past": true,
+   "hint": "It was ___.",
+   "opts": [
+    {
+     "en": "It was hot.",
+     "vi": "Trời nóng.",
+     "emoji": "☀️",
+     "kw": [
+      "hot",
+      "sunny"
+     ],
+     "r": {
+      "en": "Hot days need lots of water.",
+      "vi": "Ngày nóng cần uống nhiều nước."
+     }
+    },
+    {
+     "en": "It was cool.",
+     "vi": "Trời mát.",
+     "emoji": "🍃",
+     "kw": [
+      "cool",
+      "cold"
+     ],
+     "r": {
+      "en": "Cool air feels very nice.",
+      "vi": "Không khí mát thật dễ chịu."
+     }
+    },
+    {
+     "en": "It was rainy.",
+     "vi": "Trời mưa.",
+     "emoji": "🌧️",
+     "kw": [
+      "rain*"
+     ],
+     "r": {
+      "en": "Rainy days can be cozy.",
+      "vi": "Ngày mưa cũng ấm cúng."
+     }
+    }
+   ],
+   "open": [
+    "it was"
+   ],
+   "any": {
+    "en": "Thank you. Summer days can change.",
+    "vi": "Cảm ơn em. Trời hè hay thay đổi."
+   }
+  },
+  {
+   "id": "eat",
+   "q": [
+    {
+     "en": "What did you eat?",
+     "vi": "Em đã ăn gì?"
+    },
+    {
+     "en": "Summer food! What did you eat?",
+     "vi": "Món ngày hè! Em đã ăn gì?"
+    }
+   ],
+   "past": true,
+   "hint": "I ate ___.",
+   "opts": [
+    {
+     "en": "I ate fruit.",
+     "vi": "Em đã ăn trái cây.",
+     "emoji": "🍉",
+     "kw": [
+      "fruit*",
+      "watermelon",
+      "mango*",
+      "banana*"
+     ],
+     "r": {
+      "en": "Fruit is fresh and good.",
+      "vi": "Trái cây tươi và tốt."
+     }
+    },
+    {
+     "en": "I ate seafood.",
+     "vi": "Em đã ăn hải sản.",
+     "emoji": "🦐",
+     "kw": [
+      "seafood",
+      "fish",
+      "shrimp*",
+      "crab*"
+     ],
+     "r": {
+      "en": "Food from the sea. Nice!",
+      "vi": "Món từ biển. Ngon đấy!"
+     }
+    },
+    {
+     "en": "I ate rice.",
+     "vi": "Em đã ăn cơm.",
+     "emoji": "🍚",
+     "kw": [
+      "rice"
+     ],
+     "r": {
+      "en": "Rice gives us energy.",
+      "vi": "Cơm cho ta năng lượng."
+     }
+    },
+    {
+     "en": "I ate ice cream.",
+     "vi": "Em đã ăn kem.",
+     "emoji": "🍦",
+     "kw": [
+      "ice cream*"
+     ],
+     "r": {
+      "en": "A sweet, cold treat!",
+      "vi": "Món ngọt mát lạnh!"
+     }
+    }
+   ],
+   "open": [
+    "i ate",
+    "i had",
+    "we ate"
+   ],
+   "any": {
+    "en": "Thank you. That sounds tasty.",
+    "vi": "Cảm ơn em. Nghe ngon đấy."
+   }
+  },
+  {
+   "id": "weekend",
+   "q": [
+    {
+     "en": "Were you at home last weekend?",
+     "vi": "Cuối tuần trước em ở nhà không?"
+    },
+    {
+     "en": "Last weekend, were you at home?",
+     "vi": "Cuối tuần trước, em có ở nhà?"
+    }
+   ],
+   "past": true,
+   "hint": "Yes, I was. / No, I wasn't.",
+   "opts": [
+    {
+     "en": "Yes, I was.",
+     "vi": "Có ạ.",
+     "emoji": "🏠",
+     "kw": [
+      "yes"
+     ],
+     "r": {
+      "en": "Home days can be lovely.",
+      "vi": "Ngày ở nhà cũng vui lắm."
+     }
+    },
+    {
+     "en": "No, I wasn't.",
+     "vi": "Không ạ.",
+     "emoji": "🚶",
+     "kw": [
+      "no",
+      "not"
+     ],
+     "r": {
+      "en": "I see. I hope it was fun.",
+      "vi": "Thầy hiểu. Mong là em vui."
+     }
+    }
+   ],
+   "open": [
+    "i was",
+    "i was not"
+   ],
+   "any": {
+    "en": "Thank you for telling me.",
+    "vi": "Cảm ơn em đã kể cho thầy."
+   }
+  },
+  {
+   "id": "next",
+   "q": [
+    {
+     "en": "Where do you want to be next summer?",
+     "vi": "Hè sang năm em muốn ở đâu?"
+    },
+    {
+     "en": "Next summer! Where do you want to be?",
+     "vi": "Hè sang năm! Em muốn ở đâu?"
+    }
+   ],
+   "hint": "I want to be ___.",
+   "cat": "place",
+   "say": "I want to be {a}.",
+   "you": {
+    "en": "You want to be {a}.",
+    "vi": "em muốn {a}."
+   },
+   "open": [
+    "i want to be",
+    "i want to go",
+    "i would like to"
+   ],
+   "any": {
+    "en": "That is a nice wish.",
+    "vi": "Đó là một mong ước đẹp."
+   }
+  },
+  {
+   "id": "tell",
+   "q": [
+    {
+     "en": "Tell me about last summer.",
+     "vi": "Kể thầy nghe về hè năm ngoái."
+    },
+    {
+     "en": "Say two sentences about your summer.",
+     "vi": "Nói hai câu về mùa hè nhé."
+    }
+   ],
+   "past": true,
+   "hint": "I ___. It was fun.",
+   "cat": "did",
+   "say": "I {a}. It was fun.",
+   "you": {
+    "en": "You {a}.",
+    "vi": "em {a}."
+   },
+   "open": [
+    "i",
+    "we",
+    "last summer"
+   ],
+   "any": {
+    "en": "Thank you! You told me a lot.",
+    "vi": "Cảm ơn em! Em kể được nhiều lắm."
+   }
+  }
+ ],
+ "askme": [
+  "Where were you last summer?",
+  "What did you do last summer?",
+  "Do you like the beach?",
+  "What is a campsite?",
+  "What is an island?",
+  "Can you swim?"
+ ],
+ "faq": [
+  {
+   "q": [
+    "how are you",
+    "how are you today",
+    "are you ok"
+   ],
+   "a": "I am great, thank you! I am happy to talk with you.|Thầy khỏe, cảm ơn em! Thầy vui vì được nói chuyện với em."
+  },
+  {
+   "q": [
+    "what is your name",
+    "who are you"
+   ],
+   "a": "I am Mr. Mia, your English teacher in this app.|Thầy là thầy Mía, thầy dạy tiếng Anh trong app này."
+  },
+  {
+   "q": [
+    "how old are you"
+   ],
+   "a": "I am as old as this app. Ha ha!|Thầy bằng tuổi app này. Ha ha!"
+  },
+  {
+   "q": [
+    "are you a robot",
+    "are you real",
+    "are you a real person",
+    "are you human"
+   ],
+   "a": "I am not a real person. I am a teacher inside this app.|Thầy không phải người thật. Thầy là thầy giáo ở trong app này."
+  },
+  {
+   "q": [
+    "do you like me",
+    "do you love me"
+   ],
+   "a": "I like talking with you. You try hard!|Thầy thích nói chuyện với em. Em rất cố gắng!"
+  },
+  {
+   "q": [
+    "when is your birthday"
+   ],
+   "a": "My birthday is the first day we talk. Today is a good day!|Sinh nhật thầy là ngày đầu tiên mình nói chuyện. Hôm nay cũng là ngày vui!"
+  },
+  {
+   "q": [
+    "can you see me",
+    "do you see me"
+   ],
+   "a": "No, I cannot see you. I only hear your words.|Không, thầy không nhìn thấy em. Thầy chỉ nghe lời em nói."
+  },
+  {
+   "q": [
+    "where are you",
+    "where do you live"
+   ],
+   "a": "I live inside this app. It is a small home!|Thầy sống trong app này. Ngôi nhà nhỏ xíu!"
+  },
+  {
+   "q": [
+    "what do you like",
+    "what do you like doing"
+   ],
+   "a": "I like good questions, like yours!|Thầy thích những câu hỏi hay, như câu của em!"
+  },
+  {
+   "q": [
+    "where were you last summer"
+   ],
+   "a": "I was right here in this app.|Thầy ở ngay trong app này."
+  },
+  {
+   "q": [
+    "what did you do last summer",
+    "what did you do"
+   ],
+   "a": "I asked lots of questions!|Thầy đã hỏi rất nhiều câu!"
+  },
+  {
+   "q": [
+    "do you like the beach",
+    "do you like beaches"
+   ],
+   "a": "Yes, I do. I like the waves.|Có chứ. Thầy thích sóng biển."
+  },
+  {
+   "q": [
+    "what is a campsite"
+   ],
+   "a": "A place where people put tents.|Nơi người ta dựng lều."
+  },
+  {
+   "q": [
+    "what is an island"
+   ],
+   "a": "Land with water all around it.|Đất có nước bao quanh."
+  },
+  {
+   "q": [
+    "can you swim"
+   ],
+   "a": "No, I am only in this app.|Không, thầy chỉ ở trong app thôi."
+  },
+  {
+   "q": [
+    "what is sunscreen"
+   ],
+   "a": "A cream that protects your skin.|Loại kem bảo vệ làn da."
+  }
+ ],
+ "riddleText": {
+  "ask": {
+   "en": "Listen and guess the word!",
+   "vi": "Nghe rồi đoán từ nhé!"
+  },
+  "chip": "It is \"{a}\".",
+  "hint": "It is \"___\"."
+ },
+ "riddles": [
+  {
+   "a": "beach",
+   "clues": [
+    {
+     "en": "It is a place.",
+     "vi": "Đó là một nơi."
+    },
+    {
+     "en": "The sea is next to it.",
+     "vi": "Biển ở ngay cạnh."
+    },
+    {
+     "en": "It has lots of soft sand.",
+     "vi": "Nơi đó có nhiều cát mịn."
+    }
+   ]
+  },
+  {
+   "a": "island",
+   "clues": [
+    {
+     "en": "It is a place.",
+     "vi": "Đó là một nơi."
+    },
+    {
+     "en": "You can go there by boat.",
+     "vi": "Em có thể đi thuyền đến."
+    },
+    {
+     "en": "Water is all around it.",
+     "vi": "Nước bao quanh nó."
+    }
+   ]
+  },
+  {
+   "a": "campsite",
+   "clues": [
+    {
+     "en": "It is a place.",
+     "vi": "Đó là một nơi."
+    },
+    {
+     "en": "It is often near trees.",
+     "vi": "Nó thường gần cây cối."
+    },
+    {
+     "en": "People sleep in tents here.",
+     "vi": "Người ta ngủ lều ở đây."
+    }
+   ]
+  },
+  {
+   "a": "lake",
+   "clues": [
+    {
+     "en": "It is a place.",
+     "vi": "Đó là một nơi."
+    },
+    {
+     "en": "It has a lot of water.",
+     "vi": "Ở đó có nhiều nước."
+    },
+    {
+     "en": "Land is all around this water.",
+     "vi": "Đất bao quanh vùng nước này."
+    }
+   ]
+  },
+  {
+   "a": "zoo",
+   "clues": [
+    {
+     "en": "It is a place.",
+     "vi": "Đó là một nơi."
+    },
+    {
+     "en": "Families like to visit it.",
+     "vi": "Gia đình thích đến thăm."
+    },
+    {
+     "en": "Many kinds of animals live here.",
+     "vi": "Nhiều loài thú sống ở đây."
+    }
+   ]
+  },
+  {
+   "a": "watermelon",
+   "clues": [
+    {
+     "en": "You can eat it.",
+     "vi": "Em ăn được nó."
+    },
+    {
+     "en": "It is big and round.",
+     "vi": "Nó to và tròn."
+    },
+    {
+     "en": "It is green outside, red inside.",
+     "vi": "Vỏ ngoài xanh, ruột đỏ."
+    }
+   ]
+  },
+  {
+   "a": "coconut",
+   "clues": [
+    {
+     "en": "It grows on a tall tree.",
+     "vi": "Nó mọc trên cây cao."
+    },
+    {
+     "en": "It is hard outside.",
+     "vi": "Bên ngoài nó cứng."
+    },
+    {
+     "en": "It is white inside, with water.",
+     "vi": "Bên trong trắng và có nước."
+    }
+   ]
+  },
+  {
+   "a": "crab",
+   "clues": [
+    {
+     "en": "It is an animal.",
+     "vi": "Đó là một con vật."
+    },
+    {
+     "en": "It has a hard body.",
+     "vi": "Nó có thân cứng."
+    },
+    {
+     "en": "It walks sideways with two claws.",
+     "vi": "Nó bò ngang, có hai càng."
+    }
+   ]
+  },
+  {
+   "a": "shell",
+   "clues": [
+    {
+     "en": "You may find it on sand.",
+     "vi": "Em có thể thấy nó trên cát."
+    },
+    {
+     "en": "It is hard.",
+     "vi": "Nó cứng."
+    },
+    {
+     "en": "A sea animal lived inside it.",
+     "vi": "Con vật biển từng sống trong đó."
+    }
+   ]
+  },
+  {
+   "a": "sunglasses",
+   "clues": [
+    {
+     "en": "You wear it on sunny days.",
+     "vi": "Em đeo vào ngày nắng."
+    },
+    {
+     "en": "It has two parts of glass.",
+     "vi": "Nó có hai mắt kính."
+    },
+    {
+     "en": "It goes over your eyes.",
+     "vi": "Nó che trước mắt em."
+    }
+   ]
+  },
+  {
+   "a": "sunscreen",
+   "clues": [
+    {
+     "en": "It helps on sunny days.",
+     "vi": "Nó có ích ngày nắng."
+    },
+    {
+     "en": "It is like a cream.",
+     "vi": "Nó giống kem bôi."
+    },
+    {
+     "en": "You put it on your skin.",
+     "vi": "Em bôi nó lên da."
+    }
+   ]
+  },
+  {
+   "a": "sandcastle",
+   "clues": [
+    {
+     "en": "It is something to make.",
+     "vi": "Đó là một thứ để làm ra."
+    },
+    {
+     "en": "You may use a bucket.",
+     "vi": "Em có thể dùng cái xô."
+    },
+    {
+     "en": "You make a tall house with sand.",
+     "vi": "Em đắp ngôi nhà cao bằng cát."
+    }
+   ]
+  }
+ ],
+ "song": {
+  "mp3": "audio/chant.mp3",
+  "lines": [
+   {
+    "en": "Where were you last summer? Tell me, tell me!",
+    "vi": "Hè năm ngoái bạn ở đâu? Kể đi, kể đi!"
+   },
+   {
+    "en": "I was at the beach, I swam in the sea!",
+    "vi": "Mình ở bãi biển, mình đã bơi dưới biển!"
+   },
+   {
+    "en": "Where were you last summer? Tell me, do!",
+    "vi": "Hè năm ngoái bạn ở đâu? Kể mình nghe nào!"
+   },
+   {
+    "en": "I was in the countryside, I visited Grandma too!",
+    "vi": "Mình ở quê, mình còn đến thăm bà nữa!"
+   }
+  ]
+ },
+ "story": {
+  "title": "The Shell That Sang",
+  "titleVi": "Vỏ sò biết hát",
+  "start": "a",
+  "pages": {
+   "a": {
+    "img": "🏖️🐚",
+    "lines": [
+     {
+      "en": "Last summer, Vy and Max found shells.",
+      "vi": "Hè năm ngoái, Vy và Max nhặt sò."
+     },
+     {
+      "en": "Grandpa was there. One big shell sang!",
+      "vi": "Có ông ở đó. Một vỏ sò lớn hát!"
+     }
+    ],
+    "q": {
+     "en": "Did they listen or ask Grandpa?",
+     "vi": "Hai bạn lắng nghe hay hỏi ông?"
+    },
+    "opts": [
+     {
+      "en": "They listened to the shell.",
+      "vi": "Hai bạn lắng nghe vỏ sò.",
+      "emoji": "👂",
+      "kw": [
+       "listen*"
+      ],
+      "to": "b"
+     },
+     {
+      "en": "They asked Grandpa.",
+      "vi": "Hai bạn hỏi ông.",
+      "emoji": "👴",
+      "kw": [
+       "ask*"
+      ],
+      "to": "c"
+     }
+    ]
+   },
+   "b": {
+    "img": "🐚🎵",
+    "lines": [
+     {
+      "en": "They held the shell to their ears.",
+      "vi": "Hai bạn áp vỏ sò vào tai."
+     },
+     {
+      "en": "It sounded like small sea waves.",
+      "vi": "Nghe như tiếng sóng biển nhỏ."
+     }
+    ],
+    "q": {
+     "en": "Did they draw it or sing?",
+     "vi": "Hai bạn vẽ nó hay hát theo?"
+    },
+    "opts": [
+     {
+      "en": "They drew the shell.",
+      "vi": "Hai bạn vẽ vỏ sò.",
+      "emoji": "🖍️",
+      "kw": [
+       "drew",
+       "draw*"
+      ],
+      "to": "d"
+     },
+     {
+      "en": "They sang with it.",
+      "vi": "Hai bạn hát cùng nó.",
+      "emoji": "🎤",
+      "kw": [
+       "sang",
+       "sing*"
+      ],
+      "to": "e"
+     }
+    ]
+   },
+   "c": {
+    "img": "👴🐚",
+    "lines": [
+     {
+      "en": "Grandpa held the shell and smiled.",
+      "vi": "Ông cầm vỏ sò và mỉm cười."
+     },
+     {
+      "en": "“It makes small sounds louder,” he said.",
+      "vi": "Ông nói: “Nó làm tiếng nhỏ to lên.”"
+     }
+    ],
+    "q": {
+     "en": "Did they find shells or splash?",
+     "vi": "Hai bạn tìm sò hay nghịch nước?"
+    },
+    "opts": [
+     {
+      "en": "They found more shells.",
+      "vi": "Hai bạn tìm thêm vỏ sò.",
+      "emoji": "🔎",
+      "kw": [
+       "more",
+       "found"
+      ],
+      "to": "g"
+     },
+     {
+      "en": "They splashed in the water.",
+      "vi": "Hai bạn nghịch nước.",
+      "emoji": "💦",
+      "kw": [
+       "splash*",
+       "water"
+      ],
+      "to": "f"
+     }
+    ]
+   },
+   "d": {
+    "img": "🖍️👩",
+    "lines": [
+     {
+      "en": "Vy drew the shell in her notebook.",
+      "vi": "Vy vẽ vỏ sò vào vở."
+     },
+     {
+      "en": "Then Mom came with some lunch.",
+      "vi": "Rồi mẹ Vy mang bữa trưa đến."
+     }
+    ],
+    "q": {
+     "en": "Did they show Mom or Grandpa?",
+     "vi": "Hai bạn đưa mẹ hay ông xem?"
+    },
+    "opts": [
+     {
+      "en": "They showed Mom.",
+      "vi": "Hai bạn đưa mẹ xem.",
+      "emoji": "👩",
+      "kw": [
+       "mom"
+      ],
+      "to": "h"
+     },
+     {
+      "en": "They showed Grandpa.",
+      "vi": "Hai bạn đưa ông xem.",
+      "emoji": "👴",
+      "kw": [
+       "grandpa"
+      ],
+      "to": "i"
+     }
+    ]
+   },
+   "e": {
+    "img": "🎤🐚",
+    "lines": [
+     {
+      "en": "Vy and Max sang a summer song.",
+      "vi": "Vy và Max hát một bài mùa hè."
+     },
+     {
+      "en": "Grandpa clapped and sang along, too.",
+      "vi": "Ông vỗ tay và hát theo."
+     }
+    ],
+    "end": {
+     "en": "It was a happy beach concert. The end.",
+     "vi": "Buổi hát trên bãi biển thật vui. Hết."
+    }
+   },
+   "f": {
+    "img": "💦👴",
+    "lines": [
+     {
+      "en": "Grandpa held their hands in the water.",
+      "vi": "Ông nắm tay hai bạn dưới nước."
+     },
+     {
+      "en": "They jumped over very small waves.",
+      "vi": "Hai bạn nhảy qua sóng thật nhỏ."
+     }
+    ],
+    "q": {
+     "en": "Did they build a castle or rest?",
+     "vi": "Hai bạn xây lâu đài hay nghỉ?"
+    },
+    "opts": [
+     {
+      "en": "They built a sandcastle.",
+      "vi": "Hai bạn xây lâu đài cát.",
+      "emoji": "🏰",
+      "kw": [
+       "castle",
+       "sandcastle"
+      ],
+      "to": "j"
+     },
+     {
+      "en": "They had a rest.",
+      "vi": "Hai bạn ngồi nghỉ.",
+      "emoji": "⛱️",
+      "kw": [
+       "rest*"
+      ],
+      "to": "k"
+     }
+    ]
+   },
+   "g": {
+    "img": "🔎🦀",
+    "lines": [
+     {
+      "en": "They found three little shells.",
+      "vi": "Hai bạn tìm thấy ba vỏ sò nhỏ."
+     },
+     {
+      "en": "One had a tiny crab inside.",
+      "vi": "Một cái có chú cua tí hon."
+     },
+     {
+      "en": "They put that shell back gently.",
+      "vi": "Hai bạn nhẹ nhàng đặt nó lại."
+     }
+    ],
+    "end": {
+     "en": "The crab was safe at home. The end.",
+     "vi": "Chú cua bình yên trong nhà. Hết."
+    }
+   },
+   "h": {
+    "img": "👩🖼️",
+    "lines": [
+     {
+      "en": "Mom loved the picture of the shell.",
+      "vi": "Mẹ rất thích bức vẽ vỏ sò."
+     },
+     {
+      "en": "She put it in their photo book.",
+      "vi": "Mẹ kẹp nó vào cuốn ảnh."
+     }
+    ],
+    "end": {
+     "en": "It was a sweet summer memory. The end.",
+     "vi": "Đó là kỷ niệm hè thật đẹp. Hết."
+    }
+   },
+   "i": {
+    "img": "👴📓",
+    "lines": [
+     {
+      "en": "Grandpa looked at the picture and smiled.",
+      "vi": "Ông xem tranh và mỉm cười."
+     },
+     {
+      "en": "He drew a little crab beside it.",
+      "vi": "Ông vẽ thêm chú cua bên cạnh."
+     }
+    ],
+    "end": {
+     "en": "Now the picture was complete. The end.",
+     "vi": "Bức tranh đã trọn vẹn. Hết."
+    }
+   },
+   "j": {
+    "img": "🏰🐚",
+    "lines": [
+     {
+      "en": "They built a tall sandcastle together.",
+      "vi": "Cả nhóm xây một lâu đài cát cao."
+     },
+     {
+      "en": "Max put the big shell on top.",
+      "vi": "Max đặt vỏ sò lớn lên đỉnh."
+     }
+    ],
+    "end": {
+     "en": "What a great summer day! The end.",
+     "vi": "Một ngày hè thật tuyệt! Hết."
+    }
+   },
+   "k": {
+    "img": "⛱️😊",
+    "lines": [
+     {
+      "en": "They sat under a beach umbrella.",
+      "vi": "Mọi người ngồi dưới ô che nắng."
+     },
+     {
+      "en": "They ate watermelon and heard the waves.",
+      "vi": "Mọi người ăn dưa hấu và nghe sóng."
+     }
+    ],
+    "end": {
+     "en": "It was a calm, happy day. The end.",
+     "vi": "Một ngày êm đềm, vui vẻ. Hết."
+    }
+   }
+  }
+ },
+ "noFix": [
+  "once"
+ ],
+ "fix": [
+  {
+   "key": "was",
+   "re": "\\bi (?:am|were) (at|in|on) ([a-z ]{3,20}?) (last summer|yesterday|last weekend)\\b",
+   "to": "i was $1 $2 $3",
+   "tip": "Chuyện đã qua dùng \"was\": I was at the beach last summer."
+  }
+ ]
+}

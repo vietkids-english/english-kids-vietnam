@@ -1,0 +1,124 @@
+{
+  "id": "m-g5-percentages",
+  "strand": "C",
+  "level": "g5",
+  "title": "Percentages",
+  "titleVi": "Tỉ số phần trăm",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "decimal-space-station",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g5-percentages",
+  "bytes": 321477,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 578,
+      "sha": "c0ddbf7511bc78ff"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 63981,
+      "sha": "692cfaa07f642283"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 20397,
+      "sha": "6877b191b7a2a3d4"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 11085,
+      "sha": "52669b18c41c2d2f"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 14061,
+      "sha": "9de9142909d2e35c"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 16077,
+      "sha": "34ad1a2b2a9e0551"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 10797,
+      "sha": "dcf856c966dcd013"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 12764,
+      "sha": "3fc83ea74caa17c3"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 13197,
+      "sha": "25d73a824754cb80"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 13677,
+      "sha": "b91f63300129e3d3"
+    },
+    {
+      "path": "audio/q-nu-3.mp3",
+      "bytes": 13965,
+      "sha": "dff3ff1c70db43eb"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 15117,
+      "sha": "428e64861f296576"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 13293,
+      "sha": "69392964d5b30a6a"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 15501,
+      "sha": "fe1ea4016dbab2db"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 27309,
+      "sha": "16179ea57b4a614d"
+    },
+    {
+      "path": "audio/w-discount.mp3",
+      "bytes": 11612,
+      "sha": "8bd4e4972cf168f0"
+    },
+    {
+      "path": "audio/w-half.mp3",
+      "bytes": 9020,
+      "sha": "1968a03bf29a0a27"
+    },
+    {
+      "path": "audio/w-out-of.mp3",
+      "bytes": 10604,
+      "sha": "bfb2f823d1b3a917"
+    },
+    {
+      "path": "audio/w-per-cent.mp3",
+      "bytes": 11324,
+      "sha": "6ce548e01f67a23e"
+    },
+    {
+      "path": "audio/w-percent.mp3",
+      "bytes": 11180,
+      "sha": "8e3ded526257b660"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 5938,
+      "sha": "747f9d60c39f0c5c"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

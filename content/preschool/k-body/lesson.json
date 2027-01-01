@@ -1,0 +1,428 @@
+{
+ "id": "k-body",
+ "strand": "A",
+ "level": "k",
+ "title": "My body",
+ "titleVi": "Cơ thể",
+ "emoji": "👃",
+ "parentTip": "Bố mẹ chơi cùng con: chơi \"Touch your nose!\", con chạm đúng thì khen. Lúc tắm, gọi tên các bộ phận cơ thể.",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-head",
+     "type": "flashcard",
+     "word": "head",
+     "vi": "cái đầu",
+     "img": "🙆",
+     "audio": "audio/w-head.mp3"
+    },
+    {
+     "id": "fl-eyes",
+     "type": "flashcard",
+     "word": "eyes",
+     "vi": "đôi mắt",
+     "img": "👀",
+     "audio": "audio/w-eyes.mp3"
+    },
+    {
+     "id": "fl-nose",
+     "type": "flashcard",
+     "word": "nose",
+     "vi": "cái mũi",
+     "img": "👃",
+     "audio": "audio/w-nose.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-nose.mp3",
+     "choices": [
+      {
+       "img": "👀"
+      },
+      {
+       "img": "👃"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-mouth",
+     "type": "flashcard",
+     "word": "mouth",
+     "vi": "cái miệng",
+     "img": "👄",
+     "audio": "audio/w-mouth.mp3"
+    },
+    {
+     "id": "fl-ears",
+     "type": "flashcard",
+     "word": "ears",
+     "vi": "đôi tai",
+     "img": "👂",
+     "audio": "audio/w-ears.mp3"
+    },
+    {
+     "id": "fl-hands",
+     "type": "flashcard",
+     "word": "hands",
+     "vi": "đôi tay",
+     "img": "img/e-1f64c.webp",
+     "audio": "audio/w-hands.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-hands.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f64c.webp"
+      },
+      {
+       "img": "👄"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-feet",
+     "type": "flashcard",
+     "word": "feet",
+     "vi": "đôi chân",
+     "img": "🦶",
+     "audio": "audio/w-feet.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "My nose!",
+     "audio": "audio/s1.mp3",
+     "img": "👃"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "My eyes!",
+     "audio": "audio/s2.mp3",
+     "img": "👀"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Clap your hands.",
+     "audio": "audio/s3.mp3",
+     "img": "👏"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Touch your head.",
+     "audio": "audio/s4.mp3",
+     "img": "🙆"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I have two ears.",
+     "audio": "audio/s5.mp3",
+     "img": "👂"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "🙆",
+     "text": "Touch your head!",
+     "audio": "audio/t1.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-2",
+     "emoji": "👏",
+     "text": "Clap your hands! Clap, clap!",
+     "audio": "audio/t2.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-3",
+     "emoji": "🦶",
+     "text": "Stamp your feet! Stamp, stamp!",
+     "audio": "audio/t3.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🌀",
+     "text": "Turn around!",
+     "audio": "audio/t4.mp3",
+     "move": "spin"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "👄"
+       },
+       "right": "mouth",
+       "audio": "audio/w-mouth.mp3"
+      },
+      {
+       "left": {
+        "img": "👂"
+       },
+       "right": "ears",
+       "audio": "audio/w-ears.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f64c.webp"
+       },
+       "right": "hands",
+       "audio": "audio/w-hands.mp3"
+      }
+     ]
+    },
+    {
+     "id": "pl-2",
+     "type": "find",
+     "scene": "park",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "head",
+       "img": "🙆",
+       "audio": "audio/w-head.mp3",
+       "x": 70,
+       "y": 62,
+       "size": 80,
+       "ask": {
+        "text": "Find the head!",
+        "audio": "audio/w-head.mp3"
+       }
+      },
+      {
+       "word": "eyes",
+       "img": "👀",
+       "audio": "audio/w-eyes.mp3",
+       "x": 280,
+       "y": 66,
+       "size": 80,
+       "ask": {
+        "text": "Find the eyes!",
+        "audio": "audio/w-eyes.mp3"
+       }
+      },
+      {
+       "word": "nose",
+       "img": "👃",
+       "audio": "audio/w-nose.mp3",
+       "x": 60,
+       "y": 172,
+       "size": 80,
+       "ask": {
+        "text": "Find the nose!",
+        "audio": "audio/w-nose.mp3"
+       }
+      },
+      {
+       "word": "mouth",
+       "img": "👄",
+       "audio": "audio/w-mouth.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 80,
+       "ask": {
+        "text": "Find the mouth!",
+        "audio": "audio/w-mouth.mp3"
+       }
+      },
+      {
+       "word": "ears",
+       "img": "👂",
+       "audio": "audio/w-ears.mp3",
+       "x": 300,
+       "y": 172,
+       "size": 80,
+       "ask": {
+        "text": "Find the ears!",
+        "audio": "audio/w-ears.mp3"
+       }
+      },
+      {
+       "word": "hands",
+       "img": "img/e-1f64c.webp",
+       "audio": "audio/w-hands.mp3",
+       "x": 70,
+       "y": 268,
+       "size": 80,
+       "ask": {
+        "text": "Find the hands!",
+        "audio": "audio/w-hands.mp3"
+       }
+      },
+      {
+       "word": "feet",
+       "img": "🦶",
+       "audio": "audio/w-feet.mp3",
+       "x": 190,
+       "y": 272,
+       "size": 80,
+       "ask": {
+        "text": "Find the feet!",
+        "audio": "audio/w-feet.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "listen",
+     "audio": "audio/w-eyes.mp3",
+     "choices": [
+      {
+       "img": "👀"
+      },
+      {
+       "img": "🙆"
+      },
+      {
+       "img": "👂"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "pl-4",
+     "type": "count",
+     "prompt": "How many eyes?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "👀",
+     "n": 2,
+     "choices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "sort",
+     "prompt": "One or two?",
+     "promptVi": "Một hay hai?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "☝️ one",
+      "✌️ two"
+     ],
+     "items": [
+      {
+       "img": "👃",
+       "bin": 0
+      },
+      {
+       "img": "👀",
+       "bin": 1
+      },
+      {
+       "img": "👄",
+       "bin": 0
+      },
+      {
+       "img": "👂👂",
+       "bin": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Touch your nose.",
+     "promptVi": "Chạm vào mũi nào.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "👃"
+      },
+      {
+       "img": "👂"
+      },
+      {
+       "img": "img/e-1f64c.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "My hands.",
+     "promptVi": "Đôi tay của con.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "👄"
+      },
+      {
+       "img": "🙆"
+      },
+      {
+       "img": "img/e-1f64c.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "Touch your feet.",
+     "promptVi": "Chạm vào chân nào.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "Touch",
+      "your",
+      "feet 🦶"
+     ]
+    }
+   ]
+  }
+ ]
+}

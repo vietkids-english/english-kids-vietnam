@@ -1,0 +1,82 @@
+[
+ {
+  "id": "face",
+  "en": "face",
+  "vi": "khuôn mặt",
+  "img": "img/e-1f642.webp",
+  "audio": "audio/w-face.mp3",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "hair",
+  "en": "hair",
+  "vi": "mái tóc",
+  "img": "💇",
+  "audio": "audio/w-hair.mp3",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "teeth",
+  "en": "teeth",
+  "vi": "hàm răng",
+  "img": "img/e-1f9b7.webp",
+  "audio": "audio/w-teeth.mp3",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "tongue",
+  "en": "tongue",
+  "vi": "cái lưỡi",
+  "img": "👅",
+  "audio": "audio/w-tongue.mp3",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "arm",
+  "en": "arm",
+  "vi": "cánh tay",
+  "img": "💪",
+  "audio": "audio/w-arm.mp3",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "leg",
+  "en": "leg",
+  "vi": "cái chân",
+  "img": "🦵",
+  "audio": "audio/w-leg.mp3",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "fingers",
+  "en": "fingers",
+  "vi": "ngón tay",
+  "img": "img/e-1f590.webp",
+  "audio": "audio/w-fingers.mp3",
+  "tags": [
+   "body"
+  ]
+ },
+ {
+  "id": "thumb",
+  "en": "thumb",
+  "vi": "ngón tay cái",
+  "img": "👍",
+  "audio": "audio/w-thumb.mp3",
+  "tags": [
+   "body"
+  ]
+ }
+]

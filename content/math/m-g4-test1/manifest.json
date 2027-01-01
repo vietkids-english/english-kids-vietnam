@@ -1,0 +1,104 @@
+{
+  "id": "m-g4-test1",
+  "strand": "C",
+  "level": "g4",
+  "title": "Grade 4 Math Test",
+  "titleVi": "Kiểm tra Toán lớp 4",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "fraction-falls",
+  "note": "Đề kiểm tra Toán tiếng Anh, tự soạn (không chép sách).",
+  "path": "math/m-g4-test1",
+  "bytes": 324285,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 413,
+      "sha": "0508f9714eb2ae3f"
+    },
+    {
+      "path": "audio/q1.mp3",
+      "bytes": 13964,
+      "sha": "ffa8dd3d02914b22"
+    },
+    {
+      "path": "audio/q10.mp3",
+      "bytes": 11564,
+      "sha": "5e200e3d7488d57d"
+    },
+    {
+      "path": "audio/q11.mp3",
+      "bytes": 34412,
+      "sha": "631315bcde0bc008"
+    },
+    {
+      "path": "audio/q12.mp3",
+      "bytes": 36332,
+      "sha": "4f4a4a236e80d363"
+    },
+    {
+      "path": "audio/q13.mp3",
+      "bytes": 33740,
+      "sha": "f3ff453cd6b3c40f"
+    },
+    {
+      "path": "audio/q14.mp3",
+      "bytes": 25964,
+      "sha": "a09a17e425d13a89"
+    },
+    {
+      "path": "audio/q15.mp3",
+      "bytes": 34892,
+      "sha": "65000c3257da383b"
+    },
+    {
+      "path": "audio/q2.mp3",
+      "bytes": 13580,
+      "sha": "224bdb2688319a53"
+    },
+    {
+      "path": "audio/q3.mp3",
+      "bytes": 16364,
+      "sha": "68924e90d1df571b"
+    },
+    {
+      "path": "audio/q4.mp3",
+      "bytes": 13004,
+      "sha": "273fe41194dada0b"
+    },
+    {
+      "path": "audio/q5.mp3",
+      "bytes": 14156,
+      "sha": "414af94fc3b941ba"
+    },
+    {
+      "path": "audio/q6.mp3",
+      "bytes": 15020,
+      "sha": "d129a67b955d76af"
+    },
+    {
+      "path": "audio/q7.mp3",
+      "bytes": 16364,
+      "sha": "1b7f16d009d4f510"
+    },
+    {
+      "path": "audio/q8.mp3",
+      "bytes": 27212,
+      "sha": "1f799079052b965f"
+    },
+    {
+      "path": "audio/q9.mp3",
+      "bytes": 12908,
+      "sha": "31e51f5fc2d3561f"
+    },
+    {
+      "path": "exam.json",
+      "bytes": 4396,
+      "sha": "da5a72c19d59c845"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

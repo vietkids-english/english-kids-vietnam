@@ -1,0 +1,1743 @@
+{
+ "id": "g4-u5",
+ "lesson": "g4-u5-things-we-can-do",
+ "title": "Things we can do",
+ "titleVi": "Những việc em có thể làm",
+ "topic": "things we can do",
+ "topicVi": "những việc em làm được",
+ "unitActs": [
+  "bike",
+  "swim",
+  "skate",
+  "run",
+  "climb",
+  "basketball",
+  "piano",
+  "guitar",
+  "sing",
+  "dance",
+  "draw",
+  "paint",
+  "cook",
+  "dishes",
+  "sweep",
+  "plants",
+  "bed",
+  "kite",
+  "chess",
+  "photos",
+  "tennis",
+  "puzzle",
+  "horse",
+  "roller",
+  "football",
+  "jump",
+  "count",
+  "readbook"
+ ],
+ "acts": [
+  {
+   "id": "bike",
+   "say": "ride a bike",
+   "vi": "đi xe đạp",
+   "emoji": "🚲",
+   "cat": "do",
+   "kw": [
+    "ride a bike",
+    "ride my bike",
+    "ride bike",
+    "riding a bike"
+   ],
+   "c": "Wear a helmet when you ride.",
+   "cVi": "Đi xe đạp nhớ đội mũ bảo hiểm.",
+   "q": "Do you have a helmet?",
+   "qVi": "Em có mũ bảo hiểm không?",
+   "yes": "Great! Wear it every time.",
+   "yesVi": "Tuyệt! Lần nào cũng đội nhé.",
+   "no": "Ask an adult before you ride.",
+   "noVi": "Em hỏi người lớn trước khi đi xe nhé.",
+   "what": "to travel on two wheels",
+   "whatVi": "đi trên xe hai bánh"
+  },
+  {
+   "id": "swim",
+   "say": "swim",
+   "vi": "bơi",
+   "emoji": "🏊",
+   "cat": "do",
+   "kw": [
+    "swim",
+    "swims",
+    "swimming"
+   ],
+   "c": "Always swim with a grown-up.",
+   "cVi": "Đi bơi luôn cần người lớn đi cùng.",
+   "q": "Do you like water?",
+   "qVi": "Em có thích nước không?",
+   "yes": "Splash! Play with an adult near.",
+   "yesVi": "Ùm! Em chơi khi có người lớn ở gần.",
+   "no": "That is OK. Stay safe.",
+   "noVi": "Không sao. Em giữ an toàn nhé.",
+   "what": "to move in water",
+   "whatVi": "di chuyển trong nước"
+  },
+  {
+   "id": "skate",
+   "say": "skate",
+   "vi": "trượt băng",
+   "emoji": "⛸️",
+   "cat": "do",
+   "kw": [
+    "skate",
+    "skates",
+    "skating"
+   ],
+   "c": "Skating needs good balance.",
+   "cVi": "Trượt băng cần giữ thăng bằng tốt.",
+   "q": "Can you stand on one foot?",
+   "qVi": "Em đứng một chân được không?",
+   "yes": "Good balance! Well done!",
+   "yesVi": "Thăng bằng tốt! Giỏi lắm!",
+   "no": "Hold a chair and try.",
+   "noVi": "Em vịn ghế rồi thử nhé.",
+   "what": "to slide on ice",
+   "whatVi": "lướt trên băng"
+  },
+  {
+   "id": "run",
+   "say": "run",
+   "vi": "chạy",
+   "emoji": "🏃",
+   "cat": "do",
+   "kw": [
+    "run",
+    "runs",
+    "running"
+   ],
+   "c": "Running makes your body strong.",
+   "cVi": "Chạy giúp cơ thể khỏe.",
+   "q": "Do you like running games?",
+   "qVi": "Em có thích trò chạy nhảy không?",
+   "yes": "Fun! Drink water after you play.",
+   "yesVi": "Vui quá! Chơi xong nhớ uống nước.",
+   "no": "Quiet games are fun, too.",
+   "noVi": "Trò chơi nhẹ cũng vui.",
+   "what": "to move fast on legs",
+   "whatVi": "di chuyển nhanh bằng chân"
+  },
+  {
+   "id": "climb",
+   "say": "climb",
+   "vi": "leo trèo",
+   "emoji": "🧗",
+   "cat": "do",
+   "kw": [
+    "climb",
+    "climbs",
+    "climbing"
+   ],
+   "c": "Climb only with an adult near.",
+   "cVi": "Chỉ leo khi có người lớn ở gần.",
+   "what": "to go up high",
+   "whatVi": "trèo lên cao"
+  },
+  {
+   "id": "basketball",
+   "say": "play basketball",
+   "vi": "chơi bóng rổ",
+   "emoji": "🏀",
+   "cat": "do",
+   "kw": [
+    "play basketball",
+    "playing basketball",
+    "basketball"
+   ],
+   "c": "Basketball is fun with a team.",
+   "cVi": "Chơi bóng rổ theo đội rất vui.",
+   "q": "Can you throw a ball high?",
+   "qVi": "Em ném bóng lên cao được không?",
+   "yes": "Wow! What a good throw.",
+   "yesVi": "Ồ! Cú ném hay quá.",
+   "no": "Practice with a soft ball.",
+   "noVi": "Em tập với bóng mềm nhé.",
+   "what": "a game with a ball and basket",
+   "whatVi": "trò ném bóng vào rổ"
+  },
+  {
+   "id": "piano",
+   "say": "play the piano",
+   "vi": "chơi đàn piano",
+   "emoji": "🎹",
+   "cat": "do",
+   "kw": [
+    "play the piano",
+    "play piano",
+    "playing the piano",
+    "piano"
+   ],
+   "c": "The piano has many keys.",
+   "cVi": "Đàn piano có nhiều phím.",
+   "q": "Do you like piano songs?",
+   "qVi": "Em có thích nhạc piano không?",
+   "yes": "Me too! They sound soft.",
+   "yesVi": "Thầy cũng vậy! Nghe êm lắm.",
+   "no": "That is OK. Pick another song.",
+   "noVi": "Không sao. Em chọn bài khác nhé.",
+   "what": "to make music with keys",
+   "whatVi": "đánh đàn có phím"
+  },
+  {
+   "id": "guitar",
+   "say": "play the guitar",
+   "vi": "chơi đàn ghi-ta",
+   "emoji": "🎸",
+   "cat": "do",
+   "kw": [
+    "play the guitar",
+    "play guitar",
+    "playing the guitar",
+    "guitar"
+   ],
+   "c": "A guitar often has six strings.",
+   "cVi": "Đàn ghi-ta thường có sáu dây.",
+   "what": "to make music with strings",
+   "whatVi": "gảy đàn dây"
+  },
+  {
+   "id": "sing",
+   "say": "sing",
+   "vi": "hát",
+   "emoji": "🎤",
+   "cat": "do",
+   "kw": [
+    "sing",
+    "sings",
+    "singing"
+   ],
+   "c": "Singing can cheer up your day.",
+   "cVi": "Hát có thể làm ngày vui hơn.",
+   "q": "Do you know a happy song?",
+   "qVi": "Em biết bài hát vui nào không?",
+   "yes": "Lovely! Sing it for someone.",
+   "yesVi": "Hay quá! Em hát cho ai đó nghe nhé.",
+   "no": "Let's learn our chant together.",
+   "noVi": "Mình cùng học bài vè nhé.",
+   "what": "to make music with your voice",
+   "whatVi": "dùng giọng tạo âm nhạc"
+  },
+  {
+   "id": "dance",
+   "say": "dance",
+   "vi": "nhảy múa",
+   "emoji": "💃",
+   "cat": "do",
+   "kw": [
+    "dance",
+    "dances",
+    "dancing"
+   ],
+   "c": "Dancing is happy exercise.",
+   "cVi": "Nhảy múa là vận động vui.",
+   "q": "Do you like dancing to music?",
+   "qVi": "Em có thích nhảy theo nhạc không?",
+   "yes": "Great! Move and smile.",
+   "yesVi": "Tuyệt! Vừa nhảy vừa cười nhé.",
+   "no": "That is OK. Clap along.",
+   "noVi": "Không sao. Em vỗ tay theo cũng được.",
+   "what": "to move to music",
+   "whatVi": "chuyển động theo nhạc"
+  },
+  {
+   "id": "draw",
+   "say": "draw",
+   "vi": "vẽ",
+   "emoji": "✏️",
+   "cat": "do",
+   "kw": [
+    "draw",
+    "draws",
+    "drawing"
+   ],
+   "c": "You can draw with a pencil.",
+   "cVi": "Em có thể vẽ bằng bút chì.",
+   "q": "Can you draw a cat?",
+   "qVi": "Em vẽ được con mèo không?",
+   "yes": "Nice! Add long whiskers.",
+   "yesVi": "Hay đấy! Em thêm ria dài nhé.",
+   "no": "Start with a round head.",
+   "noVi": "Em bắt đầu với cái đầu tròn.",
+   "what": "to make pictures with lines",
+   "whatVi": "tạo hình bằng nét vẽ"
+  },
+  {
+   "id": "paint",
+   "say": "paint",
+   "vi": "vẽ màu",
+   "emoji": "🎨",
+   "cat": "do",
+   "kw": [
+    "paint",
+    "paints",
+    "painting"
+   ],
+   "c": "Painting is full of colors.",
+   "cVi": "Vẽ màu thật nhiều sắc.",
+   "q": "Do you like blue?",
+   "qVi": "Em có thích màu xanh dương không?",
+   "yes": "Blue is calm like the sky.",
+   "yesVi": "Xanh dương dịu như bầu trời.",
+   "no": "That is OK. Pick your color.",
+   "noVi": "Không sao. Em chọn màu em thích.",
+   "what": "to color with a brush",
+   "whatVi": "tô màu bằng cọ"
+  },
+  {
+   "id": "cook",
+   "say": "cook",
+   "vi": "nấu ăn",
+   "emoji": "🍳",
+   "cat": "do",
+   "kw": [
+    "cook",
+    "cooks",
+    "cooking"
+   ],
+   "c": "Cook only with a grown-up.",
+   "cVi": "Chỉ nấu ăn cùng người lớn.",
+   "q": "Do you help in the kitchen?",
+   "qVi": "Em có giúp việc bếp không?",
+   "yes": "Good helper! Wash your hands first.",
+   "yesVi": "Giỏi quá! Nhớ rửa tay trước nhé.",
+   "no": "You can help set the table.",
+   "noVi": "Em có thể giúp dọn bàn ăn.",
+   "what": "to make food",
+   "whatVi": "làm ra món ăn"
+  },
+  {
+   "id": "dishes",
+   "say": "wash the dishes",
+   "vi": "rửa bát",
+   "emoji": "🍽️",
+   "cat": "do",
+   "kw": [
+    "wash the dishes",
+    "wash dishes",
+    "washing the dishes"
+   ],
+   "c": "Clean dishes make a nice home.",
+   "cVi": "Bát sạch cho nhà thêm gọn.",
+   "q": "Do you wash your own cup?",
+   "qVi": "Em có tự rửa cốc không?",
+   "yes": "Well done! That helps a lot.",
+   "yesVi": "Giỏi lắm! Đỡ việc nhiều đấy.",
+   "no": "Try it with a plastic cup.",
+   "noVi": "Em thử với cốc nhựa nhé.",
+   "what": "to clean plates and bowls",
+   "whatVi": "làm sạch bát đĩa"
+  },
+  {
+   "id": "sweep",
+   "say": "sweep the floor",
+   "vi": "quét nhà",
+   "emoji": "🧹",
+   "cat": "do",
+   "kw": [
+    "sweep the floor",
+    "sweeping the floor",
+    "sweep floor",
+    "sweep"
+   ],
+   "c": "A swept floor feels nice.",
+   "cVi": "Sàn quét sạch thật dễ chịu.",
+   "what": "to clean the floor with brooms",
+   "whatVi": "quét sạch sàn bằng chổi"
+  },
+  {
+   "id": "plants",
+   "say": "water the plants",
+   "vi": "tưới cây",
+   "emoji": "🪴",
+   "cat": "do",
+   "kw": [
+    "water the plants",
+    "watering the plants",
+    "water plants"
+   ],
+   "c": "Plants need water to grow.",
+   "cVi": "Cây cần nước để lớn.",
+   "q": "Is there a plant near you?",
+   "qVi": "Gần em có cây nào không?",
+   "yes": "Great! Give it some water.",
+   "yesVi": "Tuyệt! Em tưới cho nó nhé.",
+   "no": "Look for one outside.",
+   "noVi": "Em tìm một cây ngoài sân nhé.",
+   "what": "to give water to plants",
+   "whatVi": "cho cây uống nước"
+  },
+  {
+   "id": "bed",
+   "say": "make the bed",
+   "vi": "dọn giường",
+   "emoji": "🛏️",
+   "cat": "do",
+   "kw": [
+    "make the bed",
+    "make my bed",
+    "making the bed",
+    "make bed"
+   ],
+   "c": "A neat bed looks lovely.",
+   "cVi": "Giường gọn trông thật đẹp.",
+   "what": "to tidy your bed",
+   "whatVi": "xếp giường gọn gàng"
+  },
+  {
+   "id": "kite",
+   "say": "fly a kite",
+   "vi": "thả diều",
+   "emoji": "🪁",
+   "cat": "do",
+   "kw": [
+    "fly a kite",
+    "flying a kite",
+    "fly kite",
+    "kite"
+   ],
+   "c": "Fly kites far from power lines.",
+   "cVi": "Thả diều nhớ tránh xa dây điện.",
+   "what": "to play with a kite in wind",
+   "whatVi": "chơi diều trong gió"
+  },
+  {
+   "id": "chess",
+   "say": "play chess",
+   "vi": "chơi cờ vua",
+   "emoji": "♟️",
+   "cat": "do",
+   "kw": [
+    "play chess",
+    "playing chess",
+    "chess"
+   ],
+   "c": "Chess helps you think ahead.",
+   "cVi": "Cờ vua giúp em tính trước.",
+   "what": "a thinking game on a board",
+   "whatVi": "trò chơi trí tuệ trên bàn cờ"
+  },
+  {
+   "id": "photos",
+   "say": "take photos",
+   "vi": "chụp ảnh",
+   "emoji": "📷",
+   "cat": "do",
+   "kw": [
+    "take photos",
+    "taking photos",
+    "take photo",
+    "take pictures"
+   ],
+   "c": "Photos keep happy moments.",
+   "cVi": "Ảnh giữ lại phút giây vui.",
+   "what": "to use a camera",
+   "whatVi": "dùng máy ảnh"
+  },
+  {
+   "id": "tennis",
+   "say": "play table tennis",
+   "vi": "chơi bóng bàn",
+   "emoji": "🏓",
+   "cat": "do",
+   "kw": [
+    "play table tennis",
+    "playing table tennis",
+    "table tennis",
+    "ping pong"
+   ],
+   "c": "Table tennis uses a small ball.",
+   "cVi": "Bóng bàn dùng quả bóng nhỏ.",
+   "what": "a game with a small ball",
+   "whatVi": "trò chơi với quả bóng nhỏ"
+  },
+  {
+   "id": "puzzle",
+   "say": "do a puzzle",
+   "vi": "ghép hình",
+   "emoji": "🧩",
+   "cat": "do",
+   "kw": [
+    "do a puzzle",
+    "doing a puzzle",
+    "do puzzle",
+    "puzzle",
+    "puzzles"
+   ],
+   "c": "A puzzle has many little pieces.",
+   "cVi": "Bộ ghép hình có nhiều mảnh nhỏ.",
+   "what": "to fit pieces into a picture",
+   "whatVi": "ghép mảnh thành bức hình"
+  },
+  {
+   "id": "horse",
+   "say": "ride a horse",
+   "vi": "cưỡi ngựa",
+   "emoji": "🏇",
+   "cat": "do",
+   "kw": [
+    "ride a horse",
+    "riding a horse",
+    "ride horse"
+   ],
+   "c": "Riding a horse needs a teacher.",
+   "cVi": "Cưỡi ngựa cần có người dạy.",
+   "what": "to sit on a horse and go",
+   "whatVi": "ngồi trên lưng ngựa mà đi"
+  },
+  {
+   "id": "roller",
+   "say": "roller skate",
+   "vi": "trượt patin",
+   "emoji": "🛼",
+   "cat": "do",
+   "kw": [
+    "roller skate",
+    "roller skating"
+   ],
+   "c": "Wear a helmet and knee pads.",
+   "cVi": "Nhớ đội mũ và đeo bảo vệ gối.",
+   "what": "to move on shoes with wheels",
+   "whatVi": "lướt bằng giày có bánh xe"
+  },
+  {
+   "id": "football",
+   "say": "play football",
+   "vi": "chơi bóng đá",
+   "emoji": "⚽",
+   "cat": "do",
+   "kw": [
+    "play football",
+    "play soccer",
+    "football"
+   ],
+   "c": "Football is good for your legs.",
+   "cVi": "Đá bóng tốt cho đôi chân.",
+   "what": "to kick a ball in a game",
+   "whatVi": "đá bóng theo trận"
+  },
+  {
+   "id": "jump",
+   "say": "jump",
+   "vi": "nhảy cao",
+   "emoji": "🦘",
+   "cat": "do",
+   "kw": [
+    "jump",
+    "jumps",
+    "jumping"
+   ],
+   "c": "Jumping is good exercise.",
+   "cVi": "Bật nhảy là vận động tốt.",
+   "what": "to push up into the air",
+   "whatVi": "bật người lên khỏi mặt đất"
+  },
+  {
+   "id": "count",
+   "say": "count to one hundred",
+   "vi": "đếm đến một trăm",
+   "emoji": "🔢",
+   "cat": "do",
+   "kw": [
+    "count to one hundred",
+    "count to hundred",
+    "count to one hundred in english",
+    "count"
+   ],
+   "c": "Counting is useful every day.",
+   "cVi": "Biết đếm có ích mỗi ngày.",
+   "what": "to say numbers in order",
+   "whatVi": "đọc số theo thứ tự"
+  },
+  {
+   "id": "readbook",
+   "say": "read a book",
+   "vi": "đọc sách",
+   "emoji": "📖",
+   "cat": "do",
+   "kw": [
+    "read a book",
+    "read books",
+    "reading"
+   ],
+   "c": "Books teach us new things.",
+   "cVi": "Sách dạy ta điều mới.",
+   "what": "to look at words in books",
+   "whatVi": "xem chữ trong sách"
+  }
+ ],
+ "cats": {},
+ "beats": [
+  {
+   "id": "can",
+   "q": [
+    {
+     "en": "What can you do?",
+     "vi": "Em làm được việc gì?"
+    },
+    {
+     "en": "Tell me. What can you do?",
+     "vi": "Kể thầy nghe. Em làm được gì?"
+    }
+   ],
+   "hint": "I can ___.",
+   "cat": "do",
+   "say": "I can {a}.",
+   "you": {
+    "en": "You can {a}.",
+    "vi": "em biết {a}."
+   },
+   "open": [
+    "i can",
+    "i know how to"
+   ],
+   "any": {
+    "en": "Thank you for telling me!",
+    "vi": "Cảm ơn em đã kể cho thầy!"
+   }
+  },
+  {
+   "id": "swim",
+   "q": [
+    {
+     "en": "Can you swim?",
+     "vi": "Em có biết bơi không?"
+    },
+    {
+     "en": "Let's talk about water. Can you swim?",
+     "vi": "Nói về nước nhé. Em biết bơi không?"
+    }
+   ],
+   "hint": "Yes, I can. / No, I cannot.",
+   "opts": [
+    {
+     "en": "Yes, I can.",
+     "vi": "Em biết.",
+     "emoji": "🏊",
+     "kw": [
+      "yes"
+     ],
+     "r": {
+      "en": "Nice! Always swim with an adult.",
+      "vi": "Hay quá! Luôn bơi cùng người lớn."
+     }
+    },
+    {
+     "en": "No, I cannot.",
+     "vi": "Em không biết.",
+     "emoji": "🙂",
+     "kw": [
+      "no",
+      "cannot"
+     ],
+     "r": {
+      "en": "That is OK. Adults can teach you.",
+      "vi": "Không sao. Người lớn có thể dạy em."
+     }
+    },
+    {
+     "en": "A little.",
+     "vi": "Một chút ạ.",
+     "emoji": "🤏",
+     "kw": [
+      "little"
+     ],
+     "r": {
+      "en": "Good start! Swim with an adult.",
+      "vi": "Khởi đầu tốt! Bơi cùng người lớn nhé."
+     }
+    }
+   ],
+   "open": [
+    "i can",
+    "i"
+   ],
+   "any": {
+    "en": "Thank you. Water safety is important.",
+    "vi": "Cảm ơn em. An toàn dưới nước rất quan trọng."
+   }
+  },
+  {
+   "id": "help",
+   "q": [
+    {
+     "en": "What can you do at home?",
+     "vi": "Ở nhà em làm được việc gì?"
+    },
+    {
+     "en": "How can you help at home?",
+     "vi": "Em giúp việc nhà thế nào?"
+    }
+   ],
+   "hint": "I can ___.",
+   "opts": [
+    {
+     "en": "I can wash the dishes.",
+     "vi": "Em biết rửa bát.",
+     "emoji": "🍽️",
+     "kw": [
+      "dishes"
+     ],
+     "r": {
+      "en": "Great! Hold the dishes carefully.",
+      "vi": "Giỏi! Em cầm bát cẩn thận nhé."
+     }
+    },
+    {
+     "en": "I can sweep the floor.",
+     "vi": "Em biết quét nhà.",
+     "emoji": "🧹",
+     "kw": [
+      "sweep*"
+     ],
+     "r": {
+      "en": "A clean floor. Good job!",
+      "vi": "Sàn sạch rồi. Giỏi lắm!"
+     }
+    },
+    {
+     "en": "I can water the plants.",
+     "vi": "Em biết tưới cây.",
+     "emoji": "🪴",
+     "kw": [
+      "plants"
+     ],
+     "r": {
+      "en": "The plants say thank you!",
+      "vi": "Cây cối cảm ơn em đấy!"
+     }
+    },
+    {
+     "en": "I can make the bed.",
+     "vi": "Em biết dọn giường.",
+     "emoji": "🛏️",
+     "kw": [
+      "bed"
+     ],
+     "r": {
+      "en": "A neat bed. Well done!",
+      "vi": "Giường gọn gàng. Giỏi quá!"
+     }
+    }
+   ],
+   "open": [
+    "i can",
+    "i"
+   ],
+   "any": {
+    "en": "Thank you. Helping is kind.",
+    "vi": "Cảm ơn em. Giúp đỡ là tốt bụng."
+   }
+  },
+  {
+   "id": "friend",
+   "q": [
+    {
+     "en": "What can your friend do?",
+     "vi": "Bạn của em làm được gì?"
+    },
+    {
+     "en": "Think of a friend. What can they do?",
+     "vi": "Nghĩ về một người bạn. Bạn ấy giỏi gì?"
+    }
+   ],
+   "hint": "My friend can ___.",
+   "cat": "do",
+   "say": "My friend can {a}.",
+   "open": [
+    "my friend can",
+    "he can",
+    "she can"
+   ],
+   "any": {
+    "en": "I see. Thank you!",
+    "vi": "Thầy hiểu rồi. Cảm ơn em!"
+   }
+  },
+  {
+   "id": "notyet",
+   "q": [
+    {
+     "en": "What can you not do yet?",
+     "vi": "Có việc gì em chưa làm được?"
+    },
+    {
+     "en": "What do you want to learn?",
+     "vi": "Em muốn học làm gì?"
+    }
+   ],
+   "hint": "I cannot ___ yet.",
+   "opts": [
+    {
+     "en": "I cannot swim yet.",
+     "vi": "Em chưa biết bơi.",
+     "emoji": "🏊",
+     "kw": [
+      "swim*"
+     ],
+     "r": {
+      "en": "You can learn with an adult.",
+      "vi": "Em có thể học cùng người lớn."
+     }
+    },
+    {
+     "en": "I cannot skate yet.",
+     "vi": "Em chưa biết trượt băng.",
+     "emoji": "⛸️",
+     "kw": [
+      "skate",
+      "skating"
+     ],
+     "r": {
+      "en": "That is OK. Many people cannot.",
+      "vi": "Không sao. Nhiều người cũng chưa biết."
+     }
+    },
+    {
+     "en": "I cannot cook yet.",
+     "vi": "Em chưa biết nấu ăn.",
+     "emoji": "🍳",
+     "kw": [
+      "cook*"
+     ],
+     "r": {
+      "en": "Start by helping in the kitchen.",
+      "vi": "Em bắt đầu bằng phụ bếp nhé."
+     }
+    },
+    {
+     "en": "I cannot ride a bike yet.",
+     "vi": "Em chưa biết đi xe đạp.",
+     "emoji": "🚲",
+     "kw": [
+      "bike"
+     ],
+     "r": {
+      "en": "Every rider starts slowly.",
+      "vi": "Ai tập xe cũng đi chậm trước."
+     }
+    }
+   ],
+   "open": [
+    "i cannot",
+    "i can not",
+    "i want to learn"
+   ],
+   "any": {
+    "en": "Thank you. Everyone is different. That is OK.",
+    "vi": "Cảm ơn em. Mỗi người mỗi khác. Không sao cả."
+   }
+  },
+  {
+   "id": "singdance",
+   "q": [
+    {
+     "en": "Can you sing or dance?",
+     "vi": "Em biết hát hay múa?"
+    },
+    {
+     "en": "Music time! Can you sing or dance?",
+     "vi": "Âm nhạc nào! Em hát hay nhảy?"
+    }
+   ],
+   "hint": "I can ___.",
+   "opts": [
+    {
+     "en": "I can sing.",
+     "vi": "Em biết hát.",
+     "emoji": "🎤",
+     "kw": [
+      "sing"
+     ],
+     "r": {
+      "en": "La la! I like songs.",
+      "vi": "La la! Thầy thích bài hát."
+     }
+    },
+    {
+     "en": "I can dance.",
+     "vi": "Em biết múa.",
+     "emoji": "💃",
+     "kw": [
+      "dance*"
+     ],
+     "r": {
+      "en": "Great! Move to the music.",
+      "vi": "Tuyệt! Lắc lư theo nhạc nào."
+     }
+    },
+    {
+     "en": "I can do both.",
+     "vi": "Em làm được cả hai.",
+     "emoji": "🌟",
+     "kw": [
+      "both",
+      "sing and dance"
+     ],
+     "r": {
+      "en": "Wow! What a fun show!",
+      "vi": "Ồ! Tiết mục vui quá!"
+     }
+    },
+    {
+     "en": "Not very well.",
+     "vi": "Chưa giỏi lắm ạ.",
+     "emoji": "🙂",
+     "kw": [
+      "not",
+      "no"
+     ],
+     "r": {
+      "en": "That is OK. Just enjoy it.",
+      "vi": "Không sao. Cứ vui là được."
+     }
+    }
+   ],
+   "open": [
+    "i can",
+    "i like"
+   ],
+   "any": {
+    "en": "Thank you. Music is for everyone.",
+    "vi": "Cảm ơn em. Âm nhạc dành cho mọi người."
+   }
+  },
+  {
+   "id": "teach",
+   "q": [
+    {
+     "en": "Who can teach you new things?",
+     "vi": "Ai có thể dạy em điều mới?"
+    },
+    {
+     "en": "You want to learn. Who helps you?",
+     "vi": "Em muốn học. Ai giúp em?"
+    }
+   ],
+   "hint": "My ___ can teach me.",
+   "opts": [
+    {
+     "en": "My teacher can teach me.",
+     "vi": "Thầy cô dạy em được.",
+     "emoji": "👩‍🏫",
+     "kw": [
+      "teacher"
+     ],
+     "r": {
+      "en": "Ask your teacher. Good idea!",
+      "vi": "Em hỏi thầy cô nhé. Ý hay!"
+     }
+    },
+    {
+     "en": "My family can teach me.",
+     "vi": "Người nhà dạy em được.",
+     "emoji": "👨‍👩‍👧",
+     "kw": [
+      "family",
+      "mom",
+      "dad",
+      "grandma",
+      "grandpa",
+      "brother",
+      "sister"
+     ],
+     "r": {
+      "en": "Learning at home is warm.",
+      "vi": "Học ở nhà thật ấm áp."
+     }
+    },
+    {
+     "en": "My friend can teach me.",
+     "vi": "Bạn dạy em được.",
+     "emoji": "🤝",
+     "kw": [
+      "friend",
+      "friends"
+     ],
+     "r": {
+      "en": "Friends can learn together.",
+      "vi": "Bạn bè cùng nhau học."
+     },
+     "next": "share"
+    },
+    {
+     "en": "A book can teach me.",
+     "vi": "Sách dạy em được.",
+     "emoji": "📖",
+     "kw": [
+      "book*"
+     ],
+     "r": {
+      "en": "Books are patient teachers.",
+      "vi": "Sách là người thầy kiên nhẫn."
+     }
+    }
+   ],
+   "open": [
+    "my",
+    "i"
+   ],
+   "any": {
+    "en": "Thank you. Ask and you learn.",
+    "vi": "Cảm ơn em. Chịu hỏi thì sẽ biết."
+   }
+  },
+  {
+   "id": "share",
+   "q": [
+    {
+     "en": "What can you teach a friend?",
+     "vi": "Em dạy bạn được gì?"
+    }
+   ],
+   "sub": true,
+   "hint": "I can teach ___.",
+   "opts": [
+    {
+     "en": "I can teach a song.",
+     "vi": "Em dạy một bài hát.",
+     "emoji": "🎵",
+     "kw": [
+      "song*",
+      "sing*"
+     ],
+     "r": {
+      "en": "A song is fun to share.",
+      "vi": "Cùng chia sẻ bài hát thật vui."
+     }
+    },
+    {
+     "en": "I can teach a game.",
+     "vi": "Em dạy một trò chơi.",
+     "emoji": "🎲",
+     "kw": [
+      "game*"
+     ],
+     "r": {
+      "en": "Games bring friends together.",
+      "vi": "Trò chơi kéo bạn bè lại gần."
+     }
+    },
+    {
+     "en": "I can teach drawing.",
+     "vi": "Em dạy vẽ.",
+     "emoji": "🖍️",
+     "kw": [
+      "draw*"
+     ],
+     "r": {
+      "en": "Draw side by side. Lovely!",
+      "vi": "Ngồi vẽ cạnh nhau. Thích quá!"
+     }
+    }
+   ],
+   "open": [
+    "i can",
+    "i"
+   ],
+   "any": {
+    "en": "That is kind. Thank you.",
+    "vi": "Em thật tốt. Cảm ơn em."
+   }
+  },
+  {
+   "id": "tell",
+   "q": [
+    {
+     "en": "Tell me what you can do.",
+     "vi": "Kể thầy nghe em làm được gì."
+    },
+    {
+     "en": "Say two sentences about you.",
+     "vi": "Nói hai câu về em nhé."
+    }
+   ],
+   "hint": "I can ___. I cannot ___ yet.",
+   "cat": "do",
+   "say": "I can {a}. I cannot drive yet.",
+   "you": {
+    "en": "You can {a}.",
+    "vi": "em biết {a}."
+   },
+   "open": [
+    "i can",
+    "i cannot",
+    "i can not"
+   ],
+   "any": {
+    "en": "Thank you! You told me a lot.",
+    "vi": "Cảm ơn em! Em kể được nhiều lắm."
+   }
+  }
+ ],
+ "askme": [
+  "What can you do?",
+  "Can you swim?",
+  "Can you sing?",
+  "Can you ride a bike?",
+  "Can you dance?"
+ ],
+ "faq": [
+  {
+   "q": [
+    "how are you",
+    "how are you today",
+    "are you ok"
+   ],
+   "a": "I am great, thank you! I am happy to talk with you.|Thầy khỏe, cảm ơn em! Thầy vui vì được nói chuyện với em."
+  },
+  {
+   "q": [
+    "what is your name",
+    "who are you"
+   ],
+   "a": "I am Mr. Mia, your English teacher in this app.|Thầy là thầy Mía, thầy dạy tiếng Anh trong app này."
+  },
+  {
+   "q": [
+    "how old are you"
+   ],
+   "a": "I am as old as this app. Ha ha!|Thầy bằng tuổi app này. Ha ha!"
+  },
+  {
+   "q": [
+    "are you a robot",
+    "are you real",
+    "are you a real person",
+    "are you human"
+   ],
+   "a": "I am not a real person. I am a teacher inside this app.|Thầy không phải người thật. Thầy là thầy giáo ở trong app này."
+  },
+  {
+   "q": [
+    "do you like me",
+    "do you love me"
+   ],
+   "a": "I like talking with you. You try hard!|Thầy thích nói chuyện với em. Em rất cố gắng!"
+  },
+  {
+   "q": [
+    "when is your birthday"
+   ],
+   "a": "My birthday is the first day we talk. Today is a good day!|Sinh nhật thầy là ngày đầu tiên mình nói chuyện. Hôm nay cũng là ngày vui!"
+  },
+  {
+   "q": [
+    "can you see me",
+    "do you see me"
+   ],
+   "a": "No, I cannot see you. I only hear your words.|Không, thầy không nhìn thấy em. Thầy chỉ nghe lời em nói."
+  },
+  {
+   "q": [
+    "where are you",
+    "where do you live"
+   ],
+   "a": "I live inside this app. It is a small home!|Thầy sống trong app này. Ngôi nhà nhỏ xíu!"
+  },
+  {
+   "q": [
+    "what do you like",
+    "what do you like doing"
+   ],
+   "a": "I like good questions, like yours!|Thầy thích những câu hỏi hay, như câu của em!"
+  },
+  {
+   "q": [
+    "what can you do"
+   ],
+   "a": "I can ask questions and tell riddles!|Thầy biết đặt câu hỏi và ra câu đố!"
+  },
+  {
+   "q": [
+    "can you swim"
+   ],
+   "a": "No, I cannot. I live in apps.|Không, thầy không bơi được. Thầy ở trong app."
+  },
+  {
+   "q": [
+    "can you sing"
+   ],
+   "a": "Yes! Let's sing our chant.|Có! Mình cùng hát bài vè nhé."
+  },
+  {
+   "q": [
+    "can you ride a bike"
+   ],
+   "a": "No, I cannot. I have no legs!|Không. Thầy không có chân!"
+  },
+  {
+   "q": [
+    "can you dance"
+   ],
+   "a": "Only with my words. La la!|Thầy chỉ “nhảy” bằng lời thôi. La la!"
+  },
+  {
+   "q": [
+    "can you cook"
+   ],
+   "a": "No, I cannot. Can you help at home?|Thầy không biết. Em giúp ở nhà được không?"
+  }
+ ],
+ "riddleText": {
+  "ask": {
+   "en": "Listen and guess the word!",
+   "vi": "Nghe rồi đoán từ nhé!"
+  },
+  "chip": "You can {a}.",
+  "hint": "You can ___."
+ },
+ "riddles": [
+  {
+   "a": "swim",
+   "clues": [
+    {
+     "en": "You do this in water.",
+     "vi": "Em làm việc này dưới nước."
+    },
+    {
+     "en": "Fish do it all day.",
+     "vi": "Cá làm vậy suốt ngày."
+    },
+    {
+     "en": "You move your arms and kick.",
+     "vi": "Em quạt tay và đạp chân."
+    }
+   ]
+  },
+  {
+   "a": "bike",
+   "clues": [
+    {
+     "en": "You move and go far.",
+     "vi": "Em di chuyển và đi xa."
+    },
+    {
+     "en": "You sit and push with feet.",
+     "vi": "Em ngồi và đạp bằng chân."
+    },
+    {
+     "en": "It has two wheels and pedals.",
+     "vi": "Xe có hai bánh và bàn đạp."
+    }
+   ]
+  },
+  {
+   "a": "kite",
+   "clues": [
+    {
+     "en": "You do this outside.",
+     "vi": "Em làm việc này ngoài trời."
+    },
+    {
+     "en": "You need a lot of wind.",
+     "vi": "Cần có nhiều gió."
+    },
+    {
+     "en": "You hold a long string.",
+     "vi": "Em cầm một sợi dây dài."
+    }
+   ]
+  },
+  {
+   "a": "sweep",
+   "clues": [
+    {
+     "en": "You do this at home.",
+     "vi": "Việc này làm ở nhà."
+    },
+    {
+     "en": "You hold a broom.",
+     "vi": "Em cầm cây chổi."
+    },
+    {
+     "en": "The dust goes away.",
+     "vi": "Bụi được dọn đi."
+    }
+   ]
+  },
+  {
+   "a": "plants",
+   "clues": [
+    {
+     "en": "You can do this in gardens.",
+     "vi": "Việc này làm được ở vườn."
+    },
+    {
+     "en": "You help green things grow.",
+     "vi": "Em giúp cây xanh lớn lên."
+    },
+    {
+     "en": "You give them a drink.",
+     "vi": "Em cho chúng “uống”."
+    }
+   ]
+  },
+  {
+   "a": "bed",
+   "clues": [
+    {
+     "en": "You often do this in mornings.",
+     "vi": "Việc này hay làm buổi sáng."
+    },
+    {
+     "en": "You pull up the blanket.",
+     "vi": "Em kéo chăn lên."
+    },
+    {
+     "en": "Your sleeping place looks neat.",
+     "vi": "Chỗ ngủ trông gọn gàng."
+    }
+   ]
+  },
+  {
+   "a": "chess",
+   "clues": [
+    {
+     "en": "It is a quiet game.",
+     "vi": "Đó là trò chơi yên tĩnh."
+    },
+    {
+     "en": "Two people think very hard.",
+     "vi": "Hai người suy nghĩ rất kỹ."
+    },
+    {
+     "en": "It has a king and queen.",
+     "vi": "Nó có quân vua và quân hậu."
+    }
+   ]
+  },
+  {
+   "a": "basketball",
+   "clues": [
+    {
+     "en": "It is a game with balls.",
+     "vi": "Đó là trò chơi với bóng."
+    },
+    {
+     "en": "You bounce the ball.",
+     "vi": "Em đập bóng xuống đất."
+    },
+    {
+     "en": "You throw it into a hoop.",
+     "vi": "Em ném nó vào vành rổ."
+    }
+   ]
+  },
+  {
+   "a": "piano",
+   "clues": [
+    {
+     "en": "You use your fingers.",
+     "vi": "Em dùng các ngón tay."
+    },
+    {
+     "en": "You make music.",
+     "vi": "Em tạo ra âm nhạc."
+    },
+    {
+     "en": "You press black and white keys.",
+     "vi": "Em nhấn phím đen và trắng."
+    }
+   ]
+  },
+  {
+   "a": "draw",
+   "clues": [
+    {
+     "en": "You use your hand.",
+     "vi": "Em dùng tay."
+    },
+    {
+     "en": "You need paper.",
+     "vi": "Em cần giấy."
+    },
+    {
+     "en": "You make lines with a pencil.",
+     "vi": "Em kẻ nét bằng bút chì."
+    }
+   ]
+  },
+  {
+   "a": "photos",
+   "clues": [
+    {
+     "en": "You use your eyes first.",
+     "vi": "Đầu tiên em dùng mắt."
+    },
+    {
+     "en": "You press a button. Click!",
+     "vi": "Em bấm nút. Tách!"
+    },
+    {
+     "en": "A camera helps you.",
+     "vi": "Máy ảnh giúp em."
+    }
+   ]
+  },
+  {
+   "a": "cook",
+   "clues": [
+    {
+     "en": "You do this in the kitchen.",
+     "vi": "Việc này làm trong bếp."
+    },
+    {
+     "en": "A grown-up should help you.",
+     "vi": "Cần người lớn giúp em."
+    },
+    {
+     "en": "You turn food into meals.",
+     "vi": "Em biến thực phẩm thành bữa ăn."
+    }
+   ]
+  }
+ ],
+ "song": {
+  "mp3": "audio/chant.mp3",
+  "lines": [
+   {
+    "en": "Can you swim? Yes, I can!",
+    "vi": "Bạn biết bơi không? Có, mình biết!"
+   },
+   {
+    "en": "Can you skate? No, I can't!",
+    "vi": "Bạn biết trượt băng không? Không, mình chưa biết!"
+   },
+   {
+    "en": "I can ride a bike, I can draw!",
+    "vi": "Mình biết đi xe đạp, mình biết vẽ!"
+   },
+   {
+    "en": "What can you do? Show me more!",
+    "vi": "Bạn làm được gì? Cho mình xem thêm nào!"
+   }
+  ]
+ },
+ "story": {
+  "title": "The Talent Show",
+  "titleVi": "Buổi biểu diễn tài năng",
+  "start": "a",
+  "pages": {
+   "a": {
+    "img": "🎪🙂",
+    "lines": [
+     {
+      "en": "Today is the school talent show.",
+      "vi": "Hôm nay trường có buổi diễn tài năng."
+     },
+     {
+      "en": "Omar is shy. What can he do?",
+      "vi": "Omar nhút nhát. Bạn ấy làm gì được?"
+     }
+    ],
+    "q": {
+     "en": "Does Omar help others or sing?",
+     "vi": "Omar giúp các bạn hay lên hát?"
+    },
+    "opts": [
+     {
+      "en": "Omar helps others.",
+      "vi": "Omar giúp các bạn.",
+      "emoji": "🤝",
+      "kw": [
+       "help*"
+      ],
+      "to": "b"
+     },
+     {
+      "en": "Omar tries to sing.",
+      "vi": "Omar thử hát.",
+      "emoji": "🎤",
+      "kw": [
+       "sing*"
+      ],
+      "to": "c"
+     }
+    ]
+   },
+   "b": {
+    "img": "🪁🎭",
+    "lines": [
+     {
+      "en": "Behind the stage, Rosa needs help.",
+      "vi": "Sau sân khấu, Rosa cần giúp."
+     },
+     {
+      "en": "Her dance kite has a hole.",
+      "vi": "Con diều để múa của bạn bị thủng."
+     }
+    ],
+    "q": {
+     "en": "Does Omar paint it or tape it?",
+     "vi": "Omar vẽ màu hay dán lại diều?"
+    },
+    "opts": [
+     {
+      "en": "Omar paints it.",
+      "vi": "Omar vẽ màu cho diều.",
+      "emoji": "🎨",
+      "kw": [
+       "paint*"
+      ],
+      "to": "d"
+     },
+     {
+      "en": "Omar tapes it.",
+      "vi": "Omar dán lại diều.",
+      "emoji": "🩹",
+      "kw": [
+       "tape*"
+      ],
+      "to": "e"
+     }
+    ]
+   },
+   "c": {
+    "img": "🎤😊",
+    "lines": [
+     {
+      "en": "Omar stands on the stage.",
+      "vi": "Omar đứng trên sân khấu."
+     },
+     {
+      "en": "His friend Mei comes to help him.",
+      "vi": "Bạn Mei đến giúp Omar."
+     }
+    ],
+    "q": {
+     "en": "Does Mei sing with him or clap?",
+     "vi": "Mei hát cùng hay vỗ tay?"
+    },
+    "opts": [
+     {
+      "en": "Mei sings with him.",
+      "vi": "Mei hát cùng Omar.",
+      "emoji": "🎶",
+      "kw": [
+       "sing*"
+      ],
+      "to": "f"
+     },
+     {
+      "en": "Mei claps.",
+      "vi": "Mei vỗ tay.",
+      "emoji": "👏",
+      "kw": [
+       "clap*"
+      ],
+      "to": "g"
+     }
+    ]
+   },
+   "d": {
+    "img": "🎨🪁",
+    "lines": [
+     {
+      "en": "Omar covers the hole with painted paper.",
+      "vi": "Omar dán giấy vẽ màu che lỗ thủng."
+     },
+     {
+      "en": "Rosa smiles. “You can paint well!”",
+      "vi": "Rosa cười: “Cậu vẽ giỏi thật!”"
+     }
+    ],
+    "q": {
+     "en": "Does Omar watch or hold the kite?",
+     "vi": "Omar đứng xem hay cầm diều?"
+    },
+    "opts": [
+     {
+      "en": "Omar watches the dance.",
+      "vi": "Omar xem bạn múa.",
+      "emoji": "👀",
+      "kw": [
+       "watch*"
+      ],
+      "to": "h"
+     },
+     {
+      "en": "Omar holds the kite.",
+      "vi": "Omar cầm con diều.",
+      "emoji": "🪁",
+      "kw": [
+       "hold*",
+       "kite"
+      ],
+      "to": "i"
+     }
+    ]
+   },
+   "e": {
+    "img": "🩹🪁",
+    "lines": [
+     {
+      "en": "Omar tapes the kite with care.",
+      "vi": "Omar dán diều thật cẩn thận."
+     },
+     {
+      "en": "Now it is strong again.",
+      "vi": "Giờ diều lại chắc chắn rồi."
+     }
+    ],
+    "end": {
+     "en": "“You fix things well!” says Rosa. The end.",
+     "vi": "Rosa khen: “Cậu sửa giỏi quá!” Hết."
+    }
+   },
+   "f": {
+    "img": "🎶👫",
+    "lines": [
+     {
+      "en": "Mei and Omar sing together.",
+      "vi": "Mei và Omar cùng hát."
+     },
+     {
+      "en": "Now the song is not so hard.",
+      "vi": "Giờ bài hát không còn khó lắm."
+     }
+    ],
+    "q": {
+     "en": "Do they sing again or bow?",
+     "vi": "Hai bạn hát lại hay cúi chào?"
+    },
+    "opts": [
+     {
+      "en": "They sing again.",
+      "vi": "Hai bạn hát lại.",
+      "emoji": "🔁",
+      "kw": [
+       "again",
+       "sing*"
+      ],
+      "to": "j"
+     },
+     {
+      "en": "They take a bow.",
+      "vi": "Hai bạn cúi chào.",
+      "emoji": "🙇",
+      "kw": [
+       "bow"
+      ],
+      "to": "k"
+     }
+    ]
+   },
+   "g": {
+    "img": "👏🎤",
+    "lines": [
+     {
+      "en": "Mei claps to the music.",
+      "vi": "Mei vỗ tay theo nhạc."
+     },
+     {
+      "en": "Omar sings louder and louder.",
+      "vi": "Omar hát to dần, to dần."
+     }
+    ],
+    "end": {
+     "en": "Everyone claps for him. The end.",
+     "vi": "Mọi người vỗ tay khen Omar. Hết."
+    }
+   },
+   "h": {
+    "img": "👀💃",
+    "lines": [
+     {
+      "en": "Omar watches from the side.",
+      "vi": "Omar đứng bên cánh gà xem."
+     },
+     {
+      "en": "Rosa dances with the pretty kite.",
+      "vi": "Rosa múa với con diều đẹp."
+     }
+    ],
+    "end": {
+     "en": "“We did it together!” says Rosa. The end.",
+     "vi": "Rosa nói: “Chúng mình cùng làm được rồi!” Hết."
+    }
+   },
+   "i": {
+    "img": "🪁💃",
+    "lines": [
+     {
+      "en": "Omar holds the kite on stage.",
+      "vi": "Omar cầm diều trên sân khấu."
+     },
+     {
+      "en": "He moves it as Rosa dances.",
+      "vi": "Bạn đưa diều theo điệu múa của Rosa."
+     }
+    ],
+    "end": {
+     "en": "Omar is part of the show! The end.",
+     "vi": "Omar cũng là một phần tiết mục! Hết."
+    }
+   },
+   "j": {
+    "img": "🎶😄",
+    "lines": [
+     {
+      "en": "They sing the song one more time.",
+      "vi": "Hai bạn hát bài ấy thêm lần nữa."
+     },
+     {
+      "en": "This time, Omar smiles.",
+      "vi": "Lần này, Omar mỉm cười."
+     }
+    ],
+    "end": {
+     "en": "Omar can sing with a friend! The end.",
+     "vi": "Omar hát được cùng bạn rồi! Hết."
+    }
+   },
+   "k": {
+    "img": "🙇👏",
+    "lines": [
+     {
+      "en": "Omar and Mei take a big bow.",
+      "vi": "Omar và Mei cúi chào thật sâu."
+     },
+     {
+      "en": "The children clap and cheer.",
+      "vi": "Các bạn vỗ tay reo hò."
+     }
+    ],
+    "end": {
+     "en": "What a happy talent show! The end.",
+     "vi": "Buổi diễn vui quá! Hết."
+    }
+   }
+  }
+ },
+ "noFix": [
+  "once"
+ ],
+ "fix": [
+  {
+   "key": "can-to",
+   "re": "\\b(can|cannot) to ([a-z]+)\\b",
+   "to": "$1 $2",
+   "tip": "Sau \"can\" không có \"to\": I can swim."
+  },
+  {
+   "key": "play-the",
+   "re": "\\bplay (piano|guitar)\\b",
+   "to": "play the $1",
+   "tip": "Với nhạc cụ thêm \"the\": play the piano."
+  },
+  {
+   "key": "play-ball",
+   "re": "\\bplay the (basketball|chess|table tennis|football)\\b",
+   "to": "play $1",
+   "tip": "Với môn thể thao không thêm \"the\": play chess."
+  }
+ ]
+}

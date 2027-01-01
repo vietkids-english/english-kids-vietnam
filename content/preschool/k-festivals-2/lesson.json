@@ -1,0 +1,478 @@
+{
+ "id": "k-festivals-2",
+ "strand": "A",
+ "level": "k",
+ "title": "Birthday party",
+ "titleVi": "Tiệc sinh nhật",
+ "emoji": "🎂",
+ "parentTip": "Bố mẹ chơi cùng con: làm sinh nhật cho gấu bông, cùng hát \"Happy birthday!\" và thổi nến. Tập nói \"Thank you!\" khi nhận quà.",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-cake",
+     "type": "flashcard",
+     "word": "cake",
+     "vi": "bánh sinh nhật",
+     "img": "img/e-1f382.webp",
+     "audio": "audio/w-cake.mp3"
+    },
+    {
+     "id": "fl-candle",
+     "type": "flashcard",
+     "word": "candle",
+     "vi": "cây nến",
+     "img": "img/e-1f56f.webp",
+     "audio": "audio/w-candle.mp3"
+    },
+    {
+     "id": "fl-present",
+     "type": "flashcard",
+     "word": "present",
+     "vi": "món quà",
+     "img": "🎁",
+     "audio": "audio/w-present.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-present.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f56f.webp"
+      },
+      {
+       "img": "🎁"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-party-hat",
+     "type": "flashcard",
+     "word": "party hat",
+     "vi": "mũ sinh nhật",
+     "img": "img/e-1f973.webp",
+     "audio": "audio/w-party-hat.mp3"
+    },
+    {
+     "id": "fl-card",
+     "type": "flashcard",
+     "word": "card",
+     "vi": "tấm thiệp",
+     "img": "img/e-1f48c.webp",
+     "audio": "audio/w-card.mp3"
+    },
+    {
+     "id": "fl-song",
+     "type": "flashcard",
+     "word": "song",
+     "vi": "bài hát",
+     "img": "img/e-1f3b6.webp",
+     "audio": "audio/w-song.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-card.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f48c.webp"
+      },
+      {
+       "img": "img/e-1f973.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-party",
+     "type": "flashcard",
+     "word": "party",
+     "vi": "bữa tiệc",
+     "img": "img/e-1f389.webp",
+     "audio": "audio/w-party.mp3"
+    },
+    {
+     "id": "fl-balloon",
+     "type": "flashcard",
+     "word": "balloon",
+     "vi": "quả bóng bay",
+     "img": "img/e-1f388.webp",
+     "audio": "audio/w-balloon.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Happy birthday!",
+     "audio": "audio/s1.mp3",
+     "img": "img/e-1f382.webp"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Blow the candles!",
+     "audio": "audio/s2.mp3",
+     "img": "img/e-1f56f.webp"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A present for you!",
+     "audio": "audio/s3.mp3",
+     "img": "🎁"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Let's sing a song!",
+     "audio": "audio/s4.mp3",
+     "img": "img/e-1f3b6.webp"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Thank you!",
+     "audio": "audio/s5.mp3",
+     "img": "🙏"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "🕯️",
+     "text": "Blow out the candles! Whoo!",
+     "audio": "audio/t1.mp3",
+     "move": "fly"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🎁",
+     "text": "Open your present! Wow!",
+     "audio": "audio/t2.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-3",
+     "emoji": "🎉",
+     "text": "Party time! Dance and spin!",
+     "audio": "audio/t3.mp3",
+     "move": "spin"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🎶",
+     "text": "Jump to the song!",
+     "audio": "audio/t4.mp3",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "choice",
+     "prompt": "Where is the present?",
+     "promptVi": "Món quà đâu?",
+     "audio": "audio/q-where.mp3",
+     "choices": [
+      {
+       "img": "🎁"
+      },
+      {
+       "img": "img/e-1f389.webp"
+      },
+      {
+       "img": "img/e-1f48c.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "pl-2",
+     "type": "find",
+     "scene": "room",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "cake",
+       "img": "img/e-1f382.webp",
+       "audio": "audio/w-cake.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the cake!",
+        "audio": "audio/w-cake.mp3"
+       }
+      },
+      {
+       "word": "candle",
+       "img": "img/e-1f56f.webp",
+       "audio": "audio/w-candle.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the candle!",
+        "audio": "audio/w-candle.mp3"
+       }
+      },
+      {
+       "word": "present",
+       "img": "🎁",
+       "audio": "audio/w-present.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the present!",
+        "audio": "audio/w-present.mp3"
+       }
+      },
+      {
+       "word": "party hat",
+       "img": "img/e-1f973.webp",
+       "audio": "audio/w-party-hat.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the party hat!",
+        "audio": "audio/w-party-hat.mp3"
+       }
+      },
+      {
+       "word": "card",
+       "img": "img/e-1f48c.webp",
+       "audio": "audio/w-card.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the card!",
+        "audio": "audio/w-card.mp3"
+       }
+      },
+      {
+       "word": "song",
+       "img": "img/e-1f3b6.webp",
+       "audio": "audio/w-song.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the song!",
+        "audio": "audio/w-song.mp3"
+       }
+      },
+      {
+       "word": "party",
+       "img": "img/e-1f389.webp",
+       "audio": "audio/w-party.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the party!",
+        "audio": "audio/w-party.mp3"
+       }
+      },
+      {
+       "word": "balloon",
+       "img": "img/e-1f388.webp",
+       "audio": "audio/w-balloon.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the balloon!",
+        "audio": "audio/w-balloon.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "sort",
+     "prompt": "Food or present?",
+     "promptVi": "Đồ ăn hay quà?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "🍰 food",
+      "🎁 present"
+     ],
+     "items": [
+      {
+       "img": "img/e-1f382.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f9f8.webp",
+       "bin": 1
+      },
+      {
+       "img": "img/e-1f36c.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f697.webp",
+       "bin": 1
+      }
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "count",
+     "prompt": "How many candles?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "img/e-1f56f.webp",
+     "n": 5,
+     "choices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "shop",
+     "seller": "👩",
+     "basket": "🛍️",
+     "stall": [
+      {
+       "word": "cake",
+       "img": "img/e-1f382.webp",
+       "audio": "audio/w-cake.mp3"
+      },
+      {
+       "word": "candle",
+       "img": "img/e-1f56f.webp",
+       "audio": "audio/w-candle.mp3"
+      },
+      {
+       "word": "present",
+       "img": "🎁",
+       "audio": "audio/w-present.mp3"
+      },
+      {
+       "word": "party hat",
+       "img": "img/e-1f973.webp",
+       "audio": "audio/w-party-hat.mp3"
+      },
+      {
+       "word": "card",
+       "img": "img/e-1f48c.webp",
+       "audio": "audio/w-card.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "card",
+       "audio": "audio/w-card.mp3",
+       "want": [
+        "card"
+       ]
+      },
+      {
+       "say": "present",
+       "audio": "audio/w-present.mp3",
+       "want": [
+        "present"
+       ]
+      },
+      {
+       "say": "candle",
+       "audio": "audio/w-candle.mp3",
+       "want": [
+        "candle"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "A birthday cake.",
+     "promptVi": "Một chiếc bánh sinh nhật.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f382.webp"
+      },
+      {
+       "img": "img/e-1f48c.webp"
+      },
+      {
+       "img": "img/e-1f388.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "A big present.",
+     "promptVi": "Một món quà to.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f3b6.webp"
+      },
+      {
+       "img": "🎁"
+      },
+      {
+       "img": "img/e-1f48c.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I like balloons.",
+     "promptVi": "Con thích bóng bay.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I",
+      "like",
+      "balloons 🎈"
+     ]
+    }
+   ]
+  }
+ ]
+}

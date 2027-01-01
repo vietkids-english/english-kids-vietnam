@@ -1,0 +1,72 @@
+[
+ {
+  "id": "circle",
+  "en": "circle",
+  "vi": "hình tròn",
+  "img": "⭕",
+  "audio": "audio/w-circle.mp3",
+  "tags": [
+   "numbers"
+  ]
+ },
+ {
+  "id": "square",
+  "en": "square",
+  "vi": "hình vuông",
+  "img": "🟦",
+  "audio": "audio/w-square.mp3",
+  "tags": [
+   "numbers"
+  ]
+ },
+ {
+  "id": "triangle",
+  "en": "triangle",
+  "vi": "hình tam giác",
+  "img": "🔺",
+  "audio": "audio/w-triangle.mp3",
+  "tags": [
+   "numbers"
+  ]
+ },
+ {
+  "id": "star",
+  "en": "star",
+  "vi": "ngôi sao",
+  "img": "img/e-2b50.webp",
+  "audio": "audio/w-star.mp3",
+  "tags": [
+   "numbers"
+  ]
+ },
+ {
+  "id": "heart",
+  "en": "heart",
+  "vi": "trái tim",
+  "img": "❤️",
+  "audio": "audio/w-heart.mp3",
+  "tags": [
+   "numbers"
+  ]
+ },
+ {
+  "id": "diamond",
+  "en": "diamond",
+  "vi": "hình thoi",
+  "img": "🔷",
+  "audio": "audio/w-diamond.mp3",
+  "tags": [
+   "numbers"
+  ]
+ },
+ {
+  "id": "arrow",
+  "en": "arrow",
+  "vi": "mũi tên",
+  "img": "⬆️",
+  "audio": "audio/w-arrow.mp3",
+  "tags": [
+   "numbers"
+  ]
+ }
+]

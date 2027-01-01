@@ -1,0 +1,82 @@
+[
+ {
+  "id": "cake",
+  "en": "cake",
+  "vi": "bánh sinh nhật",
+  "img": "img/e-1f382.webp",
+  "audio": "audio/w-cake.mp3",
+  "tags": [
+   "festivals"
+  ]
+ },
+ {
+  "id": "candle",
+  "en": "candle",
+  "vi": "cây nến",
+  "img": "img/e-1f56f.webp",
+  "audio": "audio/w-candle.mp3",
+  "tags": [
+   "festivals"
+  ]
+ },
+ {
+  "id": "present",
+  "en": "present",
+  "vi": "món quà",
+  "img": "🎁",
+  "audio": "audio/w-present.mp3",
+  "tags": [
+   "festivals"
+  ]
+ },
+ {
+  "id": "party-hat",
+  "en": "party hat",
+  "vi": "mũ sinh nhật",
+  "img": "img/e-1f973.webp",
+  "audio": "audio/w-party-hat.mp3",
+  "tags": [
+   "festivals"
+  ]
+ },
+ {
+  "id": "card",
+  "en": "card",
+  "vi": "tấm thiệp",
+  "img": "img/e-1f48c.webp",
+  "audio": "audio/w-card.mp3",
+  "tags": [
+   "festivals"
+  ]
+ },
+ {
+  "id": "song",
+  "en": "song",
+  "vi": "bài hát",
+  "img": "img/e-1f3b6.webp",
+  "audio": "audio/w-song.mp3",
+  "tags": [
+   "festivals"
+  ]
+ },
+ {
+  "id": "party",
+  "en": "party",
+  "vi": "bữa tiệc",
+  "img": "img/e-1f389.webp",
+  "audio": "audio/w-party.mp3",
+  "tags": [
+   "festivals"
+  ]
+ },
+ {
+  "id": "balloon",
+  "en": "balloon",
+  "vi": "quả bóng bay",
+  "img": "img/e-1f388.webp",
+  "audio": "audio/w-balloon.mp3",
+  "tags": [
+   "festivals"
+  ]
+ }
+]

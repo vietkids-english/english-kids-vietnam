@@ -1,0 +1,134 @@
+{
+  "id": "m-g5-speed",
+  "strand": "C",
+  "level": "g5",
+  "title": "Speed, distance, time",
+  "titleVi": "Vận tốc, quãng đường, thời gian",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "decimal-space-station",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g5-speed",
+  "bytes": 410350,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 585,
+      "sha": "b546786e71986551"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 63597,
+      "sha": "9d855ee5fddce754"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 15693,
+      "sha": "8ce721ad935dca63"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 13485,
+      "sha": "df7ead736de11e55"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 18093,
+      "sha": "217add3a523ac0b2"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 14733,
+      "sha": "c11c4c3e66e4706b"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 13196,
+      "sha": "70d983904b752b18"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 12717,
+      "sha": "9f94ab706c31f22e"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 32493,
+      "sha": "33beb9bcbaf9c674"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 34701,
+      "sha": "3746317d57b59d22"
+    },
+    {
+      "path": "audio/q-nu-3.mp3",
+      "bytes": 34893,
+      "sha": "06fee630ba85acc0"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 15117,
+      "sha": "357c8fa68f162c79"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 15213,
+      "sha": "7aedbcf86b31cd53"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 13773,
+      "sha": "704933a9b648cb01"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 19341,
+      "sha": "6750262ea97a3989"
+    },
+    {
+      "path": "audio/w-distance.mp3",
+      "bytes": 10748,
+      "sha": "fd5084356b4f5350"
+    },
+    {
+      "path": "audio/w-hour.mp3",
+      "bytes": 9308,
+      "sha": "4bcee3cf77ff8a1e"
+    },
+    {
+      "path": "audio/w-kilometres-per-hour.mp3",
+      "bytes": 15212,
+      "sha": "ee1f28093d3dd82e"
+    },
+    {
+      "path": "audio/w-speed.mp3",
+      "bytes": 10316,
+      "sha": "7a92b8708a3d49b0"
+    },
+    {
+      "path": "audio/w-time.mp3",
+      "bytes": 10460,
+      "sha": "b03913c3b9ec8dcc"
+    },
+    {
+      "path": "img/e-1f550.webp",
+      "bytes": 21814,
+      "sha": "dfe792c4aee20029"
+    },
+    {
+      "path": "img/e-1f697.webp",
+      "bytes": 8712,
+      "sha": "7bfbdfadc81b5df0"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6150,
+      "sha": "b0d59438875901d1"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

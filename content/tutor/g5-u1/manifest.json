@@ -1,0 +1,34 @@
+{
+  "id": "tutor-g5-u1",
+  "strand": "B",
+  "level": "g5",
+  "title": "Mr. Mia · Unit 1 · All about me",
+  "titleVi": "Thầy Mía · Lớp 5 Unit 1 · Tất cả về em",
+  "version": "0.4.1",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Hội thoại rẽ nhánh, đố vui, truyện chọn nhánh và hát theo cho Thầy Mía 2.0 (chạy trong máy). Tự soạn.",
+  "bundle": "v",
+  "path": "tutor/g5-u1",
+  "bytes": 2757089,
+  "files": [
+    {
+      "path": "tutor.json",
+      "bytes": 42693,
+      "sha": "7aa8596a7cc01a05"
+    },
+    {
+      "path": "v.bin",
+      "bytes": 2704992,
+      "sha": "259a91f0e37c44c9"
+    },
+    {
+      "path": "v.json",
+      "bytes": 9404,
+      "sha": "0b81b13d53bec644"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

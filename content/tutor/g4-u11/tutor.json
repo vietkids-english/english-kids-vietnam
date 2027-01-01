@@ -1,0 +1,1639 @@
+{
+ "id": "g4-u11",
+ "lesson": "g4-u11-my-home",
+ "title": "My home",
+ "titleVi": "Nhà của em",
+ "topic": "my home",
+ "topicVi": "ngôi nhà của em",
+ "unitActs": [
+  "house",
+  "flat",
+  "tower",
+  "village",
+  "city",
+  "town",
+  "kitchen",
+  "livingroom",
+  "bedroom",
+  "bathroom",
+  "diningroom",
+  "quiet",
+  "busy",
+  "beautiful",
+  "noisy",
+  "clean",
+  "big",
+  "small",
+  "cozy",
+  "lamp",
+  "chair",
+  "bookcase",
+  "broom",
+  "door",
+  "tv",
+  "street",
+  "road",
+  "bed",
+  "table",
+  "window"
+ ],
+ "acts": [
+  {
+   "id": "house",
+   "say": "a house",
+   "vi": "một ngôi nhà",
+   "emoji": "🏠",
+   "cat": "live",
+   "kw": [
+    "house",
+    "houses"
+   ],
+   "c": "A house can be big or small.",
+   "cVi": "Ngôi nhà có thể to hoặc nhỏ.",
+   "q": "Do you like your house?",
+   "qVi": "Em có thích ngôi nhà của em không?",
+   "yes": "Lovely! Home is a special place.",
+   "yesVi": "Dễ thương quá! Nhà là nơi đặc biệt.",
+   "no": "That is OK. Pick one nice corner.",
+   "noVi": "Không sao. Em chọn một góc xinh nhé.",
+   "what": "a building where a family lives",
+   "whatVi": "tòa nhà nơi một gia đình sống"
+  },
+  {
+   "id": "flat",
+   "say": "a flat",
+   "vi": "một căn hộ",
+   "emoji": "🏢",
+   "cat": "live",
+   "kw": [
+    "flat",
+    "flats",
+    "apartment*"
+   ],
+   "c": "A flat is a home, too.",
+   "cVi": "Căn hộ cũng là một mái nhà.",
+   "q": "Do you go up any stairs?",
+   "qVi": "Em có đi cầu thang không?",
+   "yes": "Good! Walk slowly on the stairs.",
+   "yesVi": "Tốt! Em đi cầu thang chậm thôi nhé.",
+   "no": "That is OK. No stairs is easy.",
+   "noVi": "Không sao. Không có cầu thang càng dễ đi.",
+   "what": "a home inside a big building",
+   "whatVi": "nhà ở trong một tòa nhà lớn"
+  },
+  {
+   "id": "tower",
+   "say": "a tower",
+   "vi": "một tòa nhà cao tầng",
+   "emoji": "🏙️",
+   "cat": "live",
+   "kw": [
+    "tower*"
+   ],
+   "c": "A tower is very, very tall.",
+   "cVi": "Tòa tháp cao ơi là cao.",
+   "q": "Do you like tall buildings?",
+   "qVi": "Em có thích nhà cao tầng không?",
+   "yes": "Me too! They reach up high.",
+   "yesVi": "Thầy cũng vậy! Chúng vươn lên rất cao.",
+   "no": "That is OK. Low houses are nice.",
+   "noVi": "Không sao. Nhà thấp cũng đẹp.",
+   "what": "a very tall building",
+   "whatVi": "tòa nhà rất cao"
+  },
+  {
+   "id": "village",
+   "say": "a village",
+   "vi": "một ngôi làng",
+   "emoji": "🏘️",
+   "cat": "live",
+   "kw": [
+    "village*"
+   ],
+   "c": "A village often has friendly neighbors.",
+   "cVi": "Làng quê thường có hàng xóm thân thiện.",
+   "q": "Do you see fields every day?",
+   "qVi": "Ngày nào em cũng thấy cánh đồng à?",
+   "yes": "Nice! Green fields are pretty.",
+   "yesVi": "Hay quá! Cánh đồng xanh đẹp lắm.",
+   "no": "That is OK. Look at the sky.",
+   "noVi": "Không sao. Em ngắm bầu trời nhé.",
+   "what": "a small place with some houses",
+   "whatVi": "nơi nhỏ có vài ngôi nhà"
+  },
+  {
+   "id": "city",
+   "say": "a city",
+   "vi": "một thành phố",
+   "emoji": "🌆",
+   "cat": "live",
+   "kw": [
+    "city",
+    "cities"
+   ],
+   "c": "A city has many people.",
+   "cVi": "Thành phố có rất đông người.",
+   "q": "Do you like the city lights?",
+   "qVi": "Em có thích đèn thành phố không?",
+   "yes": "Me too! They shine at night.",
+   "yesVi": "Thầy cũng vậy! Chúng sáng về đêm.",
+   "no": "That is OK. Stars are nice, too.",
+   "noVi": "Không sao. Sao trời cũng đẹp.",
+   "what": "a very big, busy place",
+   "whatVi": "nơi rất lớn và đông đúc"
+  },
+  {
+   "id": "town",
+   "say": "a town",
+   "vi": "một thị trấn",
+   "emoji": "🏬",
+   "cat": "live",
+   "kw": [
+    "town",
+    "towns"
+   ],
+   "c": "A town is smaller than a city.",
+   "cVi": "Thị trấn nhỏ hơn thành phố.",
+   "q": "Is there a market near you?",
+   "qVi": "Gần nhà em có chợ không?",
+   "yes": "Great! Markets are fun to see.",
+   "yesVi": "Tuyệt! Đi ngắm chợ vui lắm.",
+   "no": "That is OK. Shops can help.",
+   "noVi": "Không sao. Có cửa hàng cũng được.",
+   "what": "a place bigger than a village",
+   "whatVi": "nơi lớn hơn một ngôi làng"
+  },
+  {
+   "id": "kitchen",
+   "say": "the kitchen",
+   "vi": "phòng bếp",
+   "emoji": "🍳",
+   "cat": "room",
+   "kw": [
+    "kitchen*"
+   ],
+   "c": "The kitchen is for cooking food.",
+   "cVi": "Phòng bếp dùng để nấu ăn.",
+   "q": "Do you help in the kitchen?",
+   "qVi": "Em có giúp việc trong bếp không?",
+   "yes": "Good! Let adults use the stove.",
+   "yesVi": "Giỏi! Bếp lửa để người lớn dùng nhé.",
+   "no": "That is OK. Try washing vegetables.",
+   "noVi": "Không sao. Em thử rửa rau nhé.",
+   "what": "the room where people cook",
+   "whatVi": "phòng để nấu ăn"
+  },
+  {
+   "id": "livingroom",
+   "say": "the living room",
+   "vi": "phòng khách",
+   "emoji": "🛋️",
+   "cat": "room",
+   "kw": [
+    "living room",
+    "sitting room"
+   ],
+   "c": "Families often talk in the living room.",
+   "cVi": "Gia đình hay trò chuyện ở phòng khách.",
+   "q": "Do you sit with your family?",
+   "qVi": "Em có ngồi cùng gia đình không?",
+   "yes": "How nice! Talking together is warm.",
+   "yesVi": "Ấm áp quá! Cùng trò chuyện thật vui.",
+   "no": "That is OK. Say hello tonight.",
+   "noVi": "Không sao. Tối nay em chào một tiếng nhé.",
+   "what": "the room where people sit together",
+   "whatVi": "phòng mọi người ngồi cùng nhau"
+  },
+  {
+   "id": "bedroom",
+   "say": "the bedroom",
+   "vi": "phòng ngủ",
+   "emoji": "🛌",
+   "cat": "room",
+   "kw": [
+    "bedroom*",
+    "bed room"
+   ],
+   "c": "A bedroom is a place to rest.",
+   "cVi": "Phòng ngủ là nơi để nghỉ ngơi.",
+   "q": "Do you keep your bed tidy?",
+   "qVi": "Em có giữ giường gọn gàng không?",
+   "yes": "Great job! Tidy beds look nice.",
+   "yesVi": "Giỏi lắm! Giường gọn trông đẹp ghê.",
+   "no": "You can fold your blanket first.",
+   "noVi": "Em có thể gấp chăn trước nhé.",
+   "what": "the room where people sleep",
+   "whatVi": "phòng để ngủ"
+  },
+  {
+   "id": "bathroom",
+   "say": "the bathroom",
+   "vi": "phòng tắm",
+   "emoji": "🛁",
+   "cat": "room",
+   "kw": [
+    "bathroom*",
+    "bath room"
+   ],
+   "c": "Keep the bathroom clean and dry.",
+   "cVi": "Nhớ giữ phòng tắm sạch và khô.",
+   "q": "Do you brush your teeth there?",
+   "qVi": "Em có đánh răng ở đó không?",
+   "yes": "Good! Brush them every day.",
+   "yesVi": "Tốt! Em đánh răng mỗi ngày nhé.",
+   "no": "That is OK. Brush them anywhere clean.",
+   "noVi": "Không sao. Đánh răng chỗ sạch là được.",
+   "what": "the room where people wash",
+   "whatVi": "phòng để tắm rửa"
+  },
+  {
+   "id": "diningroom",
+   "say": "the dining room",
+   "vi": "phòng ăn",
+   "emoji": "🍽️",
+   "cat": "room",
+   "kw": [
+    "dining room"
+   ],
+   "c": "People eat meals in the dining room.",
+   "cVi": "Mọi người dùng bữa ở phòng ăn.",
+   "q": "Do you help set the table?",
+   "qVi": "Em có giúp dọn bàn ăn không?",
+   "yes": "Wonderful! That helps your family.",
+   "yesVi": "Tuyệt quá! Vậy là giúp được cả nhà.",
+   "no": "You can bring the spoons.",
+   "noVi": "Em có thể mang thìa ra.",
+   "what": "the room where people eat",
+   "whatVi": "phòng để ăn cơm"
+  },
+  {
+   "id": "quiet",
+   "say": "quiet",
+   "vi": "yên tĩnh",
+   "emoji": "🤫",
+   "cat": "adj",
+   "kw": [
+    "quiet"
+   ],
+   "c": "A quiet place helps us think.",
+   "cVi": "Nơi yên tĩnh giúp ta suy nghĩ.",
+   "what": "with very little noise",
+   "whatVi": "có rất ít tiếng ồn"
+  },
+  {
+   "id": "busy",
+   "say": "busy",
+   "vi": "đông đúc, nhộn nhịp",
+   "emoji": "🚦",
+   "cat": "adj",
+   "kw": [
+    "busy"
+   ],
+   "c": "A busy place has many people.",
+   "cVi": "Nơi nhộn nhịp có rất đông người.",
+   "what": "full of people and things to do",
+   "whatVi": "đông người và nhiều việc"
+  },
+  {
+   "id": "beautiful",
+   "say": "beautiful",
+   "vi": "đẹp",
+   "emoji": "🌸",
+   "cat": "adj",
+   "kw": [
+    "beautiful"
+   ],
+   "c": "Beautiful places make people happy.",
+   "cVi": "Nơi đẹp làm người ta vui.",
+   "what": "very nice to look at",
+   "whatVi": "nhìn rất thích mắt"
+  },
+  {
+   "id": "noisy",
+   "say": "noisy",
+   "vi": "ồn ào",
+   "emoji": "📢",
+   "cat": "adj",
+   "kw": [
+    "noisy"
+   ],
+   "c": "Noisy places have many loud sounds.",
+   "cVi": "Nơi ồn ào có nhiều tiếng to.",
+   "what": "with a lot of loud sounds",
+   "whatVi": "có nhiều tiếng động to"
+  },
+  {
+   "id": "clean",
+   "say": "clean",
+   "vi": "sạch sẽ",
+   "emoji": "✨",
+   "cat": "adj",
+   "kw": [
+    "clean"
+   ],
+   "c": "A clean place feels very nice.",
+   "cVi": "Nơi sạch sẽ thật dễ chịu.",
+   "what": "not dirty",
+   "whatVi": "không bẩn"
+  },
+  {
+   "id": "big",
+   "say": "big",
+   "vi": "to, lớn",
+   "emoji": "🐘",
+   "cat": "adj",
+   "kw": [
+    "big"
+   ],
+   "c": "Big places have lots of space.",
+   "cVi": "Nơi rộng có nhiều chỗ trống.",
+   "what": "large in size",
+   "whatVi": "có kích thước lớn"
+  },
+  {
+   "id": "small",
+   "say": "small",
+   "vi": "nhỏ",
+   "emoji": "🐜",
+   "cat": "adj",
+   "kw": [
+    "small",
+    "little"
+   ],
+   "c": "Small homes can be very warm.",
+   "cVi": "Nhà nhỏ có thể rất ấm cúng.",
+   "what": "little in size",
+   "whatVi": "có kích thước bé"
+  },
+  {
+   "id": "cozy",
+   "say": "cozy",
+   "vi": "ấm cúng",
+   "emoji": "🧸",
+   "cat": "adj",
+   "kw": [
+    "cozy",
+    "cosy"
+   ],
+   "c": "Cozy means warm and comfortable.",
+   "cVi": "\"Cozy\" là ấm áp và dễ chịu.",
+   "what": "warm and comfortable",
+   "whatVi": "ấm áp và dễ chịu"
+  },
+  {
+   "id": "lamp",
+   "say": "a lamp",
+   "vi": "một cái đèn",
+   "emoji": "💡",
+   "cat": "thing",
+   "kw": [
+    "lamp",
+    "lamps"
+   ],
+   "c": "A lamp gives us light.",
+   "cVi": "Đèn cho ta ánh sáng.",
+   "q": "Do you read with a lamp?",
+   "qVi": "Em có đọc sách bằng đèn không?",
+   "yes": "Good! Good light helps your eyes.",
+   "yesVi": "Tốt! Đủ sáng thì tốt cho mắt.",
+   "no": "Sit near a bright window, then.",
+   "noVi": "Vậy em ngồi gần cửa sổ sáng nhé.",
+   "what": "a thing that gives light",
+   "whatVi": "đồ vật phát ra ánh sáng"
+  },
+  {
+   "id": "chair",
+   "say": "a chair",
+   "vi": "một cái ghế",
+   "emoji": "🪑",
+   "cat": "thing",
+   "kw": [
+    "chair",
+    "chairs"
+   ],
+   "c": "We sit on a chair.",
+   "cVi": "Ta ngồi trên ghế.",
+   "what": "a seat for one person",
+   "whatVi": "chỗ ngồi cho một người"
+  },
+  {
+   "id": "bookcase",
+   "say": "a bookcase",
+   "vi": "một tủ sách",
+   "emoji": "📚",
+   "cat": "thing",
+   "kw": [
+    "bookcase*",
+    "book case",
+    "bookshelf"
+   ],
+   "c": "A bookcase keeps books tidy.",
+   "cVi": "Tủ sách giữ sách gọn gàng.",
+   "q": "Do you have any books?",
+   "qVi": "Em có quyển sách nào không?",
+   "yes": "Great! Take good care of them.",
+   "yesVi": "Hay quá! Em giữ sách cẩn thận nhé.",
+   "no": "That is OK. Ask your teacher.",
+   "noVi": "Không sao. Em hỏi thầy cô nhé.",
+   "what": "furniture that holds books",
+   "whatVi": "đồ đạc để xếp sách"
+  },
+  {
+   "id": "broom",
+   "say": "a broom",
+   "vi": "một cái chổi",
+   "emoji": "🧹",
+   "cat": "thing",
+   "kw": [
+    "broom*"
+   ],
+   "c": "A broom helps us clean floors.",
+   "cVi": "Chổi giúp ta quét sàn.",
+   "q": "Do you sweep the floor?",
+   "qVi": "Em có quét nhà không?",
+   "yes": "What a great helper you are!",
+   "yesVi": "Em giúp việc giỏi quá!",
+   "no": "That is OK. Try a little.",
+   "noVi": "Không sao. Em thử một chút nhé.",
+   "what": "a tool for sweeping",
+   "whatVi": "dụng cụ để quét"
+  },
+  {
+   "id": "door",
+   "say": "a door",
+   "vi": "một cánh cửa",
+   "emoji": "🚪",
+   "cat": "thing",
+   "kw": [
+    "door",
+    "doors"
+   ],
+   "c": "Please close the door softly.",
+   "cVi": "Em đóng cửa nhẹ nhàng nhé.",
+   "what": "you open it to go in",
+   "whatVi": "em mở nó để đi vào"
+  },
+  {
+   "id": "tv",
+   "say": "a TV",
+   "vi": "một cái ti vi",
+   "emoji": "📺",
+   "cat": "thing",
+   "kw": [
+    "tv",
+    "television"
+   ],
+   "c": "Do not sit too close to a TV.",
+   "cVi": "Đừng ngồi quá gần ti vi nhé.",
+   "what": "a screen that shows programs",
+   "whatVi": "màn hình chiếu các chương trình"
+  },
+  {
+   "id": "street",
+   "say": "a street",
+   "vi": "một con phố",
+   "emoji": "🚶",
+   "cat": "thing",
+   "kw": [
+    "street*"
+   ],
+   "c": "Look both ways on the street.",
+   "cVi": "Trên phố nhớ nhìn cả hai phía.",
+   "what": "a road with houses beside it",
+   "whatVi": "con đường có nhà hai bên"
+  },
+  {
+   "id": "road",
+   "say": "a road",
+   "vi": "một con đường",
+   "emoji": "🛣️",
+   "cat": "thing",
+   "kw": [
+    "road",
+    "roads"
+   ],
+   "c": "Walk carefully beside the road.",
+   "cVi": "Đi bên đường nhớ cẩn thận.",
+   "what": "a way for cars and bikes",
+   "whatVi": "lối đi cho xe cộ"
+  },
+  {
+   "id": "bed",
+   "say": "a bed",
+   "vi": "một cái giường",
+   "emoji": "🛏️",
+   "cat": "thing",
+   "kw": [
+    "bed",
+    "beds"
+   ],
+   "c": "A bed helps us rest well.",
+   "cVi": "Giường giúp ta nghỉ ngơi tốt.",
+   "what": "a thing you sleep on",
+   "whatVi": "đồ vật để nằm ngủ"
+  },
+  {
+   "id": "table",
+   "say": "a table",
+   "vi": "một cái bàn",
+   "emoji": "🍲",
+   "cat": "thing",
+   "kw": [
+    "table",
+    "tables"
+   ],
+   "c": "A table holds food and books.",
+   "cVi": "Bàn để đồ ăn và sách.",
+   "what": "furniture with a flat top",
+   "whatVi": "đồ đạc có mặt phẳng"
+  },
+  {
+   "id": "window",
+   "say": "a window",
+   "vi": "một ô cửa sổ",
+   "emoji": "🪟",
+   "cat": "thing",
+   "kw": [
+    "window",
+    "windows"
+   ],
+   "c": "A window lets in fresh air.",
+   "cVi": "Cửa sổ đón không khí trong lành.",
+   "what": "glass in a wall to look through",
+   "whatVi": "ô kính trên tường để nhìn ra"
+  }
+ ],
+ "cats": {},
+ "beats": [
+  {
+   "id": "live",
+   "q": [
+    {
+     "en": "Where do you live?",
+     "vi": "Em sống ở đâu?"
+    },
+    {
+     "en": "Tell me. Where do you live?",
+     "vi": "Kể thầy nghe. Em sống ở đâu?"
+    }
+   ],
+   "hint": "I live in ___.",
+   "cat": "live",
+   "say": "I live in {a}.",
+   "you": {
+    "en": "You live in {a}.",
+    "vi": "em sống ở {a}."
+   },
+   "open": [
+    "i live",
+    "my home is"
+   ],
+   "any": {
+    "en": "Thank you for telling me!",
+    "vi": "Cảm ơn em đã kể cho thầy!"
+   }
+  },
+  {
+   "id": "like",
+   "q": [
+    {
+     "en": "What is your street or village like?",
+     "vi": "Phố hay làng của em thế nào?"
+    },
+    {
+     "en": "Think of your home. What is it like?",
+     "vi": "Nghĩ về nhà em. Nơi đó thế nào?"
+    }
+   ],
+   "hint": "It is ___.",
+   "cat": "adj",
+   "say": "It is {a}.",
+   "open": [
+    "it is",
+    "my street is",
+    "my village is"
+   ],
+   "any": {
+    "en": "I see. Thank you.",
+    "vi": "Thầy hiểu rồi. Cảm ơn em."
+   }
+  },
+  {
+   "id": "room",
+   "q": [
+    {
+     "en": "Which room do you like?",
+     "vi": "Em thích phòng nào?"
+    },
+    {
+     "en": "Think of home. Which room is nice?",
+     "vi": "Nghĩ về nhà mình. Phòng nào hay?"
+    }
+   ],
+   "hint": "I like ___.",
+   "cat": "room",
+   "say": "I like {a}.",
+   "you": {
+    "en": "You like {a}.",
+    "vi": "em thích {a}."
+   },
+   "open": [
+    "i like",
+    "i love",
+    "my favorite"
+   ],
+   "any": {
+    "en": "Thank you. Home can have few rooms.",
+    "vi": "Cảm ơn em. Nhà ít phòng cũng tốt."
+   }
+  },
+  {
+   "id": "there",
+   "q": [
+    {
+     "en": "What do you do in your favorite room?",
+     "vi": "Em làm gì ở căn phòng yêu thích?"
+    },
+    {
+     "en": "In a nice room, what do you do?",
+     "vi": "Ở một căn phòng đẹp, em làm gì?"
+    }
+   ],
+   "hint": "I ___ there.",
+   "opts": [
+    {
+     "en": "I eat there.",
+     "vi": "Em ăn ở đó.",
+     "emoji": "🍚",
+     "kw": [
+      "eat",
+      "eating"
+     ],
+     "r": {
+      "en": "Yum! Enjoy your food.",
+      "vi": "Ngon quá! Chúc em ăn ngon."
+     }
+    },
+    {
+     "en": "I sleep there.",
+     "vi": "Em ngủ ở đó.",
+     "emoji": "😴",
+     "kw": [
+      "sleep*"
+     ],
+     "r": {
+      "en": "Good sleep helps you grow.",
+      "vi": "Ngủ ngon giúp em mau lớn."
+     }
+    },
+    {
+     "en": "I study there.",
+     "vi": "Em học ở đó.",
+     "emoji": "📖",
+     "kw": [
+      "study*",
+      "read",
+      "reading",
+      "homework"
+     ],
+     "r": {
+      "en": "Great! Keep learning every day.",
+      "vi": "Tuyệt! Em cứ học mỗi ngày nhé."
+     }
+    },
+    {
+     "en": "I play there.",
+     "vi": "Em chơi ở đó.",
+     "emoji": "🧸",
+     "kw": [
+      "play*"
+     ],
+     "r": {
+      "en": "Playing is fun. Tidy up after.",
+      "vi": "Chơi vui nhé. Xong nhớ dọn gọn."
+     }
+    }
+   ],
+   "open": [
+    "i"
+   ],
+   "any": {
+    "en": "I see. Thank you.",
+    "vi": "Thầy hiểu rồi. Cảm ơn em."
+   }
+  },
+  {
+   "id": "noise",
+   "q": [
+    {
+     "en": "Is your home noisy or quiet?",
+     "vi": "Nhà em ồn ào hay yên tĩnh?"
+    },
+    {
+     "en": "Listen at home. Noisy or quiet?",
+     "vi": "Lắng nghe ở nhà. Ồn hay yên?"
+    }
+   ],
+   "hint": "It is ___.",
+   "opts": [
+    {
+     "en": "It is noisy.",
+     "vi": "Nhà ồn ào.",
+     "emoji": "📢",
+     "kw": [
+      "noisy",
+      "loud"
+     ],
+     "r": {
+      "en": "A noisy home can be happy.",
+      "vi": "Nhà ồn ào cũng có thể rất vui."
+     }
+    },
+    {
+     "en": "It is quiet.",
+     "vi": "Nhà yên tĩnh.",
+     "emoji": "🤫",
+     "kw": [
+      "quiet"
+     ],
+     "r": {
+      "en": "Quiet time is good for reading.",
+      "vi": "Lúc yên tĩnh đọc sách rất hợp."
+     }
+    },
+    {
+     "en": "It is both.",
+     "vi": "Lúc ồn, lúc yên.",
+     "emoji": "🔁",
+     "kw": [
+      "both",
+      "sometimes"
+     ],
+     "r": {
+      "en": "Yes! Homes change all day.",
+      "vi": "Đúng vậy! Nhà thay đổi suốt ngày."
+     }
+    }
+   ],
+   "open": [
+    "it is",
+    "my home is"
+   ],
+   "any": {
+    "en": "Thank you. Every home sounds different.",
+    "vi": "Cảm ơn em. Mỗi nhà một âm thanh."
+   }
+  },
+  {
+   "id": "near",
+   "q": [
+    {
+     "en": "What do you see near your home?",
+     "vi": "Em thấy gì ở gần nhà?"
+    },
+    {
+     "en": "Look outside. What do you see?",
+     "vi": "Nhìn ra ngoài. Em thấy gì?"
+    }
+   ],
+   "hint": "I see ___.",
+   "opts": [
+    {
+     "en": "I see trees.",
+     "vi": "Em thấy cây.",
+     "emoji": "🌳",
+     "kw": [
+      "tree*"
+     ],
+     "r": {
+      "en": "Trees give cool shade.",
+      "vi": "Cây cho bóng mát."
+     }
+    },
+    {
+     "en": "I see shops.",
+     "vi": "Em thấy cửa hàng.",
+     "emoji": "🏪",
+     "kw": [
+      "shop*",
+      "store*"
+     ],
+     "r": {
+      "en": "Shops sell many useful things.",
+      "vi": "Cửa hàng bán nhiều đồ có ích."
+     }
+    },
+    {
+     "en": "I see a river.",
+     "vi": "Em thấy con sông.",
+     "emoji": "🏞️",
+     "kw": [
+      "river*",
+      "lake",
+      "pond"
+     ],
+     "r": {
+      "en": "Do not go near it alone.",
+      "vi": "Đừng đến gần đó một mình nhé."
+     }
+    },
+    {
+     "en": "I see fields.",
+     "vi": "Em thấy cánh đồng.",
+     "emoji": "🌾",
+     "kw": [
+      "field*",
+      "rice"
+     ],
+     "r": {
+      "en": "Fields give us food. Nice!",
+      "vi": "Cánh đồng cho ta lương thực. Hay!"
+     }
+    }
+   ],
+   "open": [
+    "i see",
+    "i can see",
+    "there is",
+    "there are"
+   ],
+   "any": {
+    "en": "Thank you for looking around.",
+    "vi": "Cảm ơn em đã quan sát xung quanh."
+   }
+  },
+  {
+   "id": "help",
+   "q": [
+    {
+     "en": "How do you help at home?",
+     "vi": "Em giúp việc nhà thế nào?"
+    },
+    {
+     "en": "Tell me. How do you help?",
+     "vi": "Kể thầy nghe. Em giúp gì?"
+    }
+   ],
+   "hint": "I ___.",
+   "opts": [
+    {
+     "en": "I sweep the floor.",
+     "vi": "Em quét nhà.",
+     "emoji": "🧹",
+     "kw": [
+      "sweep*"
+     ],
+     "r": {
+      "en": "A clean floor looks great.",
+      "vi": "Sàn sạch trông thích lắm."
+     }
+    },
+    {
+     "en": "I clean my room.",
+     "vi": "Em dọn phòng.",
+     "emoji": "✨",
+     "kw": [
+      "clean*",
+      "tidy"
+     ],
+     "r": {
+      "en": "Good job! Your room looks nice.",
+      "vi": "Giỏi lắm! Phòng em trông đẹp."
+     }
+    },
+    {
+     "en": "I cook with Mom.",
+     "vi": "Em nấu ăn cùng mẹ.",
+     "emoji": "🍳",
+     "kw": [
+      "cook*"
+     ],
+     "r": {
+      "en": "Nice! Let Mom use the stove.",
+      "vi": "Hay quá! Bếp lửa để mẹ dùng nhé."
+     }
+    },
+    {
+     "en": "I water the plants.",
+     "vi": "Em tưới cây.",
+     "emoji": "🪴",
+     "kw": [
+      "water*",
+      "plant*"
+     ],
+     "r": {
+      "en": "Plants like your help.",
+      "vi": "Cây thích được em chăm."
+     }
+    }
+   ],
+   "open": [
+    "i help",
+    "i can",
+    "i"
+   ],
+   "any": {
+    "en": "Thank you. Small help is good.",
+    "vi": "Cảm ơn em. Giúp chút ít cũng tốt."
+   }
+  },
+  {
+   "id": "tell",
+   "q": [
+    {
+     "en": "Tell me about your home.",
+     "vi": "Kể thầy nghe về nhà em."
+    },
+    {
+     "en": "Say two things about your home.",
+     "vi": "Nói hai điều về nhà em."
+    }
+   ],
+   "hint": "I live in ___. I like it.",
+   "cat": "live",
+   "say": "I live in {a}. I like it.",
+   "you": {
+    "en": "You live in {a}.",
+    "vi": "em sống ở {a}."
+   },
+   "open": [
+    "i live",
+    "my home is",
+    "it is",
+    "i like"
+   ],
+   "any": {
+    "en": "Thank you for sharing your home.",
+    "vi": "Cảm ơn em đã kể về nhà mình."
+   }
+  }
+ ],
+ "askme": [
+  "What is your home like?",
+  "Which room do you like?",
+  "Is your home big?",
+  "What is a flat?",
+  "Do you like quiet places?"
+ ],
+ "faq": [
+  {
+   "q": [
+    "how are you",
+    "how are you today",
+    "are you ok"
+   ],
+   "a": "I am great, thank you! I am happy to talk with you.|Thầy khỏe, cảm ơn em! Thầy vui vì được nói chuyện với em."
+  },
+  {
+   "q": [
+    "what is your name",
+    "who are you"
+   ],
+   "a": "I am Mr. Mia, your English teacher in this app.|Thầy là thầy Mía, thầy dạy tiếng Anh trong app này."
+  },
+  {
+   "q": [
+    "how old are you"
+   ],
+   "a": "I am as old as this app. Ha ha!|Thầy bằng tuổi app này. Ha ha!"
+  },
+  {
+   "q": [
+    "are you a robot",
+    "are you real",
+    "are you a real person",
+    "are you human"
+   ],
+   "a": "I am not a real person. I am a teacher inside this app.|Thầy không phải người thật. Thầy là thầy giáo ở trong app này."
+  },
+  {
+   "q": [
+    "do you like me",
+    "do you love me"
+   ],
+   "a": "I like talking with you. You try hard!|Thầy thích nói chuyện với em. Em rất cố gắng!"
+  },
+  {
+   "q": [
+    "when is your birthday"
+   ],
+   "a": "My birthday is the first day we talk. Today is a good day!|Sinh nhật thầy là ngày đầu tiên mình nói chuyện. Hôm nay cũng là ngày vui!"
+  },
+  {
+   "q": [
+    "can you see me",
+    "do you see me"
+   ],
+   "a": "No, I cannot see you. I only hear your words.|Không, thầy không nhìn thấy em. Thầy chỉ nghe lời em nói."
+  },
+  {
+   "q": [
+    "where are you",
+    "where do you live"
+   ],
+   "a": "I live inside this app. It is a small home!|Thầy sống trong app này. Ngôi nhà nhỏ xíu!"
+  },
+  {
+   "q": [
+    "what do you like",
+    "what do you like doing"
+   ],
+   "a": "I like good questions, like yours!|Thầy thích những câu hỏi hay, như câu của em!"
+  },
+  {
+   "q": [
+    "what is your home like",
+    "is your home nice"
+   ],
+   "a": "My home is this app. It is cozy!|Nhà của thầy là app này. Ấm cúng lắm!"
+  },
+  {
+   "q": [
+    "which room do you like",
+    "what room do you like"
+   ],
+   "a": "I like the kitchen. People cook together.|Thầy thích phòng bếp. Mọi người cùng nấu ăn."
+  },
+  {
+   "q": [
+    "is your home big",
+    "is your home small"
+   ],
+   "a": "It is very small. But I like it!|Nhà thầy bé xíu. Nhưng thầy thích!"
+  },
+  {
+   "q": [
+    "what is a flat",
+    "what is an apartment"
+   ],
+   "a": "A flat is an apartment in a building.|\"Flat\" là căn hộ trong một tòa nhà."
+  },
+  {
+   "q": [
+    "do you like quiet places",
+    "do you like quiet homes"
+   ],
+   "a": "Yes. I can hear you well there.|Có. Ở đó thầy nghe em rõ hơn."
+  },
+  {
+   "q": [
+    "do you have a bed",
+    "where do you sleep"
+   ],
+   "a": "I have no bed. I live here!|Thầy không có giường. Thầy ở đây!"
+  },
+  {
+   "q": [
+    "what is a tower"
+   ],
+   "a": "A tower is a very tall building.|\"Tower\" là tòa nhà rất cao."
+  }
+ ],
+ "riddleText": {
+  "ask": {
+   "en": "Listen and guess the word!",
+   "vi": "Nghe rồi đoán từ nhé!"
+  },
+  "chip": "It is {a}.",
+  "hint": "It is ___."
+ },
+ "riddles": [
+  {
+   "a": "lamp",
+   "clues": [
+    {
+     "en": "You can turn it on.",
+     "vi": "Em có thể bật nó lên."
+    },
+    {
+     "en": "It helps you read at night.",
+     "vi": "Nó giúp em đọc vào buổi tối."
+    },
+    {
+     "en": "It gives light from a small bulb.",
+     "vi": "Nó tỏa sáng từ một bóng đèn nhỏ."
+    }
+   ]
+  },
+  {
+   "a": "door",
+   "clues": [
+    {
+     "en": "It is part of a house.",
+     "vi": "Nó là một phần của ngôi nhà."
+    },
+    {
+     "en": "You can open and close it.",
+     "vi": "Em có thể mở và đóng nó."
+    },
+    {
+     "en": "You walk through it into a room.",
+     "vi": "Em đi qua nó để vào phòng."
+    }
+   ]
+  },
+  {
+   "a": "window",
+   "clues": [
+    {
+     "en": "It is in a wall.",
+     "vi": "Nó nằm trên tường."
+    },
+    {
+     "en": "You can open it for fresh air.",
+     "vi": "Em có thể mở nó đón gió mát."
+    },
+    {
+     "en": "You look outside through its glass.",
+     "vi": "Em nhìn ra ngoài qua lớp kính của nó."
+    }
+   ]
+  },
+  {
+   "a": "broom",
+   "clues": [
+    {
+     "en": "It has a long handle.",
+     "vi": "Nó có cán dài."
+    },
+    {
+     "en": "It helps you at home.",
+     "vi": "Nó giúp em việc nhà."
+    },
+    {
+     "en": "You sweep the floor with it.",
+     "vi": "Em dùng nó để quét nhà."
+    }
+   ]
+  },
+  {
+   "a": "bed",
+   "clues": [
+    {
+     "en": "It is often soft.",
+     "vi": "Nó thường mềm."
+    },
+    {
+     "en": "It is often in a bedroom.",
+     "vi": "Nó thường ở trong phòng ngủ."
+    },
+    {
+     "en": "You lie on it and sleep.",
+     "vi": "Em nằm lên nó và ngủ."
+    }
+   ]
+  },
+  {
+   "a": "bookcase",
+   "clues": [
+    {
+     "en": "It is made to hold things.",
+     "vi": "Nó được làm ra để đựng đồ."
+    },
+    {
+     "en": "It often stands by a wall.",
+     "vi": "Nó thường đứng sát tường."
+    },
+    {
+     "en": "You put many books in it.",
+     "vi": "Em xếp nhiều sách vào đó."
+    }
+   ]
+  },
+  {
+   "a": "kitchen",
+   "clues": [
+    {
+     "en": "It is a room.",
+     "vi": "Đó là một căn phòng."
+    },
+    {
+     "en": "It has pots and pans.",
+     "vi": "Nó có nồi và chảo."
+    },
+    {
+     "en": "People cook food there.",
+     "vi": "Người ta nấu ăn ở đó."
+    }
+   ]
+  },
+  {
+   "a": "bathroom",
+   "clues": [
+    {
+     "en": "It is a room.",
+     "vi": "Đó là một căn phòng."
+    },
+    {
+     "en": "There is water in it.",
+     "vi": "Trong đó có nước."
+    },
+    {
+     "en": "You take a bath there.",
+     "vi": "Em tắm ở đó."
+    }
+   ]
+  },
+  {
+   "a": "diningroom",
+   "clues": [
+    {
+     "en": "It is a room.",
+     "vi": "Đó là một căn phòng."
+    },
+    {
+     "en": "It often has a big table.",
+     "vi": "Nó thường có một cái bàn lớn."
+    },
+    {
+     "en": "It is for eating, not cooking.",
+     "vi": "Nó để ăn, không phải để nấu."
+    }
+   ]
+  },
+  {
+   "a": "village",
+   "clues": [
+    {
+     "en": "People live there.",
+     "vi": "Người ta sống ở đó."
+    },
+    {
+     "en": "It is much smaller than a city.",
+     "vi": "Nó nhỏ hơn thành phố nhiều."
+    },
+    {
+     "en": "It is a small place in the countryside.",
+     "vi": "Đó là một nơi nhỏ ở nông thôn."
+    }
+   ]
+  },
+  {
+   "a": "city",
+   "clues": [
+    {
+     "en": "Many people live there.",
+     "vi": "Nhiều người sống ở đó."
+    },
+    {
+     "en": "It has many busy streets.",
+     "vi": "Nó có nhiều phố đông đúc."
+    },
+    {
+     "en": "It is much bigger than a town.",
+     "vi": "Nó lớn hơn thị trấn nhiều."
+    }
+   ]
+  },
+  {
+   "a": "flat",
+   "clues": [
+    {
+     "en": "It is a home.",
+     "vi": "Đó là một chỗ ở."
+    },
+    {
+     "en": "It is inside a bigger building.",
+     "vi": "Nó ở trong một tòa nhà lớn hơn."
+    },
+    {
+     "en": "Neighbors live next to it, behind walls.",
+     "vi": "Hàng xóm ở ngay bên kia tường."
+    }
+   ]
+  }
+ ],
+ "song": {
+  "mp3": "audio/chant.mp3",
+  "lines": [
+   {
+    "en": "Where do you live? Where do you live?",
+    "vi": "Bạn sống ở đâu? Bạn sống ở đâu?"
+   },
+   {
+    "en": "I live in a flat in a tall tower!",
+    "vi": "Mình sống trong căn hộ ở tòa nhà cao!"
+   },
+   {
+    "en": "What's it like? What's it like?",
+    "vi": "Nơi ấy thế nào? Nơi ấy thế nào?"
+   },
+   {
+    "en": "It's busy, it's busy, every hour!",
+    "vi": "Nhộn nhịp, nhộn nhịp, suốt từng giờ!"
+   }
+  ]
+ },
+ "story": {
+  "title": "The Lamp in the Tower",
+  "titleVi": "Chiếc đèn trong tòa tháp",
+  "start": "a",
+  "pages": {
+   "a": {
+    "img": "🏙️💡",
+    "lines": [
+     {
+      "en": "Mai lives in a tall tower.",
+      "vi": "Mai sống trong một tòa nhà cao."
+     },
+     {
+      "en": "Grandma gives her a little old lamp.",
+      "vi": "Bà tặng bạn một chiếc đèn cũ nhỏ."
+     }
+    ],
+    "q": {
+     "en": "Does it go in the bedroom or kitchen?",
+     "vi": "Đèn sẽ để ở phòng ngủ hay bếp?"
+    },
+    "opts": [
+     {
+      "en": "It goes in the bedroom.",
+      "vi": "Đèn để ở phòng ngủ.",
+      "emoji": "🛏️",
+      "kw": [
+       "bedroom*"
+      ],
+      "to": "b"
+     },
+     {
+      "en": "It goes in the kitchen.",
+      "vi": "Đèn để ở phòng bếp.",
+      "emoji": "🍳",
+      "kw": [
+       "kitchen*"
+      ],
+      "to": "c"
+     }
+    ]
+   },
+   "b": {
+    "img": "🛏️📚",
+    "lines": [
+     {
+      "en": "Mai puts the lamp by her bed.",
+      "vi": "Mai đặt đèn cạnh giường."
+     },
+     {
+      "en": "She has books and crayons there.",
+      "vi": "Ở đó bạn có sách và bút màu."
+     }
+    ],
+    "q": {
+     "en": "Does Mai read or draw?",
+     "vi": "Mai đọc sách hay vẽ tranh?"
+    },
+    "opts": [
+     {
+      "en": "Mai wants to read.",
+      "vi": "Mai muốn đọc sách.",
+      "emoji": "📖",
+      "kw": [
+       "read*"
+      ],
+      "to": "d"
+     },
+     {
+      "en": "Mai wants to draw.",
+      "vi": "Mai muốn vẽ tranh.",
+      "emoji": "🖍️",
+      "kw": [
+       "draw*"
+      ],
+      "to": "e"
+     }
+    ]
+   },
+   "c": {
+    "img": "🍳🥬",
+    "lines": [
+     {
+      "en": "Grandma is making soup in the kitchen.",
+      "vi": "Bà đang nấu canh trong bếp."
+     },
+     {
+      "en": "The lamp shines on some green vegetables.",
+      "vi": "Đèn chiếu lên mớ rau xanh."
+     }
+    ],
+    "q": {
+     "en": "Does Mai wash vegetables or get spoons?",
+     "vi": "Mai rửa rau hay đi lấy thìa?"
+    },
+    "opts": [
+     {
+      "en": "Mai washes the vegetables.",
+      "vi": "Mai rửa rau.",
+      "emoji": "🥬",
+      "kw": [
+       "vegetable*",
+       "wash*"
+      ],
+      "to": "f"
+     },
+     {
+      "en": "Mai gets the spoons.",
+      "vi": "Mai đi lấy thìa.",
+      "emoji": "🥄",
+      "kw": [
+       "spoon*"
+      ],
+      "to": "g"
+     }
+    ]
+   },
+   "d": {
+    "img": "📖👵",
+    "lines": [
+     {
+      "en": "Mai takes a book about a village.",
+      "vi": "Mai lấy một quyển sách về làng quê."
+     },
+     {
+      "en": "Grandma comes and sits beside her.",
+      "vi": "Bà đến ngồi bên cạnh bạn."
+     }
+    ],
+    "q": {
+     "en": "Who reads it, Mai or Grandma?",
+     "vi": "Ai đọc sách, Mai hay bà?"
+    },
+    "opts": [
+     {
+      "en": "Mai reads it.",
+      "vi": "Mai đọc.",
+      "emoji": "👧",
+      "kw": [
+       "mai"
+      ],
+      "to": "h"
+     },
+     {
+      "en": "Grandma reads it.",
+      "vi": "Bà đọc.",
+      "emoji": "👵",
+      "kw": [
+       "grandma"
+      ],
+      "to": "i"
+     }
+    ]
+   },
+   "e": {
+    "img": "🖍️🏙️",
+    "lines": [
+     {
+      "en": "Mai draws their tall tower.",
+      "vi": "Mai vẽ tòa nhà cao của hai bà cháu."
+     },
+     {
+      "en": "She colors one window bright yellow.",
+      "vi": "Bạn tô một ô cửa màu vàng tươi."
+     }
+    ],
+    "end": {
+     "en": "That is the window with the lamp! The end.",
+     "vi": "Đó là ô cửa có chiếc đèn! Hết."
+    }
+   },
+   "f": {
+    "img": "🥬🍲",
+    "lines": [
+     {
+      "en": "Grandma says, \"You are a good helper!\"",
+      "vi": "Bà khen: \"Cháu giúp bà giỏi quá!\""
+     },
+     {
+      "en": "They have a table and a floor mat.",
+      "vi": "Nhà có một cái bàn và một tấm chiếu."
+     }
+    ],
+    "q": {
+     "en": "Do they eat at the table or mat?",
+     "vi": "Hai bà cháu ăn ở bàn hay chiếu?"
+    },
+    "opts": [
+     {
+      "en": "They eat at the table.",
+      "vi": "Hai bà cháu ăn ở bàn.",
+      "emoji": "🪑",
+      "kw": [
+       "table"
+      ],
+      "to": "j"
+     },
+     {
+      "en": "They eat on the mat.",
+      "vi": "Hai bà cháu ăn trên chiếu.",
+      "emoji": "🧺",
+      "kw": [
+       "mat"
+      ],
+      "to": "k"
+     }
+    ]
+   },
+   "g": {
+    "img": "🥄😊",
+    "lines": [
+     {
+      "en": "Mai brings two spoons to Grandma.",
+      "vi": "Mai mang hai cái thìa đến cho bà."
+     },
+     {
+      "en": "They enjoy hot soup by the lamp.",
+      "vi": "Hai bà cháu ăn canh nóng bên đèn."
+     }
+    ],
+    "end": {
+     "en": "It is a cozy evening. The end.",
+     "vi": "Một buổi tối thật ấm cúng. Hết."
+    }
+   },
+   "h": {
+    "img": "👧📖",
+    "lines": [
+     {
+      "en": "Mai reads the story in a soft voice.",
+      "vi": "Mai đọc truyện bằng giọng nhẹ nhàng."
+     },
+     {
+      "en": "Grandma listens and smiles at her.",
+      "vi": "Bà lắng nghe và mỉm cười với bạn."
+     }
+    ],
+    "end": {
+     "en": "The little lamp helps them read. The end.",
+     "vi": "Chiếc đèn nhỏ giúp hai bà cháu đọc. Hết."
+    }
+   },
+   "i": {
+    "img": "👵📖",
+    "lines": [
+     {
+      "en": "Grandma reads about her old village.",
+      "vi": "Bà đọc về ngôi làng xưa của bà."
+     },
+     {
+      "en": "Mai listens until she feels sleepy.",
+      "vi": "Mai nghe cho đến khi buồn ngủ."
+     }
+    ],
+    "end": {
+     "en": "Good night, little lamp! The end.",
+     "vi": "Ngủ ngon nhé, đèn nhỏ! Hết."
+    }
+   },
+   "j": {
+    "img": "🍲🪑",
+    "lines": [
+     {
+      "en": "They sit at the small table.",
+      "vi": "Hai bà cháu ngồi bên bàn nhỏ."
+     },
+     {
+      "en": "The soup is warm and very good.",
+      "vi": "Canh nóng và rất ngon."
+     }
+    ],
+    "end": {
+     "en": "Home feels warm tonight. The end.",
+     "vi": "Tối nay nhà thật ấm áp. Hết."
+    }
+   },
+   "k": {
+    "img": "🍲🏠",
+    "lines": [
+     {
+      "en": "They sit together on the floor mat.",
+      "vi": "Hai bà cháu cùng ngồi trên chiếu."
+     },
+     {
+      "en": "Grandma tells a funny story.",
+      "vi": "Bà kể một câu chuyện vui."
+     }
+    ],
+    "end": {
+     "en": "Mai laughs and laughs. The end.",
+     "vi": "Mai cười mãi không thôi. Hết."
+    }
+   }
+  }
+ },
+ "noFix": [
+  "once"
+ ],
+ "fix": [
+  {
+   "key": "live-in",
+   "re": "\\bi live (?:at|on) a (village|town|city|flat|house|tower)\\b",
+   "to": "i live in a $1",
+   "tip": "Dùng \"in\" với nơi ở: I live in a village."
+  },
+  {
+   "key": "it-is-adj",
+   "re": "\\bit (quiet|busy|beautiful|noisy|clean|big|small)\\b",
+   "to": "it is $1",
+   "tip": "Nói nơi đó thế nào cần có \"is\": It is quiet."
+  }
+ ]
+}

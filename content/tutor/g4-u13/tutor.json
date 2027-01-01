@@ -1,0 +1,1644 @@
+{
+ "id": "g4-u13",
+ "lesson": "g4-u13-appearance",
+ "title": "Appearance",
+ "titleVi": "Ngoại hình",
+ "topic": "describing people",
+ "topicVi": "miêu tả mọi người",
+ "unitActs": [
+  "tall",
+  "short",
+  "young",
+  "old",
+  "strong",
+  "kind",
+  "friendly",
+  "funny",
+  "longhair",
+  "shorthair",
+  "curlyhair",
+  "straighthair",
+  "blackhair",
+  "grayhair",
+  "blondhair",
+  "redhair",
+  "eyes",
+  "nose",
+  "ears",
+  "mouth",
+  "beard",
+  "glasses",
+  "roundface",
+  "bigsmile",
+  "sister",
+  "brother",
+  "grandpa",
+  "grandma",
+  "dad",
+  "mom",
+  "friend",
+  "teacher"
+ ],
+ "acts": [
+  {
+   "id": "tall",
+   "say": "tall",
+   "vi": "cao",
+   "emoji": "🦒",
+   "cat": "adj",
+   "kw": [
+    "tall"
+   ],
+   "c": "Tall people can reach high shelves.",
+   "cVi": "Người cao với được kệ cao.",
+   "q": "Do you like tall trees?",
+   "qVi": "Em có thích cây cao không?",
+   "yes": "Me too! They give nice shade.",
+   "yesVi": "Thầy cũng vậy! Chúng cho bóng mát.",
+   "no": "That is OK. Flowers are nice, too.",
+   "noVi": "Không sao. Hoa cũng đẹp mà.",
+   "what": "having a big height",
+   "whatVi": "có chiều cao lớn"
+  },
+  {
+   "id": "short",
+   "say": "short",
+   "vi": "thấp",
+   "emoji": "📏",
+   "cat": "adj",
+   "kw": [
+    "short"
+   ],
+   "c": "Short or tall, both are fine.",
+   "cVi": "Thấp hay cao đều ổn cả.",
+   "what": "not tall",
+   "whatVi": "không cao"
+  },
+  {
+   "id": "young",
+   "say": "young",
+   "vi": "trẻ",
+   "emoji": "🧒",
+   "cat": "adj",
+   "kw": [
+    "young"
+   ],
+   "c": "Young people like to learn.",
+   "cVi": "Người trẻ thích học hỏi.",
+   "what": "not old",
+   "whatVi": "chưa già"
+  },
+  {
+   "id": "old",
+   "say": "old",
+   "vi": "già, lớn tuổi",
+   "emoji": "🧓",
+   "cat": "adj",
+   "kw": [
+    "old"
+   ],
+   "c": "Old people know many stories.",
+   "cVi": "Người già biết nhiều chuyện.",
+   "q": "Do you like old stories?",
+   "qVi": "Em có thích chuyện ngày xưa không?",
+   "yes": "Me too! Ask a grown-up tonight.",
+   "yesVi": "Thầy cũng vậy! Tối nay hỏi người lớn nhé.",
+   "no": "That is OK. New stories are fun.",
+   "noVi": "Không sao. Truyện mới cũng vui.",
+   "what": "having lived many years",
+   "whatVi": "đã sống nhiều năm"
+  },
+  {
+   "id": "strong",
+   "say": "strong",
+   "vi": "khỏe mạnh",
+   "emoji": "💪",
+   "cat": "adj",
+   "kw": [
+    "strong"
+   ],
+   "c": "Strong people can carry heavy things.",
+   "cVi": "Người khỏe mang được đồ nặng.",
+   "q": "Can you carry your school bag?",
+   "qVi": "Em tự đeo cặp được không?",
+   "yes": "Great! Well done.",
+   "yesVi": "Giỏi! Em làm tốt lắm.",
+   "no": "That is OK. Ask for help.",
+   "noVi": "Không sao. Em nhờ giúp nhé.",
+   "what": "able to lift heavy things",
+   "whatVi": "nâng được đồ nặng"
+  },
+  {
+   "id": "kind",
+   "say": "kind",
+   "vi": "tốt bụng",
+   "emoji": "💖",
+   "cat": "adj",
+   "kw": [
+    "kind"
+   ],
+   "c": "Kind people help others.",
+   "cVi": "Người tốt bụng hay giúp người khác.",
+   "q": "Do you help your friends?",
+   "qVi": "Em có giúp bạn bè không?",
+   "yes": "That is lovely. Thank you!",
+   "yesVi": "Đáng quý lắm. Cảm ơn em!",
+   "no": "You can try one small thing.",
+   "noVi": "Em thử giúp một việc nhỏ nhé.",
+   "what": "nice and helpful to others",
+   "whatVi": "tử tế, hay giúp người"
+  },
+  {
+   "id": "friendly",
+   "say": "friendly",
+   "vi": "thân thiện",
+   "emoji": "🤝",
+   "cat": "adj",
+   "kw": [
+    "friendly"
+   ],
+   "c": "Friendly people say hello first.",
+   "cVi": "Người thân thiện chào hỏi trước.",
+   "q": "Do you like saying hello?",
+   "qVi": "Em có thích chào hỏi không?",
+   "yes": "Good! A hello is a gift.",
+   "yesVi": "Hay! Lời chào như một món quà.",
+   "no": "That is OK. Just smile.",
+   "noVi": "Không sao. Em cười là được.",
+   "what": "nice to new people",
+   "whatVi": "dễ mến với mọi người"
+  },
+  {
+   "id": "funny",
+   "say": "funny",
+   "vi": "vui tính",
+   "emoji": "😄",
+   "cat": "adj",
+   "kw": [
+    "funny"
+   ],
+   "c": "Funny people make us laugh.",
+   "cVi": "Người vui tính làm ta cười.",
+   "q": "Do you like funny stories?",
+   "qVi": "Em có thích chuyện cười không?",
+   "yes": "Me too! Laughing feels good.",
+   "yesVi": "Thầy cũng vậy! Cười thật sảng khoái.",
+   "no": "That is OK. Quiet stories are nice.",
+   "noVi": "Không sao. Truyện nhẹ nhàng cũng hay.",
+   "what": "making people laugh",
+   "whatVi": "làm người khác cười"
+  },
+  {
+   "id": "longhair",
+   "say": "long hair",
+   "vi": "tóc dài",
+   "emoji": "👩",
+   "cat": "hair",
+   "kw": [
+    "long hair"
+   ],
+   "c": "Long hair can be tied up.",
+   "cVi": "Tóc dài có thể buộc lên.",
+   "q": "Can you draw long hair?",
+   "qVi": "Em vẽ được tóc dài không?",
+   "yes": "Nice! Draw long, soft lines.",
+   "yesVi": "Hay! Em vẽ nét dài mềm nhé.",
+   "no": "Just draw lines going down.",
+   "noVi": "Em chỉ cần vẽ nét đi xuống.",
+   "what": "hair that goes down far",
+   "whatVi": "tóc buông dài xuống"
+  },
+  {
+   "id": "shorthair",
+   "say": "short hair",
+   "vi": "tóc ngắn",
+   "emoji": "👦",
+   "cat": "hair",
+   "kw": [
+    "short hair"
+   ],
+   "c": "Short hair dries very fast.",
+   "cVi": "Tóc ngắn khô rất nhanh.",
+   "what": "hair that is not long",
+   "whatVi": "tóc không dài"
+  },
+  {
+   "id": "curlyhair",
+   "say": "curly hair",
+   "vi": "tóc xoăn",
+   "emoji": "➰",
+   "cat": "hair",
+   "kw": [
+    "curly hair"
+   ],
+   "c": "Curly hair goes round and round.",
+   "cVi": "Tóc xoăn uốn thành vòng.",
+   "q": "Can you draw curly lines?",
+   "qVi": "Em vẽ được nét xoăn không?",
+   "yes": "Great! Make many little circles.",
+   "yesVi": "Giỏi! Em vẽ nhiều vòng tròn nhỏ nhé.",
+   "no": "Try one circle, then another.",
+   "noVi": "Em thử vẽ từng vòng tròn nhé.",
+   "what": "hair with many curls",
+   "whatVi": "tóc có nhiều lọn"
+  },
+  {
+   "id": "straighthair",
+   "say": "straight hair",
+   "vi": "tóc thẳng",
+   "emoji": "〰️",
+   "cat": "hair",
+   "kw": [
+    "straight hair"
+   ],
+   "c": "Straight hair falls down flat.",
+   "cVi": "Tóc thẳng buông xuống suôn mượt.",
+   "what": "hair with no curls",
+   "whatVi": "tóc không xoăn"
+  },
+  {
+   "id": "blackhair",
+   "say": "black hair",
+   "vi": "tóc đen",
+   "emoji": "🐈‍⬛",
+   "cat": "hair",
+   "kw": [
+    "black hair"
+   ],
+   "c": "Black hair can shine in sunlight.",
+   "cVi": "Tóc đen có thể óng dưới nắng.",
+   "what": "hair as dark as night",
+   "whatVi": "tóc màu đen"
+  },
+  {
+   "id": "grayhair",
+   "say": "gray hair",
+   "vi": "tóc bạc",
+   "emoji": "👵",
+   "cat": "hair",
+   "kw": [
+    "gray hair",
+    "grey hair",
+    "white hair"
+   ],
+   "c": "Many grandparents have gray hair.",
+   "cVi": "Nhiều ông bà có tóc bạc.",
+   "what": "silver colored hair",
+   "whatVi": "tóc màu bạc"
+  },
+  {
+   "id": "blondhair",
+   "say": "blond hair",
+   "vi": "tóc vàng",
+   "emoji": "👱",
+   "cat": "hair",
+   "kw": [
+    "blond hair",
+    "blonde hair"
+   ],
+   "c": "Blond hair is a light color.",
+   "cVi": "Tóc vàng là màu tóc sáng.",
+   "what": "yellow colored hair",
+   "whatVi": "tóc màu vàng"
+  },
+  {
+   "id": "redhair",
+   "say": "red hair",
+   "vi": "tóc đỏ",
+   "emoji": "👩‍🦰",
+   "cat": "hair",
+   "kw": [
+    "red hair"
+   ],
+   "c": "Red hair is easy to see.",
+   "cVi": "Tóc đỏ rất dễ nhận ra.",
+   "what": "hair with a red color",
+   "whatVi": "tóc có màu đỏ"
+  },
+  {
+   "id": "eyes",
+   "say": "eyes",
+   "vi": "đôi mắt",
+   "emoji": "👀",
+   "cat": "face",
+   "kw": [
+    "eyes",
+    "eye"
+   ],
+   "c": "We see with our eyes.",
+   "cVi": "Ta nhìn bằng đôi mắt.",
+   "q": "Can you close your eyes?",
+   "qVi": "Em nhắm mắt được không?",
+   "yes": "Good! Now open them again.",
+   "yesVi": "Tốt! Giờ em mở ra nhé.",
+   "no": "That is OK. Just blink.",
+   "noVi": "Không sao. Em chớp mắt thôi.",
+   "what": "the parts you see with",
+   "whatVi": "bộ phận để nhìn"
+  },
+  {
+   "id": "nose",
+   "say": "a nose",
+   "vi": "một cái mũi",
+   "emoji": "👃",
+   "cat": "face",
+   "kw": [
+    "nose",
+    "noses"
+   ],
+   "c": "We smell with our noses.",
+   "cVi": "Ta ngửi bằng mũi.",
+   "q": "Can you touch your nose?",
+   "qVi": "Em chạm vào mũi được không?",
+   "yes": "Well done! Beep, beep!",
+   "yesVi": "Giỏi lắm! Bíp bíp!",
+   "no": "That is OK. Point to it.",
+   "noVi": "Không sao. Em chỉ vào mũi nhé.",
+   "what": "the part you smell with",
+   "whatVi": "bộ phận để ngửi"
+  },
+  {
+   "id": "ears",
+   "say": "ears",
+   "vi": "đôi tai",
+   "emoji": "👂",
+   "cat": "face",
+   "kw": [
+    "ears",
+    "ear"
+   ],
+   "c": "We hear with our ears.",
+   "cVi": "Ta nghe bằng đôi tai.",
+   "q": "Can you hear any sound now?",
+   "qVi": "Giờ em nghe thấy tiếng gì không?",
+   "yes": "Good ears! Listening helps you learn.",
+   "yesVi": "Tai thính đó! Lắng nghe giúp em học.",
+   "no": "That is OK. It is quiet.",
+   "noVi": "Không sao. Yên tĩnh mà.",
+   "what": "the parts you hear with",
+   "whatVi": "bộ phận để nghe"
+  },
+  {
+   "id": "mouth",
+   "say": "a mouth",
+   "vi": "một cái miệng",
+   "emoji": "👄",
+   "cat": "face",
+   "kw": [
+    "mouth",
+    "mouths"
+   ],
+   "c": "We talk with our mouths.",
+   "cVi": "Ta nói bằng miệng.",
+   "q": "Can you open your mouth wide?",
+   "qVi": "Em há miệng to được không?",
+   "yes": "Wow! Now say \"Ah!\"",
+   "yesVi": "Ồ! Giờ em nói \"A!\" nhé.",
+   "no": "That is OK. Just smile.",
+   "noVi": "Không sao. Em cười thôi.",
+   "what": "the part you talk with",
+   "whatVi": "bộ phận để nói"
+  },
+  {
+   "id": "beard",
+   "say": "a beard",
+   "vi": "một bộ râu",
+   "emoji": "🧔",
+   "cat": "face",
+   "kw": [
+    "beard*"
+   ],
+   "c": "A beard is hair on the chin.",
+   "cVi": "Râu là lông mọc ở cằm.",
+   "q": "Can you draw a beard?",
+   "qVi": "Em vẽ được bộ râu không?",
+   "yes": "Great! Make it long and funny.",
+   "yesVi": "Hay quá! Em vẽ râu dài thật ngộ.",
+   "no": "Draw a few small lines.",
+   "noVi": "Em vẽ vài nét nhỏ nhé.",
+   "what": "hair on the chin",
+   "whatVi": "lông mọc ở cằm"
+  },
+  {
+   "id": "glasses",
+   "say": "glasses",
+   "vi": "cái kính",
+   "emoji": "👓",
+   "cat": "face",
+   "kw": [
+    "glasses"
+   ],
+   "c": "Glasses help many people see.",
+   "cVi": "Kính giúp nhiều người nhìn rõ.",
+   "what": "two lenses you wear to see",
+   "whatVi": "hai mắt kính đeo để nhìn"
+  },
+  {
+   "id": "roundface",
+   "say": "a round face",
+   "vi": "một khuôn mặt tròn",
+   "emoji": "🌝",
+   "cat": "face",
+   "kw": [
+    "round face"
+   ],
+   "c": "A round face is like circles.",
+   "cVi": "Mặt tròn giống hình tròn.",
+   "what": "a face like a circle",
+   "whatVi": "khuôn mặt giống hình tròn"
+  },
+  {
+   "id": "bigsmile",
+   "say": "a big smile",
+   "vi": "một nụ cười tươi",
+   "emoji": "😁",
+   "cat": "face",
+   "kw": [
+    "big smile"
+   ],
+   "c": "A big smile makes others happy.",
+   "cVi": "Nụ cười tươi làm người khác vui.",
+   "q": "Do you smile in the morning?",
+   "qVi": "Buổi sáng em có cười không?",
+   "yes": "What a bright way to start!",
+   "yesVi": "Ngày mới bắt đầu thật tươi!",
+   "no": "Try one smile now. There!",
+   "noVi": "Giờ em thử cười một cái nhé!",
+   "what": "a very happy look",
+   "whatVi": "vẻ mặt rất vui"
+  },
+  {
+   "id": "sister",
+   "say": "my sister",
+   "vi": "chị hoặc em gái",
+   "emoji": "👧",
+   "cat": "fam",
+   "kw": [
+    "sister",
+    "sisters"
+   ],
+   "c": "A sister can be a friend.",
+   "cVi": "Chị em gái có thể là bạn thân.",
+   "what": "a girl with the same parents",
+   "whatVi": "người con gái cùng bố mẹ"
+  },
+  {
+   "id": "brother",
+   "say": "my brother",
+   "vi": "anh hoặc em trai",
+   "emoji": "👦",
+   "cat": "fam",
+   "kw": [
+    "brother",
+    "brothers"
+   ],
+   "c": "A brother can be a friend.",
+   "cVi": "Anh em trai có thể là bạn thân.",
+   "what": "a boy with the same parents",
+   "whatVi": "người con trai cùng bố mẹ"
+  },
+  {
+   "id": "grandpa",
+   "say": "my grandpa",
+   "vi": "ông",
+   "emoji": "👴",
+   "cat": "fam",
+   "kw": [
+    "grandpa*",
+    "grandfather*"
+   ],
+   "c": "Grandpas often know many things.",
+   "cVi": "Ông thường biết rất nhiều điều.",
+   "what": "the father of a parent",
+   "whatVi": "bố của bố mẹ"
+  },
+  {
+   "id": "grandma",
+   "say": "my grandma",
+   "vi": "bà",
+   "emoji": "👵",
+   "cat": "fam",
+   "kw": [
+    "grandma*",
+    "grandmother*",
+    "granny"
+   ],
+   "c": "Grandmas often tell good stories.",
+   "cVi": "Bà thường kể chuyện hay.",
+   "what": "the mother of a parent",
+   "whatVi": "mẹ của bố mẹ"
+  },
+  {
+   "id": "dad",
+   "say": "my dad",
+   "vi": "bố",
+   "emoji": "👨",
+   "cat": "fam",
+   "kw": [
+    "dad",
+    "father",
+    "daddy"
+   ],
+   "c": "Dads can be strong and gentle.",
+   "cVi": "Bố có thể mạnh mẽ và dịu dàng.",
+   "what": "a father",
+   "whatVi": "người cha"
+  },
+  {
+   "id": "mom",
+   "say": "my mom",
+   "vi": "mẹ",
+   "emoji": "👩",
+   "cat": "fam",
+   "kw": [
+    "mom",
+    "mum",
+    "mother",
+    "mommy"
+   ],
+   "c": "Moms can be strong and gentle.",
+   "cVi": "Mẹ có thể mạnh mẽ và dịu dàng.",
+   "what": "a mother",
+   "whatVi": "người mẹ"
+  },
+  {
+   "id": "friend",
+   "say": "my friend",
+   "vi": "bạn của em",
+   "emoji": "🧑‍🤝‍🧑",
+   "cat": "fam",
+   "kw": [
+    "friend"
+   ],
+   "c": "Good friends help each other.",
+   "cVi": "Bạn tốt giúp đỡ lẫn nhau.",
+   "what": "someone you like to be with",
+   "whatVi": "người em thích chơi cùng"
+  },
+  {
+   "id": "teacher",
+   "say": "my teacher",
+   "vi": "thầy cô giáo",
+   "emoji": "🧑‍🏫",
+   "cat": "fam",
+   "kw": [
+    "teacher*"
+   ],
+   "c": "Teachers help children learn.",
+   "cVi": "Thầy cô giúp trẻ học tập.",
+   "what": "a person who teaches you",
+   "whatVi": "người dạy em"
+  }
+ ],
+ "cats": {},
+ "beats": [
+  {
+   "id": "who",
+   "q": [
+    {
+     "en": "Who do you want to talk about?",
+     "vi": "Em muốn kể về ai?"
+    },
+    {
+     "en": "Choose one person. Who is it?",
+     "vi": "Em chọn một người nhé. Ai vậy?"
+    }
+   ],
+   "hint": "I want to talk about ___.",
+   "cat": "fam",
+   "say": "I want to talk about {a}.",
+   "open": [
+    "i want",
+    "it is",
+    "this is",
+    "about"
+   ],
+   "any": {
+    "en": "Thank you for telling me!",
+    "vi": "Cảm ơn em đã kể cho thầy!"
+   }
+  },
+  {
+   "id": "look",
+   "q": [
+    {
+     "en": "Think of someone. What do they look like?",
+     "vi": "Nghĩ về một người. Người đó trông thế nào?"
+    },
+    {
+     "en": "Picture a person. How do they look?",
+     "vi": "Hình dung một người. Trông họ ra sao?"
+    }
+   ],
+   "hint": "He or she is ___.",
+   "cat": "adj",
+   "say": "He or she is {a}.",
+   "you": {
+    "en": "Someone you know is {a}.",
+    "vi": "người em quen {a}."
+   },
+   "open": [
+    "he is",
+    "she is",
+    "they are"
+   ],
+   "any": {
+    "en": "I see. Thank you.",
+    "vi": "Thầy hiểu rồi. Cảm ơn em."
+   }
+  },
+  {
+   "id": "hair",
+   "q": [
+    {
+     "en": "Think of someone. Tell me their hair.",
+     "vi": "Nghĩ về một người. Tả tóc người đó."
+    },
+    {
+     "en": "Picture a person. What hair is it?",
+     "vi": "Hình dung một người. Tóc ra sao?"
+    }
+   ],
+   "hint": "He or she has ___.",
+   "cat": "hair",
+   "say": "He or she has {a}.",
+   "you": {
+    "en": "Someone you know has {a}.",
+    "vi": "người em quen có {a}."
+   },
+   "open": [
+    "he has",
+    "she has",
+    "they have"
+   ],
+   "any": {
+    "en": "Thank you. All hair is nice.",
+    "vi": "Cảm ơn em. Tóc nào cũng đẹp."
+   }
+  },
+  {
+   "id": "glasses",
+   "q": [
+    {
+     "en": "Does someone you know wear glasses?",
+     "vi": "Em có quen ai đeo kính không?"
+    },
+    {
+     "en": "Think of your family. Any glasses?",
+     "vi": "Nghĩ về gia đình. Có ai đeo kính?"
+    }
+   ],
+   "hint": "Yes, they do. / No, they do not.",
+   "opts": [
+    {
+     "en": "Yes, they do.",
+     "vi": "Có ạ.",
+     "emoji": "👓",
+     "kw": [
+      "yes"
+     ],
+     "r": {
+      "en": "Glasses help them see clearly.",
+      "vi": "Kính giúp họ nhìn rõ."
+     }
+    },
+    {
+     "en": "No, they do not.",
+     "vi": "Không ạ.",
+     "emoji": "🙂",
+     "kw": [
+      "no"
+     ],
+     "r": {
+      "en": "OK. Not everyone needs glasses.",
+      "vi": "Được. Không phải ai cũng cần kính."
+     }
+    }
+   ],
+   "open": [
+    "he",
+    "she",
+    "they",
+    "i"
+   ],
+   "any": {
+    "en": "I see. Thank you.",
+    "vi": "Thầy hiểu rồi. Cảm ơn em."
+   }
+  },
+  {
+   "id": "nice",
+   "q": [
+    {
+     "en": "What makes your favorite person nice?",
+     "vi": "Điều gì khiến người em quý thật dễ mến?"
+    },
+    {
+     "en": "Think of a nice person. Why nice?",
+     "vi": "Nghĩ về một người dễ mến. Vì sao?"
+    }
+   ],
+   "hint": "They are ___. / They help me.",
+   "opts": [
+    {
+     "en": "They are kind.",
+     "vi": "Người đó tốt bụng.",
+     "emoji": "💖",
+     "kw": [
+      "kind"
+     ],
+     "r": {
+      "en": "Kindness is a beautiful thing.",
+      "vi": "Lòng tốt là điều thật đẹp."
+     }
+    },
+    {
+     "en": "They are funny.",
+     "vi": "Người đó vui tính.",
+     "emoji": "😄",
+     "kw": [
+      "funny"
+     ],
+     "r": {
+      "en": "Laughing together is so good.",
+      "vi": "Cùng nhau cười thật vui."
+     }
+    },
+    {
+     "en": "They help me.",
+     "vi": "Người đó giúp em.",
+     "emoji": "🤝",
+     "kw": [
+      "help*"
+     ],
+     "r": {
+      "en": "Good helpers are a gift.",
+      "vi": "Người hay giúp đỡ thật quý."
+     }
+    },
+    {
+     "en": "They smile a lot.",
+     "vi": "Người đó hay cười.",
+     "emoji": "😊",
+     "kw": [
+      "smile*"
+     ],
+     "r": {
+      "en": "Smiles make the day bright.",
+      "vi": "Nụ cười làm ngày tươi sáng."
+     }
+    }
+   ],
+   "open": [
+    "they",
+    "he",
+    "she",
+    "because"
+   ],
+   "any": {
+    "en": "Thank you. That person sounds nice.",
+    "vi": "Cảm ơn em. Người ấy nghe dễ mến."
+   }
+  },
+  {
+   "id": "clown",
+   "q": [
+    {
+     "en": "A clown comes. What does he have?",
+     "vi": "Một chú hề đến. Chú có gì?"
+    },
+    {
+     "en": "Imagine a clown. What does he have?",
+     "vi": "Tưởng tượng chú hề. Chú có gì?"
+    }
+   ],
+   "hint": "He has ___.",
+   "opts": [
+    {
+     "en": "He has a big nose.",
+     "vi": "Chú có cái mũi to.",
+     "emoji": "🔴",
+     "kw": [
+      "nose"
+     ],
+     "r": {
+      "en": "Ha ha! A big red nose!",
+      "vi": "Ha ha! Cái mũi đỏ to đùng!"
+     }
+    },
+    {
+     "en": "He has a big smile.",
+     "vi": "Chú có nụ cười tươi.",
+     "emoji": "😁",
+     "kw": [
+      "smile"
+     ],
+     "r": {
+      "en": "What a happy clown!",
+      "vi": "Chú hề vui quá!"
+     }
+    },
+    {
+     "en": "He has red hair.",
+     "vi": "Chú có tóc đỏ.",
+     "emoji": "👩‍🦰",
+     "kw": [
+      "red"
+     ],
+     "r": {
+      "en": "Wow! Bright red hair!",
+      "vi": "Ồ! Tóc đỏ rực luôn!"
+     }
+    },
+    {
+     "en": "He has big shoes.",
+     "vi": "Chú có đôi giày to.",
+     "emoji": "👞",
+     "kw": [
+      "shoe*"
+     ],
+     "r": {
+      "en": "Flap, flap! Funny big shoes!",
+      "vi": "Lạch bạch! Giày to ngộ quá!"
+     }
+    }
+   ],
+   "open": [
+    "he has",
+    "he is",
+    "a"
+   ],
+   "any": {
+    "en": "What a fun clown! Thank you.",
+    "vi": "Chú hề vui ghê! Cảm ơn em."
+   }
+  },
+  {
+   "id": "do",
+   "q": [
+    {
+     "en": "What do you do with someone nice?",
+     "vi": "Em hay làm gì cùng người dễ mến?"
+    },
+    {
+     "en": "You meet your nice person. Then what?",
+     "vi": "Em gặp người ấy. Rồi làm gì?"
+    }
+   ],
+   "hint": "We ___.",
+   "opts": [
+    {
+     "en": "We play.",
+     "vi": "Chúng em chơi.",
+     "emoji": "⚽",
+     "kw": [
+      "play*"
+     ],
+     "r": {
+      "en": "Playing together is great fun.",
+      "vi": "Chơi cùng nhau vui lắm."
+     }
+    },
+    {
+     "en": "We talk.",
+     "vi": "Chúng em trò chuyện.",
+     "emoji": "💬",
+     "kw": [
+      "talk*",
+      "chat*"
+     ],
+     "r": {
+      "en": "A good talk feels warm.",
+      "vi": "Trò chuyện thật ấm lòng."
+     }
+    },
+    {
+     "en": "We cook.",
+     "vi": "Chúng em nấu ăn.",
+     "emoji": "🍳",
+     "kw": [
+      "cook*"
+     ],
+     "r": {
+      "en": "Yum! Let adults use the stove.",
+      "vi": "Ngon! Bếp lửa để người lớn dùng."
+     }
+    },
+    {
+     "en": "We read.",
+     "vi": "Chúng em đọc sách.",
+     "emoji": "📖",
+     "kw": [
+      "read*"
+     ],
+     "r": {
+      "en": "Reading together is lovely.",
+      "vi": "Cùng đọc sách thật thích."
+     }
+    }
+   ],
+   "open": [
+    "we",
+    "i"
+   ],
+   "any": {
+    "en": "Thank you. That sounds nice.",
+    "vi": "Cảm ơn em. Nghe hay đấy."
+   }
+  },
+  {
+   "id": "tell",
+   "q": [
+    {
+     "en": "Tell me about one person you like.",
+     "vi": "Kể thầy nghe một người em quý."
+    },
+    {
+     "en": "Say two things about a person.",
+     "vi": "Nói hai điều về một người."
+    }
+   ],
+   "hint": "I like ___. They are kind.",
+   "cat": "fam",
+   "say": "I like {a}. They are kind.",
+   "open": [
+    "i like",
+    "i love",
+    "he is",
+    "she is",
+    "they are",
+    "he has",
+    "she has"
+   ],
+   "any": {
+    "en": "Thank you! That was good talking.",
+    "vi": "Cảm ơn em! Em nói hay lắm."
+   }
+  }
+ ],
+ "askme": [
+  "What do you look like?",
+  "Do you wear glasses?",
+  "Are you tall?",
+  "Are you old?",
+  "Do you have a beard?"
+ ],
+ "faq": [
+  {
+   "q": [
+    "how are you",
+    "how are you today",
+    "are you ok"
+   ],
+   "a": "I am great, thank you! I am happy to talk with you.|Thầy khỏe, cảm ơn em! Thầy vui vì được nói chuyện với em."
+  },
+  {
+   "q": [
+    "what is your name",
+    "who are you"
+   ],
+   "a": "I am Mr. Mia, your English teacher in this app.|Thầy là thầy Mía, thầy dạy tiếng Anh trong app này."
+  },
+  {
+   "q": [
+    "how old are you"
+   ],
+   "a": "I am as old as this app. Ha ha!|Thầy bằng tuổi app này. Ha ha!"
+  },
+  {
+   "q": [
+    "are you a robot",
+    "are you real",
+    "are you a real person",
+    "are you human"
+   ],
+   "a": "I am not a real person. I am a teacher inside this app.|Thầy không phải người thật. Thầy là thầy giáo ở trong app này."
+  },
+  {
+   "q": [
+    "do you like me",
+    "do you love me"
+   ],
+   "a": "I like talking with you. You try hard!|Thầy thích nói chuyện với em. Em rất cố gắng!"
+  },
+  {
+   "q": [
+    "when is your birthday"
+   ],
+   "a": "My birthday is the first day we talk. Today is a good day!|Sinh nhật thầy là ngày đầu tiên mình nói chuyện. Hôm nay cũng là ngày vui!"
+  },
+  {
+   "q": [
+    "can you see me",
+    "do you see me"
+   ],
+   "a": "No, I cannot see you. I only hear your words.|Không, thầy không nhìn thấy em. Thầy chỉ nghe lời em nói."
+  },
+  {
+   "q": [
+    "where are you",
+    "where do you live"
+   ],
+   "a": "I live inside this app. It is a small home!|Thầy sống trong app này. Ngôi nhà nhỏ xíu!"
+  },
+  {
+   "q": [
+    "what do you like",
+    "what do you like doing"
+   ],
+   "a": "I like good questions, like yours!|Thầy thích những câu hỏi hay, như câu của em!"
+  },
+  {
+   "q": [
+    "what do you look like"
+   ],
+   "a": "I look like a friendly app teacher.|Thầy trông như một thầy giáo trong app."
+  },
+  {
+   "q": [
+    "do you wear glasses"
+   ],
+   "a": "No. I do not need glasses.|Không. Thầy không cần kính."
+  },
+  {
+   "q": [
+    "are you tall",
+    "are you short"
+   ],
+   "a": "I am as tall as your screen!|Thầy cao bằng màn hình của em!"
+  },
+  {
+   "q": [
+    "are you old",
+    "are you young"
+   ],
+   "a": "I am a very young app teacher.|Thầy là thầy app còn rất trẻ."
+  },
+  {
+   "q": [
+    "do you have a beard"
+   ],
+   "a": "No beard. I only have words!|Không râu. Thầy chỉ có lời nói!"
+  },
+  {
+   "q": [
+    "do you have hair",
+    "what hair do you have"
+   ],
+   "a": "I have no real hair.|Thầy không có tóc thật."
+  },
+  {
+   "q": [
+    "do you like my hair",
+    "do i look good"
+   ],
+   "a": "I cannot see you. All hair is lovely.|Thầy không thấy em. Tóc nào cũng đẹp."
+  }
+ ],
+ "riddleText": {
+  "ask": {
+   "en": "Listen and guess the word!",
+   "vi": "Nghe rồi đoán từ nhé!"
+  },
+  "chip": "The word is \"{a}\".",
+  "hint": "The word is \"___\"."
+ },
+ "riddles": [
+  {
+   "a": "eyes",
+   "clues": [
+    {
+     "en": "You have two of them.",
+     "vi": "Em có hai cái."
+    },
+    {
+     "en": "They are on your face.",
+     "vi": "Chúng ở trên mặt em."
+    },
+    {
+     "en": "You see with them.",
+     "vi": "Em nhìn bằng chúng."
+    }
+   ]
+  },
+  {
+   "a": "ears",
+   "clues": [
+    {
+     "en": "You have two of them.",
+     "vi": "Em có hai cái."
+    },
+    {
+     "en": "They are on your head.",
+     "vi": "Chúng ở trên đầu em."
+    },
+    {
+     "en": "You hear with them.",
+     "vi": "Em nghe bằng chúng."
+    }
+   ]
+  },
+  {
+   "a": "nose",
+   "clues": [
+    {
+     "en": "It is on your face.",
+     "vi": "Nó ở trên mặt em."
+    },
+    {
+     "en": "It is in the middle.",
+     "vi": "Nó ở chính giữa."
+    },
+    {
+     "en": "You smell flowers with it.",
+     "vi": "Em ngửi hoa bằng nó."
+    }
+   ]
+  },
+  {
+   "a": "mouth",
+   "clues": [
+    {
+     "en": "It is on your face.",
+     "vi": "Nó ở trên mặt em."
+    },
+    {
+     "en": "It can open and close.",
+     "vi": "Nó mở ra và khép lại."
+    },
+    {
+     "en": "You eat and talk with it.",
+     "vi": "Em ăn và nói bằng nó."
+    }
+   ]
+  },
+  {
+   "a": "beard",
+   "clues": [
+    {
+     "en": "Some men have it.",
+     "vi": "Một số người đàn ông có nó."
+    },
+    {
+     "en": "It is made of hair.",
+     "vi": "Nó là lông, râu."
+    },
+    {
+     "en": "It grows on the chin.",
+     "vi": "Nó mọc ở cằm."
+    }
+   ]
+  },
+  {
+   "a": "glasses",
+   "clues": [
+    {
+     "en": "Some people wear them.",
+     "vi": "Một số người đeo chúng."
+    },
+    {
+     "en": "They sit on the nose.",
+     "vi": "Chúng nằm trên mũi."
+    },
+    {
+     "en": "They help people see better.",
+     "vi": "Chúng giúp người ta nhìn rõ hơn."
+    }
+   ]
+  },
+  {
+   "a": "curlyhair",
+   "clues": [
+    {
+     "en": "It grows on your head.",
+     "vi": "Nó mọc trên đầu."
+    },
+    {
+     "en": "It is not straight.",
+     "vi": "Nó không thẳng."
+    },
+    {
+     "en": "It goes round like little rings.",
+     "vi": "Nó uốn tròn như những vòng nhỏ."
+    }
+   ]
+  },
+  {
+   "a": "longhair",
+   "clues": [
+    {
+     "en": "It grows on your head.",
+     "vi": "Nó mọc trên đầu."
+    },
+    {
+     "en": "You can tie it up.",
+     "vi": "Em có thể buộc nó lên."
+    },
+    {
+     "en": "It goes down past your shoulders.",
+     "vi": "Nó dài quá vai."
+    }
+   ]
+  },
+  {
+   "a": "grayhair",
+   "clues": [
+    {
+     "en": "It grows on your head.",
+     "vi": "Nó mọc trên đầu."
+    },
+    {
+     "en": "Many grandparents have it.",
+     "vi": "Nhiều ông bà có nó."
+    },
+    {
+     "en": "It looks a bit like silver.",
+     "vi": "Nó hơi giống màu bạc."
+    }
+   ]
+  },
+  {
+   "a": "tall",
+   "clues": [
+    {
+     "en": "It is a word about people.",
+     "vi": "Đó là từ tả người."
+    },
+    {
+     "en": "Giraffes are like this.",
+     "vi": "Hươu cao cổ cũng thế."
+    },
+    {
+     "en": "It is the opposite of \"short\".",
+     "vi": "Nó trái nghĩa với \"thấp\"."
+    }
+   ]
+  },
+  {
+   "a": "young",
+   "clues": [
+    {
+     "en": "It is about age.",
+     "vi": "Đó là từ nói về tuổi."
+    },
+    {
+     "en": "Little babies are like this.",
+     "vi": "Em bé nhỏ cũng thế."
+    },
+    {
+     "en": "It is the opposite of \"old\".",
+     "vi": "Nó trái nghĩa với \"già\"."
+    }
+   ]
+  },
+  {
+   "a": "bigsmile",
+   "clues": [
+    {
+     "en": "You can give it to friends.",
+     "vi": "Em có thể tặng nó cho bạn."
+    },
+    {
+     "en": "It shows you are happy.",
+     "vi": "Nó cho thấy em đang vui."
+    },
+    {
+     "en": "Your lips go up, very wide.",
+     "vi": "Môi em cong lên, rất rộng."
+    }
+   ]
+  }
+ ],
+ "song": {
+  "mp3": "audio/chant.mp3",
+  "lines": [
+   {
+    "en": "What does she look like? Tell me, tell me!",
+    "vi": "Cô ấy trông thế nào? Kể mình nghe đi!"
+   },
+   {
+    "en": "She's tall and slim, can't you see?",
+    "vi": "Cô ấy cao và mảnh khảnh, bạn thấy không nè?"
+   },
+   {
+    "en": "What does he look like? Tell me too!",
+    "vi": "Cậu ấy trông thế nào? Kể mình nghe nữa!"
+   },
+   {
+    "en": "He's short and young, just like you!",
+    "vi": "Cậu ấy thấp và trẻ, giống y như bạn!"
+   }
+  ]
+ },
+ "story": {
+  "title": "Who Has the Blue Hat?",
+  "titleVi": "Chiếc mũ xanh ở đâu?",
+  "start": "a",
+  "pages": {
+   "a": {
+    "img": "🎪🧢",
+    "lines": [
+     {
+      "en": "It is Fun Day. Mr. Son lost something.",
+      "vi": "Hôm nay là ngày hội. Thầy Sơn mất đồ."
+     },
+     {
+      "en": "Nhi helps find his blue hat.",
+      "vi": "Nhi giúp tìm chiếc mũ xanh của thầy."
+     }
+    ],
+    "q": {
+     "en": "Does Nhi ask a girl or boy?",
+     "vi": "Nhi hỏi một bạn gái hay bạn trai?"
+    },
+    "opts": [
+     {
+      "en": "Nhi asks a girl.",
+      "vi": "Nhi hỏi một bạn gái.",
+      "emoji": "👧",
+      "kw": [
+       "girl"
+      ],
+      "to": "b"
+     },
+     {
+      "en": "Nhi asks a boy.",
+      "vi": "Nhi hỏi một bạn trai.",
+      "emoji": "👦",
+      "kw": [
+       "boy"
+      ],
+      "to": "c"
+     }
+    ]
+   },
+   "b": {
+    "img": "👧👓",
+    "lines": [
+     {
+      "en": "The girl is tall with long hair.",
+      "vi": "Bạn gái ấy cao, tóc dài."
+     },
+     {
+      "en": "\"A woman with glasses has a hat.\"",
+      "vi": "Bạn nói: \"Một cô đeo kính cầm mũ.\""
+     }
+    ],
+    "q": {
+     "en": "Does Nhi check the library or garden?",
+     "vi": "Nhi tìm ở thư viện hay vườn?"
+    },
+    "opts": [
+     {
+      "en": "Nhi checks the library.",
+      "vi": "Nhi tìm ở thư viện.",
+      "emoji": "📚",
+      "kw": [
+       "library"
+      ],
+      "to": "d"
+     },
+     {
+      "en": "Nhi checks the garden.",
+      "vi": "Nhi tìm ở vườn.",
+      "emoji": "🌷",
+      "kw": [
+       "garden"
+      ],
+      "to": "e"
+     }
+    ]
+   },
+   "c": {
+    "img": "👦🧔",
+    "lines": [
+     {
+      "en": "The boy is short with curly hair.",
+      "vi": "Bạn trai ấy thấp, tóc xoăn."
+     },
+     {
+      "en": "\"A man with a beard has a hat.\"",
+      "vi": "Bạn nói: \"Một chú có râu đội mũ.\""
+     }
+    ],
+    "q": {
+     "en": "Music room or playground: where is he?",
+     "vi": "Phòng nhạc hay sân chơi: chú ở đâu?"
+    },
+    "opts": [
+     {
+      "en": "He is in the music room.",
+      "vi": "Chú ở phòng nhạc.",
+      "emoji": "🎵",
+      "kw": [
+       "music"
+      ],
+      "to": "f"
+     },
+     {
+      "en": "He is at the playground.",
+      "vi": "Chú ở sân chơi.",
+      "emoji": "🛝",
+      "kw": [
+       "playground"
+      ],
+      "to": "g"
+     }
+    ]
+   },
+   "d": {
+    "img": "📚👵",
+    "lines": [
+     {
+      "en": "A woman with glasses is reading.",
+      "vi": "Một cô đeo kính đang đọc sách."
+     },
+     {
+      "en": "A blue hat is on her table.",
+      "vi": "Trên bàn cô có một chiếc mũ xanh."
+     }
+    ],
+    "q": {
+     "en": "Does Nhi ask her or call Mr. Son?",
+     "vi": "Nhi hỏi cô hay gọi thầy Sơn?"
+    },
+    "opts": [
+     {
+      "en": "Nhi asks her.",
+      "vi": "Nhi hỏi cô.",
+      "emoji": "❓",
+      "kw": [
+       "ask*"
+      ],
+      "to": "h"
+     },
+     {
+      "en": "Nhi calls Mr. Son.",
+      "vi": "Nhi gọi thầy Sơn.",
+      "emoji": "📣",
+      "kw": [
+       "call*"
+      ],
+      "to": "i"
+     }
+    ]
+   },
+   "e": {
+    "img": "🌷⭐",
+    "lines": [
+     {
+      "en": "A woman with glasses waters the flowers.",
+      "vi": "Một cô đeo kính đang tưới hoa."
+     },
+     {
+      "en": "Her blue hat has a yellow star.",
+      "vi": "Mũ xanh của cô có ngôi sao vàng."
+     }
+    ],
+    "end": {
+     "en": "His hat is in her bag! The end.",
+     "vi": "Mũ của thầy ở trong túi cô! Hết."
+    }
+   },
+   "f": {
+    "img": "🎵🧔",
+    "lines": [
+     {
+      "en": "Mr. Binh has a beard and a hat.",
+      "vi": "Chú Bình có râu và đội mũ."
+     },
+     {
+      "en": "Nhi tells him about the lost hat.",
+      "vi": "Nhi kể chú nghe chuyện mất mũ."
+     }
+    ],
+    "q": {
+     "en": "Does he check the hat or sing?",
+     "vi": "Chú xem lại mũ hay hát?"
+    },
+    "opts": [
+     {
+      "en": "He checks the hat.",
+      "vi": "Chú xem lại mũ.",
+      "emoji": "🔍",
+      "kw": [
+       "check*"
+      ],
+      "to": "j"
+     },
+     {
+      "en": "He sings first.",
+      "vi": "Chú hát trước đã.",
+      "emoji": "🎶",
+      "kw": [
+       "sing*"
+      ],
+      "to": "k"
+     }
+    ]
+   },
+   "g": {
+    "img": "🛝🪑",
+    "lines": [
+     {
+      "en": "The man's blue hat is very small.",
+      "vi": "Mũ xanh của chú ấy rất nhỏ."
+     },
+     {
+      "en": "Then Nhi sees a bench nearby.",
+      "vi": "Rồi Nhi thấy một chiếc ghế dài."
+     }
+    ],
+    "end": {
+     "en": "Mr. Son's big hat is there! The end.",
+     "vi": "Mũ to của thầy Sơn ở đó! Hết."
+    }
+   },
+   "h": {
+    "img": "👵😊",
+    "lines": [
+     {
+      "en": "\"I found it on a bench,\" she says.",
+      "vi": "Cô nói: \"Cô nhặt được trên ghế.\""
+     },
+     {
+      "en": "She kept it safe for him.",
+      "vi": "Cô đã giữ cẩn thận cho thầy."
+     }
+    ],
+    "end": {
+     "en": "Mr. Son has his hat again. The end.",
+     "vi": "Thầy Sơn lại có mũ rồi. Hết."
+    }
+   },
+   "i": {
+    "img": "📣🧢",
+    "lines": [
+     {
+      "en": "Mr. Son comes and looks inside.",
+      "vi": "Thầy Sơn đến, xem bên trong mũ."
+     },
+     {
+      "en": "His name is there. It is his!",
+      "vi": "Có tên thầy. Đúng mũ của thầy!"
+     }
+    ],
+    "end": {
+     "en": "\"Thank you!\" he says. The end.",
+     "vi": "Thầy nói: \"Cảm ơn!\" Hết."
+    }
+   },
+   "j": {
+    "img": "🔍😄",
+    "lines": [
+     {
+      "en": "Oh! It says \"Mr. Son\" inside.",
+      "vi": "Ồ! Bên trong ghi \"Thầy Sơn\"."
+     },
+     {
+      "en": "He took the wrong hat by mistake.",
+      "vi": "Chú đã lấy nhầm mũ."
+     }
+    ],
+    "end": {
+     "en": "They laugh and give it back. The end.",
+     "vi": "Mọi người cười và trả mũ. Hết."
+    }
+   },
+   "k": {
+    "img": "🎶🧢",
+    "lines": [
+     {
+      "en": "Mr. Binh sings a silly hat song.",
+      "vi": "Chú Bình hát bài cái mũ vui nhộn."
+     },
+     {
+      "en": "His hat falls. It says \"Mr. Son\"!",
+      "vi": "Mũ rơi xuống. Trong ghi \"Thầy Sơn\"!"
+     }
+    ],
+    "end": {
+     "en": "A happy mix-up! The end.",
+     "vi": "Một vụ nhầm vui quá! Hết."
+    }
+   }
+  }
+ },
+ "noFix": [
+  "once"
+ ],
+ "fix": [
+  {
+   "key": "has-hair",
+   "re": "\\b(he|she) (?:have|is) (long|short|curly|straight|black|gray|brown|blond|red) hair\\b",
+   "to": "$1 has $2 hair",
+   "tip": "Nói về tóc dùng \"has\": She has long hair."
+  },
+  {
+   "key": "is-adj",
+   "re": "\\b(he|she) (tall|young|old|short|strong|kind)\\b",
+   "to": "$1 is $2",
+   "tip": "Cần có \"is\": He is tall."
+  }
+ ]
+}

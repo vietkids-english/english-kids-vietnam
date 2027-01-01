@@ -1,0 +1,144 @@
+{
+  "id": "m-g5-decimals",
+  "strand": "C",
+  "level": "g5",
+  "title": "Decimals: tenths",
+  "titleVi": "Số thập phân: phần mười",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "decimal-space-station",
+  "note": "Toán tiếng Anh, bám mạch bài Toán Kết nối tri thức (chỉ bám phạm vi, lời và đề tự soạn).",
+  "path": "math/m-g5-decimals",
+  "bytes": 315569,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 558,
+      "sha": "facf4fbfa4ecf41e"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 57645,
+      "sha": "6aba2c9acabad19c"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 14733,
+      "sha": "f257e26da63792b3"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 9645,
+      "sha": "6797067986876516"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 20685,
+      "sha": "fd27fe568bb218cd"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 13197,
+      "sha": "3e47169e4469f9b5"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 11757,
+      "sha": "e8d093fc84b33a4a"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 12332,
+      "sha": "67ba4c1290d5c6b8"
+    },
+    {
+      "path": "audio/q-ch-3.mp3",
+      "bytes": 11853,
+      "sha": "491aa54b101b9853"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 15213,
+      "sha": "a308c1951ede0e4f"
+    },
+    {
+      "path": "audio/q-li-1.mp3",
+      "bytes": 13340,
+      "sha": "889e2dbe0e3aaaf5"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 11757,
+      "sha": "bef36a7e304549b5"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 12764,
+      "sha": "8b443ee66014645a"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 12237,
+      "sha": "57cc11a5161f0904"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 39597,
+      "sha": "ba6cc79b99162481"
+    },
+    {
+      "path": "audio/w-decimal-point.mp3",
+      "bytes": 13484,
+      "sha": "8aedaf58df499ecd"
+    },
+    {
+      "path": "audio/w-decimal.mp3",
+      "bytes": 9740,
+      "sha": "4252578a2fdb1020"
+    },
+    {
+      "path": "audio/w-tenth.mp3",
+      "bytes": 9308,
+      "sha": "5c99333cd2ede352"
+    },
+    {
+      "path": "audio/w-zero-point-five.mp3",
+      "bytes": 14060,
+      "sha": "3e1b61d0be1d5654"
+    },
+    {
+      "path": "img/bar1.svg",
+      "bytes": 1121,
+      "sha": "cd62d95ef300e2e9"
+    },
+    {
+      "path": "img/bar3.svg",
+      "bytes": 1121,
+      "sha": "8745dc88b2b6fd9c"
+    },
+    {
+      "path": "img/bar5.svg",
+      "bytes": 1121,
+      "sha": "336b2ab2d575f2e0"
+    },
+    {
+      "path": "img/bar6.svg",
+      "bytes": 1121,
+      "sha": "5383afded612d054"
+    },
+    {
+      "path": "img/bar7.svg",
+      "bytes": 1121,
+      "sha": "8b999d2978051c92"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6059,
+      "sha": "40793c51fac9e9ac"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

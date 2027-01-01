@@ -1,0 +1,238 @@
+{
+  "id": "k-colours-3",
+  "strand": "A",
+  "level": "k",
+  "title": "Colours of nature",
+  "titleVi": "Màu của thiên nhiên",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Chủ đề Màu sắc · bài 3 theo Thông tư 50 (lĩnh vực làm quen tiếng Anh tự chọn). Hình: emoji. Lời, chant, truyện tự soạn. Giọng: Kokoro-82M.",
+  "path": "preschool/k-colours-3",
+  "bytes": 628568,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 977,
+      "sha": "5a879c0fbe9a183a"
+    },
+    {
+      "path": "audio/done.mp3",
+      "bytes": 16844,
+      "sha": "8828a4e50b20ac4f"
+    },
+    {
+      "path": "audio/l-move.mp3",
+      "bytes": 71660,
+      "sha": "cfbfd0f906b289dd"
+    },
+    {
+      "path": "audio/l-words.mp3",
+      "bytes": 87020,
+      "sha": "3892ba58dd86cc40"
+    },
+    {
+      "path": "audio/p1.mp3",
+      "bytes": 11900,
+      "sha": "325e0fa7139bf83a"
+    },
+    {
+      "path": "audio/p2.mp3",
+      "bytes": 12476,
+      "sha": "85760ce991ccc660"
+    },
+    {
+      "path": "audio/p3.mp3",
+      "bytes": 9836,
+      "sha": "7d3ba39d80655c09"
+    },
+    {
+      "path": "audio/q-count.mp3",
+      "bytes": 12332,
+      "sha": "8ddf248e51b9deb6"
+    },
+    {
+      "path": "audio/q-sort.mp3",
+      "bytes": 11324,
+      "sha": "bd00c1eec77bfab1"
+    },
+    {
+      "path": "audio/q-where.mp3",
+      "bytes": 10316,
+      "sha": "a50330bf47686c45"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 9932,
+      "sha": "d878f00cbcfefc9e"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 10796,
+      "sha": "071a1c9bbfe58e8e"
+    },
+    {
+      "path": "audio/s3.mp3",
+      "bytes": 11852,
+      "sha": "b5937451f2afb7b4"
+    },
+    {
+      "path": "audio/s4.mp3",
+      "bytes": 10124,
+      "sha": "545322ab965d9b57"
+    },
+    {
+      "path": "audio/s5.mp3",
+      "bytes": 9068,
+      "sha": "5a38a11f78a16bee"
+    },
+    {
+      "path": "audio/step-listen.mp3",
+      "bytes": 12620,
+      "sha": "bc454406ea592cb8"
+    },
+    {
+      "path": "audio/step-move.mp3",
+      "bytes": 12044,
+      "sha": "086e7cf91157defd"
+    },
+    {
+      "path": "audio/step-phrase.mp3",
+      "bytes": 15356,
+      "sha": "8be1616e2773388c"
+    },
+    {
+      "path": "audio/step-play.mp3",
+      "bytes": 12476,
+      "sha": "61b62d1d896732d0"
+    },
+    {
+      "path": "audio/step-repeat.mp3",
+      "bytes": 9740,
+      "sha": "6686477b8b6a6ac0"
+    },
+    {
+      "path": "audio/t1.mp3",
+      "bytes": 12044,
+      "sha": "148d076ffe897948"
+    },
+    {
+      "path": "audio/t2.mp3",
+      "bytes": 18572,
+      "sha": "15b8e847e2d70d77"
+    },
+    {
+      "path": "audio/t3.mp3",
+      "bytes": 19436,
+      "sha": "536f05f3a32efdee"
+    },
+    {
+      "path": "audio/t4.mp3",
+      "bytes": 17708,
+      "sha": "24ae0f650993ad56"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14060,
+      "sha": "e8596f90d3b76abb"
+    },
+    {
+      "path": "audio/w-grass.mp3",
+      "bytes": 9884,
+      "sha": "bf5076a04e92c11a"
+    },
+    {
+      "path": "audio/w-leaf.mp3",
+      "bytes": 9164,
+      "sha": "fbe25a98e9abc1b6"
+    },
+    {
+      "path": "audio/w-lotus.mp3",
+      "bytes": 10460,
+      "sha": "1fd42597de05a9cf"
+    },
+    {
+      "path": "audio/w-mushroom.mp3",
+      "bytes": 10748,
+      "sha": "47e6094b3b17a93d"
+    },
+    {
+      "path": "audio/w-rose.mp3",
+      "bytes": 9884,
+      "sha": "8d07f386f819459c"
+    },
+    {
+      "path": "audio/w-sea.mp3",
+      "bytes": 9164,
+      "sha": "331d5057ae5226d0"
+    },
+    {
+      "path": "audio/w-sunflower.mp3",
+      "bytes": 11180,
+      "sha": "6cb0da49e05440c6"
+    },
+    {
+      "path": "audio/w-tree.mp3",
+      "bytes": 9308,
+      "sha": "6717424ec1c6570c"
+    },
+    {
+      "path": "img/e-1f333.webp",
+      "bytes": 16972,
+      "sha": "98f6bc7b7801b6d8"
+    },
+    {
+      "path": "img/e-1f339.webp",
+      "bytes": 15740,
+      "sha": "8e5f76ccbf271b2c"
+    },
+    {
+      "path": "img/e-1f33b.webp",
+      "bytes": 18162,
+      "sha": "6e3222b04e001b62"
+    },
+    {
+      "path": "img/e-1f33f.webp",
+      "bytes": 10134,
+      "sha": "52e7cf27441a850f"
+    },
+    {
+      "path": "img/e-1f343.webp",
+      "bytes": 9688,
+      "sha": "232f7d9f06ddafaf"
+    },
+    {
+      "path": "img/e-1f344.webp",
+      "bytes": 12988,
+      "sha": "c6182e1df629e703"
+    },
+    {
+      "path": "img/e-1f34c.webp",
+      "bytes": 10796,
+      "sha": "dbae97ec573628dd"
+    },
+    {
+      "path": "img/e-1f353.webp",
+      "bytes": 3434,
+      "sha": "826c0a3db58054d1"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 8839,
+      "sha": "09e2d048bb3001bb"
+    },
+    {
+      "path": "listening.json",
+      "bytes": 300,
+      "sha": "cecd827b2467fafe"
+    },
+    {
+      "path": "words.json",
+      "bytes": 1210,
+      "sha": "ffdaa7f8547a9951"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

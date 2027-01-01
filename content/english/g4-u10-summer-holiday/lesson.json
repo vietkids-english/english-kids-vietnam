@@ -1,0 +1,2079 @@
+{
+ "id": "g4-u10",
+ "strand": "B",
+ "grade": "g4",
+ "unit": 10,
+ "title": "Our summer holiday",
+ "titleVi": "Kỳ nghỉ hè của chúng mình",
+ "emoji": "🏖️",
+ "words": [
+  {
+   "word": "beach",
+   "vi": "bãi biển",
+   "img": "img/e-1f3d6.webp",
+   "audio": "audio/w-beach.mp3",
+   "tags": [
+    "places"
+   ]
+  },
+  {
+   "word": "countryside",
+   "vi": "nông thôn",
+   "img": "img/e-1f33e.webp",
+   "audio": "audio/w-countryside.mp3",
+   "tags": [
+    "places"
+   ]
+  },
+  {
+   "word": "city",
+   "vi": "thành phố",
+   "img": "🏙️",
+   "audio": "audio/w-city.mp3",
+   "tags": [
+    "places"
+   ]
+  },
+  {
+   "word": "campsite",
+   "vi": "khu cắm trại",
+   "img": "🏕️",
+   "audio": "audio/w-campsite.mp3",
+   "tags": [
+    "places"
+   ]
+  },
+  {
+   "word": "island",
+   "vi": "hòn đảo",
+   "img": "img/e-1f3dd.webp",
+   "audio": "audio/w-island.mp3",
+   "tags": [
+    "places"
+   ]
+  },
+  {
+   "word": "mountain",
+   "vi": "ngọn núi",
+   "img": "img/e-26f0.webp",
+   "audio": "audio/w-mountain.mp3",
+   "tags": [
+    "places"
+   ]
+  },
+  {
+   "word": "lake",
+   "vi": "cái hồ",
+   "img": "img/e-1f3de.webp",
+   "audio": "audio/w-lake.mp3",
+   "tags": [
+    "places"
+   ]
+  },
+  {
+   "word": "swam",
+   "vi": "đã bơi",
+   "img": "🏊",
+   "audio": "audio/w-swam.mp3",
+   "tags": [
+    "did"
+   ]
+  },
+  {
+   "word": "visited",
+   "vi": "đã thăm",
+   "img": "img/e-1f475.webp",
+   "audio": "audio/w-visited.mp3",
+   "tags": [
+    "did"
+   ]
+  },
+  {
+   "word": "ate seafood",
+   "vi": "đã ăn hải sản",
+   "img": "🦐",
+   "audio": "audio/w-ate-seafood.mp3",
+   "tags": [
+    "did"
+   ]
+  },
+  {
+   "word": "went fishing",
+   "vi": "đã đi câu cá",
+   "img": "🎣",
+   "audio": "audio/w-went-fishing.mp3",
+   "tags": [
+    "did"
+   ]
+  },
+  {
+   "word": "built a sandcastle",
+   "vi": "đã xây lâu đài cát",
+   "img": "img/e-1f3f0.webp",
+   "audio": "audio/w-built-a-sandcastle.mp3",
+   "tags": [
+    "did"
+   ]
+  },
+  {
+   "word": "took photos",
+   "vi": "đã chụp ảnh",
+   "img": "img/e-1f4f7.webp",
+   "audio": "audio/w-took-photos.mp3",
+   "tags": [
+    "did"
+   ]
+  },
+  {
+   "word": "last summer",
+   "vi": "hè năm ngoái",
+   "img": "☀️",
+   "audio": "audio/w-last-summer.mp3",
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "word": "sunglasses",
+   "vi": "kính râm",
+   "img": "img/e-1f576.webp",
+   "audio": "audio/w-sunglasses.mp3",
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "word": "sunscreen",
+   "vi": "kem chống nắng",
+   "img": "🧴",
+   "audio": "audio/w-sunscreen.mp3",
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "word": "swimsuit",
+   "vi": "đồ bơi",
+   "img": "img/e-1fa71.webp",
+   "audio": "audio/w-swimsuit.mp3",
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "word": "ice cream",
+   "vi": "cây kem",
+   "img": "img/e-1f366.webp",
+   "audio": "audio/w-ice-cream.mp3",
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "word": "watermelon",
+   "vi": "quả dưa hấu",
+   "img": "img/e-1f349.webp",
+   "audio": "audio/w-watermelon.mp3",
+   "tags": [
+    "fun"
+   ]
+  },
+  {
+   "word": "Bangkok",
+   "vi": "Băng Cốc",
+   "img": "🛺",
+   "audio": "audio/w-bangkok.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "London",
+   "vi": "Luân Đôn",
+   "img": "💂",
+   "audio": "audio/w-london.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Sydney",
+   "vi": "Xít-ni",
+   "img": "img/e-1f998.webp",
+   "audio": "audio/w-sydney.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "Tokyo",
+   "vi": "Tô-ki-ô",
+   "img": "🗼",
+   "audio": "audio/w-tokyo.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "yesterday",
+   "vi": "hôm qua",
+   "img": "📆",
+   "audio": "audio/w-yesterday.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "last",
+   "vi": "trước, vừa qua",
+   "img": "⏮️",
+   "audio": "audio/w-last.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "zoo",
+   "vi": "vườn thú",
+   "img": "img/e-1f981.webp",
+   "audio": "audio/w-zoo.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "bay",
+   "vi": "vịnh",
+   "img": "⛵🌊",
+   "audio": "audio/w-bay.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "shell",
+   "vi": "vỏ sò",
+   "img": "img/e-1f41a.webp",
+   "audio": "audio/w-shell.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "crab",
+   "vi": "con cua",
+   "img": "img/e-1f980.webp",
+   "audio": "audio/w-crab.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "palm tree",
+   "vi": "cây cọ",
+   "img": "img/e-1f334.webp",
+   "audio": "audio/w-palm-tree.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "coconut",
+   "vi": "quả dừa",
+   "img": "img/e-1f965.webp",
+   "audio": "audio/w-coconut.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "beach umbrella",
+   "vi": "ô che nắng",
+   "img": "img/e-26f1.webp",
+   "audio": "audio/w-beach-umbrella.mp3",
+   "tags": [
+    "ext"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "places",
+   "name": "Places",
+   "vi": "Địa điểm",
+   "img": "🗺️",
+   "audio": "audio/k-places.mp3"
+  },
+  {
+   "id": "did",
+   "name": "What I did",
+   "vi": "Việc đã làm",
+   "img": "img/e-1f4f8.webp",
+   "audio": "audio/k-what-i-did.mp3"
+  },
+  {
+   "id": "fun",
+   "name": "Summer fun",
+   "vi": "Đồ mùa hè",
+   "img": "🌞",
+   "audio": "audio/k-summer-fun.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "img/e-1f4d7.webp",
+   "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "img/e-2b50.webp",
+   "audio": "audio/k-more-words.mp3"
+  }
+ ],
+ "patterns": [
+  "Where were you last summer? – I was ___.",
+  "What did you do there? – I ___.",
+  "Were you ___ last weekend? – Yes, I was. / No, I wasn't."
+ ],
+ "review": "Xem ảnh kỳ nghỉ cũ, hỏi \"Where were you? What did you do there?\" và để con kể bằng thì quá khứ.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Where were you last summer? Tell me, tell me!",
+     "I was at the beach, I swam in the sea!",
+     "Where were you last summer? Tell me, do!",
+     "I was in the countryside, I visited Grandma too!"
+    ],
+    "imgs": [
+     "☀️",
+     "🏖️🏊",
+     "🌞",
+     "🌾👵"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "ma-places",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f3d6.webp"
+       },
+       "right": "beach",
+       "audio": "audio/w-beach.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f33e.webp"
+       },
+       "right": "countryside",
+       "audio": "audio/w-countryside.mp3"
+      },
+      {
+       "left": {
+        "img": "🏙️"
+       },
+       "right": "city",
+       "audio": "audio/w-city.mp3"
+      },
+      {
+       "left": {
+        "img": "🏕️"
+       },
+       "right": "campsite",
+       "audio": "audio/w-campsite.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-did",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏊"
+       },
+       "right": "swam",
+       "audio": "audio/w-swam.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f475.webp"
+       },
+       "right": "visited",
+       "audio": "audio/w-visited.mp3"
+      },
+      {
+       "left": {
+        "img": "🦐"
+       },
+       "right": "ate seafood",
+       "audio": "audio/w-ate-seafood.mp3"
+      },
+      {
+       "left": {
+        "img": "🎣"
+       },
+       "right": "went fishing",
+       "audio": "audio/w-went-fishing.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-fun",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "☀️"
+       },
+       "right": "last summer",
+       "audio": "audio/w-last-summer.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f576.webp"
+       },
+       "right": "sunglasses",
+       "audio": "audio/w-sunglasses.mp3"
+      },
+      {
+       "left": {
+        "img": "🧴"
+       },
+       "right": "sunscreen",
+       "audio": "audio/w-sunscreen.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1fa71.webp"
+       },
+       "right": "swimsuit",
+       "audio": "audio/w-swimsuit.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🛺"
+       },
+       "right": "Bangkok",
+       "audio": "audio/w-bangkok.mp3"
+      },
+      {
+       "left": {
+        "img": "💂"
+       },
+       "right": "London",
+       "audio": "audio/w-london.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f998.webp"
+       },
+       "right": "Sydney",
+       "audio": "audio/w-sydney.mp3"
+      },
+      {
+       "left": {
+        "img": "🗼"
+       },
+       "right": "Tokyo",
+       "audio": "audio/w-tokyo.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "📆"
+       },
+       "right": "yesterday",
+       "audio": "audio/w-yesterday.mp3"
+      },
+      {
+       "left": {
+        "img": "⏮️"
+       },
+       "right": "last",
+       "audio": "audio/w-last.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f981.webp"
+       },
+       "right": "zoo",
+       "audio": "audio/w-zoo.mp3"
+      },
+      {
+       "left": {
+        "img": "⛵🌊"
+       },
+       "right": "bay",
+       "audio": "audio/w-bay.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f41a.webp"
+       },
+       "right": "shell",
+       "audio": "audio/w-shell.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f980.webp"
+       },
+       "right": "crab",
+       "audio": "audio/w-crab.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f334.webp"
+       },
+       "right": "palm tree",
+       "audio": "audio/w-palm-tree.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f965.webp"
+       },
+       "right": "coconut",
+       "audio": "audio/w-coconut.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-26f1.webp"
+       },
+       "right": "beach umbrella",
+       "audio": "audio/w-beach-umbrella.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-places",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-island.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f3dd.webp"
+      },
+      {
+       "img": "img/e-26f1.webp"
+      },
+      {
+       "img": "🧴"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-did",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-built-a-sandcastle.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f3f0.webp"
+      },
+      {
+       "img": "img/e-1f3dd.webp"
+      },
+      {
+       "img": "🏙️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-fun",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-watermelon.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f349.webp"
+      },
+      {
+       "img": "🗼"
+      },
+      {
+       "img": "img/e-1f334.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-bay.mp3",
+     "choices": [
+      {
+       "img": "⛵🌊"
+      },
+      {
+       "img": "☀️"
+      },
+      {
+       "img": "⏮️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-beach-umbrella.mp3",
+     "choices": [
+      {
+       "img": "img/e-26f1.webp"
+      },
+      {
+       "img": "img/e-1f3f0.webp"
+      },
+      {
+       "img": "img/e-1f4f7.webp"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "scene": {
+    "text": "Nam and Lan look at holiday photos in the classroom.",
+    "vi": "Nam và Lan xem ảnh kỳ nghỉ hè trong lớp.",
+    "img": "img/t.webp",
+    "audio": "audio/scene.mp3"
+   },
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Where were you last summer, Lan?",
+     "vi": "Lan ơi, hè năm ngoái bạn ở đâu?",
+     "img": "☀️",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I was on an island.",
+     "vi": "Mình ở trên một hòn đảo.",
+     "img": "img/d01.webp",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "What did you do there?",
+     "vi": "Bạn đã làm gì ở đó?",
+     "img": "🏝️🌊",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I swam and built a sandcastle.",
+     "vi": "Mình bơi và xây lâu đài cát.",
+     "img": "img/d03.webp",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Cool! Did you eat anything good?",
+     "vi": "Hay quá! Bạn có ăn gì ngon không?",
+     "img": "img/e-1f37d.webp",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Yes, I ate seafood and ice cream.",
+     "vi": "Có, mình đã ăn hải sản và kem.",
+     "img": "img/d05.webp",
+     "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I was in the countryside. I visited my grandparents.",
+     "vi": "Mình ở quê. Mình đã thăm ông bà.",
+     "img": "img/d06.webp",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Did you go fishing?",
+     "vi": "Bạn có đi câu cá không?",
+     "img": "img/d07.webp",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes! We went fishing at the lake.",
+     "vi": "Có! Bọn mình đã đi câu cá ở hồ.",
+     "img": "🎣🏞️",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Did you take photos?",
+     "vi": "Bạn có chụp ảnh không?",
+     "img": "img/d09.webp",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes, I took photos of the mountain.",
+     "vi": "Có, mình đã chụp ảnh ngọn núi.",
+     "img": "📷⛰️",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "My cousin was at a campsite.",
+     "vi": "Anh họ mình ở khu cắm trại.",
+     "img": "img/d11.webp",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I wore a swimsuit and sunglasses.",
+     "vi": "Mình đã mặc đồ bơi và đeo kính râm.",
+     "img": "img/d12.webp",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Did you use sunscreen?",
+     "vi": "Bạn có bôi kem chống nắng không?",
+     "img": "img/d13.webp",
+     "audio": "audio/d14.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🏕️"
+      },
+      {
+       "img": "img/e-1f3dd.webp"
+      },
+      {
+       "img": "🏙️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🦐"
+      },
+      {
+       "img": "img/e-1f980.webp"
+      },
+      {
+       "img": "img/e-1f363.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "img/e-26fa.webp"
+      },
+      {
+       "img": "🏯"
+      },
+      {
+       "img": "img/e-1f3f0.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f453.webp"
+      },
+      {
+       "img": "img/e-1f576.webp"
+      },
+      {
+       "img": "img/e-1f9e2.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🧴"
+      },
+      {
+       "img": "img/e-1f9c3.webp"
+      },
+      {
+       "img": "img/e-1f9fc.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Were",
+      "you",
+      "at",
+      "the",
+      "lake",
+      "last",
+      "summer?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "No,",
+      "I",
+      "was",
+      "in",
+      "the",
+      "city."
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "We",
+      "took",
+      "photos",
+      "there."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "img/e-1f3d6.webp",
+     "sentence": "I was at the ___.",
+     "choices": [
+      "beach",
+      "city"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🏊",
+     "sentence": "Last summer, I ___ in the sea.",
+     "choices": [
+      "swam",
+      "swim"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "img/e-1f4f7.webp",
+     "sentence": "Last summer, we ___ photos on the island.",
+     "choices": [
+      "took",
+      "take"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Đuôi \"-ed\" /ɪd/ và /d/",
+   "note": "visited, painted, wanted đọc /ɪd/; played, stayed, cleaned đọc /d/.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-visited.mp3",
+     "choices": [
+      {
+       "img": "img/e-26bd.webp",
+       "text": "played"
+      },
+      {
+       "img": "img/e-1f475.webp",
+       "text": "visited"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-painted.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f3e0.webp",
+       "text": "stayed"
+      },
+      {
+       "img": "img/e-1f3a8.webp",
+       "text": "painted"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-stayed.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f3e0.webp",
+       "text": "stayed"
+      },
+      {
+       "img": "img/e-1f475.webp",
+       "text": "visited"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-cleaned.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f3a8.webp",
+       "text": "painted"
+      },
+      {
+       "img": "img/e-1f9f9.webp",
+       "text": "cleaned"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "💭",
+     "audio": "audio/p-wanted.mp3",
+     "say": "wanted"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "img/e-1f9f9.webp",
+     "audio": "audio/p-cleaned.mp3",
+     "say": "cleaned"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "☀️",
+     "audio": "audio/s1.mp3",
+     "say": "Where were you last summer?",
+     "promptVi": "Hỏi: Hè năm ngoái bạn ở đâu?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "🏙️",
+     "audio": "audio/s2.mp3",
+     "say": "I was in the city.",
+     "promptVi": "Trả lời: Mình ở thành phố"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "🏙️❓",
+     "audio": "audio/s3.mp3",
+     "say": "What did you do in the city?",
+     "promptVi": "Hỏi: Bạn đã làm gì ở thành phố?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🏛️",
+     "audio": "audio/s4.mp3",
+     "say": "I visited a museum.",
+     "promptVi": "Trả lời: Mình đã thăm bảo tàng"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "img/e-1f3de.webp",
+     "audio": "audio/s5.mp3",
+     "say": "I swam in the lake.",
+     "promptVi": "Nói: Mình đã bơi ở hồ"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🌞",
+     "audio": "audio/s6.mp3",
+     "say": "It was a great summer!",
+     "promptVi": "Nói: Đó là một mùa hè tuyệt vời"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "img/e-1f3d6.webp",
+     "audio": "audio/s7.mp3",
+     "say": "Were you on the beach last weekend?",
+     "promptVi": "Hỏi: Cuối tuần trước bạn ở bãi biển à?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🏙️",
+     "audio": "audio/s8.mp3",
+     "say": "No, I wasn't. I was in the city.",
+     "promptVi": "Trả lời: Không. Mình ở thành phố"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "img/e-1f3d6.webp",
+     "audio": "audio/s9.mp3",
+     "say": "What did you see on the beach?",
+     "promptVi": "Hỏi: Cậu đã thấy gì trên bãi biển?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "🦀🐚",
+     "audio": "audio/s10.mp3",
+     "say": "I saw a crab and a shell.",
+     "promptVi": "Trả lời: Mình đã thấy một con cua và một vỏ sò"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "Where were you last summer?",
+     "promptVi": "Hè trước bạn ở đâu?",
+     "say": "I was at the beach.",
+     "accept": [
+      "I was at home.",
+      "I was in the city.",
+      "I was in the countryside.",
+      "I was in the mountains."
+     ],
+     "frame": "I was ___.",
+     "bank": [
+      "at the beach",
+      "at home",
+      "in the city",
+      "in the countryside",
+      "in the mountains"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What did you do last summer?",
+     "promptVi": "Hè trước bạn làm gì?",
+     "say": "I swam.",
+     "accept": [
+      "I visited my grandparents.",
+      "I went fishing.",
+      "I took photos.",
+      "I ate ice cream."
+     ],
+     "frame": "I ___.",
+     "bank": [
+      "swam",
+      "visited my grandparents",
+      "went fishing",
+      "took photos",
+      "ate ice cream"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "Chuyện đã qua: am/is → was, are → were, go → went.",
+     "title": "Was, were, went",
+     "img": "img/e-1f3d6.webp",
+     "sentences": [
+      {
+       "text": "I was at the beach.",
+       "vi": "Mình đã ở bãi biển.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "They were in the city.",
+       "vi": "Họ đã ở thành phố.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "We went to the island.",
+       "vi": "Chúng mình đã đi ra đảo.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "I ___ in the countryside last summer.",
+     "choices": [
+      "am",
+      "was",
+      "were"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "We ___ at the campsite yesterday.",
+     "choices": [
+      "were",
+      "was",
+      "are"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "Last week, she ___ to the beach.",
+     "choices": [
+      "go",
+      "goes",
+      "went"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "___ you at home last night?",
+     "choices": [
+      "Were",
+      "Was",
+      "Are"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "We",
+      "went",
+      "to",
+      "the",
+      "beach."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Where",
+      "were",
+      "you",
+      "last",
+      "summer?"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Yen and Max",
+     "img": "img/e-1f3d6.webp",
+     "sentences": [
+      {
+       "text": "Max, where were you last summer?",
+       "vi": "Max ơi, hè trước bạn ở đâu?",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "I was on an island, Yen.",
+       "vi": "Mình ở trên một hòn đảo, Yến ạ.",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "What did you do there?",
+       "vi": "Bạn làm gì ở đó?",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "I swam and ate seafood.",
+       "vi": "Mình bơi và ăn hải sản.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "I was in the countryside last summer.",
+       "vi": "Hè trước mình ở nông thôn.",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "What did you do there, Yen?",
+       "vi": "Bạn làm gì ở đó, Yến?",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "I went fishing and took photos.",
+       "vi": "Mình đi câu cá và chụp ảnh.",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "Where was Max last summer?",
+     "promptVi": "Hè trước Max ở đâu?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "In the city."
+      },
+      {
+       "text": "On an island."
+      },
+      {
+       "text": "In the countryside."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What did Max do there?",
+     "promptVi": "Max làm gì ở đó?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "He swam and ate seafood."
+      },
+      {
+       "text": "He went fishing."
+      },
+      {
+       "text": "He built a sandcastle."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What did Yen do last summer?",
+     "promptVi": "Hè trước Yến làm gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "She ate seafood."
+      },
+      {
+       "text": "She swam."
+      },
+      {
+       "text": "She went fishing."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Mai's summer holiday",
+     "img": "img/e-1f3d6.webp",
+     "sentences": [
+      {
+       "text": "Hi, I'm Mai.",
+       "vi": "Chào, mình là Mai.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "Last summer, I was at the beach.",
+       "vi": "Hè năm ngoái, mình ở bãi biển.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I swam in the sea.",
+       "vi": "Mình đã bơi ở biển.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "I built a sandcastle with my brother.",
+       "vi": "Mình đã xây lâu đài cát với em trai.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "We ate seafood.",
+       "vi": "Cả nhà đã ăn hải sản.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "Dad took photos of the island.",
+       "vi": "Bố đã chụp ảnh hòn đảo.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Mai.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Last summer, I was at the beach.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I swam in the sea.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I built a sandcastle with my brother.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "We ate seafood.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Dad took photos of the island.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Where was Mai last summer?",
+     "promptVi": "Hè năm ngoái Mai ở đâu?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Mai. Last summer, I was at the beach. I swam in the sea. I built a sandcastle with my brother. We ate seafood. Dad took photos of the island.",
+     "choices": [
+      {
+       "text": "At the beach."
+      },
+      {
+       "text": "In the countryside."
+      },
+      {
+       "text": "At a campsite."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "What did Mai build?",
+     "promptVi": "Mai đã xây gì?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Mai. Last summer, I was at the beach. I swam in the sea. I built a sandcastle with my brother. We ate seafood. Dad took photos of the island.",
+     "choices": [
+      {
+       "text": "A house."
+      },
+      {
+       "text": "A tent."
+      },
+      {
+       "text": "A sandcastle."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "Who took photos?",
+     "promptVi": "Ai đã chụp ảnh?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Mai. Last summer, I was at the beach. I swam in the sea. I built a sandcastle with my brother. We ate seafood. Dad took photos of the island.",
+     "choices": [
+      {
+       "text": "Mai."
+      },
+      {
+       "text": "Mai's dad."
+      },
+      {
+       "text": "Mai's brother."
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-beach",
+     "type": "write",
+     "mode": "letters",
+     "word": "beach",
+     "vi": "bãi biển",
+     "img": "img/e-1f3d6.webp",
+     "audio": "audio/w-beach.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-lake",
+     "type": "write",
+     "mode": "letters",
+     "word": "lake",
+     "vi": "cái hồ",
+     "img": "img/e-1f3de.webp",
+     "audio": "audio/w-lake.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-island",
+     "type": "write",
+     "mode": "letters",
+     "word": "island",
+     "vi": "hòn đảo",
+     "img": "img/e-1f3dd.webp",
+     "audio": "audio/w-island.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-city",
+     "type": "write",
+     "mode": "letters",
+     "word": "city",
+     "vi": "thành phố",
+     "img": "🏙️",
+     "audio": "audio/w-city.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-mountain",
+     "type": "write",
+     "mode": "type",
+     "word": "mountain",
+     "vi": "ngọn núi",
+     "img": "img/e-26f0.webp",
+     "audio": "audio/w-mountain.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-swimsuit",
+     "type": "write",
+     "mode": "type",
+     "word": "swimsuit",
+     "vi": "đồ bơi",
+     "img": "img/e-1fa71.webp",
+     "audio": "audio/w-swimsuit.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-sunscreen",
+     "type": "write",
+     "mode": "type",
+     "word": "sunscreen",
+     "vi": "kem chống nắng",
+     "img": "🧴",
+     "audio": "audio/w-sunscreen.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "swam",
+     "vi": "đã bơi",
+     "img": "🏊",
+     "frame": "Yesterday I ___ in the pool.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "visited",
+     "vi": "đã thăm",
+     "img": "img/e-1f475.webp",
+     "frame": "Last week we ___ our grandparents.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "at the beach",
+     "vi": "Hè trước, mình ở ...",
+     "frame": "Last summer, I was ___.",
+     "accept": [
+      "at the beach",
+      "in the city",
+      "in the countryside",
+      "at a campsite",
+      "on an island"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "swam",
+     "vi": "Hè trước, mình ...",
+     "frame": "Last summer, I ___.",
+     "accept": [
+      "swam",
+      "ate seafood",
+      "went fishing",
+      "built a sandcastle",
+      "took photos"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "swimsuit",
+     "vi": "Mình có một ... mới.",
+     "frame": "I have a new ___.",
+     "accept": [
+      "swimsuit",
+      "hat",
+      "bag",
+      "camera"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "lake",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "shell",
+       "img": "img/e-1f41a.webp",
+       "audio": "audio/w-shell.mp3",
+       "x": 70,
+       "y": 60,
+       "size": 62,
+       "ask": {
+        "text": "Find the shell!",
+        "audio": "audio/find-the-shell.mp3"
+       }
+      },
+      {
+       "word": "crab",
+       "img": "img/e-1f980.webp",
+       "audio": "audio/w-crab.mp3",
+       "x": 280,
+       "y": 68,
+       "size": 62,
+       "ask": {
+        "text": "Find the crab!",
+        "audio": "audio/find-the-crab.mp3"
+       }
+      },
+      {
+       "word": "coconut",
+       "img": "img/e-1f965.webp",
+       "audio": "audio/w-coconut.mp3",
+       "x": 60,
+       "y": 170,
+       "size": 62,
+       "ask": {
+        "text": "Find the coconut!",
+        "audio": "audio/find-the-coconut.mp3"
+       }
+      },
+      {
+       "word": "watermelon",
+       "img": "img/e-1f349.webp",
+       "audio": "audio/w-watermelon.mp3",
+       "x": 180,
+       "y": 160,
+       "size": 62,
+       "ask": {
+        "text": "Find the watermelon!",
+        "audio": "audio/find-the-watermelon.mp3"
+       }
+      },
+      {
+       "word": "ice cream",
+       "img": "img/e-1f366.webp",
+       "audio": "audio/w-ice-cream.mp3",
+       "x": 300,
+       "y": 170,
+       "size": 62,
+       "ask": {
+        "text": "Find the ice cream!",
+        "audio": "audio/find-the-ice-cream.mp3"
+       }
+      },
+      {
+       "word": "sunglasses",
+       "img": "img/e-1f576.webp",
+       "audio": "audio/w-sunglasses.mp3",
+       "x": 75,
+       "y": 282,
+       "size": 62,
+       "ask": {
+        "text": "Find the sunglasses!",
+        "audio": "audio/find-the-sunglasses.mp3"
+       }
+      },
+      {
+       "word": "palm tree",
+       "img": "img/e-1f334.webp",
+       "audio": "audio/w-palm-tree.mp3",
+       "x": 195,
+       "y": 300,
+       "size": 62,
+       "ask": {
+        "text": "Find the palm tree!",
+        "audio": "audio/find-the-palm-tree.mp3"
+       }
+      },
+      {
+       "word": "beach umbrella",
+       "img": "img/e-26f1.webp",
+       "audio": "audio/w-beach-umbrella.mp3",
+       "x": 300,
+       "y": 278,
+       "size": 62,
+       "ask": {
+        "text": "Find the beach umbrella!",
+        "audio": "audio/find-the-beach-umbrella.mp3"
+       }
+      },
+      {
+       "word": "swimsuit",
+       "img": "img/e-1fa71.webp",
+       "audio": "audio/w-swimsuit.mp3",
+       "x": 100,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the swimsuit!",
+        "audio": "audio/find-the-swimsuit.mp3"
+       }
+      },
+      {
+       "word": "sunscreen",
+       "img": "🧴",
+       "audio": "audio/w-sunscreen.mp3",
+       "x": 260,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the sunscreen!",
+        "audio": "audio/find-the-sunscreen.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Holiday album! Stick the photos in.",
+     "promptVi": "Quyển album kỳ nghỉ! Dán ảnh vào nào.",
+     "seller": "👧",
+     "basket": "📔",
+     "stall": [
+      {
+       "word": "beach",
+       "img": "img/e-1f3d6.webp",
+       "audio": "audio/w-beach.mp3"
+      },
+      {
+       "word": "countryside",
+       "img": "img/e-1f33e.webp",
+       "audio": "audio/w-countryside.mp3"
+      },
+      {
+       "word": "city",
+       "img": "🏙️",
+       "audio": "audio/w-city.mp3"
+      },
+      {
+       "word": "campsite",
+       "img": "🏕️",
+       "audio": "audio/w-campsite.mp3"
+      },
+      {
+       "word": "island",
+       "img": "img/e-1f3dd.webp",
+       "audio": "audio/w-island.mp3"
+      },
+      {
+       "word": "mountain",
+       "img": "img/e-26f0.webp",
+       "audio": "audio/w-mountain.mp3"
+      },
+      {
+       "word": "lake",
+       "img": "img/e-1f3de.webp",
+       "audio": "audio/w-lake.mp3"
+      },
+      {
+       "word": "swam",
+       "img": "🏊",
+       "audio": "audio/w-swam.mp3"
+      },
+      {
+       "word": "went fishing",
+       "img": "🎣",
+       "audio": "audio/w-went-fishing.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "I swam at the beach.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "swam",
+        "beach"
+       ]
+      },
+      {
+       "say": "Dad went fishing at the lake.",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "went fishing",
+        "lake"
+       ]
+      },
+      {
+       "say": "We saw an island, a mountain and a campsite.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "island",
+        "mountain",
+        "campsite"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Holiday album! Stick the photos in.",
+     "promptVi": "Quyển album kỳ nghỉ! Dán ảnh vào nào.",
+     "seller": "👧",
+     "basket": "📔",
+     "stall": [
+      {
+       "word": "visited",
+       "img": "img/e-1f475.webp",
+       "audio": "audio/w-visited.mp3"
+      },
+      {
+       "word": "ate seafood",
+       "img": "🦐",
+       "audio": "audio/w-ate-seafood.mp3"
+      },
+      {
+       "word": "built a sandcastle",
+       "img": "img/e-1f3f0.webp",
+       "audio": "audio/w-built-a-sandcastle.mp3"
+      },
+      {
+       "word": "took photos",
+       "img": "img/e-1f4f7.webp",
+       "audio": "audio/w-took-photos.mp3"
+      },
+      {
+       "word": "sunglasses",
+       "img": "img/e-1f576.webp",
+       "audio": "audio/w-sunglasses.mp3"
+      },
+      {
+       "word": "sunscreen",
+       "img": "🧴",
+       "audio": "audio/w-sunscreen.mp3"
+      },
+      {
+       "word": "swimsuit",
+       "img": "img/e-1fa71.webp",
+       "audio": "audio/w-swimsuit.mp3"
+      },
+      {
+       "word": "ice cream",
+       "img": "img/e-1f366.webp",
+       "audio": "audio/w-ice-cream.mp3"
+      },
+      {
+       "word": "watermelon",
+       "img": "img/e-1f349.webp",
+       "audio": "audio/w-watermelon.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "I built a sandcastle and ate watermelon.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "built a sandcastle",
+        "watermelon"
+       ]
+      },
+      {
+       "say": "I wore sunglasses, a swimsuit and sunscreen.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "sunglasses",
+        "swimsuit",
+        "sunscreen"
+       ]
+      },
+      {
+       "say": "I visited my aunt, took photos and ate seafood.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "visited",
+        "took photos",
+        "ate seafood"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

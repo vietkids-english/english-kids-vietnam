@@ -1,0 +1,1469 @@
+{
+ "id": "g1-u2",
+ "strand": "B",
+ "grade": "g1",
+ "unit": 2,
+ "title": "In the dining room",
+ "titleVi": "Ở phòng ăn",
+ "emoji": "🍰",
+ "words": [
+  {
+   "word": "rice",
+   "vi": "cơm",
+   "img": "img/e-1f35a.webp",
+   "audio": "audio/w-rice.mp3",
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "word": "soup",
+   "vi": "súp",
+   "img": "img/e-1f372.webp",
+   "audio": "audio/w-soup.mp3",
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "word": "noodles",
+   "vi": "mì sợi",
+   "img": "img/e-1f35c.webp",
+   "audio": "audio/w-noodles.mp3",
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "word": "egg",
+   "vi": "quả trứng",
+   "img": "img/e-1f95a.webp",
+   "audio": "audio/w-egg.mp3",
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "word": "fish",
+   "vi": "con cá",
+   "img": "img/e-1f41f.webp",
+   "audio": "audio/w-fish.mp3",
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "word": "chicken",
+   "vi": "thịt gà",
+   "img": "img/e-1f357.webp",
+   "audio": "audio/w-chicken.mp3",
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "word": "cake",
+   "vi": "bánh ngọt",
+   "img": "img/e-1f370.webp",
+   "audio": "audio/w-cake.mp3",
+   "tags": [
+    "food"
+   ]
+  },
+  {
+   "word": "milk",
+   "vi": "sữa",
+   "img": "img/e-1f95b.webp",
+   "audio": "audio/w-milk.mp3",
+   "tags": [
+    "drink"
+   ]
+  },
+  {
+   "word": "water",
+   "vi": "nước",
+   "img": "img/e-1f4a7.webp",
+   "audio": "audio/w-water.mp3",
+   "tags": [
+    "drink"
+   ]
+  },
+  {
+   "word": "juice",
+   "vi": "nước ép",
+   "img": "img/e-1f9c3.webp",
+   "audio": "audio/w-juice.mp3",
+   "tags": [
+    "drink"
+   ]
+  },
+  {
+   "word": "tea",
+   "vi": "trà",
+   "img": "img/e-1f375.webp",
+   "audio": "audio/w-tea.mp3",
+   "tags": [
+    "drink"
+   ]
+  },
+  {
+   "word": "coconut",
+   "vi": "quả dừa",
+   "img": "img/e-1f965.webp",
+   "audio": "audio/w-coconut.mp3",
+   "tags": [
+    "drink"
+   ]
+  },
+  {
+   "word": "bowl",
+   "vi": "cái bát",
+   "img": "img/e-1f963.webp",
+   "audio": "audio/w-bowl.mp3",
+   "tags": [
+    "ware"
+   ]
+  },
+  {
+   "word": "plate",
+   "vi": "cái đĩa",
+   "img": "img/e-1f37d.webp",
+   "audio": "audio/w-plate.mp3",
+   "tags": [
+    "ware"
+   ]
+  },
+  {
+   "word": "cup",
+   "vi": "cái cốc",
+   "img": "img/e-2615.webp",
+   "audio": "audio/w-cup.mp3",
+   "tags": [
+    "ware"
+   ]
+  },
+  {
+   "word": "spoon",
+   "vi": "cái thìa",
+   "img": "img/e-1f944.webp",
+   "audio": "audio/w-spoon.mp3",
+   "tags": [
+    "ware"
+   ]
+  },
+  {
+   "word": "fork",
+   "vi": "cái nĩa",
+   "img": "img/e-1f374.webp",
+   "audio": "audio/w-fork.mp3",
+   "tags": [
+    "ware"
+   ]
+  },
+  {
+   "word": "chopsticks",
+   "vi": "đôi đũa",
+   "img": "🥢",
+   "audio": "audio/w-chopsticks.mp3",
+   "tags": [
+    "ware"
+   ]
+  },
+  {
+   "word": "mom",
+   "vi": "mẹ",
+   "img": "👩",
+   "audio": "audio/w-mom.mp3",
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "word": "dad",
+   "vi": "bố",
+   "img": "👨",
+   "audio": "audio/w-dad.mp3",
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "word": "grandma",
+   "vi": "bà",
+   "img": "img/e-1f475.webp",
+   "audio": "audio/w-grandma.mp3",
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "word": "grandpa",
+   "vi": "ông",
+   "img": "img/e-1f474.webp",
+   "audio": "audio/w-grandpa.mp3",
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "word": "cat",
+   "vi": "con mèo",
+   "img": "img/e-1f431.webp",
+   "audio": "audio/w-cat.mp3",
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "word": "car",
+   "vi": "ô tô",
+   "img": "img/e-1f697.webp",
+   "audio": "audio/w-car.mp3",
+   "tags": [
+    "sgk"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "food",
+   "name": "Food",
+   "vi": "Món ăn",
+   "img": "img/e-1f35a.webp",
+   "audio": "audio/k-food.mp3"
+  },
+  {
+   "id": "drink",
+   "name": "Drinks",
+   "vi": "Đồ uống",
+   "img": "img/e-1f9cb.webp",
+   "audio": "audio/k-drinks.mp3"
+  },
+  {
+   "id": "ware",
+   "name": "Tableware",
+   "vi": "Bát đĩa, đồ ăn",
+   "img": "img/e-1f374.webp",
+   "audio": "audio/k-tableware.mp3"
+  },
+  {
+   "id": "family",
+   "name": "Family",
+   "vi": "Cả nhà",
+   "img": "👨‍👩‍👧",
+   "audio": "audio/k-family.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "img/e-1f4d7.webp",
+   "audio": "audio/k-in-your-textbook.mp3"
+  }
+ ],
+ "patterns": [
+  "I have a ___.",
+  "___ for ___.",
+  "Here you are."
+ ],
+ "review": "Bữa cơm gia đình: nhờ con lấy bát, thìa, đũa và nói \"A bowl, please!\"; con đưa cho bố mẹ và nói \"Here you are\". Con đáp \"Thank you!\" khi được đưa đồ.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "C, c, cat, sit on the mat!",
+     "C, c, cake, look at that!",
+     "C, c, cup, drink it up!",
+     "C, c, car, drive it far!"
+    ],
+    "imgs": [
+     "🐱",
+     "🍰",
+     "☕",
+     "🚗"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "ma-food",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f35a.webp"
+       },
+       "right": "rice",
+       "audio": "audio/w-rice.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f372.webp"
+       },
+       "right": "soup",
+       "audio": "audio/w-soup.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f35c.webp"
+       },
+       "right": "noodles",
+       "audio": "audio/w-noodles.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f95a.webp"
+       },
+       "right": "egg",
+       "audio": "audio/w-egg.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-drink",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f95b.webp"
+       },
+       "right": "milk",
+       "audio": "audio/w-milk.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f4a7.webp"
+       },
+       "right": "water",
+       "audio": "audio/w-water.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f9c3.webp"
+       },
+       "right": "juice",
+       "audio": "audio/w-juice.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f375.webp"
+       },
+       "right": "tea",
+       "audio": "audio/w-tea.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ware",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f963.webp"
+       },
+       "right": "bowl",
+       "audio": "audio/w-bowl.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f37d.webp"
+       },
+       "right": "plate",
+       "audio": "audio/w-plate.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-2615.webp"
+       },
+       "right": "cup",
+       "audio": "audio/w-cup.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f944.webp"
+       },
+       "right": "spoon",
+       "audio": "audio/w-spoon.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-family",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "👩"
+       },
+       "right": "mom",
+       "audio": "audio/w-mom.mp3"
+      },
+      {
+       "left": {
+        "img": "👨"
+       },
+       "right": "dad",
+       "audio": "audio/w-dad.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f475.webp"
+       },
+       "right": "grandma",
+       "audio": "audio/w-grandma.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f474.webp"
+       },
+       "right": "grandpa",
+       "audio": "audio/w-grandpa.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-food",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-fish.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f35c.webp"
+      },
+      {
+       "img": "img/e-1f474.webp"
+      },
+      {
+       "img": "img/e-1f41f.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-drink",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-coconut.mp3",
+     "choices": [
+      {
+       "img": "img/e-2615.webp"
+      },
+      {
+       "img": "img/e-1f697.webp"
+      },
+      {
+       "img": "img/e-1f965.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-ware",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-fork.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f374.webp"
+      },
+      {
+       "img": "img/e-1f35c.webp"
+      },
+      {
+       "img": "img/e-1f474.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-family",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-cat.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f431.webp"
+      },
+      {
+       "img": "img/e-1f475.webp"
+      },
+      {
+       "img": "img/e-1f95a.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-car.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f9c3.webp"
+      },
+      {
+       "img": "img/e-1f697.webp"
+      },
+      {
+       "img": "img/e-1f35c.webp"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "scene": {
+    "text": "Nam and Mai eat dinner with the family.",
+    "vi": "Nam và Mai ăn cơm cùng cả nhà.",
+    "img": "img/t.webp",
+    "audio": "audio/scene.mp3"
+   },
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Dinner time, Mai!",
+     "vi": "Đến giờ ăn cơm rồi Mai!",
+     "img": "img/e-1f35a.webp",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Mom has soup and fish.",
+     "vi": "Mẹ có súp và cá.",
+     "img": "img/d01.webp",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Grandma has rice.",
+     "vi": "Bà có cơm.",
+     "img": "img/d02.webp",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Dad has noodles.",
+     "vi": "Bố có mì.",
+     "img": "img/d03.webp",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I have a bowl and a spoon.",
+     "vi": "Mình có bát và thìa.",
+     "img": "img/d04.webp",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I have a fork and a plate.",
+     "vi": "Mình có nĩa và đĩa.",
+     "img": "img/d05.webp",
+     "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Chicken and an egg, please!",
+     "vi": "Cho mình thịt gà và quả trứng!",
+     "img": "img/d06.webp",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Here you are.",
+     "vi": "Của bạn đây.",
+     "img": "🤲",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Thank you!",
+     "vi": "Cảm ơn bạn!",
+     "img": "🙏",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Milk for me, please.",
+     "vi": "Cho mình sữa nhé.",
+     "img": "img/d09.webp",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Water for Grandpa.",
+     "vi": "Nước cho ông.",
+     "img": "img/d10.webp",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Juice for you?",
+     "vi": "Nước ép cho bạn nhé?",
+     "img": "img/e-1f9c3.webp",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Coconut for me!",
+     "vi": "Dừa cho mình!",
+     "img": "img/e-1f965.webp",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "A cake for dessert!",
+     "vi": "Bánh ngọt tráng miệng!",
+     "img": "img/d13.webp",
+     "audio": "audio/d14.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f431.webp"
+      },
+      {
+       "img": "img/e-1f474.webp"
+      },
+      {
+       "img": "img/e-1f475.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f965.webp"
+      },
+      {
+       "img": "img/e-1f9c3.webp"
+      },
+      {
+       "img": "img/e-1f375.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "img/e-2615.webp"
+      },
+      {
+       "img": "img/e-1f963.webp"
+      },
+      {
+       "img": "img/e-1f944.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f963.webp"
+      },
+      {
+       "img": "img/e-1f372.webp"
+      },
+      {
+       "img": "img/e-1f35c.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🥢"
+      },
+      {
+       "img": "img/e-1f374.webp"
+      },
+      {
+       "img": "img/e-1f944.webp"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /k/ – chữ c",
+   "note": "Chữ c trong cake, cat, cup đọc /k/, bật hơi nhẹ.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-cake.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f467.webp",
+       "text": "girl"
+      },
+      {
+       "img": "img/e-1f370.webp",
+       "text": "cake"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-cat.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f410.webp",
+       "text": "goat"
+      },
+      {
+       "img": "img/e-1f431.webp",
+       "text": "cat"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-goat.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f370.webp",
+       "text": "cake"
+      },
+      {
+       "img": "img/e-1f410.webp",
+       "text": "goat"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-gate.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f431.webp",
+       "text": "cat"
+      },
+      {
+       "img": "img/e-1f6aa.webp",
+       "text": "gate"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "img/e-2615.webp",
+     "audio": "audio/ps-cup.mp3",
+     "say": "cup"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "img/e-1f6aa.webp",
+     "audio": "audio/p-gate.mp3",
+     "say": "gate"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "img/e-1f35c.webp",
+     "audio": "audio/s1.mp3",
+     "say": "I like noodles.",
+     "promptVi": "Nói: Mình thích mì"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "img/e-1f357.webp",
+     "audio": "audio/s2.mp3",
+     "say": "Yummy chicken!",
+     "promptVi": "Nói: Gà ngon quá!"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "👩",
+     "audio": "audio/s3.mp3",
+     "say": "Thank you, Mom!",
+     "promptVi": "Nói: Cảm ơn mẹ!"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "img/e-1f95b.webp",
+     "audio": "audio/s4.mp3",
+     "say": "Milk, please.",
+     "promptVi": "Nói: Cho mình một cốc sữa"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "img/e-1f431.webp",
+     "audio": "audio/s5.mp3",
+     "say": "I like the cat.",
+     "promptVi": "Nói: Mình thích con mèo"
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-rice",
+     "type": "write",
+     "mode": "letters",
+     "word": "rice",
+     "vi": "cơm",
+     "img": "img/e-1f35a.webp",
+     "audio": "audio/w-rice.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-egg",
+     "type": "write",
+     "mode": "letters",
+     "word": "egg",
+     "vi": "quả trứng",
+     "img": "img/e-1f95a.webp",
+     "audio": "audio/w-egg.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-fish",
+     "type": "write",
+     "mode": "letters",
+     "word": "fish",
+     "vi": "con cá",
+     "img": "img/e-1f41f.webp",
+     "audio": "audio/w-fish.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-cup",
+     "type": "write",
+     "mode": "letters",
+     "word": "cup",
+     "vi": "cái cốc",
+     "img": "img/e-2615.webp",
+     "audio": "audio/w-cup.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "rice",
+       "img": "img/e-1f35a.webp",
+       "audio": "audio/w-rice.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the rice!",
+        "audio": "audio/find-the-rice.mp3"
+       }
+      },
+      {
+       "word": "soup",
+       "img": "img/e-1f372.webp",
+       "audio": "audio/w-soup.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the soup!",
+        "audio": "audio/find-the-soup.mp3"
+       }
+      },
+      {
+       "word": "chopsticks",
+       "img": "🥢",
+       "audio": "audio/w-chopsticks.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the chopsticks!",
+        "audio": "audio/find-the-chopsticks.mp3"
+       }
+      },
+      {
+       "word": "egg",
+       "img": "img/e-1f95a.webp",
+       "audio": "audio/w-egg.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the egg!",
+        "audio": "audio/find-the-egg.mp3"
+       }
+      },
+      {
+       "word": "chicken",
+       "img": "img/e-1f357.webp",
+       "audio": "audio/w-chicken.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the chicken!",
+        "audio": "audio/find-the-chicken.mp3"
+       }
+      },
+      {
+       "word": "cake",
+       "img": "img/e-1f370.webp",
+       "audio": "audio/w-cake.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the cake!",
+        "audio": "audio/find-the-cake.mp3"
+       }
+      },
+      {
+       "word": "milk",
+       "img": "img/e-1f95b.webp",
+       "audio": "audio/w-milk.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the milk!",
+        "audio": "audio/find-the-milk.mp3"
+       }
+      },
+      {
+       "word": "plate",
+       "img": "img/e-1f37d.webp",
+       "audio": "audio/w-plate.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the plate!",
+        "audio": "audio/find-the-plate.mp3"
+       }
+      },
+      {
+       "word": "spoon",
+       "img": "img/e-1f944.webp",
+       "audio": "audio/w-spoon.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the spoon!",
+        "audio": "audio/find-the-spoon.mp3"
+       }
+      },
+      {
+       "word": "cat",
+       "img": "img/e-1f431.webp",
+       "audio": "audio/w-cat.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the cat!",
+        "audio": "audio/find-the-cat.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Dinner time!",
+     "promptVi": "Mẹ nhờ lấy đồ ăn, bát đĩa bỏ vào giỏ nào!",
+     "seller": "👩",
+     "basket": "🧺",
+     "stall": [
+      {
+       "word": "rice",
+       "img": "img/e-1f35a.webp",
+       "audio": "audio/w-rice.mp3"
+      },
+      {
+       "word": "soup",
+       "img": "img/e-1f372.webp",
+       "audio": "audio/w-soup.mp3"
+      },
+      {
+       "word": "noodles",
+       "img": "img/e-1f35c.webp",
+       "audio": "audio/w-noodles.mp3"
+      },
+      {
+       "word": "egg",
+       "img": "img/e-1f95a.webp",
+       "audio": "audio/w-egg.mp3"
+      },
+      {
+       "word": "fish",
+       "img": "img/e-1f41f.webp",
+       "audio": "audio/w-fish.mp3"
+      },
+      {
+       "word": "chicken",
+       "img": "img/e-1f357.webp",
+       "audio": "audio/w-chicken.mp3"
+      },
+      {
+       "word": "cake",
+       "img": "img/e-1f370.webp",
+       "audio": "audio/w-cake.mp3"
+      },
+      {
+       "word": "milk",
+       "img": "img/e-1f95b.webp",
+       "audio": "audio/w-milk.mp3"
+      },
+      {
+       "word": "water",
+       "img": "img/e-1f4a7.webp",
+       "audio": "audio/w-water.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "Rice and fish, please!",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "rice",
+        "fish"
+       ]
+      },
+      {
+       "say": "Milk and an egg, please!",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "milk",
+        "egg"
+       ]
+      },
+      {
+       "say": "Noodles, chicken and cake, please!",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "noodles",
+        "chicken",
+        "cake"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Dinner time!",
+     "promptVi": "Mẹ nhờ lấy đồ ăn, bát đĩa bỏ vào giỏ nào!",
+     "seller": "👩",
+     "basket": "🧺",
+     "stall": [
+      {
+       "word": "juice",
+       "img": "img/e-1f9c3.webp",
+       "audio": "audio/w-juice.mp3"
+      },
+      {
+       "word": "tea",
+       "img": "img/e-1f375.webp",
+       "audio": "audio/w-tea.mp3"
+      },
+      {
+       "word": "coconut",
+       "img": "img/e-1f965.webp",
+       "audio": "audio/w-coconut.mp3"
+      },
+      {
+       "word": "bowl",
+       "img": "img/e-1f963.webp",
+       "audio": "audio/w-bowl.mp3"
+      },
+      {
+       "word": "plate",
+       "img": "img/e-1f37d.webp",
+       "audio": "audio/w-plate.mp3"
+      },
+      {
+       "word": "cup",
+       "img": "img/e-2615.webp",
+       "audio": "audio/w-cup.mp3"
+      },
+      {
+       "word": "spoon",
+       "img": "img/e-1f944.webp",
+       "audio": "audio/w-spoon.mp3"
+      },
+      {
+       "word": "fork",
+       "img": "img/e-1f374.webp",
+       "audio": "audio/w-fork.mp3"
+      },
+      {
+       "word": "chopsticks",
+       "img": "🥢",
+       "audio": "audio/w-chopsticks.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "A bowl and a spoon, please!",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "bowl",
+        "spoon"
+       ]
+      },
+      {
+       "say": "A plate and a fork, please!",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "plate",
+        "fork"
+       ]
+      },
+      {
+       "say": "Chopsticks, a cup and tea, please!",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "chopsticks",
+        "cup",
+        "tea"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "more": {
+  "kind": "more",
+  "icon": "🌟",
+  "title": "Learn more",
+  "vi": "Học thêm",
+  "note": "Từ mở rộng theo chủ đề của Unit (ngoài sách giáo khoa). Phần thêm, không bắt buộc để xong Unit.",
+  "words": [
+   {
+    "word": "bread",
+    "vi": "bánh mì",
+    "img": "img/e-1f35e.webp",
+    "audio": "audio/w-bread.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "meat",
+    "vi": "thịt",
+    "img": "🥩",
+    "audio": "audio/w-meat.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "vegetables",
+    "vi": "rau",
+    "img": "img/e-1f96c.webp",
+    "audio": "audio/w-vegetables.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "salt",
+    "vi": "muối",
+    "img": "img/e-1f9c2.webp",
+    "audio": "audio/w-salt.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "teapot",
+    "vi": "ấm trà",
+    "img": "img/e-1fad6.webp",
+    "audio": "audio/w-teapot.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "brother",
+    "vi": "anh, em trai",
+    "img": "img/e-1f466.webp",
+    "audio": "audio/w-brother.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "sister",
+    "vi": "chị, em gái",
+    "img": "img/e-1f467.webp",
+    "audio": "audio/w-sister.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "baby",
+    "vi": "em bé",
+    "img": "img/e-1f476.webp",
+    "audio": "audio/w-baby.mp3",
+    "tags": [
+     "more"
+    ]
+   }
+  ],
+  "activities": [
+   {
+    "id": "mo-fc-bread",
+    "type": "flashcard",
+    "word": "bread",
+    "vi": "bánh mì",
+    "img": "img/e-1f35e.webp",
+    "audio": "audio/w-bread.mp3"
+   },
+   {
+    "id": "mo-fc-meat",
+    "type": "flashcard",
+    "word": "meat",
+    "vi": "thịt",
+    "img": "🥩",
+    "audio": "audio/w-meat.mp3"
+   },
+   {
+    "id": "mo-fc-vegetables",
+    "type": "flashcard",
+    "word": "vegetables",
+    "vi": "rau",
+    "img": "img/e-1f96c.webp",
+    "audio": "audio/w-vegetables.mp3"
+   },
+   {
+    "id": "mo-fc-salt",
+    "type": "flashcard",
+    "word": "salt",
+    "vi": "muối",
+    "img": "img/e-1f9c2.webp",
+    "audio": "audio/w-salt.mp3"
+   },
+   {
+    "id": "mo-fc-teapot",
+    "type": "flashcard",
+    "word": "teapot",
+    "vi": "ấm trà",
+    "img": "img/e-1fad6.webp",
+    "audio": "audio/w-teapot.mp3"
+   },
+   {
+    "id": "mo-fc-brother",
+    "type": "flashcard",
+    "word": "brother",
+    "vi": "anh, em trai",
+    "img": "img/e-1f466.webp",
+    "audio": "audio/w-brother.mp3"
+   },
+   {
+    "id": "mo-fc-sister",
+    "type": "flashcard",
+    "word": "sister",
+    "vi": "chị, em gái",
+    "img": "img/e-1f467.webp",
+    "audio": "audio/w-sister.mp3"
+   },
+   {
+    "id": "mo-fc-baby",
+    "type": "flashcard",
+    "word": "baby",
+    "vi": "em bé",
+    "img": "img/e-1f476.webp",
+    "audio": "audio/w-baby.mp3"
+   },
+   {
+    "id": "mo-ma",
+    "type": "match",
+    "prompt": "Match.",
+    "promptVi": "Nối hình với từ.",
+    "pairs": [
+     {
+      "left": {
+       "img": "img/e-1f35e.webp"
+      },
+      "right": "bread",
+      "audio": "audio/w-bread.mp3"
+     },
+     {
+      "left": {
+       "img": "🥩"
+      },
+      "right": "meat",
+      "audio": "audio/w-meat.mp3"
+     },
+     {
+      "left": {
+       "img": "img/e-1f96c.webp"
+      },
+      "right": "vegetables",
+      "audio": "audio/w-vegetables.mp3"
+     },
+     {
+      "left": {
+       "img": "img/e-1f9c2.webp"
+      },
+      "right": "salt",
+      "audio": "audio/w-salt.mp3"
+     }
+    ]
+   },
+   {
+    "id": "mo-li-1",
+    "type": "listen",
+    "prompt": "Listen and choose.",
+    "promptVi": "Nghe và chọn hình đúng.",
+    "audio": "audio/w-baby.mp3",
+    "choices": [
+     {
+      "img": "img/e-1f466.webp"
+     },
+     {
+      "img": "img/e-1f96c.webp"
+     },
+     {
+      "img": "img/e-1f476.webp"
+     }
+    ],
+    "answer": 2
+   },
+   {
+    "id": "mo-li-2",
+    "type": "listen",
+    "prompt": "Listen and choose.",
+    "promptVi": "Nghe và chọn hình đúng.",
+    "audio": "audio/w-brother.mp3",
+    "choices": [
+     {
+      "img": "img/e-1f96c.webp"
+     },
+     {
+      "img": "img/e-1f9c2.webp"
+     },
+     {
+      "img": "img/e-1f466.webp"
+     }
+    ],
+    "answer": 2
+   }
+  ]
+ }
+}

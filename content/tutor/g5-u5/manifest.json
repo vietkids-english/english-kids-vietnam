@@ -1,0 +1,34 @@
+{
+  "id": "tutor-g5-u5",
+  "strand": "B",
+  "level": "g5",
+  "title": "Mr. Mia · Unit 5 · My future job",
+  "titleVi": "Thầy Mía · Lớp 5 Unit 5 · Nghề tương lai của em",
+  "version": "0.4.1",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Hội thoại rẽ nhánh, đố vui, truyện chọn nhánh và hát theo cho Thầy Mía 2.0 (chạy trong máy). Tự soạn.",
+  "bundle": "v",
+  "path": "tutor/g5-u5",
+  "bytes": 3466930,
+  "files": [
+    {
+      "path": "tutor.json",
+      "bytes": 46300,
+      "sha": "c27da9e328cbed02"
+    },
+    {
+      "path": "v.bin",
+      "bytes": 3409404,
+      "sha": "c1251d7d1c249432"
+    },
+    {
+      "path": "v.json",
+      "bytes": 11226,
+      "sha": "501ab1c7f8882c74"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

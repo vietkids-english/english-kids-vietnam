@@ -1,0 +1,124 @@
+{
+  "id": "m-g3-perimeter-area",
+  "strand": "C",
+  "level": "g3",
+  "title": "Perimeter and area",
+  "titleVi": "Chu vi, diện tích",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "multiplication-mountain",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g3-perimeter-area",
+  "bytes": 443023,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 586,
+      "sha": "05f8bd962f402828"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 63885,
+      "sha": "2c00e739b861fb87"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 28365,
+      "sha": "3610d1293688f87a"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 30381,
+      "sha": "aaa1777ad941b3c8"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 12044,
+      "sha": "5782511bd29c68af"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 20013,
+      "sha": "c8f77e5e4b66d9b0"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 13293,
+      "sha": "b49e3a2dd7617314"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 14492,
+      "sha": "aa0082534239e163"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 34893,
+      "sha": "5e4094ea189613ad"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 35469,
+      "sha": "76fd94383727827b"
+    },
+    {
+      "path": "audio/q-nu-3.mp3",
+      "bytes": 35181,
+      "sha": "493b460e0528da2b"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 17229,
+      "sha": "cf3584c04c191c0a"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 18381,
+      "sha": "69346d6708601310"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 19053,
+      "sha": "2cf69516e1be073a"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 39117,
+      "sha": "f855a2a012cabb56"
+    },
+    {
+      "path": "audio/w-area.mp3",
+      "bytes": 9884,
+      "sha": "ca97ceea66d613e5"
+    },
+    {
+      "path": "audio/w-length.mp3",
+      "bytes": 9452,
+      "sha": "4507cd812b6d76ec"
+    },
+    {
+      "path": "audio/w-perimeter.mp3",
+      "bytes": 11756,
+      "sha": "cc77d2dac2923fd2"
+    },
+    {
+      "path": "audio/w-square-centimetre.mp3",
+      "bytes": 13628,
+      "sha": "daa4638fb7d6561f"
+    },
+    {
+      "path": "audio/w-width.mp3",
+      "bytes": 9740,
+      "sha": "e94d776450d9d675"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6181,
+      "sha": "08922b7121c7278e"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

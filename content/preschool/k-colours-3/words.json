@@ -1,0 +1,82 @@
+[
+ {
+  "id": "leaf",
+  "en": "leaf",
+  "vi": "chiếc lá",
+  "img": "img/e-1f343.webp",
+  "audio": "audio/w-leaf.mp3",
+  "tags": [
+   "colours"
+  ]
+ },
+ {
+  "id": "grass",
+  "en": "grass",
+  "vi": "bãi cỏ",
+  "img": "img/e-1f33f.webp",
+  "audio": "audio/w-grass.mp3",
+  "tags": [
+   "colours"
+  ]
+ },
+ {
+  "id": "tree",
+  "en": "tree",
+  "vi": "cái cây",
+  "img": "img/e-1f333.webp",
+  "audio": "audio/w-tree.mp3",
+  "tags": [
+   "colours"
+  ]
+ },
+ {
+  "id": "lotus",
+  "en": "lotus",
+  "vi": "hoa sen",
+  "img": "🪷",
+  "audio": "audio/w-lotus.mp3",
+  "tags": [
+   "colours"
+  ]
+ },
+ {
+  "id": "sunflower",
+  "en": "sunflower",
+  "vi": "hoa hướng dương",
+  "img": "img/e-1f33b.webp",
+  "audio": "audio/w-sunflower.mp3",
+  "tags": [
+   "colours"
+  ]
+ },
+ {
+  "id": "rose",
+  "en": "rose",
+  "vi": "hoa hồng",
+  "img": "img/e-1f339.webp",
+  "audio": "audio/w-rose.mp3",
+  "tags": [
+   "colours"
+  ]
+ },
+ {
+  "id": "mushroom",
+  "en": "mushroom",
+  "vi": "cây nấm",
+  "img": "img/e-1f344.webp",
+  "audio": "audio/w-mushroom.mp3",
+  "tags": [
+   "colours"
+  ]
+ },
+ {
+  "id": "sea",
+  "en": "sea",
+  "vi": "biển",
+  "img": "🌊",
+  "audio": "audio/w-sea.mp3",
+  "tags": [
+   "colours"
+  ]
+ }
+]

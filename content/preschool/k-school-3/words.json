@@ -1,0 +1,82 @@
+[
+ {
+  "id": "read",
+  "en": "read",
+  "vi": "đọc sách",
+  "img": "img/e-1f4d6.webp",
+  "audio": "audio/w-read.mp3",
+  "tags": [
+   "school"
+  ]
+ },
+ {
+  "id": "write",
+  "en": "write",
+  "vi": "viết",
+  "img": "✍️",
+  "audio": "audio/w-write.mp3",
+  "tags": [
+   "school"
+  ]
+ },
+ {
+  "id": "play",
+  "en": "play",
+  "vi": "chơi",
+  "img": "img/e-1f938.webp",
+  "audio": "audio/w-play.mp3",
+  "tags": [
+   "school"
+  ]
+ },
+ {
+  "id": "lunch",
+  "en": "lunch",
+  "vi": "bữa trưa",
+  "img": "img/e-1f371.webp",
+  "audio": "audio/w-lunch.mp3",
+  "tags": [
+   "school"
+  ]
+ },
+ {
+  "id": "nap",
+  "en": "nap",
+  "vi": "ngủ trưa",
+  "img": "😴",
+  "audio": "audio/w-nap.mp3",
+  "tags": [
+   "school"
+  ]
+ },
+ {
+  "id": "story",
+  "en": "story",
+  "vi": "nghe kể chuyện",
+  "img": "img/e-1f4da.webp",
+  "audio": "audio/w-story.mp3",
+  "tags": [
+   "school"
+  ]
+ },
+ {
+  "id": "go-home",
+  "en": "go home",
+  "vi": "về nhà",
+  "img": "img/e-1f3e0.webp",
+  "audio": "audio/w-go-home.mp3",
+  "tags": [
+   "school"
+  ]
+ },
+ {
+  "id": "draw",
+  "en": "draw",
+  "vi": "vẽ tranh",
+  "img": "img/e-1f3a8.webp",
+  "audio": "audio/w-draw.mp3",
+  "tags": [
+   "school"
+  ]
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "id": "bowl",
+  "en": "bowl",
+  "vi": "cái bát",
+  "img": "img/e-1f963.webp",
+  "audio": "audio/w-bowl.mp3",
+  "tags": [
+   "family"
+  ]
+ },
+ {
+  "id": "chopsticks",
+  "en": "chopsticks",
+  "vi": "đôi đũa",
+  "img": "🥢",
+  "audio": "audio/w-chopsticks.mp3",
+  "tags": [
+   "family"
+  ]
+ },
+ {
+  "id": "spoon",
+  "en": "spoon",
+  "vi": "cái thìa",
+  "img": "img/e-1f944.webp",
+  "audio": "audio/w-spoon.mp3",
+  "tags": [
+   "family"
+  ]
+ },
+ {
+  "id": "cup",
+  "en": "cup",
+  "vi": "cái cốc",
+  "img": "img/e-2615.webp",
+  "audio": "audio/w-cup.mp3",
+  "tags": [
+   "family"
+  ]
+ },
+ {
+  "id": "plate",
+  "en": "plate",
+  "vi": "cái đĩa",
+  "img": "img/e-1f37d.webp",
+  "audio": "audio/w-plate.mp3",
+  "tags": [
+   "family"
+  ]
+ },
+ {
+  "id": "fan",
+  "en": "fan",
+  "vi": "cái quạt",
+  "img": "🪭",
+  "audio": "audio/w-fan.mp3",
+  "tags": [
+   "family"
+  ]
+ },
+ {
+  "id": "broom",
+  "en": "broom",
+  "vi": "cái chổi",
+  "img": "img/e-1f9f9.webp",
+  "audio": "audio/w-broom.mp3",
+  "tags": [
+   "family"
+  ]
+ },
+ {
+  "id": "teapot",
+  "en": "teapot",
+  "vi": "ấm trà",
+  "img": "img/e-1fad6.webp",
+  "audio": "audio/w-teapot.mp3",
+  "tags": [
+   "family"
+  ]
+ }
+]

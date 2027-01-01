@@ -1,0 +1,448 @@
+{
+ "id": "k-school-2",
+ "strand": "A",
+ "level": "k",
+ "title": "My classroom",
+ "titleVi": "Lớp học của con",
+ "emoji": "🎹",
+ "parentTip": "Bố mẹ chơi cùng con: hỏi con trong lớp có gì \"Is there a piano? A clock?\". Chơi đàn đồ chơi và nói \"Let's play the piano!\".",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-clock",
+     "type": "flashcard",
+     "word": "clock",
+     "vi": "đồng hồ",
+     "img": "img/e-1f570.webp",
+     "audio": "audio/w-clock.mp3"
+    },
+    {
+     "id": "fl-computer",
+     "type": "flashcard",
+     "word": "computer",
+     "vi": "máy tính",
+     "img": "img/e-1f4bb.webp",
+     "audio": "audio/w-computer.mp3"
+    },
+    {
+     "id": "fl-scissors",
+     "type": "flashcard",
+     "word": "scissors",
+     "vi": "cái kéo",
+     "img": "✂️",
+     "audio": "audio/w-scissors.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-scissors.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f4bb.webp"
+      },
+      {
+       "img": "✂️"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-piano",
+     "type": "flashcard",
+     "word": "piano",
+     "vi": "đàn piano",
+     "img": "img/e-1f3b9.webp",
+     "audio": "audio/w-piano.mp3"
+    },
+    {
+     "id": "fl-picture",
+     "type": "flashcard",
+     "word": "picture",
+     "vi": "bức tranh",
+     "img": "img/e-1f5bc.webp",
+     "audio": "audio/w-picture.mp3"
+    },
+    {
+     "id": "fl-globe",
+     "type": "flashcard",
+     "word": "globe",
+     "vi": "quả địa cầu",
+     "img": "🌏",
+     "audio": "audio/w-globe.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-piano.mp3",
+     "choices": [
+      {
+       "img": "🌏"
+      },
+      {
+       "img": "img/e-1f3b9.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-goldfish",
+     "type": "flashcard",
+     "word": "goldfish",
+     "vi": "cá vàng",
+     "img": "img/e-1f420.webp",
+     "audio": "audio/w-goldfish.mp3"
+    },
+    {
+     "id": "fl-music",
+     "type": "flashcard",
+     "word": "music",
+     "vi": "âm nhạc",
+     "img": "🎵",
+     "audio": "audio/w-music.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Look at the clock.",
+     "audio": "audio/s1.mp3",
+     "img": "img/e-1f570.webp"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Let's play the piano!",
+     "audio": "audio/s2.mp3",
+     "img": "img/e-1f3b9.webp"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Cut with scissors.",
+     "audio": "audio/s3.mp3",
+     "img": "✂️"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A pretty picture!",
+     "audio": "audio/s4.mp3",
+     "img": "img/e-1f5bc.webp"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Our goldfish!",
+     "audio": "audio/s5.mp3",
+     "img": "img/e-1f420.webp"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "🎹",
+     "text": "Play the piano! Plink, plonk!",
+     "audio": "audio/t1.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🕰️",
+     "text": "Tick, tock! Swing like a clock!",
+     "audio": "audio/t2.mp3",
+     "move": "spin"
+    },
+    {
+     "id": "t-3",
+     "emoji": "🐠",
+     "text": "Swim like a goldfish!",
+     "audio": "audio/t3.mp3",
+     "move": "swim"
+    },
+    {
+     "id": "t-4",
+     "emoji": "✂️",
+     "text": "Open and close like scissors! Jump!",
+     "audio": "audio/t4.mp3",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f3b9.webp"
+       },
+       "right": "piano",
+       "audio": "audio/w-piano.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f5bc.webp"
+       },
+       "right": "picture",
+       "audio": "audio/w-picture.mp3"
+      },
+      {
+       "left": {
+        "img": "🌏"
+       },
+       "right": "globe",
+       "audio": "audio/w-globe.mp3"
+      }
+     ]
+    },
+    {
+     "id": "pl-2",
+     "type": "find",
+     "scene": "room",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "clock",
+       "img": "img/e-1f570.webp",
+       "audio": "audio/w-clock.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the clock!",
+        "audio": "audio/w-clock.mp3"
+       }
+      },
+      {
+       "word": "computer",
+       "img": "img/e-1f4bb.webp",
+       "audio": "audio/w-computer.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the computer!",
+        "audio": "audio/w-computer.mp3"
+       }
+      },
+      {
+       "word": "scissors",
+       "img": "✂️",
+       "audio": "audio/w-scissors.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the scissors!",
+        "audio": "audio/w-scissors.mp3"
+       }
+      },
+      {
+       "word": "piano",
+       "img": "img/e-1f3b9.webp",
+       "audio": "audio/w-piano.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the piano!",
+        "audio": "audio/w-piano.mp3"
+       }
+      },
+      {
+       "word": "picture",
+       "img": "img/e-1f5bc.webp",
+       "audio": "audio/w-picture.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the picture!",
+        "audio": "audio/w-picture.mp3"
+       }
+      },
+      {
+       "word": "globe",
+       "img": "🌏",
+       "audio": "audio/w-globe.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the globe!",
+        "audio": "audio/w-globe.mp3"
+       }
+      },
+      {
+       "word": "goldfish",
+       "img": "img/e-1f420.webp",
+       "audio": "audio/w-goldfish.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the goldfish!",
+        "audio": "audio/w-goldfish.mp3"
+       }
+      },
+      {
+       "word": "music",
+       "img": "🎵",
+       "audio": "audio/w-music.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the music!",
+        "audio": "audio/w-music.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "sort",
+     "prompt": "Big or small?",
+     "promptVi": "To hay nhỏ?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "🐘 big",
+      "🐭 small"
+     ],
+     "items": [
+      {
+       "img": "img/e-1f3b9.webp",
+       "bin": 0
+      },
+      {
+       "img": "✂️",
+       "bin": 1
+      },
+      {
+       "img": "img/e-1f4bb.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f58d.webp",
+       "bin": 1
+      }
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "count",
+     "prompt": "How many pictures?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "img/e-1f5bc.webp",
+     "n": 3,
+     "choices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "listen",
+     "audio": "audio/w-computer.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f3b9.webp"
+      },
+      {
+       "img": "img/e-1f420.webp"
+      },
+      {
+       "img": "img/e-1f4bb.webp"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "I like music.",
+     "promptVi": "Con thích âm nhạc.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f3b9.webp"
+      },
+      {
+       "img": "🎵"
+      },
+      {
+       "img": "img/e-1f4bb.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "A big clock.",
+     "promptVi": "Một cái đồng hồ to.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f570.webp"
+      },
+      {
+       "img": "img/e-1f4bb.webp"
+      },
+      {
+       "img": "✂️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I see a goldfish.",
+     "promptVi": "Con thấy một con cá vàng.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I",
+      "see",
+      "a goldfish 🐠"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+[
+ {
+  "id": "christmas-tree",
+  "en": "Christmas tree",
+  "vi": "cây thông Noel",
+  "img": "🎄",
+  "audio": "audio/w-christmas-tree.mp3",
+  "tags": [
+   "festivals"
+  ]
+ },
+ {
+  "id": "santa",
+  "en": "Santa",
+  "vi": "ông già Noel",
+  "img": "🎅",
+  "audio": "audio/w-santa.mp3",
+  "tags": [
+   "festivals"
+  ]
+ },
+ {
+  "id": "reindeer",
+  "en": "reindeer",
+  "vi": "con tuần lộc",
+  "img": "img/e-1f98c.webp",
+  "audio": "audio/w-reindeer.mp3",
+  "tags": [
+   "festivals"
+  ]
+ },
+ {
+  "id": "bell",
+  "en": "bell",
+  "vi": "cái chuông",
+  "img": "img/e-1f514.webp",
+  "audio": "audio/w-bell.mp3",
+  "tags": [
+   "festivals"
+  ]
+ },
+ {
+  "id": "snowman",
+  "en": "snowman",
+  "vi": "người tuyết",
+  "img": "img/e-26c4.webp",
+  "audio": "audio/w-snowman.mp3",
+  "tags": [
+   "festivals"
+  ]
+ },
+ {
+  "id": "angel",
+  "en": "angel",
+  "vi": "thiên thần",
+  "img": "👼",
+  "audio": "audio/w-angel.mp3",
+  "tags": [
+   "festivals"
+  ]
+ },
+ {
+  "id": "stocking",
+  "en": "stocking",
+  "vi": "chiếc tất Noel",
+  "img": "img/e-1f9e6.webp",
+  "audio": "audio/w-stocking.mp3",
+  "tags": [
+   "festivals"
+  ]
+ },
+ {
+  "id": "snow",
+  "en": "snow",
+  "vi": "tuyết",
+  "img": "❄️",
+  "audio": "audio/w-snow.mp3",
+  "tags": [
+   "festivals"
+  ]
+ }
+]

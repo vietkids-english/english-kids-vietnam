@@ -1,0 +1,431 @@
+{
+ "id": "k-ready-2",
+ "strand": "A",
+ "level": "k",
+ "title": "Getting ready",
+ "titleVi": "Chuẩn bị đi học",
+ "emoji": "⏰",
+ "parentTip": "Bố mẹ chơi cùng con: mỗi sáng nói \"Wake up! Brush your teeth! Get dressed!\" để con làm theo. Tập tự đi giày và nói \"Shoes on!\".",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-wake-up",
+     "type": "flashcard",
+     "word": "wake up",
+     "vi": "thức dậy",
+     "img": "img/e-23f0.webp",
+     "audio": "audio/w-wake-up.mp3"
+    },
+    {
+     "id": "fl-brush-teeth",
+     "type": "flashcard",
+     "word": "brush teeth",
+     "vi": "đánh răng",
+     "img": "img/e-1faa5.webp",
+     "audio": "audio/w-brush-teeth.mp3"
+    },
+    {
+     "id": "fl-breakfast",
+     "type": "flashcard",
+     "word": "breakfast",
+     "vi": "bữa sáng",
+     "img": "img/e-1f963.webp",
+     "audio": "audio/w-breakfast.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-brush-teeth.mp3",
+     "choices": [
+      {
+       "img": "img/e-1faa5.webp"
+      },
+      {
+       "img": "img/e-1f963.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-get-dressed",
+     "type": "flashcard",
+     "word": "get dressed",
+     "vi": "mặc quần áo",
+     "img": "img/e-1f455.webp",
+     "audio": "audio/w-get-dressed.mp3"
+    },
+    {
+     "id": "fl-wash-hands",
+     "type": "flashcard",
+     "word": "wash hands",
+     "vi": "rửa tay",
+     "img": "img/e-1f9fc.webp",
+     "audio": "audio/w-wash-hands.mp3"
+    },
+    {
+     "id": "fl-shoes",
+     "type": "flashcard",
+     "word": "shoes",
+     "vi": "đôi giày",
+     "img": "img/e-1f45f.webp",
+     "audio": "audio/w-shoes.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-wash-hands.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f45f.webp"
+      },
+      {
+       "img": "img/e-1f9fc.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-go-to-school",
+     "type": "flashcard",
+     "word": "go to school",
+     "vi": "đi học",
+     "img": "img/e-1f3eb.webp",
+     "audio": "audio/w-go-to-school.mp3"
+    },
+    {
+     "id": "fl-lunch-box",
+     "type": "flashcard",
+     "word": "lunch box",
+     "vi": "hộp cơm",
+     "img": "img/e-1f371.webp",
+     "audio": "audio/w-lunch-box.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Wake up! Good morning!",
+     "audio": "audio/s1.mp3",
+     "img": "img/e-23f0.webp"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Brush your teeth.",
+     "audio": "audio/s2.mp3",
+     "img": "img/e-1faa5.webp"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Eat your breakfast.",
+     "audio": "audio/s3.mp3",
+     "img": "img/e-1f963.webp"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Put on your shoes.",
+     "audio": "audio/s4.mp3",
+     "img": "img/e-1f45f.webp"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Let's go to school!",
+     "audio": "audio/s5.mp3",
+     "img": "img/e-1f3eb.webp"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "⏰",
+     "text": "Wake up and stretch! Up, up!",
+     "audio": "audio/t1.mp3",
+     "move": "fly"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🪥",
+     "text": "Brush your teeth! Brush, brush!",
+     "audio": "audio/t2.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-3",
+     "emoji": "👕",
+     "text": "Get dressed! Arms in, head in!",
+     "audio": "audio/t3.mp3",
+     "move": "spin"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🏫",
+     "text": "March to school! Left, right!",
+     "audio": "audio/t4.mp3",
+     "move": "waddle"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "listen",
+     "audio": "audio/w-brush-teeth.mp3",
+     "choices": [
+      {
+       "img": "img/e-1faa5.webp"
+      },
+      {
+       "img": "img/e-23f0.webp"
+      },
+      {
+       "img": "img/e-1f3eb.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "pl-2",
+     "type": "find",
+     "scene": "room",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "wake up",
+       "img": "img/e-23f0.webp",
+       "audio": "audio/w-wake-up.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the wake up!",
+        "audio": "audio/w-wake-up.mp3"
+       }
+      },
+      {
+       "word": "brush teeth",
+       "img": "img/e-1faa5.webp",
+       "audio": "audio/w-brush-teeth.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the brush teeth!",
+        "audio": "audio/w-brush-teeth.mp3"
+       }
+      },
+      {
+       "word": "breakfast",
+       "img": "img/e-1f963.webp",
+       "audio": "audio/w-breakfast.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the breakfast!",
+        "audio": "audio/w-breakfast.mp3"
+       }
+      },
+      {
+       "word": "get dressed",
+       "img": "img/e-1f455.webp",
+       "audio": "audio/w-get-dressed.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the get dressed!",
+        "audio": "audio/w-get-dressed.mp3"
+       }
+      },
+      {
+       "word": "wash hands",
+       "img": "img/e-1f9fc.webp",
+       "audio": "audio/w-wash-hands.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the wash hands!",
+        "audio": "audio/w-wash-hands.mp3"
+       }
+      },
+      {
+       "word": "shoes",
+       "img": "img/e-1f45f.webp",
+       "audio": "audio/w-shoes.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the shoes!",
+        "audio": "audio/w-shoes.mp3"
+       }
+      },
+      {
+       "word": "go to school",
+       "img": "img/e-1f3eb.webp",
+       "audio": "audio/w-go-to-school.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the go to school!",
+        "audio": "audio/w-go-to-school.mp3"
+       }
+      },
+      {
+       "word": "lunch box",
+       "img": "img/e-1f371.webp",
+       "audio": "audio/w-lunch-box.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the lunch box!",
+        "audio": "audio/w-lunch-box.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "sort",
+     "prompt": "Morning or night?",
+     "promptVi": "Buổi sáng hay buổi tối?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "☀️ morning",
+      "🌙 night"
+     ],
+     "items": [
+      {
+       "img": "img/e-23f0.webp",
+       "bin": 0
+      },
+      {
+       "img": "😴",
+       "bin": 1
+      },
+      {
+       "img": "img/e-1f963.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f6cf.webp",
+       "bin": 1
+      }
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "count",
+     "prompt": "How many shoes?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "img/e-1f45f.webp",
+     "n": 2,
+     "choices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "order",
+     "prompt": "Wake up, brush teeth, go to school!",
+     "promptVi": "Xếp theo thứ tự nhé!",
+     "audio": "audio/q-order.mp3",
+     "words": [
+      "⏰",
+      "🪥",
+      "🏫"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Wake up!",
+     "promptVi": "Dậy thôi!",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f9fc.webp"
+      },
+      {
+       "img": "img/e-23f0.webp"
+      },
+      {
+       "img": "img/e-1f3eb.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Wash your hands.",
+     "promptVi": "Rửa tay nào.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f9fc.webp"
+      },
+      {
+       "img": "img/e-1f455.webp"
+      },
+      {
+       "img": "img/e-1f3eb.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "Eat breakfast.",
+     "promptVi": "Ăn sáng nào.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "Eat",
+      "breakfast 🥣"
+     ]
+    }
+   ]
+  }
+ ]
+}

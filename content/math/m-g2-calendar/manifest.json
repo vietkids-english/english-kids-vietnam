@@ -1,0 +1,134 @@
+{
+  "id": "m-g2-calendar",
+  "strand": "C",
+  "level": "g2",
+  "title": "Calendar",
+  "titleVi": "Lịch: ngày, tháng",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "clock-tower-town",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g2-calendar",
+  "bytes": 352866,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 608,
+      "sha": "0863f48a809604b8"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 74445,
+      "sha": "dea1e70907cd69a2"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 10989,
+      "sha": "eb4bfd4dbe987b8f"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 13965,
+      "sha": "c5510edd709392ec"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 12237,
+      "sha": "796993bc8f92d359"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 12908,
+      "sha": "3512dd4e81f97134"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 15309,
+      "sha": "6afbcb1337dbb9fb"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 14061,
+      "sha": "a75dc50ae705fb9a"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 14829,
+      "sha": "f7742427503a2f6c"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 13677,
+      "sha": "8fe1af7f10579411"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 13869,
+      "sha": "a776424190c17601"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 15213,
+      "sha": "a95fda6f25f82470"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 13965,
+      "sha": "baadcdecd63f82db"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 14349,
+      "sha": "4b6981e2c091a78d"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 29709,
+      "sha": "8555a232ed75866f"
+    },
+    {
+      "path": "audio/w-calendar.mp3",
+      "bytes": 9452,
+      "sha": "82b69b90712e9a61"
+    },
+    {
+      "path": "audio/w-date.mp3",
+      "bytes": 9308,
+      "sha": "31bcc4444ed7cc7f"
+    },
+    {
+      "path": "audio/w-december.mp3",
+      "bytes": 11036,
+      "sha": "69c259313d35fe5f"
+    },
+    {
+      "path": "audio/w-january.mp3",
+      "bytes": 11324,
+      "sha": "81c02a1cd1ec8a5d"
+    },
+    {
+      "path": "audio/w-month.mp3",
+      "bytes": 9596,
+      "sha": "c20768ef0f17395c"
+    },
+    {
+      "path": "audio/w-year.mp3",
+      "bytes": 9020,
+      "sha": "9350e43e9e5a62fc"
+    },
+    {
+      "path": "img/e-1f386.webp",
+      "bytes": 16736,
+      "sha": "4c889488894fd71a"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6261,
+      "sha": "7dcf09e8c1ba2d0f"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,154 @@
+{
+  "id": "m-g1-oclock-days",
+  "strand": "C",
+  "level": "g1",
+  "title": "O'clock and days of the week",
+  "titleVi": "Giờ đúng, các ngày trong tuần",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "number-garden",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g1-oclock-days",
+  "bytes": 406139,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 605,
+      "sha": "4824798665c12466"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 59661,
+      "sha": "85b9ca787d02d047"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 11469,
+      "sha": "732970e3241c26ad"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 20685,
+      "sha": "fedbd3179cfc7226"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 13005,
+      "sha": "16b21605b6233618"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 11756,
+      "sha": "4822297a1e01b356"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 11469,
+      "sha": "6f015a69d6135bd0"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 11469,
+      "sha": "1418d86ed80cd079"
+    },
+    {
+      "path": "audio/q-ch-3.mp3",
+      "bytes": 15789,
+      "sha": "a5d9f0a36a6b683d"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 13052,
+      "sha": "f1f5b557d6e6ae72"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 14157,
+      "sha": "c5160058b98a37c9"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 13869,
+      "sha": "d228c0829f9ee1c8"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 13628,
+      "sha": "12a857ac37f6e9f4"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 13052,
+      "sha": "e67347c3b245a09c"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 25388,
+      "sha": "b5c51ece5cde9888"
+    },
+    {
+      "path": "audio/w-clock.mp3",
+      "bytes": 10316,
+      "sha": "fad1e0b4129bf435"
+    },
+    {
+      "path": "audio/w-monday.mp3",
+      "bytes": 10172,
+      "sha": "d26282128f79b2dc"
+    },
+    {
+      "path": "audio/w-o-clock.mp3",
+      "bytes": 10460,
+      "sha": "d523177485296046"
+    },
+    {
+      "path": "audio/w-sunday.mp3",
+      "bytes": 11180,
+      "sha": "045105982e2a2f59"
+    },
+    {
+      "path": "audio/w-today.mp3",
+      "bytes": 10316,
+      "sha": "dbb2ca700307a67a"
+    },
+    {
+      "path": "audio/w-week.mp3",
+      "bytes": 9020,
+      "sha": "828c1180e0bb4584"
+    },
+    {
+      "path": "img/e-1f550.webp",
+      "bytes": 21814,
+      "sha": "dfe792c4aee20029"
+    },
+    {
+      "path": "img/e-1f554.webp",
+      "bytes": 20960,
+      "sha": "e3af5f240df13c6f"
+    },
+    {
+      "path": "img/e-1f556.webp",
+      "bytes": 14528,
+      "sha": "d150cc44cc2fa314"
+    },
+    {
+      "path": "img/e-1f558.webp",
+      "bytes": 10626,
+      "sha": "bc772880872706fc"
+    },
+    {
+      "path": "img/e-23f0.webp",
+      "bytes": 21232,
+      "sha": "b75cb8e1dd58d76a"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6461,
+      "sha": "2f74a5e0a35f46de"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

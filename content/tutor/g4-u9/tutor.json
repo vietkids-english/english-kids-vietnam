@@ -1,0 +1,1607 @@
+{
+ "id": "g4-u9",
+ "lesson": "g4-u9-sports-day",
+ "title": "Our sports day",
+ "titleVi": "Ngày hội thể thao",
+ "topic": "sports day",
+ "topicVi": "ngày hội thể thao",
+ "unitActs": [
+  "football",
+  "volleyball",
+  "basketball",
+  "badminton",
+  "tabletennis",
+  "tennis",
+  "baseball",
+  "running",
+  "swimming",
+  "cycling",
+  "gymnastics",
+  "karate",
+  "archery",
+  "trophy",
+  "medal",
+  "team",
+  "coach",
+  "stopwatch",
+  "finishline",
+  "ball",
+  "racket",
+  "june",
+  "july",
+  "august",
+  "september",
+  "october",
+  "november",
+  "december"
+ ],
+ "acts": [
+  {
+   "id": "football",
+   "say": "football",
+   "vi": "bóng đá",
+   "emoji": "⚽",
+   "cat": "sport",
+   "kw": [
+    "football",
+    "soccer"
+   ],
+   "c": "In football, we kick the ball.",
+   "cVi": "Trong bóng đá, ta đá quả bóng.",
+   "q": "Can you kick a ball?",
+   "qVi": "Em đá bóng được không?",
+   "yes": "Great kick! Have fun.",
+   "yesVi": "Đá hay lắm! Chơi vui nhé.",
+   "no": "That is OK. You can cheer.",
+   "noVi": "Không sao. Em cổ vũ cũng được.",
+   "what": "a game with a ball and goals",
+   "whatVi": "trò đá bóng vào khung thành"
+  },
+  {
+   "id": "volleyball",
+   "say": "volleyball",
+   "vi": "bóng chuyền",
+   "emoji": "🏐",
+   "cat": "sport",
+   "kw": [
+    "volleyball*"
+   ],
+   "c": "Volleyball players hit a ball high.",
+   "cVi": "Bóng chuyền đánh bóng lên cao.",
+   "q": "Can you clap your hands high?",
+   "qVi": "Em giơ tay vỗ cao được không?",
+   "yes": "Great! High hands help here.",
+   "yesVi": "Giỏi! Tay cao rất có ích.",
+   "no": "That is OK. Clap low, then.",
+   "noVi": "Không sao. Em vỗ thấp cũng được.",
+   "what": "a game over a high net",
+   "whatVi": "trò đánh bóng qua lưới"
+  },
+  {
+   "id": "basketball",
+   "say": "basketball",
+   "vi": "bóng rổ",
+   "emoji": "🏀",
+   "cat": "sport",
+   "kw": [
+    "basketball*"
+   ],
+   "c": "We throw balls into the basket.",
+   "cVi": "Ta ném bóng vào rổ.",
+   "q": "Can you catch a ball?",
+   "qVi": "Em bắt bóng được không?",
+   "yes": "Nice catch! Try again soon.",
+   "yesVi": "Bắt hay lắm! Lúc nào chơi tiếp.",
+   "no": "Practice with a soft ball.",
+   "noVi": "Em tập với bóng mềm nhé.",
+   "what": "a game with a high basket",
+   "whatVi": "trò ném bóng vào rổ cao"
+  },
+  {
+   "id": "badminton",
+   "say": "badminton",
+   "vi": "cầu lông",
+   "emoji": "🏸",
+   "cat": "sport",
+   "kw": [
+    "badminton"
+   ],
+   "c": "Badminton uses light rackets.",
+   "cVi": "Cầu lông dùng vợt nhẹ.",
+   "q": "Do you play with your family?",
+   "qVi": "Em có chơi cùng gia đình không?",
+   "yes": "Lovely! Family games are fun.",
+   "yesVi": "Thích quá! Chơi cùng nhà vui lắm.",
+   "no": "You can ask a friend.",
+   "noVi": "Em rủ một bạn cũng được.",
+   "what": "a racket game with a shuttlecock",
+   "whatVi": "trò đánh cầu bằng vợt"
+  },
+  {
+   "id": "tabletennis",
+   "say": "table tennis",
+   "vi": "bóng bàn",
+   "emoji": "🏓",
+   "cat": "sport",
+   "kw": [
+    "table tennis",
+    "ping pong"
+   ],
+   "c": "Table tennis uses a tiny ball.",
+   "cVi": "Bóng bàn dùng quả bóng tí hon.",
+   "what": "a racket game on a table",
+   "whatVi": "trò đánh bóng trên bàn"
+  },
+  {
+   "id": "tennis",
+   "say": "tennis",
+   "vi": "quần vợt",
+   "emoji": "🎾",
+   "cat": "sport",
+   "kw": [
+    "tennis"
+   ],
+   "c": "Tennis players hit a yellow ball.",
+   "cVi": "Người chơi quần vợt đánh bóng vàng.",
+   "q": "Do you watch tennis on TV?",
+   "qVi": "Em có xem quần vợt trên ti vi không?",
+   "yes": "Fun! Watch the ball fly.",
+   "yesVi": "Vui đấy! Em nhìn bóng bay nhé.",
+   "no": "That is OK. Play outside instead.",
+   "noVi": "Không sao. Em ra ngoài chơi nhé.",
+   "what": "a racket game with a net",
+   "whatVi": "trò đánh bóng qua lưới bằng vợt"
+  },
+  {
+   "id": "baseball",
+   "say": "baseball",
+   "vi": "bóng chày",
+   "emoji": "⚾",
+   "cat": "sport",
+   "kw": [
+    "baseball*"
+   ],
+   "c": "Baseball players hit a small ball.",
+   "cVi": "Người chơi bóng chày đánh bóng nhỏ.",
+   "what": "a game with a bat and ball",
+   "whatVi": "trò đánh bóng bằng gậy"
+  },
+  {
+   "id": "running",
+   "say": "running",
+   "vi": "chạy",
+   "emoji": "🏃",
+   "cat": "act",
+   "kw": [
+    "running",
+    "run"
+   ],
+   "c": "Running makes your legs strong.",
+   "cVi": "Chạy giúp chân khỏe.",
+   "q": "Do you run with friends?",
+   "qVi": "Em có chạy cùng bạn không?",
+   "yes": "Great! Run in safe places.",
+   "yesVi": "Tuyệt! Em chạy chỗ an toàn nhé.",
+   "no": "That is OK. Walk together, then.",
+   "noVi": "Không sao. Đi bộ cùng nhau nhé.",
+   "what": "moving fast on your feet",
+   "whatVi": "di chuyển nhanh bằng chân"
+  },
+  {
+   "id": "swimming",
+   "say": "swimming",
+   "vi": "bơi",
+   "emoji": "🏊",
+   "cat": "act",
+   "kw": [
+    "swimming",
+    "swim"
+   ],
+   "c": "Always swim with an adult.",
+   "cVi": "Luôn bơi cùng người lớn nhé.",
+   "q": "Can you swim?",
+   "qVi": "Em có biết bơi không?",
+   "yes": "Good! Swim with an adult.",
+   "yesVi": "Giỏi! Bơi cùng người lớn nhé.",
+   "no": "You can learn with an adult.",
+   "noVi": "Em có thể học cùng người lớn.",
+   "what": "moving in water",
+   "whatVi": "di chuyển dưới nước"
+  },
+  {
+   "id": "cycling",
+   "say": "cycling",
+   "vi": "đạp xe",
+   "emoji": "🚴",
+   "cat": "act",
+   "kw": [
+    "cycling",
+    "cycle",
+    "biking",
+    "ride a bike"
+   ],
+   "c": "Wear a helmet when you cycle.",
+   "cVi": "Đạp xe nhớ đội mũ bảo hiểm.",
+   "q": "Do you have a helmet?",
+   "qVi": "Em có mũ bảo hiểm không?",
+   "yes": "Great! Wear it every ride.",
+   "yesVi": "Tốt! Lần nào đi cũng đội nhé.",
+   "no": "That is OK. Ask an adult.",
+   "noVi": "Không sao. Em hỏi người lớn nhé.",
+   "what": "riding a bike",
+   "whatVi": "đi xe đạp"
+  },
+  {
+   "id": "gymnastics",
+   "say": "gymnastics",
+   "vi": "thể dục dụng cụ",
+   "emoji": "🤸",
+   "cat": "act",
+   "kw": [
+    "gymnastics"
+   ],
+   "c": "Gymnastics helps the body bend well.",
+   "cVi": "Thể dục dụng cụ giúp cơ thể dẻo.",
+   "q": "Can you stand on one foot?",
+   "qVi": "Em đứng một chân được không?",
+   "yes": "Great balance! Well done.",
+   "yesVi": "Giữ thăng bằng giỏi! Hay lắm.",
+   "no": "Touch a wall and try.",
+   "noVi": "Em vịn tường rồi thử nhé.",
+   "what": "a sport of jumps and balance",
+   "whatVi": "môn nhào lộn, giữ thăng bằng"
+  },
+  {
+   "id": "karate",
+   "say": "karate",
+   "vi": "võ ka-ra-tê",
+   "emoji": "🥋",
+   "cat": "act",
+   "kw": [
+    "karate"
+   ],
+   "c": "Karate teaches us to be calm.",
+   "cVi": "Ka-ra-tê dạy ta bình tĩnh.",
+   "what": "a sport from Japan",
+   "whatVi": "môn võ từ Nhật Bản"
+  },
+  {
+   "id": "archery",
+   "say": "archery",
+   "vi": "bắn cung",
+   "emoji": "🏹",
+   "cat": "act",
+   "kw": [
+    "archery"
+   ],
+   "c": "Archery needs calm, careful eyes.",
+   "cVi": "Bắn cung cần bình tĩnh, tinh mắt.",
+   "what": "a sport with a bow",
+   "whatVi": "môn thể thao dùng cung"
+  },
+  {
+   "id": "trophy",
+   "say": "a trophy",
+   "vi": "cái cúp",
+   "emoji": "🏆",
+   "cat": "thing",
+   "kw": [
+    "trophy",
+    "trophies"
+   ],
+   "c": "A trophy is a shiny prize.",
+   "cVi": "Cúp là phần thưởng sáng bóng.",
+   "what": "a cup for winners",
+   "whatVi": "cúp dành cho người thắng"
+  },
+  {
+   "id": "medal",
+   "say": "a medal",
+   "vi": "huy chương",
+   "emoji": "🏅",
+   "cat": "thing",
+   "kw": [
+    "medal*"
+   ],
+   "c": "A medal hangs around your neck.",
+   "cVi": "Huy chương đeo quanh cổ.",
+   "q": "Do you like shiny things?",
+   "qVi": "Em có thích đồ lấp lánh không?",
+   "yes": "Me too! Medals shine brightly.",
+   "yesVi": "Thầy cũng vậy! Huy chương sáng lắm.",
+   "no": "That is OK. Smiles shine, too.",
+   "noVi": "Không sao. Nụ cười cũng rạng rỡ.",
+   "what": "a round prize on a ribbon",
+   "whatVi": "phần thưởng tròn có dây đeo"
+  },
+  {
+   "id": "team",
+   "say": "a team",
+   "vi": "đội",
+   "emoji": "🤝",
+   "cat": "thing",
+   "kw": [
+    "team",
+    "teams"
+   ],
+   "c": "A good team helps each other.",
+   "cVi": "Đội tốt thì giúp đỡ nhau.",
+   "q": "Do you like team games?",
+   "qVi": "Em có thích chơi theo đội không?",
+   "yes": "Great! Teams have fun together.",
+   "yesVi": "Tuyệt! Cả đội cùng vui.",
+   "no": "That is OK. Play alone, too.",
+   "noVi": "Không sao. Chơi một mình cũng được.",
+   "what": "people who play together",
+   "whatVi": "nhóm người cùng chơi"
+  },
+  {
+   "id": "coach",
+   "say": "a coach",
+   "vi": "huấn luyện viên",
+   "emoji": "🧢",
+   "cat": "thing",
+   "kw": [
+    "coach*"
+   ],
+   "c": "A coach helps players get better.",
+   "cVi": "Huấn luyện viên giúp người chơi tiến bộ.",
+   "what": "a person who teaches sports",
+   "whatVi": "người dạy thể thao"
+  },
+  {
+   "id": "stopwatch",
+   "say": "a stopwatch",
+   "vi": "đồng hồ bấm giờ",
+   "emoji": "⏱️",
+   "cat": "thing",
+   "kw": [
+    "stopwatch*",
+    "stop watch*"
+   ],
+   "c": "A stopwatch counts every second.",
+   "cVi": "Đồng hồ bấm giờ đếm từng giây.",
+   "what": "a watch for timing races",
+   "whatVi": "đồng hồ đo giờ đua"
+  },
+  {
+   "id": "finishline",
+   "say": "a finish line",
+   "vi": "vạch đích",
+   "emoji": "🏁",
+   "cat": "thing",
+   "kw": [
+    "finish line*"
+   ],
+   "c": "A finish line ends the race.",
+   "cVi": "Vạch đích là nơi kết thúc.",
+   "what": "the end of a race",
+   "whatVi": "điểm cuối cuộc đua"
+  },
+  {
+   "id": "ball",
+   "say": "a ball",
+   "vi": "quả bóng",
+   "emoji": "🥎",
+   "cat": "thing",
+   "kw": [
+    "ball",
+    "balls"
+   ],
+   "c": "Many games need a ball.",
+   "cVi": "Nhiều trò chơi cần quả bóng.",
+   "what": "a round thing to play with",
+   "whatVi": "vật tròn để chơi"
+  },
+  {
+   "id": "racket",
+   "say": "a racket",
+   "vi": "cây vợt",
+   "emoji": "🎾",
+   "cat": "thing",
+   "kw": [
+    "racket*"
+   ],
+   "c": "A racket helps you hit.",
+   "cVi": "Vợt giúp em đánh bóng.",
+   "what": "a bat with strings",
+   "whatVi": "vợt có đan dây"
+  },
+  {
+   "id": "june",
+   "say": "June",
+   "vi": "tháng Sáu",
+   "emoji": "📅",
+   "cat": "month",
+   "kw": [
+    "june"
+   ],
+   "c": "June is the sixth month.",
+   "cVi": "June là tháng thứ sáu.",
+   "what": "month number six",
+   "whatVi": "tháng thứ sáu"
+  },
+  {
+   "id": "july",
+   "say": "July",
+   "vi": "tháng Bảy",
+   "emoji": "📅",
+   "cat": "month",
+   "kw": [
+    "july"
+   ],
+   "c": "July is the seventh month.",
+   "cVi": "July là tháng thứ bảy.",
+   "what": "month number seven",
+   "whatVi": "tháng thứ bảy"
+  },
+  {
+   "id": "august",
+   "say": "August",
+   "vi": "tháng Tám",
+   "emoji": "📅",
+   "cat": "month",
+   "kw": [
+    "august"
+   ],
+   "c": "August is the eighth month.",
+   "cVi": "August là tháng thứ tám.",
+   "what": "month number eight",
+   "whatVi": "tháng thứ tám"
+  },
+  {
+   "id": "september",
+   "say": "September",
+   "vi": "tháng Chín",
+   "emoji": "📅",
+   "cat": "month",
+   "kw": [
+    "september"
+   ],
+   "c": "September is the ninth month.",
+   "cVi": "September là tháng thứ chín.",
+   "what": "month number nine",
+   "whatVi": "tháng thứ chín"
+  },
+  {
+   "id": "october",
+   "say": "October",
+   "vi": "tháng Mười",
+   "emoji": "📅",
+   "cat": "month",
+   "kw": [
+    "october"
+   ],
+   "c": "October is the tenth month.",
+   "cVi": "October là tháng thứ mười.",
+   "what": "month number ten",
+   "whatVi": "tháng thứ mười"
+  },
+  {
+   "id": "november",
+   "say": "November",
+   "vi": "tháng Mười Một",
+   "emoji": "📅",
+   "cat": "month",
+   "kw": [
+    "november"
+   ],
+   "c": "November is the eleventh month.",
+   "cVi": "November là tháng thứ mười một.",
+   "what": "month number eleven",
+   "whatVi": "tháng thứ mười một"
+  },
+  {
+   "id": "december",
+   "say": "December",
+   "vi": "tháng Mười Hai",
+   "emoji": "📅",
+   "cat": "month",
+   "kw": [
+    "december"
+   ],
+   "c": "December is the last month.",
+   "cVi": "December là tháng cuối năm.",
+   "what": "month number twelve",
+   "whatVi": "tháng thứ mười hai"
+  }
+ ],
+ "cats": {},
+ "beats": [
+  {
+   "id": "like",
+   "q": [
+    {
+     "en": "What sport do you like?",
+     "vi": "Em thích môn thể thao nào?"
+    },
+    {
+     "en": "Tell me a sport you like.",
+     "vi": "Kể thầy một môn em thích."
+    }
+   ],
+   "hint": "I like ___.",
+   "cat": "sport",
+   "say": "I like {a}.",
+   "you": {
+    "en": "You like {a}.",
+    "vi": "em thích {a}."
+   },
+   "open": [
+    "i like",
+    "i love",
+    "my favorite"
+   ],
+   "any": {
+    "en": "Thank you for telling me!",
+    "vi": "Cảm ơn em đã kể cho thầy!"
+   }
+  },
+  {
+   "id": "when",
+   "q": [
+    {
+     "en": "When is your sports day?",
+     "vi": "Ngày hội thể thao vào khi nào?"
+    },
+    {
+     "en": "Which month is your sports day?",
+     "vi": "Ngày hội thể thao vào tháng mấy?"
+    }
+   ],
+   "hint": "It's in ___.",
+   "opts": [
+    {
+     "en": "It's in June.",
+     "vi": "Vào tháng Sáu.",
+     "emoji": "☀️",
+     "kw": [
+      "may",
+      "june",
+      "july"
+     ],
+     "r": {
+      "en": "Hot days! Drink enough water.",
+      "vi": "Trời nóng! Em uống đủ nước nhé."
+     }
+    },
+    {
+     "en": "It's in September.",
+     "vi": "Vào tháng Chín.",
+     "emoji": "🍂",
+     "kw": [
+      "august",
+      "september"
+     ],
+     "r": {
+      "en": "A nice time for games.",
+      "vi": "Thời điểm vui chơi thật hợp."
+     }
+    },
+    {
+     "en": "It's in November.",
+     "vi": "Vào tháng Mười Một.",
+     "emoji": "🍃",
+     "kw": [
+      "october",
+      "november"
+     ],
+     "r": {
+      "en": "Cool days are good for running.",
+      "vi": "Trời mát chạy rất thích."
+     }
+    },
+    {
+     "en": "It's in December.",
+     "vi": "Vào tháng Mười Hai.",
+     "emoji": "🧣",
+     "kw": [
+      "december",
+      "january",
+      "february",
+      "march",
+      "april"
+     ],
+     "r": {
+      "en": "Great! Warm up before you play.",
+      "vi": "Hay! Nhớ khởi động trước khi chơi."
+     }
+    }
+   ],
+   "open": [
+    "it is in",
+    "in",
+    "my sports day is in"
+   ],
+   "any": {
+    "en": "Thank you. I hope it is fun.",
+    "vi": "Cảm ơn em. Mong là thật vui."
+   }
+  },
+  {
+   "id": "play",
+   "q": [
+    {
+     "en": "What are you going to play?",
+     "vi": "Em sẽ chơi môn gì?"
+    },
+    {
+     "en": "On sports day, what will you play?",
+     "vi": "Ngày hội, em sẽ chơi gì?"
+    }
+   ],
+   "hint": "I'm going to play ___.",
+   "cat": "sport",
+   "say": "I'm going to play {a}.",
+   "you": {
+    "en": "You're going to play {a}.",
+    "vi": "em sẽ chơi {a}."
+   },
+   "open": [
+    "i am going to play",
+    "i will play",
+    "i am going to"
+   ],
+   "any": {
+    "en": "Thank you. Playing or cheering is fun.",
+    "vi": "Cảm ơn em. Chơi hay cổ vũ đều vui."
+   }
+  },
+  {
+   "id": "where",
+   "q": [
+    {
+     "en": "Where is your sports day?",
+     "vi": "Ngày hội tổ chức ở đâu?"
+    },
+    {
+     "en": "Is it at school or outside?",
+     "vi": "Ở trường hay ở ngoài?"
+    }
+   ],
+   "hint": "It's ___.",
+   "opts": [
+    {
+     "en": "It's at school.",
+     "vi": "Ở trường ạ.",
+     "emoji": "🏫",
+     "kw": [
+      "school"
+     ],
+     "r": {
+      "en": "At school. Friends can join!",
+      "vi": "Ở trường. Bạn bè cùng tham gia!"
+     }
+    },
+    {
+     "en": "It's on the playground.",
+     "vi": "Ở sân chơi.",
+     "emoji": "🛝",
+     "kw": [
+      "playground",
+      "yard"
+     ],
+     "r": {
+      "en": "A playground has lots of space.",
+      "vi": "Sân chơi rộng rãi lắm."
+     }
+    },
+    {
+     "en": "It's on the football field.",
+     "vi": "Ở sân bóng đá.",
+     "emoji": "⚽",
+     "kw": [
+      "football",
+      "field",
+      "stadium"
+     ],
+     "r": {
+      "en": "A big field. Great for races!",
+      "vi": "Sân rộng. Đua rất hợp!"
+     }
+    },
+    {
+     "en": "It's in the gym.",
+     "vi": "Ở phòng thể dục.",
+     "emoji": "🤸",
+     "kw": [
+      "gym"
+     ],
+     "r": {
+      "en": "Inside the gym. No rain there!",
+      "vi": "Trong phòng tập. Không sợ mưa!"
+     }
+    }
+   ],
+   "open": [
+    "it is",
+    "yes",
+    "no"
+   ],
+   "any": {
+    "en": "Thank you. That sounds exciting.",
+    "vi": "Cảm ơn em. Nghe hào hứng đấy."
+   }
+  },
+  {
+   "id": "run",
+   "q": [
+    {
+     "en": "Do you like running?",
+     "vi": "Em có thích chạy không?"
+    },
+    {
+     "en": "Run, run! Do you like it?",
+     "vi": "Chạy nào! Em có thích không?"
+    }
+   ],
+   "hint": "Yes, I do. / No, I don't.",
+   "opts": [
+    {
+     "en": "Yes, I do.",
+     "vi": "Em thích.",
+     "emoji": "🏃",
+     "kw": [
+      "yes",
+      "like"
+     ],
+     "r": {
+      "en": "Great! Run in a safe place.",
+      "vi": "Tuyệt! Em chạy chỗ an toàn nhé."
+     }
+    },
+    {
+     "en": "No, I don't.",
+     "vi": "Em không thích.",
+     "emoji": "📣",
+     "kw": [
+      "no",
+      "not"
+     ],
+     "r": {
+      "en": "That is OK. You can cheer.",
+      "vi": "Không sao. Em cổ vũ cũng được."
+     }
+    }
+   ],
+   "open": [
+    "sometimes",
+    "i"
+   ],
+   "any": {
+    "en": "Thank you for telling me.",
+    "vi": "Cảm ơn em đã kể cho thầy."
+   }
+  },
+  {
+   "id": "lose",
+   "q": [
+    {
+     "en": "Your team does not win. What then?",
+     "vi": "Đội em không thắng. Làm gì đây?"
+    },
+    {
+     "en": "Your team loses. What do you do?",
+     "vi": "Đội em thua. Em làm gì?"
+    }
+   ],
+   "hint": "I ___.",
+   "opts": [
+    {
+     "en": "I shake hands.",
+     "vi": "Em bắt tay đội bạn.",
+     "emoji": "🤝",
+     "kw": [
+      "shake*",
+      "hand",
+      "hands"
+     ],
+     "r": {
+      "en": "So kind! That is fair play.",
+      "vi": "Đẹp quá! Chơi đẹp lắm."
+     }
+    },
+    {
+     "en": "I smile.",
+     "vi": "Em mỉm cười.",
+     "emoji": "😊",
+     "kw": [
+      "smile*"
+     ],
+     "r": {
+      "en": "A smile keeps the game happy.",
+      "vi": "Nụ cười giữ cuộc chơi vui."
+     }
+    },
+    {
+     "en": "I try again.",
+     "vi": "Em cố gắng lần nữa.",
+     "emoji": "💪",
+     "kw": [
+      "try",
+      "again"
+     ],
+     "r": {
+      "en": "Great! Every try teaches you.",
+      "vi": "Tuyệt! Lần thử nào cũng có ích."
+     }
+    }
+   ],
+   "open": [
+    "i",
+    "we"
+   ],
+   "any": {
+    "en": "Thank you. Be kind, win or lose.",
+    "vi": "Cảm ơn em. Thắng thua đều nên tử tế."
+   }
+  },
+  {
+   "id": "ready",
+   "q": [
+    {
+     "en": "How do you get ready?",
+     "vi": "Em chuẩn bị thế nào?"
+    },
+    {
+     "en": "Before sports day, what do you do?",
+     "vi": "Trước ngày hội, em làm gì?"
+    }
+   ],
+   "hint": "I ___.",
+   "opts": [
+    {
+     "en": "I drink water.",
+     "vi": "Em uống nước.",
+     "emoji": "💧",
+     "kw": [
+      "water"
+     ],
+     "r": {
+      "en": "Water is good for players.",
+      "vi": "Nước rất tốt cho người chơi."
+     }
+    },
+    {
+     "en": "I warm up.",
+     "vi": "Em khởi động.",
+     "emoji": "🙆",
+     "kw": [
+      "warm",
+      "stretch"
+     ],
+     "r": {
+      "en": "Smart! Warm up every time.",
+      "vi": "Giỏi quá! Lần nào cũng khởi động nhé."
+     }
+    },
+    {
+     "en": "I sleep well.",
+     "vi": "Em ngủ đủ giấc.",
+     "emoji": "😴",
+     "kw": [
+      "sleep"
+     ],
+     "r": {
+      "en": "A good sleep gives energy.",
+      "vi": "Ngủ ngon cho nhiều năng lượng."
+     }
+    }
+   ],
+   "open": [
+    "i",
+    "we"
+   ],
+   "any": {
+    "en": "Thank you. Be safe and happy.",
+    "vi": "Cảm ơn em. Chơi an toàn, vui nhé."
+   }
+  },
+  {
+   "id": "tell",
+   "q": [
+    {
+     "en": "Tell me about your sport.",
+     "vi": "Kể thầy nghe về môn của em."
+    },
+    {
+     "en": "Say two sentences about sports.",
+     "vi": "Nói hai câu về thể thao nhé."
+    }
+   ],
+   "hint": "I like ___. It is fun.",
+   "cat": "sport",
+   "say": "I like {a}. It is fun.",
+   "you": {
+    "en": "You like {a}.",
+    "vi": "em thích {a}."
+   },
+   "open": [
+    "i like",
+    "i love",
+    "i am going to",
+    "it is"
+   ],
+   "any": {
+    "en": "Thank you! You told me a lot.",
+    "vi": "Cảm ơn em! Em kể được nhiều lắm."
+   }
+  }
+ ],
+ "askme": [
+  "What sport do you like?",
+  "When is your sports day?",
+  "What are you going to play?",
+  "Do you like running?",
+  "What is a relay race?",
+  "What is a coach?"
+ ],
+ "faq": [
+  {
+   "q": [
+    "how are you",
+    "how are you today",
+    "are you ok"
+   ],
+   "a": "I am great, thank you! I am happy to talk with you.|Thầy khỏe, cảm ơn em! Thầy vui vì được nói chuyện với em."
+  },
+  {
+   "q": [
+    "what is your name",
+    "who are you"
+   ],
+   "a": "I am Mr. Mia, your English teacher in this app.|Thầy là thầy Mía, thầy dạy tiếng Anh trong app này."
+  },
+  {
+   "q": [
+    "how old are you"
+   ],
+   "a": "I am as old as this app. Ha ha!|Thầy bằng tuổi app này. Ha ha!"
+  },
+  {
+   "q": [
+    "are you a robot",
+    "are you real",
+    "are you a real person",
+    "are you human"
+   ],
+   "a": "I am not a real person. I am a teacher inside this app.|Thầy không phải người thật. Thầy là thầy giáo ở trong app này."
+  },
+  {
+   "q": [
+    "do you like me",
+    "do you love me"
+   ],
+   "a": "I like talking with you. You try hard!|Thầy thích nói chuyện với em. Em rất cố gắng!"
+  },
+  {
+   "q": [
+    "when is your birthday"
+   ],
+   "a": "My birthday is the first day we talk. Today is a good day!|Sinh nhật thầy là ngày đầu tiên mình nói chuyện. Hôm nay cũng là ngày vui!"
+  },
+  {
+   "q": [
+    "can you see me",
+    "do you see me"
+   ],
+   "a": "No, I cannot see you. I only hear your words.|Không, thầy không nhìn thấy em. Thầy chỉ nghe lời em nói."
+  },
+  {
+   "q": [
+    "where are you",
+    "where do you live"
+   ],
+   "a": "I live inside this app. It is a small home!|Thầy sống trong app này. Ngôi nhà nhỏ xíu!"
+  },
+  {
+   "q": [
+    "what do you like",
+    "what do you like doing"
+   ],
+   "a": "I like good questions, like yours!|Thầy thích những câu hỏi hay, như câu của em!"
+  },
+  {
+   "q": [
+    "what sport do you like",
+    "what is your favorite sport"
+   ],
+   "a": "I like badminton. It is quick.|Thầy thích cầu lông. Môn này nhanh."
+  },
+  {
+   "q": [
+    "when is your sports day"
+   ],
+   "a": "I have none, but I can cheer!|Thầy không có, nhưng thầy cổ vũ được!"
+  },
+  {
+   "q": [
+    "what are you going to play"
+   ],
+   "a": "I am going to cheer for you!|Thầy sẽ cổ vũ em!"
+  },
+  {
+   "q": [
+    "do you like running"
+   ],
+   "a": "I like watching people run.|Thầy thích xem mọi người chạy."
+  },
+  {
+   "q": [
+    "what is a relay",
+    "what is a relay race"
+   ],
+   "a": "Friends take turns to run.|Các bạn thay phiên nhau chạy."
+  },
+  {
+   "q": [
+    "what is a coach"
+   ],
+   "a": "A coach teaches you sports.|Huấn luyện viên dạy em chơi thể thao."
+  },
+  {
+   "q": [
+    "what is a trophy"
+   ],
+   "a": "It is a prize, often a cup.|Đó là phần thưởng, thường là cúp."
+  }
+ ],
+ "riddleText": {
+  "ask": {
+   "en": "Listen and guess the word!",
+   "vi": "Nghe rồi đoán từ nhé!"
+  },
+  "chip": "It is {a}.",
+  "hint": "It is ___."
+ },
+ "riddles": [
+  {
+   "a": "football",
+   "clues": [
+    {
+     "en": "It is a team game.",
+     "vi": "Đó là môn chơi theo đội."
+    },
+    {
+     "en": "There are two goals.",
+     "vi": "Có hai khung thành."
+    },
+    {
+     "en": "You kick the ball with your feet.",
+     "vi": "Em dùng chân đá bóng."
+    }
+   ]
+  },
+  {
+   "a": "volleyball",
+   "clues": [
+    {
+     "en": "It is a team game.",
+     "vi": "Đó là môn chơi theo đội."
+    },
+    {
+     "en": "It has a high net.",
+     "vi": "Môn này có lưới cao."
+    },
+    {
+     "en": "You hit a big ball with hands.",
+     "vi": "Em dùng tay đánh quả bóng to."
+    }
+   ]
+  },
+  {
+   "a": "basketball",
+   "clues": [
+    {
+     "en": "It is a team game.",
+     "vi": "Đó là môn chơi theo đội."
+    },
+    {
+     "en": "You bounce a big ball.",
+     "vi": "Em đập quả bóng to xuống đất."
+    },
+    {
+     "en": "You throw it into a basket.",
+     "vi": "Em ném nó vào rổ."
+    }
+   ]
+  },
+  {
+   "a": "badminton",
+   "clues": [
+    {
+     "en": "You play it with a racket.",
+     "vi": "Em chơi môn này bằng vợt."
+    },
+    {
+     "en": "It has a net.",
+     "vi": "Môn này có lưới."
+    },
+    {
+     "en": "You hit a shuttlecock.",
+     "vi": "Em đánh quả cầu lông."
+    }
+   ]
+  },
+  {
+   "a": "tabletennis",
+   "clues": [
+    {
+     "en": "You play it with a small bat.",
+     "vi": "Em chơi bằng cây vợt nhỏ."
+    },
+    {
+     "en": "The ball is very light.",
+     "vi": "Quả bóng rất nhẹ."
+    },
+    {
+     "en": "The net is on a table.",
+     "vi": "Lưới đặt trên mặt bàn."
+    }
+   ]
+  },
+  {
+   "a": "tennis",
+   "clues": [
+    {
+     "en": "You play it with a racket.",
+     "vi": "Em chơi môn này bằng vợt."
+    },
+    {
+     "en": "The court is very big.",
+     "vi": "Sân chơi rất rộng."
+    },
+    {
+     "en": "You hit a yellow ball.",
+     "vi": "Em đánh quả bóng màu vàng."
+    }
+   ]
+  },
+  {
+   "a": "baseball",
+   "clues": [
+    {
+     "en": "It is a team game.",
+     "vi": "Đó là môn chơi theo đội."
+    },
+    {
+     "en": "Players wear a big glove.",
+     "vi": "Người chơi đeo găng tay to."
+    },
+    {
+     "en": "You hit a ball with a bat.",
+     "vi": "Em dùng gậy đánh bóng."
+    }
+   ]
+  },
+  {
+   "a": "swimming",
+   "clues": [
+    {
+     "en": "It is good exercise.",
+     "vi": "Môn này vận động rất tốt."
+    },
+    {
+     "en": "You move your arms and legs.",
+     "vi": "Em cử động tay và chân."
+    },
+    {
+     "en": "You do it in water.",
+     "vi": "Em làm việc này dưới nước."
+    }
+   ]
+  },
+  {
+   "a": "cycling",
+   "clues": [
+    {
+     "en": "It is good exercise.",
+     "vi": "Môn này vận động rất tốt."
+    },
+    {
+     "en": "You need a helmet.",
+     "vi": "Em cần mũ bảo hiểm."
+    },
+    {
+     "en": "You ride a bike.",
+     "vi": "Em đạp xe đạp."
+    }
+   ]
+  },
+  {
+   "a": "trophy",
+   "clues": [
+    {
+     "en": "Winners can get it.",
+     "vi": "Người thắng có thể được nhận."
+    },
+    {
+     "en": "It is often shiny.",
+     "vi": "Nó thường sáng bóng."
+    },
+    {
+     "en": "It looks like a big cup.",
+     "vi": "Nó trông như chiếc cốc lớn."
+    }
+   ]
+  },
+  {
+   "a": "medal",
+   "clues": [
+    {
+     "en": "Winners can get it.",
+     "vi": "Người thắng có thể được nhận."
+    },
+    {
+     "en": "It is small and round.",
+     "vi": "Nó nhỏ và tròn."
+    },
+    {
+     "en": "You wear it around your neck.",
+     "vi": "Em đeo nó quanh cổ."
+    }
+   ]
+  },
+  {
+   "a": "stopwatch",
+   "clues": [
+    {
+     "en": "It is small.",
+     "vi": "Nó nhỏ."
+    },
+    {
+     "en": "A coach often holds it.",
+     "vi": "Huấn luyện viên hay cầm nó."
+    },
+    {
+     "en": "It counts the seconds of races.",
+     "vi": "Nó đếm số giây cuộc đua."
+    }
+   ]
+  }
+ ],
+ "song": {
+  "mp3": "audio/chant.mp3",
+  "lines": [
+   {
+    "en": "Sports day, sports day, run, run, run!",
+    "vi": "Hội thể thao, hội thể thao, chạy, chạy, chạy nào!"
+   },
+   {
+    "en": "Volleyball, basketball, so much fun!",
+    "vi": "Bóng chuyền, bóng rổ, vui ơi là vui!"
+   },
+   {
+    "en": "Table tennis, ping, pong, ping!",
+    "vi": "Bóng bàn, pinh, pông, pinh!"
+   },
+   {
+    "en": "Sports day, sports day, let's all sing!",
+    "vi": "Hội thể thao, hội thể thao, cùng hát nào!"
+   }
+  ]
+ },
+ "story": {
+  "title": "The Relay Race",
+  "titleVi": "Cuộc chạy tiếp sức",
+  "start": "a",
+  "pages": {
+   "a": {
+    "img": "🏫🏃",
+    "lines": [
+     {
+      "en": "Today, Kim and Leo have a relay.",
+      "vi": "Hôm nay, Kim và Leo thi tiếp sức."
+     },
+     {
+      "en": "But where is their friend Anna?",
+      "vi": "Nhưng bạn Anna trong đội đâu rồi?"
+     }
+    ],
+    "q": {
+     "en": "Do they try the gate or gym?",
+     "vi": "Hai bạn tìm ở cổng hay phòng tập?"
+    },
+    "opts": [
+     {
+      "en": "They look at the gate.",
+      "vi": "Hai bạn tìm ở cổng.",
+      "emoji": "🚪",
+      "kw": [
+       "gate"
+      ],
+      "to": "b"
+     },
+     {
+      "en": "They look in the gym.",
+      "vi": "Hai bạn tìm trong phòng tập.",
+      "emoji": "🤸",
+      "kw": [
+       "gym"
+      ],
+      "to": "c"
+     }
+    ]
+   },
+   "b": {
+    "img": "👟❓",
+    "lines": [
+     {
+      "en": "Anna is at the gate, looking sad.",
+      "vi": "Anna đứng ở cổng, vẻ buồn."
+     },
+     {
+      "en": "She cannot find her running shoes.",
+      "vi": "Bạn không tìm thấy giày chạy."
+     },
+     {
+      "en": "Her bag and a box are here.",
+      "vi": "Túi của bạn và một cái hộp ở đây."
+     }
+    ],
+    "q": {
+     "en": "Do they look in the bag or box?",
+     "vi": "Các bạn tìm trong túi hay hộp?"
+    },
+    "opts": [
+     {
+      "en": "They look in the bag.",
+      "vi": "Các bạn tìm trong túi.",
+      "emoji": "🎒",
+      "kw": [
+       "bag"
+      ],
+      "to": "d"
+     },
+     {
+      "en": "They look in the box.",
+      "vi": "Các bạn tìm trong hộp.",
+      "emoji": "📦",
+      "kw": [
+       "box"
+      ],
+      "to": "e"
+     }
+    ]
+   },
+   "c": {
+    "img": "🤸🩹",
+    "lines": [
+     {
+      "en": "Anna sits in the gym with Coach Dan.",
+      "vi": "Anna ngồi trong phòng tập với thầy Dan."
+     },
+     {
+      "en": "Her leg hurts, so she cannot run.",
+      "vi": "Chân bạn bị đau nên không chạy được."
+     }
+    ],
+    "q": {
+     "en": "Do they cheer or find a runner?",
+     "vi": "Các bạn cổ vũ hay tìm người chạy?"
+    },
+    "opts": [
+     {
+      "en": "They cheer together.",
+      "vi": "Cả nhóm cùng cổ vũ.",
+      "emoji": "📣",
+      "kw": [
+       "cheer*"
+      ],
+      "to": "f"
+     },
+     {
+      "en": "They find a new runner.",
+      "vi": "Các bạn tìm người chạy mới.",
+      "emoji": "🏃",
+      "kw": [
+       "runner",
+       "find",
+       "new"
+      ],
+      "to": "g"
+     }
+    ]
+   },
+   "d": {
+    "img": "👟🎒",
+    "lines": [
+     {
+      "en": "The shoes are in the bag!",
+      "vi": "Giày nằm trong túi!"
+     },
+     {
+      "en": "Anna runs last. Who starts the race?",
+      "vi": "Anna chạy cuối. Ai chạy đầu tiên?"
+     }
+    ],
+    "q": {
+     "en": "Does Kim or Leo run first?",
+     "vi": "Kim hay Leo chạy đầu?"
+    },
+    "opts": [
+     {
+      "en": "Kim runs first.",
+      "vi": "Kim chạy đầu.",
+      "emoji": "👧",
+      "kw": [
+       "kim"
+      ],
+      "to": "h"
+     },
+     {
+      "en": "Leo runs first.",
+      "vi": "Leo chạy đầu.",
+      "emoji": "👦",
+      "kw": [
+       "leo"
+      ],
+      "to": "i"
+     }
+    ]
+   },
+   "e": {
+    "img": "📦👟",
+    "lines": [
+     {
+      "en": "The shoes are under some balls!",
+      "vi": "Giày nằm dưới mấy quả bóng!"
+     },
+     {
+      "en": "Anna puts them on and runs fast.",
+      "vi": "Anna xỏ giày và chạy thật nhanh."
+     }
+    ],
+    "end": {
+     "en": "The whole team is happy. The end.",
+     "vi": "Cả đội đều vui. Hết."
+    }
+   },
+   "f": {
+    "img": "📣🚩",
+    "lines": [
+     {
+      "en": "Anna gets a big team flag.",
+      "vi": "Anna được cầm lá cờ lớn của đội."
+     },
+     {
+      "en": "They all cheer for the other teams.",
+      "vi": "Cả nhóm cổ vũ các đội khác."
+     }
+    ],
+    "end": {
+     "en": "Cheering is fun, too. The end.",
+     "vi": "Cổ vũ cũng vui lắm. Hết."
+    }
+   },
+   "g": {
+    "img": "🧒💬",
+    "lines": [
+     {
+      "en": "Their friend Tam wants to help.",
+      "vi": "Bạn Tâm muốn giúp đội."
+     },
+     {
+      "en": "Tam says, “But I am not fast.”",
+      "vi": "Tâm nói: “Nhưng mình chạy không nhanh.”"
+     }
+    ],
+    "q": {
+     "en": "Does Tam run first or last?",
+     "vi": "Tâm chạy đầu hay chạy cuối?"
+    },
+    "opts": [
+     {
+      "en": "Tam runs first.",
+      "vi": "Tâm chạy đầu.",
+      "emoji": "1️⃣",
+      "kw": [
+       "first"
+      ],
+      "to": "j"
+     },
+     {
+      "en": "Tam runs last.",
+      "vi": "Tâm chạy cuối.",
+      "emoji": "🏁",
+      "kw": [
+       "last"
+      ],
+      "to": "k"
+     }
+    ]
+   },
+   "h": {
+    "img": "👧🏁",
+    "lines": [
+     {
+      "en": "Kim starts very well. Leo goes next.",
+      "vi": "Kim xuất phát rất tốt. Leo chạy tiếp."
+     },
+     {
+      "en": "Anna runs to the finish line.",
+      "vi": "Anna chạy về vạch đích."
+     }
+    ],
+    "end": {
+     "en": "They are second, and they smile. The end.",
+     "vi": "Đội về nhì và cười tươi. Hết."
+    }
+   },
+   "i": {
+    "img": "👦🏅",
+    "lines": [
+     {
+      "en": "Leo starts fast. Kim goes next.",
+      "vi": "Leo xuất phát nhanh. Kim chạy tiếp."
+     },
+     {
+      "en": "Anna runs to the finish line first.",
+      "vi": "Anna về đích đầu tiên."
+     }
+    ],
+    "end": {
+     "en": "Each runner gets a medal. The end.",
+     "vi": "Bạn nào cũng được huy chương. Hết."
+    }
+   },
+   "j": {
+    "img": "🏃👏",
+    "lines": [
+     {
+      "en": "Tam runs first and does not stop.",
+      "vi": "Tâm chạy đầu và không bỏ cuộc."
+     },
+     {
+      "en": "Kim and Leo clap for Tam.",
+      "vi": "Kim và Leo vỗ tay cho Tâm."
+     }
+    ],
+    "end": {
+     "en": "Tam feels proud of the team. The end.",
+     "vi": "Tâm tự hào về đội mình. Hết."
+    }
+   },
+   "k": {
+    "img": "🏁📣",
+    "lines": [
+     {
+      "en": "Tam runs last. Everyone shouts, “Go!”",
+      "vi": "Tâm chạy cuối. Mọi người hô: “Cố lên!”"
+     },
+     {
+      "en": "Tam reaches the finish line, smiling.",
+      "vi": "Tâm về đích, miệng cười tươi."
+     }
+    ],
+    "end": {
+     "en": "The team cheers for Tam. The end.",
+     "vi": "Cả đội reo mừng Tâm. Hết."
+    }
+   }
+  }
+ },
+ "noFix": [
+  "once"
+ ],
+ "fix": [
+  {
+   "key": "going-to",
+   "re": "\\bi (?:going to|am going) play\\b",
+   "to": "i am going to play",
+   "tip": "Nói sắp làm gì: I am going to play football."
+  },
+  {
+   "key": "play-sport",
+   "re": "\\bplay the (football|volleyball|basketball|badminton|tennis|table tennis|baseball)\\b",
+   "to": "play $1",
+   "tip": "Với môn thể thao không thêm \"the\": play football."
+  },
+  {
+   "key": "in-month",
+   "re": "\\bit is (?:on|at) (june|july|august|september|october|november|december)\\b",
+   "to": "it is in $1",
+   "tip": "Trước tên tháng dùng \"in\": in October."
+  }
+ ]
+}

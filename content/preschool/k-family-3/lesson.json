@@ -1,0 +1,492 @@
+{
+ "id": "k-family-3",
+ "strand": "A",
+ "level": "k",
+ "title": "Things at home",
+ "titleVi": "Đồ dùng trong nhà",
+ "emoji": "🥢",
+ "parentTip": "Bố mẹ chơi cùng con: khi dọn mâm, đưa con từng thứ và nói \"bowl, chopsticks, spoon\" để con xếp lên bàn. Cho con cầm chổi nhỏ và nói \"Sweep, sweep!\".",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-bowl",
+     "type": "flashcard",
+     "word": "bowl",
+     "vi": "cái bát",
+     "img": "img/e-1f963.webp",
+     "audio": "audio/w-bowl.mp3"
+    },
+    {
+     "id": "fl-chopsticks",
+     "type": "flashcard",
+     "word": "chopsticks",
+     "vi": "đôi đũa",
+     "img": "🥢",
+     "audio": "audio/w-chopsticks.mp3"
+    },
+    {
+     "id": "fl-spoon",
+     "type": "flashcard",
+     "word": "spoon",
+     "vi": "cái thìa",
+     "img": "img/e-1f944.webp",
+     "audio": "audio/w-spoon.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-bowl.mp3",
+     "choices": [
+      {
+       "img": "🥢"
+      },
+      {
+       "img": "img/e-1f963.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-cup",
+     "type": "flashcard",
+     "word": "cup",
+     "vi": "cái cốc",
+     "img": "img/e-2615.webp",
+     "audio": "audio/w-cup.mp3"
+    },
+    {
+     "id": "fl-plate",
+     "type": "flashcard",
+     "word": "plate",
+     "vi": "cái đĩa",
+     "img": "img/e-1f37d.webp",
+     "audio": "audio/w-plate.mp3"
+    },
+    {
+     "id": "fl-fan",
+     "type": "flashcard",
+     "word": "fan",
+     "vi": "cái quạt",
+     "img": "🪭",
+     "audio": "audio/w-fan.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-cup.mp3",
+     "choices": [
+      {
+       "img": "img/e-2615.webp"
+      },
+      {
+       "img": "img/e-1f37d.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-broom",
+     "type": "flashcard",
+     "word": "broom",
+     "vi": "cái chổi",
+     "img": "img/e-1f9f9.webp",
+     "audio": "audio/w-broom.mp3"
+    },
+    {
+     "id": "fl-teapot",
+     "type": "flashcard",
+     "word": "teapot",
+     "vi": "ấm trà",
+     "img": "img/e-1fad6.webp",
+     "audio": "audio/w-teapot.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A bowl of rice.",
+     "audio": "audio/s1.mp3",
+     "img": "img/e-1f963.webp"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I eat with chopsticks.",
+     "audio": "audio/s2.mp3",
+     "img": "🥢"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "My cup.",
+     "audio": "audio/s3.mp3",
+     "img": "img/e-2615.webp"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Turn on the fan.",
+     "audio": "audio/s4.mp3",
+     "img": "🪭"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Help Mummy sweep!",
+     "audio": "audio/s5.mp3",
+     "img": "img/e-1f9f9.webp"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "🥢",
+     "text": "Pick up food with chopsticks! Click, click!",
+     "audio": "audio/t1.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🧹",
+     "text": "Sweep the floor! Sweep, sweep!",
+     "audio": "audio/t2.mp3",
+     "move": "waddle"
+    },
+    {
+     "id": "t-3",
+     "emoji": "🪭",
+     "text": "Wave like a fan! Whoosh!",
+     "audio": "audio/t3.mp3",
+     "move": "fly"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🥣",
+     "text": "Stir the soup! Round and round!",
+     "audio": "audio/t4.mp3",
+     "move": "spin"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-2615.webp"
+       },
+       "right": "cup",
+       "audio": "audio/w-cup.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f37d.webp"
+       },
+       "right": "plate",
+       "audio": "audio/w-plate.mp3"
+      },
+      {
+       "left": {
+        "img": "🪭"
+       },
+       "right": "fan",
+       "audio": "audio/w-fan.mp3"
+      }
+     ]
+    },
+    {
+     "id": "pl-2",
+     "type": "find",
+     "scene": "room",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "bowl",
+       "img": "img/e-1f963.webp",
+       "audio": "audio/w-bowl.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the bowl!",
+        "audio": "audio/w-bowl.mp3"
+       }
+      },
+      {
+       "word": "chopsticks",
+       "img": "🥢",
+       "audio": "audio/w-chopsticks.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the chopsticks!",
+        "audio": "audio/w-chopsticks.mp3"
+       }
+      },
+      {
+       "word": "spoon",
+       "img": "img/e-1f944.webp",
+       "audio": "audio/w-spoon.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the spoon!",
+        "audio": "audio/w-spoon.mp3"
+       }
+      },
+      {
+       "word": "cup",
+       "img": "img/e-2615.webp",
+       "audio": "audio/w-cup.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the cup!",
+        "audio": "audio/w-cup.mp3"
+       }
+      },
+      {
+       "word": "plate",
+       "img": "img/e-1f37d.webp",
+       "audio": "audio/w-plate.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the plate!",
+        "audio": "audio/w-plate.mp3"
+       }
+      },
+      {
+       "word": "fan",
+       "img": "🪭",
+       "audio": "audio/w-fan.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the fan!",
+        "audio": "audio/w-fan.mp3"
+       }
+      },
+      {
+       "word": "broom",
+       "img": "img/e-1f9f9.webp",
+       "audio": "audio/w-broom.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the broom!",
+        "audio": "audio/w-broom.mp3"
+       }
+      },
+      {
+       "word": "teapot",
+       "img": "img/e-1fad6.webp",
+       "audio": "audio/w-teapot.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the teapot!",
+        "audio": "audio/w-teapot.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "shop",
+     "seller": "👩",
+     "basket": "🧺",
+     "stall": [
+      {
+       "word": "bowl",
+       "img": "img/e-1f963.webp",
+       "audio": "audio/w-bowl.mp3"
+      },
+      {
+       "word": "chopsticks",
+       "img": "🥢",
+       "audio": "audio/w-chopsticks.mp3"
+      },
+      {
+       "word": "spoon",
+       "img": "img/e-1f944.webp",
+       "audio": "audio/w-spoon.mp3"
+      },
+      {
+       "word": "cup",
+       "img": "img/e-2615.webp",
+       "audio": "audio/w-cup.mp3"
+      },
+      {
+       "word": "plate",
+       "img": "img/e-1f37d.webp",
+       "audio": "audio/w-plate.mp3"
+      },
+      {
+       "word": "fan",
+       "img": "🪭",
+       "audio": "audio/w-fan.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "bowl",
+       "audio": "audio/w-bowl.mp3",
+       "want": [
+        "bowl"
+       ]
+      },
+      {
+       "say": "plate",
+       "audio": "audio/w-plate.mp3",
+       "want": [
+        "plate"
+       ]
+      },
+      {
+       "say": "spoon",
+       "audio": "audio/w-spoon.mp3",
+       "want": [
+        "spoon"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "sort",
+     "prompt": "For eating or cleaning?",
+     "promptVi": "Để ăn hay để dọn dẹp?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "🍽️ eat",
+      "🧹 clean"
+     ],
+     "items": [
+      {
+       "img": "🥢",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f9fd.webp",
+       "bin": 1
+      },
+      {
+       "img": "img/e-1f944.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1faa3.webp",
+       "bin": 1
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "count",
+     "prompt": "How many spoons?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "img/e-1f944.webp",
+     "n": 3,
+     "choices": [
+      2,
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "A big bowl.",
+     "promptVi": "Một cái bát to.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f963.webp"
+      },
+      {
+       "img": "🥢"
+      },
+      {
+       "img": "img/e-1f9f9.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "My spoon.",
+     "promptVi": "Cái thìa của con.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1fad6.webp"
+      },
+      {
+       "img": "img/e-1f944.webp"
+      },
+      {
+       "img": "🥢"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I see a cup.",
+     "promptVi": "Con thấy cái cốc.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I",
+      "see",
+      "a cup ☕"
+     ]
+    }
+   ]
+  }
+ ]
+}

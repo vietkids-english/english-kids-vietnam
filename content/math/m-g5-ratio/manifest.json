@@ -1,0 +1,124 @@
+{
+  "id": "m-g5-ratio",
+  "strand": "C",
+  "level": "g5",
+  "title": "Ratio and word problems",
+  "titleVi": "Tỉ số, toán có lời văn",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "decimal-space-station",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g5-ratio",
+  "bytes": 374124,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 580,
+      "sha": "7f012fb88c4d04fd"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 57837,
+      "sha": "923c72eabedf217f"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 22893,
+      "sha": "c540b5e7f1b4f7ce"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 27405,
+      "sha": "81db4098a200fbde"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 14349,
+      "sha": "48eb4e80b1c18c7c"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 10316,
+      "sha": "0ab3aec738b2641c"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 13869,
+      "sha": "0d8706103f1fa8f6"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 11900,
+      "sha": "fb59fe2b440850f3"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 29229,
+      "sha": "dd2256e5f28acec4"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 27021,
+      "sha": "c467ff29c139e1ab"
+    },
+    {
+      "path": "audio/q-nu-3.mp3",
+      "bytes": 32589,
+      "sha": "f1bef60ed047b9f0"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 13005,
+      "sha": "f9803358e2773d9a"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 12333,
+      "sha": "68f2c5ac4a5815a2"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 11853,
+      "sha": "9b7c59b5c763bffb"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 29613,
+      "sha": "4dcc57b534e9772b"
+    },
+    {
+      "path": "audio/w-difference.mp3",
+      "bytes": 11468,
+      "sha": "1e35364d413ef5de"
+    },
+    {
+      "path": "audio/w-part.mp3",
+      "bytes": 9740,
+      "sha": "78adf0d7bddd55c5"
+    },
+    {
+      "path": "audio/w-ratio.mp3",
+      "bytes": 9308,
+      "sha": "b85097a994f410c9"
+    },
+    {
+      "path": "audio/w-sum.mp3",
+      "bytes": 9740,
+      "sha": "ae2434def65b7414"
+    },
+    {
+      "path": "audio/w-times-as-many.mp3",
+      "bytes": 13052,
+      "sha": "e40e61812983f411"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6024,
+      "sha": "ac9f0eb1953b54f4"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

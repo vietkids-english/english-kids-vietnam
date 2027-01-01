@@ -1,0 +1,82 @@
+[
+ {
+  "id": "bus",
+  "en": "bus",
+  "vi": "xe buýt",
+  "img": "img/e-1f68c.webp",
+  "audio": "audio/w-bus.mp3",
+  "tags": [
+   "toys"
+  ]
+ },
+ {
+  "id": "bike",
+  "en": "bike",
+  "vi": "xe đạp",
+  "img": "img/e-1f6b2.webp",
+  "audio": "audio/w-bike.mp3",
+  "tags": [
+   "toys"
+  ]
+ },
+ {
+  "id": "motorbike",
+  "en": "motorbike",
+  "vi": "xe máy",
+  "img": "img/e-1f3cd.webp",
+  "audio": "audio/w-motorbike.mp3",
+  "tags": [
+   "toys"
+  ]
+ },
+ {
+  "id": "taxi",
+  "en": "taxi",
+  "vi": "xe taxi",
+  "img": "img/e-1f695.webp",
+  "audio": "audio/w-taxi.mp3",
+  "tags": [
+   "toys"
+  ]
+ },
+ {
+  "id": "truck",
+  "en": "truck",
+  "vi": "xe tải",
+  "img": "img/e-1f69a.webp",
+  "audio": "audio/w-truck.mp3",
+  "tags": [
+   "toys"
+  ]
+ },
+ {
+  "id": "boat",
+  "en": "boat",
+  "vi": "con thuyền",
+  "img": "img/e-26f5.webp",
+  "audio": "audio/w-boat.mp3",
+  "tags": [
+   "toys"
+  ]
+ },
+ {
+  "id": "plane",
+  "en": "plane",
+  "vi": "máy bay",
+  "img": "img/e-2708.webp",
+  "audio": "audio/w-plane.mp3",
+  "tags": [
+   "toys"
+  ]
+ },
+ {
+  "id": "helicopter",
+  "en": "helicopter",
+  "vi": "máy bay trực thăng",
+  "img": "img/e-1f681.webp",
+  "audio": "audio/w-helicopter.mp3",
+  "tags": [
+   "toys"
+  ]
+ }
+]

@@ -1,0 +1,483 @@
+{
+ "id": "k-toys-2",
+ "strand": "A",
+ "level": "k",
+ "title": "Toy box",
+ "titleVi": "Hộp đồ chơi",
+ "emoji": "🤖",
+ "parentTip": "Bố mẹ chơi cùng con: thổi bong bóng xà phòng và nói \"Bubbles!\", gõ nồi làm trống \"Boom, boom!\". Hỏi \"What's in your toy box?\".",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-robot",
+     "type": "flashcard",
+     "word": "robot",
+     "vi": "rô-bốt",
+     "img": "img/e-1f916.webp",
+     "audio": "audio/w-robot.mp3"
+    },
+    {
+     "id": "fl-drum",
+     "type": "flashcard",
+     "word": "drum",
+     "vi": "cái trống",
+     "img": "🥁",
+     "audio": "audio/w-drum.mp3"
+    },
+    {
+     "id": "fl-balloon",
+     "type": "flashcard",
+     "word": "balloon",
+     "vi": "quả bóng bay",
+     "img": "img/e-1f388.webp",
+     "audio": "audio/w-balloon.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-drum.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f388.webp"
+      },
+      {
+       "img": "🥁"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-puzzle",
+     "type": "flashcard",
+     "word": "puzzle",
+     "vi": "trò ghép hình",
+     "img": "🧩",
+     "audio": "audio/w-puzzle.mp3"
+    },
+    {
+     "id": "fl-yo-yo",
+     "type": "flashcard",
+     "word": "yo-yo",
+     "vi": "con yo-yo",
+     "img": "img/e-1fa80.webp",
+     "audio": "audio/w-yo-yo.mp3"
+    },
+    {
+     "id": "fl-bubbles",
+     "type": "flashcard",
+     "word": "bubbles",
+     "vi": "bong bóng xà phòng",
+     "img": "🫧",
+     "audio": "audio/w-bubbles.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-yo-yo.mp3",
+     "choices": [
+      {
+       "img": "🧩"
+      },
+      {
+       "img": "img/e-1fa80.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-slide",
+     "type": "flashcard",
+     "word": "slide",
+     "vi": "cầu trượt",
+     "img": "img/e-1f6dd.webp",
+     "audio": "audio/w-slide.mp3"
+    },
+    {
+     "id": "fl-rocket",
+     "type": "flashcard",
+     "word": "rocket",
+     "vi": "tên lửa đồ chơi",
+     "img": "🚀",
+     "audio": "audio/w-rocket.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I have a robot.",
+     "audio": "audio/s1.mp3",
+     "img": "img/e-1f916.webp"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Bang the drum!",
+     "audio": "audio/s2.mp3",
+     "img": "🥁"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A red balloon!",
+     "audio": "audio/s3.mp3",
+     "img": "img/e-1f388.webp"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Blow bubbles!",
+     "audio": "audio/s4.mp3",
+     "img": "🫧"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Down the slide! Whee!",
+     "audio": "audio/s5.mp3",
+     "img": "img/e-1f6dd.webp"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "🤖",
+     "text": "Walk like a robot! Beep, beep!",
+     "audio": "audio/t1.mp3",
+     "move": "waddle"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🥁",
+     "text": "Bang the drum! Boom, boom!",
+     "audio": "audio/t2.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-3",
+     "emoji": "🎈",
+     "text": "Float like a balloon!",
+     "audio": "audio/t3.mp3",
+     "move": "fly"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🛝",
+     "text": "Slide down! Whee!",
+     "audio": "audio/t4.mp3",
+     "move": "spin"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "choice",
+     "prompt": "Where is the balloon?",
+     "promptVi": "Quả bóng bay đâu?",
+     "audio": "audio/q-where.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f388.webp"
+      },
+      {
+       "img": "🧩"
+      },
+      {
+       "img": "img/e-1fa80.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "pl-2",
+     "type": "shop",
+     "seller": "🧑‍💼",
+     "basket": "🛍️",
+     "stall": [
+      {
+       "word": "robot",
+       "img": "img/e-1f916.webp",
+       "audio": "audio/w-robot.mp3"
+      },
+      {
+       "word": "drum",
+       "img": "🥁",
+       "audio": "audio/w-drum.mp3"
+      },
+      {
+       "word": "balloon",
+       "img": "img/e-1f388.webp",
+       "audio": "audio/w-balloon.mp3"
+      },
+      {
+       "word": "puzzle",
+       "img": "🧩",
+       "audio": "audio/w-puzzle.mp3"
+      },
+      {
+       "word": "yo-yo",
+       "img": "img/e-1fa80.webp",
+       "audio": "audio/w-yo-yo.mp3"
+      },
+      {
+       "word": "bubbles",
+       "img": "🫧",
+       "audio": "audio/w-bubbles.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "robot",
+       "audio": "audio/w-robot.mp3",
+       "want": [
+        "robot"
+       ]
+      },
+      {
+       "say": "puzzle",
+       "audio": "audio/w-puzzle.mp3",
+       "want": [
+        "puzzle"
+       ]
+      },
+      {
+       "say": "drum",
+       "audio": "audio/w-drum.mp3",
+       "want": [
+        "drum"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "sort",
+     "prompt": "Loud or quiet?",
+     "promptVi": "Kêu to hay im lặng?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "📢 loud",
+      "🤫 quiet"
+     ],
+     "items": [
+      {
+       "img": "🥁",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f9f8.webp",
+       "bin": 1
+      },
+      {
+       "img": "img/e-1f3ba.webp",
+       "bin": 0
+      },
+      {
+       "img": "🧩",
+       "bin": 1
+      }
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "find",
+     "scene": "room",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "robot",
+       "img": "img/e-1f916.webp",
+       "audio": "audio/w-robot.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the robot!",
+        "audio": "audio/w-robot.mp3"
+       }
+      },
+      {
+       "word": "drum",
+       "img": "🥁",
+       "audio": "audio/w-drum.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the drum!",
+        "audio": "audio/w-drum.mp3"
+       }
+      },
+      {
+       "word": "balloon",
+       "img": "img/e-1f388.webp",
+       "audio": "audio/w-balloon.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the balloon!",
+        "audio": "audio/w-balloon.mp3"
+       }
+      },
+      {
+       "word": "puzzle",
+       "img": "🧩",
+       "audio": "audio/w-puzzle.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the puzzle!",
+        "audio": "audio/w-puzzle.mp3"
+       }
+      },
+      {
+       "word": "yo-yo",
+       "img": "img/e-1fa80.webp",
+       "audio": "audio/w-yo-yo.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the yo-yo!",
+        "audio": "audio/w-yo-yo.mp3"
+       }
+      },
+      {
+       "word": "bubbles",
+       "img": "🫧",
+       "audio": "audio/w-bubbles.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the bubbles!",
+        "audio": "audio/w-bubbles.mp3"
+       }
+      },
+      {
+       "word": "slide",
+       "img": "img/e-1f6dd.webp",
+       "audio": "audio/w-slide.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the slide!",
+        "audio": "audio/w-slide.mp3"
+       }
+      },
+      {
+       "word": "rocket",
+       "img": "🚀",
+       "audio": "audio/w-rocket.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the rocket!",
+        "audio": "audio/w-rocket.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "count",
+     "prompt": "How many balloons?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "img/e-1f388.webp",
+     "n": 5,
+     "choices": [
+      4,
+      5,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "My robot.",
+     "promptVi": "Rô-bốt của con.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f388.webp"
+      },
+      {
+       "img": "🧩"
+      },
+      {
+       "img": "img/e-1f916.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "I like puzzles.",
+     "promptVi": "Con thích ghép hình.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f6dd.webp"
+      },
+      {
+       "img": "img/e-1f388.webp"
+      },
+      {
+       "img": "🧩"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I see a rocket.",
+     "promptVi": "Con thấy một tên lửa.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I",
+      "see",
+      "a rocket 🚀"
+     ]
+    }
+   ]
+  }
+ ]
+}

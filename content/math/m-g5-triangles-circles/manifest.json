@@ -1,0 +1,129 @@
+{
+  "id": "m-g5-triangles-circles",
+  "strand": "C",
+  "level": "g5",
+  "title": "Triangles, trapeziums, circles",
+  "titleVi": "Tam giác, hình thang, hình tròn",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "decimal-space-station",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g5-triangles-circles",
+  "bytes": 418173,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 613,
+      "sha": "2c40cc983104fd2c"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 61965,
+      "sha": "700adef159dffe91"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 23564,
+      "sha": "e524ef82ddcc608e"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 27501,
+      "sha": "fc21b88feb91d0c6"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 20013,
+      "sha": "5aae624d942fba18"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 14061,
+      "sha": "7367433aa5b9428a"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 15212,
+      "sha": "080ccb50dbe8f3bd"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 11469,
+      "sha": "30c09e5de377b63c"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 29133,
+      "sha": "5ae0ca6ea4a0ddb3"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 43053,
+      "sha": "7b79c0e6122486c5"
+    },
+    {
+      "path": "audio/q-nu-3.mp3",
+      "bytes": 29133,
+      "sha": "dc61158c25b2ecc6"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 17133,
+      "sha": "4719a19716b1cc51"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 14829,
+      "sha": "5b459c5f7d1bab2b"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 16077,
+      "sha": "31404951de22a309"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 23468,
+      "sha": "a2f0b658542516f1"
+    },
+    {
+      "path": "audio/w-base.mp3",
+      "bytes": 10460,
+      "sha": "6df0a48be246684c"
+    },
+    {
+      "path": "audio/w-circle.mp3",
+      "bytes": 10316,
+      "sha": "9de991c1f8df6124"
+    },
+    {
+      "path": "audio/w-diameter.mp3",
+      "bytes": 10892,
+      "sha": "5dee56e53e956513"
+    },
+    {
+      "path": "audio/w-height.mp3",
+      "bytes": 9020,
+      "sha": "5f5c6c8fa0c49ea5"
+    },
+    {
+      "path": "audio/w-trapezium.mp3",
+      "bytes": 12620,
+      "sha": "7ebcf1e9af6af0b8"
+    },
+    {
+      "path": "audio/w-triangle.mp3",
+      "bytes": 11180,
+      "sha": "20ff2239318b9852"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6461,
+      "sha": "7f3a49c1b933b3e5"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,430 @@
+{
+ "id": "k-family",
+ "strand": "A",
+ "level": "k",
+ "title": "Family",
+ "titleVi": "Gia đình",
+ "emoji": "👨‍👩‍👧",
+ "parentTip": "Bố mẹ chơi cùng con: xem ảnh gia đình, chỉ từng người hỏi \"Who's this?\" để con nói \"Mummy! Daddy!\". Ôm con và nói \"I love you!\".",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-mummy",
+     "type": "flashcard",
+     "word": "mummy",
+     "vi": "mẹ",
+     "img": "👩",
+     "audio": "audio/w-mummy.mp3"
+    },
+    {
+     "id": "fl-daddy",
+     "type": "flashcard",
+     "word": "daddy",
+     "vi": "bố",
+     "img": "👨",
+     "audio": "audio/w-daddy.mp3"
+    },
+    {
+     "id": "fl-baby",
+     "type": "flashcard",
+     "word": "baby",
+     "vi": "em bé",
+     "img": "img/e-1f476.webp",
+     "audio": "audio/w-baby.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-mummy.mp3",
+     "choices": [
+      {
+       "img": "👨"
+      },
+      {
+       "img": "👩"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-grandma",
+     "type": "flashcard",
+     "word": "grandma",
+     "vi": "bà",
+     "img": "img/e-1f475.webp",
+     "audio": "audio/w-grandma.mp3"
+    },
+    {
+     "id": "fl-grandpa",
+     "type": "flashcard",
+     "word": "grandpa",
+     "vi": "ông",
+     "img": "img/e-1f474.webp",
+     "audio": "audio/w-grandpa.mp3"
+    },
+    {
+     "id": "fl-sister",
+     "type": "flashcard",
+     "word": "sister",
+     "vi": "chị, em gái",
+     "img": "img/e-1f467.webp",
+     "audio": "audio/w-sister.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-grandpa.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f467.webp"
+      },
+      {
+       "img": "img/e-1f474.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-brother",
+     "type": "flashcard",
+     "word": "brother",
+     "vi": "anh, em trai",
+     "img": "img/e-1f466.webp",
+     "audio": "audio/w-brother.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Mummy!",
+     "audio": "audio/s1.mp3",
+     "img": "👩"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Daddy!",
+     "audio": "audio/s2.mp3",
+     "img": "👨"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I love you!",
+     "audio": "audio/s3.mp3",
+     "img": "💖"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "This is my baby.",
+     "audio": "audio/s4.mp3",
+     "img": "img/e-1f476.webp"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Hello, Grandma!",
+     "audio": "audio/s5.mp3",
+     "img": "img/e-1f475.webp"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "💖",
+     "text": "Hug your mummy! Hug, hug, hug!",
+     "audio": "audio/t1.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-2",
+     "emoji": "👶",
+     "text": "Rock the baby! Rock, rock, rock!",
+     "audio": "audio/t2.mp3",
+     "move": "spin"
+    },
+    {
+     "id": "t-3",
+     "emoji": "👴",
+     "text": "Walk like Grandpa! Slow, slow, slow!",
+     "audio": "audio/t3.mp3",
+     "move": "waddle"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🙌",
+     "text": "Jump with Daddy! Jump, jump, jump!",
+     "audio": "audio/t4.mp3",
+     "move": "jump"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f475.webp"
+       },
+       "right": "grandma",
+       "audio": "audio/w-grandma.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f474.webp"
+       },
+       "right": "grandpa",
+       "audio": "audio/w-grandpa.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f467.webp"
+       },
+       "right": "sister",
+       "audio": "audio/w-sister.mp3"
+      }
+     ]
+    },
+    {
+     "id": "pl-2",
+     "type": "sort",
+     "prompt": "Big or small?",
+     "promptVi": "Người lớn hay em bé?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "🧑 big",
+      "👶 small"
+     ],
+     "items": [
+      {
+       "img": "👨",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f476.webp",
+       "bin": 1
+      },
+      {
+       "img": "img/e-1f475.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f37c.webp",
+       "bin": 1
+      }
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "count",
+     "prompt": "How many babies?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "img/e-1f476.webp",
+     "n": 2,
+     "choices": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "find",
+     "scene": "room",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "mummy",
+       "img": "👩",
+       "audio": "audio/w-mummy.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the mummy!",
+        "audio": "audio/w-mummy.mp3"
+       }
+      },
+      {
+       "word": "daddy",
+       "img": "👨",
+       "audio": "audio/w-daddy.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the daddy!",
+        "audio": "audio/w-daddy.mp3"
+       }
+      },
+      {
+       "word": "baby",
+       "img": "img/e-1f476.webp",
+       "audio": "audio/w-baby.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the baby!",
+        "audio": "audio/w-baby.mp3"
+       }
+      },
+      {
+       "word": "grandma",
+       "img": "img/e-1f475.webp",
+       "audio": "audio/w-grandma.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the grandma!",
+        "audio": "audio/w-grandma.mp3"
+       }
+      },
+      {
+       "word": "grandpa",
+       "img": "img/e-1f474.webp",
+       "audio": "audio/w-grandpa.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the grandpa!",
+        "audio": "audio/w-grandpa.mp3"
+       }
+      },
+      {
+       "word": "sister",
+       "img": "img/e-1f467.webp",
+       "audio": "audio/w-sister.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the sister!",
+        "audio": "audio/w-sister.mp3"
+       }
+      },
+      {
+       "word": "brother",
+       "img": "img/e-1f466.webp",
+       "audio": "audio/w-brother.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the brother!",
+        "audio": "audio/w-brother.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "choice",
+     "prompt": "Where is the baby?",
+     "promptVi": "Em bé đâu?",
+     "audio": "audio/q-where.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f476.webp"
+      },
+      {
+       "img": "img/e-1f467.webp"
+      },
+      {
+       "img": "img/e-1f466.webp"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "My grandma.",
+     "promptVi": "Bà của con.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f475.webp"
+      },
+      {
+       "img": "img/e-1f476.webp"
+      },
+      {
+       "img": "img/e-1f467.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "My big brother.",
+     "promptVi": "Anh trai của con.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f466.webp"
+      },
+      {
+       "img": "👩"
+      },
+      {
+       "img": "👨"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I love Mummy.",
+     "promptVi": "Con yêu mẹ.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I",
+      "love",
+      "Mummy 👩"
+     ]
+    }
+   ]
+  }
+ ]
+}

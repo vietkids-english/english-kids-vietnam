@@ -1,0 +1,129 @@
+{
+  "id": "m-k-day-night",
+  "strand": "C",
+  "level": "k",
+  "title": "Day and night",
+  "titleVi": "Ngày và đêm",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "counting-cove",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-k-day-night",
+  "bytes": 341240,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 572,
+      "sha": "d033f24805c909bd"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 65613,
+      "sha": "69886fe990124a44"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 13052,
+      "sha": "b1cb395853515ee5"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 32781,
+      "sha": "f1fefc9361daa464"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 19341,
+      "sha": "c02525125466a4e4"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 22509,
+      "sha": "1a598beb66d67b5b"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 13101,
+      "sha": "05049ccedd20de70"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 13101,
+      "sha": "ba78a135b1b5377f"
+    },
+    {
+      "path": "audio/q-ch-3.mp3",
+      "bytes": 11661,
+      "sha": "bb0ad47028d64005"
+    },
+    {
+      "path": "audio/q-ch-4.mp3",
+      "bytes": 13389,
+      "sha": "26ded454410e21e2"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 11853,
+      "sha": "0e05a1b69e241e5c"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 13101,
+      "sha": "c87900f3125b6427"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 10892,
+      "sha": "effd3aeea79f3bb1"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 10892,
+      "sha": "c11e0a0d28253d4c"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 27501,
+      "sha": "d6c85c816c3fda36"
+    },
+    {
+      "path": "audio/w-day.mp3",
+      "bytes": 9308,
+      "sha": "99c297184608fb3f"
+    },
+    {
+      "path": "audio/w-evening.mp3",
+      "bytes": 10172,
+      "sha": "e8c45a756016090d"
+    },
+    {
+      "path": "audio/w-morning.mp3",
+      "bytes": 9884,
+      "sha": "98ee23fe439eba88"
+    },
+    {
+      "path": "audio/w-night.mp3",
+      "bytes": 9740,
+      "sha": "7ae82492f05d82ce"
+    },
+    {
+      "path": "audio/w-sleep.mp3",
+      "bytes": 9884,
+      "sha": "86c9b7d4157d7184"
+    },
+    {
+      "path": "img/e-1f963.webp",
+      "bytes": 6742,
+      "sha": "ac989bf39fb9a9de"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6151,
+      "sha": "49418f4e20da99f0"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

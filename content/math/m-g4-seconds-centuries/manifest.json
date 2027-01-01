@@ -1,0 +1,129 @@
+{
+  "id": "m-g4-seconds-centuries",
+  "strand": "C",
+  "level": "g4",
+  "title": "Seconds and centuries",
+  "titleVi": "Giây, thế kỷ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "fraction-falls",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g4-seconds-centuries",
+  "bytes": 349538,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 577,
+      "sha": "45638f768934e58d"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 65901,
+      "sha": "5017bd8322faba15"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 13005,
+      "sha": "86ab32813d738e8c"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 11468,
+      "sha": "5e219959f726b5ad"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 19821,
+      "sha": "fe94ad3fa7beffb0"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 19245,
+      "sha": "04097592daa3340d"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 14733,
+      "sha": "bde0375f0b6cf2b9"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 12476,
+      "sha": "7db85ae0e1e2f953"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 13196,
+      "sha": "7b6cf2beaeffe425"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 13197,
+      "sha": "7801b7c441bc5218"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 14349,
+      "sha": "f92c3b99e9f6f53f"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 13965,
+      "sha": "efc03e270e6d2f5c"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 13485,
+      "sha": "945e1dd32fbfe415"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 15117,
+      "sha": "bb136aeeb5515345"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 29901,
+      "sha": "30e0e17098b88f23"
+    },
+    {
+      "path": "audio/w-century.mp3",
+      "bytes": 11180,
+      "sha": "eccec62794dd46de"
+    },
+    {
+      "path": "audio/w-minute.mp3",
+      "bytes": 8732,
+      "sha": "52ecceafc7d38e30"
+    },
+    {
+      "path": "audio/w-second.mp3",
+      "bytes": 10748,
+      "sha": "e6b36897e2a91cf7"
+    },
+    {
+      "path": "audio/w-stopwatch.mp3",
+      "bytes": 11468,
+      "sha": "eb8e3fb06b269a61"
+    },
+    {
+      "path": "audio/w-year.mp3",
+      "bytes": 9020,
+      "sha": "9350e43e9e5a62fc"
+    },
+    {
+      "path": "img/e-1f550.webp",
+      "bytes": 21814,
+      "sha": "dfe792c4aee20029"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6140,
+      "sha": "a7b77def29c6faae"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,2115 @@
+{
+ "id": "g4-u18",
+ "strand": "B",
+ "grade": "g4",
+ "unit": 18,
+ "title": "At the shopping centre",
+ "titleVi": "Ở trung tâm mua sắm",
+ "emoji": "🛍️",
+ "words": [
+  {
+   "word": "T-shirt",
+   "vi": "cái áo phông",
+   "img": "img/e-1f455.webp",
+   "audio": "audio/w-t-shirt.mp3",
+   "tags": [
+    "clothes"
+   ]
+  },
+  {
+   "word": "tie",
+   "vi": "cái cà vạt",
+   "img": "img/e-1f454.webp",
+   "audio": "audio/w-tie.mp3",
+   "tags": [
+    "clothes"
+   ]
+  },
+  {
+   "word": "jacket",
+   "vi": "cái áo khoác",
+   "img": "img/e-1f9e5.webp",
+   "audio": "audio/w-jacket.mp3",
+   "tags": [
+    "clothes"
+   ]
+  },
+  {
+   "word": "jeans",
+   "vi": "cái quần bò",
+   "img": "img/e-1f456.webp",
+   "audio": "audio/w-jeans.mp3",
+   "tags": [
+    "clothes"
+   ]
+  },
+  {
+   "word": "shorts",
+   "vi": "cái quần soóc",
+   "img": "img/e-1fa73.webp",
+   "audio": "audio/w-shorts.mp3",
+   "tags": [
+    "clothes"
+   ]
+  },
+  {
+   "word": "skirt",
+   "vi": "cái chân váy",
+   "img": "img/e-1f457.webp",
+   "audio": "audio/w-skirt.mp3",
+   "tags": [
+    "clothes"
+   ]
+  },
+  {
+   "word": "shoes",
+   "vi": "đôi giày",
+   "img": "img/e-1f45f.webp",
+   "audio": "audio/w-shoes.mp3",
+   "tags": [
+    "wear"
+   ]
+  },
+  {
+   "word": "socks",
+   "vi": "đôi tất",
+   "img": "img/e-1f9e6.webp",
+   "audio": "audio/w-socks.mp3",
+   "tags": [
+    "wear"
+   ]
+  },
+  {
+   "word": "sandals",
+   "vi": "đôi dép quai hậu",
+   "img": "img/e-1fa74.webp",
+   "audio": "audio/w-sandals.mp3",
+   "tags": [
+    "wear"
+   ]
+  },
+  {
+   "word": "hat",
+   "vi": "cái mũ",
+   "img": "img/e-1f9e2.webp",
+   "audio": "audio/w-hat.mp3",
+   "tags": [
+    "wear"
+   ]
+  },
+  {
+   "word": "bag",
+   "vi": "cái túi",
+   "img": "img/e-1f45c.webp",
+   "audio": "audio/w-bag.mp3",
+   "tags": [
+    "wear"
+   ]
+  },
+  {
+   "word": "ring",
+   "vi": "cái nhẫn",
+   "img": "img/e-1f48d.webp",
+   "audio": "audio/w-ring.mp3",
+   "tags": [
+    "wear"
+   ]
+  },
+  {
+   "word": "purse",
+   "vi": "cái ví",
+   "img": "img/e-1f45b.webp",
+   "audio": "audio/w-purse.mp3",
+   "tags": [
+    "wear"
+   ]
+  },
+  {
+   "word": "price tag",
+   "vi": "nhãn giá",
+   "img": "🏷️",
+   "audio": "audio/w-price-tag.mp3",
+   "tags": [
+    "counter"
+   ]
+  },
+  {
+   "word": "money",
+   "vi": "tiền",
+   "img": "img/e-1f4b5.webp",
+   "audio": "audio/w-money.mp3",
+   "tags": [
+    "counter"
+   ]
+  },
+  {
+   "word": "receipt",
+   "vi": "hóa đơn",
+   "img": "🧾",
+   "audio": "audio/w-receipt.mp3",
+   "tags": [
+    "counter"
+   ]
+  },
+  {
+   "word": "cashier",
+   "vi": "thu ngân",
+   "img": "🧑‍💼",
+   "audio": "audio/w-cashier.mp3",
+   "tags": [
+    "counter"
+   ]
+  },
+  {
+   "word": "size",
+   "vi": "cỡ",
+   "img": "img/e-1f4cf.webp",
+   "audio": "audio/w-size.mp3",
+   "tags": [
+    "counter"
+   ]
+  },
+  {
+   "word": "sale",
+   "vi": "giảm giá",
+   "img": "💲",
+   "audio": "audio/w-sale.mp3",
+   "tags": [
+    "counter"
+   ]
+  },
+  {
+   "word": "behind",
+   "vi": "phía sau",
+   "img": "🔙",
+   "audio": "audio/w-behind.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "between",
+   "vi": "ở giữa",
+   "img": "↔️",
+   "audio": "audio/w-between.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "near",
+   "vi": "gần",
+   "img": "🤏",
+   "audio": "audio/w-near.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "opposite",
+   "vi": "đối diện",
+   "img": "🆚",
+   "audio": "audio/w-opposite.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "gift shop",
+   "vi": "cửa hàng quà tặng",
+   "img": "🎁",
+   "audio": "audio/w-gift-shop.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "dong",
+   "vi": "đồng (tiền Việt)",
+   "img": "img/e-1fa99.webp",
+   "audio": "audio/w-dong.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "thousand",
+   "vi": "nghìn",
+   "img": "🔢",
+   "audio": "audio/w-thousand.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "food shop",
+   "vi": "cửa hàng thực phẩm",
+   "img": "img/e-1f956.webp",
+   "audio": "audio/w-food-shop.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "pet shop",
+   "vi": "cửa hàng thú cưng",
+   "img": "🐾",
+   "audio": "audio/w-pet-shop.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "school bag",
+   "vi": "cặp sách",
+   "img": "img/e-1f392.webp",
+   "audio": "audio/w-school-bag.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "necklace",
+   "vi": "dây chuyền",
+   "img": "img/e-1f4ff.webp",
+   "audio": "audio/w-necklace.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "high heels",
+   "vi": "giày cao gót",
+   "img": "img/e-1f460.webp",
+   "audio": "audio/w-high-heels.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "swimming trunks",
+   "vi": "quần bơi",
+   "img": "img/e-1fa72.webp",
+   "audio": "audio/w-swimming-trunks.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "credit card",
+   "vi": "thẻ tín dụng",
+   "img": "img/e-1f4b3.webp",
+   "audio": "audio/w-credit-card.mp3",
+   "tags": [
+    "ext"
+   ]
+  },
+  {
+   "word": "shopping trolley",
+   "vi": "xe đẩy hàng",
+   "img": "img/e-1f6d2.webp",
+   "audio": "audio/w-shopping-trolley.mp3",
+   "tags": [
+    "ext"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "clothes",
+   "name": "Clothes",
+   "vi": "Quần áo",
+   "img": "img/e-1f455.webp",
+   "audio": "audio/k-clothes.mp3"
+  },
+  {
+   "id": "wear",
+   "name": "Wear and carry",
+   "vi": "Mang theo",
+   "img": "img/e-1f45c.webp",
+   "audio": "audio/k-wear-and-carry.mp3"
+  },
+  {
+   "id": "counter",
+   "name": "At the counter",
+   "vi": "Ở quầy",
+   "img": "img/e-1f4b5.webp",
+   "audio": "audio/k-at-the-counter.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "img/e-1f4d7.webp",
+   "audio": "audio/k-in-your-textbook.mp3"
+  },
+  {
+   "id": "ext",
+   "name": "More words",
+   "vi": "Từ mở rộng",
+   "img": "img/e-2b50.webp",
+   "audio": "audio/k-more-words.mp3"
+  }
+ ],
+ "patterns": [
+  "How much is the ___? – It's ___ dong.",
+  "How much are the ___? – They're ___ dong.",
+  "Where's the ___? – It's near / behind the ___."
+ ],
+ "review": "Chơi bán hàng: con làm người bán hỏi \"Can I help you?\", bố mẹ hỏi \"How much is …?\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "How much is the T-shirt? Fifty thousand dong!",
+     "How much are the shoes? Let's sing a song!",
+     "A jacket, a skirt, a hat for me!",
+     "Shopping, shopping, one, two, three!"
+    ],
+    "imgs": [
+     "👕💵",
+     "👟🎶",
+     "🧥👗🧢",
+     "🛍️"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "ma-clothes",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f455.webp"
+       },
+       "right": "T-shirt",
+       "audio": "audio/w-t-shirt.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f454.webp"
+       },
+       "right": "tie",
+       "audio": "audio/w-tie.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f9e5.webp"
+       },
+       "right": "jacket",
+       "audio": "audio/w-jacket.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f456.webp"
+       },
+       "right": "jeans",
+       "audio": "audio/w-jeans.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-wear",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f45f.webp"
+       },
+       "right": "shoes",
+       "audio": "audio/w-shoes.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f9e6.webp"
+       },
+       "right": "socks",
+       "audio": "audio/w-socks.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1fa74.webp"
+       },
+       "right": "sandals",
+       "audio": "audio/w-sandals.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f9e2.webp"
+       },
+       "right": "hat",
+       "audio": "audio/w-hat.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-counter",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏷️"
+       },
+       "right": "price tag",
+       "audio": "audio/w-price-tag.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f4b5.webp"
+       },
+       "right": "money",
+       "audio": "audio/w-money.mp3"
+      },
+      {
+       "left": {
+        "img": "🧾"
+       },
+       "right": "receipt",
+       "audio": "audio/w-receipt.mp3"
+      },
+      {
+       "left": {
+        "img": "🧑‍💼"
+       },
+       "right": "cashier",
+       "audio": "audio/w-cashier.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🔙"
+       },
+       "right": "behind",
+       "audio": "audio/w-behind.mp3"
+      },
+      {
+       "left": {
+        "img": "↔️"
+       },
+       "right": "between",
+       "audio": "audio/w-between.mp3"
+      },
+      {
+       "left": {
+        "img": "🤏"
+       },
+       "right": "near",
+       "audio": "audio/w-near.mp3"
+      },
+      {
+       "left": {
+        "img": "🆚"
+       },
+       "right": "opposite",
+       "audio": "audio/w-opposite.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🎁"
+       },
+       "right": "gift shop",
+       "audio": "audio/w-gift-shop.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1fa99.webp"
+       },
+       "right": "dong",
+       "audio": "audio/w-dong.mp3"
+      },
+      {
+       "left": {
+        "img": "🔢"
+       },
+       "right": "thousand",
+       "audio": "audio/w-thousand.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f956.webp"
+       },
+       "right": "food shop",
+       "audio": "audio/w-food-shop.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk3",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🐾"
+       },
+       "right": "pet shop",
+       "audio": "audio/w-pet-shop.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f392.webp"
+       },
+       "right": "school bag",
+       "audio": "audio/w-school-bag.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-ext",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f4ff.webp"
+       },
+       "right": "necklace",
+       "audio": "audio/w-necklace.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f460.webp"
+       },
+       "right": "high heels",
+       "audio": "audio/w-high-heels.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1fa72.webp"
+       },
+       "right": "swimming trunks",
+       "audio": "audio/w-swimming-trunks.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f4b3.webp"
+       },
+       "right": "credit card",
+       "audio": "audio/w-credit-card.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f6d2.webp"
+       },
+       "right": "shopping trolley",
+       "audio": "audio/w-shopping-trolley.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-clothes",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-shorts.mp3",
+     "choices": [
+      {
+       "img": "img/e-1fa73.webp"
+      },
+      {
+       "img": "img/e-1f4ff.webp"
+      },
+      {
+       "img": "img/e-1fa74.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-wear",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-ring.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f48d.webp"
+      },
+      {
+       "img": "img/e-1fa73.webp"
+      },
+      {
+       "img": "img/e-1f9e2.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-counter",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-size.mp3",
+     "choices": [
+      {
+       "img": "img/e-1fa99.webp"
+      },
+      {
+       "img": "img/e-1f4cf.webp"
+      },
+      {
+       "img": "img/e-1fa72.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-dong.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f392.webp"
+      },
+      {
+       "img": "img/e-1f9e2.webp"
+      },
+      {
+       "img": "img/e-1fa99.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-ext",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-shopping-trolley.mp3",
+     "choices": [
+      {
+       "img": "🧑‍💼"
+      },
+      {
+       "img": "img/e-1fa73.webp"
+      },
+      {
+       "img": "img/e-1f6d2.webp"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "scene": {
+    "text": "Nam and Mai go shopping at the mall.",
+    "vi": "Nam và Mai đi mua sắm ở trung tâm thương mại.",
+    "img": "img/t.webp",
+    "audio": "audio/scene.mp3"
+   },
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Hello! Can I help you?",
+     "vi": "Xin chào! Tôi giúp gì được bạn?",
+     "img": "img/d00.webp",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes. I need a T-shirt and shorts.",
+     "vi": "Vâng. Mình cần một cái áo phông và quần soóc.",
+     "img": "img/d01.webp",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What size are you?",
+     "vi": "Bạn mặc cỡ nào?",
+     "img": "img/e-1f4cf.webp",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Medium. How much is this tie?",
+     "vi": "Cỡ vừa. Cái cà vạt này bao nhiêu?",
+     "img": "img/d03.webp",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It's sixty thousand dong.",
+     "vi": "Sáu mươi nghìn đồng.",
+     "img": "img/e-1f4b5.webp",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "And how much are the jeans?",
+     "vi": "Còn quần bò bao nhiêu?",
+     "img": "img/d05.webp",
+     "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "They're on sale. Look at the price tag.",
+     "vi": "Đang giảm giá. Xem nhãn giá nhé.",
+     "img": "💲🏷️",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "How much are these sandals?",
+     "vi": "Đôi dép này bao nhiêu?",
+     "img": "img/d07.webp",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "They're ninety thousand dong.",
+     "vi": "Chín mươi nghìn đồng.",
+     "img": "🩴💵",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I'll take the skirt and the jacket.",
+     "vi": "Mình lấy chân váy và áo khoác.",
+     "img": "img/d09.webp",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Do you need shoes, socks or a hat?",
+     "vi": "Bạn cần giày, tất hay mũ không?",
+     "img": "img/d10.webp",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes, a hat and a bag, please.",
+     "vi": "Vâng, cho mình mũ và túi.",
+     "img": "img/d11.webp",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Here's my money. Where's the cashier?",
+     "vi": "Tiền của mình đây. Thu ngân ở đâu?",
+     "img": "img/d12.webp",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "I'm the cashier. Here's your receipt.",
+     "vi": "Mình là thu ngân. Hóa đơn của bạn đây.",
+     "img": "🧾",
+     "audio": "audio/d14.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1fa73.webp"
+      },
+      {
+       "img": "img/e-1f456.webp"
+      },
+      {
+       "img": "img/e-1f457.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1fa74.webp"
+      },
+      {
+       "img": "img/e-1f9e6.webp"
+      },
+      {
+       "img": "img/e-1f45f.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f4b5.webp"
+      },
+      {
+       "img": "🧾"
+      },
+      {
+       "img": "🏷️"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f4b5.webp"
+      },
+      {
+       "img": "img/e-1f45b.webp"
+      },
+      {
+       "img": "img/e-1f48d.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f9e2.webp"
+      },
+      {
+       "img": "img/e-1f45c.webp"
+      },
+      {
+       "img": "img/e-1f453.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "How",
+      "much",
+      "is",
+      "the",
+      "purse?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "It's",
+      "eighty",
+      "thousand",
+      "dong."
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "The",
+      "shoes",
+      "are",
+      "on",
+      "sale."
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "img/e-1f455.webp",
+     "sentence": "How ___ is the T-shirt?",
+     "choices": [
+      "much",
+      "many"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "img/e-1f45f.webp",
+     "sentence": "How much ___ the shoes?",
+     "choices": [
+      "are",
+      "is"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "🏷️",
+     "sentence": "Look at the ___. It says forty thousand.",
+     "choices": [
+      "price tag",
+      "ring"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /dʒ/ và /ʃ/",
+   "note": "jacket, jeans /dʒ/ rung; shoes, sheep /ʃ/ không rung.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-jacket.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f9e5.webp",
+       "text": "jacket"
+      },
+      {
+       "img": "img/e-1f45f.webp",
+       "text": "shoes"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-jeans.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f456.webp",
+       "text": "jeans"
+      },
+      {
+       "img": "img/e-1f411.webp",
+       "text": "sheep"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-sheep.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f411.webp",
+       "text": "sheep"
+      },
+      {
+       "img": "img/e-1f9e5.webp",
+       "text": "jacket"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-shop.mp3",
+     "choices": [
+      {
+       "img": "🏪",
+       "text": "shop"
+      },
+      {
+       "img": "img/e-1f456.webp",
+       "text": "jeans"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "img/e-1f9c3.webp",
+     "audio": "audio/p-juice.mp3",
+     "say": "juice"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "🏪",
+     "audio": "audio/p-shop.mp3",
+     "say": "shop"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "img/e-1f6cd.webp",
+     "audio": "audio/s1.mp3",
+     "say": "Can I help you?",
+     "promptVi": "Hỏi khách: Tôi giúp gì được ạ?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "img/e-1f457.webp",
+     "audio": "audio/s2.mp3",
+     "say": "I need a skirt.",
+     "promptVi": "Nói: Mình cần một chiếc chân váy"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "img/e-1f4cf.webp",
+     "audio": "audio/s3.mp3",
+     "say": "What size? Medium?",
+     "promptVi": "Hỏi: Cỡ nào? Cỡ vừa?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "img/e-1f9e6.webp",
+     "audio": "audio/s4.mp3",
+     "say": "How much are the socks?",
+     "promptVi": "Hỏi: Đôi tất bao nhiêu?"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "🧦💵",
+     "audio": "audio/s5.mp3",
+     "say": "They're twenty thousand dong.",
+     "promptVi": "Trả lời: Hai mươi nghìn đồng"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "img/e-1f45b.webp",
+     "audio": "audio/s6.mp3",
+     "say": "I like this purse.",
+     "promptVi": "Nói: Mình thích cái ví này"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🎁❓",
+     "audio": "audio/s7.mp3",
+     "say": "Where's the gift shop?",
+     "promptVi": "Hỏi: Cửa hàng quà tặng ở đâu?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "🔙📚",
+     "audio": "audio/s8.mp3",
+     "say": "It's behind the bookshop.",
+     "promptVi": "Trả lời: Nó ở phía sau hiệu sách"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "img/e-1f4ff.webp",
+     "audio": "audio/s9.mp3",
+     "say": "How much is the necklace?",
+     "promptVi": "Hỏi: Sợi dây chuyền này giá bao nhiêu?"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "img/e-1f4b5.webp",
+     "audio": "audio/s10.mp3",
+     "say": "It's fifty thousand dong.",
+     "promptVi": "Trả lời: Năm mươi nghìn đồng"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What do you like at the shopping centre?",
+     "promptVi": "Bạn thích gì ở trung tâm mua sắm?",
+     "say": "I like the T-shirts.",
+     "accept": [
+      "I like the jackets.",
+      "I like the shoes.",
+      "I like the hats.",
+      "I like the bags."
+     ],
+     "frame": "I like the ___.",
+     "bank": [
+      "T-shirts",
+      "jackets",
+      "shoes",
+      "hats",
+      "bags"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "How much is your bag?",
+     "promptVi": "Cặp của bạn giá bao nhiêu?",
+     "say": "It's fifty thousand dong.",
+     "accept": [
+      "It's eighty thousand dong.",
+      "It's one hundred thousand dong.",
+      "It's two hundred thousand dong."
+     ],
+     "frame": "It's ___ dong.",
+     "bank": [
+      "fifty thousand",
+      "eighty thousand",
+      "one hundred thousand",
+      "two hundred thousand"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "grammar",
+   "icon": "🧩",
+   "title": "Grammar",
+   "vi": "Ngữ pháp",
+   "activities": [
+    {
+     "id": "gr-1",
+     "type": "read",
+     "promptVi": "too + tính từ = quá... (không dùng được).",
+     "title": "Too big, too small",
+     "img": "img/e-1f455.webp",
+     "sentences": [
+      {
+       "text": "This shirt is too big.",
+       "vi": "Áo này rộng quá.",
+       "audio": "audio/gr1.mp3"
+      },
+      {
+       "text": "These shoes are too small.",
+       "vi": "Đôi giày này chật quá.",
+       "audio": "audio/gr2.mp3"
+      },
+      {
+       "text": "The jacket is too long.",
+       "vi": "Áo khoác này dài quá.",
+       "audio": "audio/gr3.mp3"
+      }
+     ]
+    },
+    {
+     "id": "gf-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "This T-shirt is ___ small for me.",
+     "choices": [
+      "to",
+      "too",
+      "two"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "gf-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "These jeans ___ too long.",
+     "choices": [
+      "are",
+      "is",
+      "am"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "gf-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "The dress is too ___.",
+     "choices": [
+      "bigger",
+      "biggest",
+      "big"
+     ],
+     "answer": 2
+    },
+    {
+     "id": "gf-4",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "sentence": "How ___ are these shoes?",
+     "choices": [
+      "much",
+      "many",
+      "is"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "go-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "These",
+      "shoes",
+      "are",
+      "too",
+      "small."
+     ]
+    },
+    {
+     "id": "go-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "This",
+      "jacket",
+      "is",
+      "too",
+      "big."
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Tu and Sophie",
+     "img": "img/e-1f6cd.webp",
+     "sentences": [
+      {
+       "text": "Look, Tu! I like this hat.",
+       "vi": "Nhìn này Tú! Mình thích cái mũ này.",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "How much is the hat, Sophie?",
+       "vi": "Cái mũ giá bao nhiêu, Sophie?",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "It's thirty thousand dong.",
+       "vi": "Ba mươi nghìn đồng.",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "I like these socks.",
+       "vi": "Mình thích đôi tất này.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "How much are the socks, Tu?",
+       "vi": "Đôi tất giá bao nhiêu, Tú?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "They're twenty thousand dong.",
+       "vi": "Hai mươi nghìn đồng.",
+       "audio": "audio/n6.mp3"
+      },
+      {
+       "text": "Let's go to the cashier, Tu.",
+       "vi": "Mình ra quầy thu ngân đi, Tú.",
+       "audio": "audio/n7.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What does Sophie like?",
+     "promptVi": "Sophie thích gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "The socks."
+      },
+      {
+       "text": "The hat."
+      },
+      {
+       "text": "The bag."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "How much is the hat?",
+     "promptVi": "Cái mũ giá bao nhiêu?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Thirty thousand dong."
+      },
+      {
+       "text": "Twenty thousand dong."
+      },
+      {
+       "text": "Fifty thousand dong."
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "How much are the socks?",
+     "promptVi": "Đôi tất giá bao nhiêu?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3",
+      "audio/n7.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Thirty thousand dong."
+      },
+      {
+       "text": "Ten thousand dong."
+      },
+      {
+       "text": "Twenty thousand dong."
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Ha goes shopping",
+     "img": "img/e-1f6cd.webp",
+     "sentences": [
+      {
+       "text": "Hi, I'm Ha.",
+       "vi": "Chào, mình là Ha.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I'm at the shopping centre with my mom.",
+       "vi": "Mình ở trung tâm mua sắm với mẹ.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I need a skirt and some shoes.",
+       "vi": "Mình cần một chân váy và một đôi giày.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "The skirt is ninety thousand dong.",
+       "vi": "Chân váy giá chín mươi nghìn đồng.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "The shoes are on sale.",
+       "vi": "Đôi giày đang giảm giá.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "My mom buys a hat.",
+       "vi": "Mẹ mình mua một cái mũ.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Ha.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm at the shopping centre with my mom.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I need a skirt and some shoes.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The skirt is ninety thousand dong.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "The shoes are on sale.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My mom buys a hat.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "Who is Ha with?",
+     "promptVi": "Ha đi với ai?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Ha. I'm at the shopping centre with my mom. I need a skirt and some shoes. The skirt is ninety thousand dong. The shoes are on sale. My mom buys a hat.",
+     "choices": [
+      {
+       "text": "Her dad."
+      },
+      {
+       "text": "Her mom."
+      },
+      {
+       "text": "Her friend."
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "How much is the skirt?",
+     "promptVi": "Chân váy giá bao nhiêu?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Ha. I'm at the shopping centre with my mom. I need a skirt and some shoes. The skirt is ninety thousand dong. The shoes are on sale. My mom buys a hat.",
+     "choices": [
+      {
+       "text": "Sixty thousand dong."
+      },
+      {
+       "text": "Eighty thousand dong."
+      },
+      {
+       "text": "Ninety thousand dong."
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What does Ha's mom buy?",
+     "promptVi": "Mẹ của Ha mua gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Ha. I'm at the shopping centre with my mom. I need a skirt and some shoes. The skirt is ninety thousand dong. The shoes are on sale. My mom buys a hat.",
+     "choices": [
+      {
+       "text": "A hat."
+      },
+      {
+       "text": "A bag."
+      },
+      {
+       "text": "A tie."
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-hat",
+     "type": "write",
+     "mode": "letters",
+     "word": "hat",
+     "vi": "cái mũ",
+     "img": "img/e-1f9e2.webp",
+     "audio": "audio/w-hat.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-bag",
+     "type": "write",
+     "mode": "letters",
+     "word": "bag",
+     "vi": "cái túi",
+     "img": "img/e-1f45c.webp",
+     "audio": "audio/w-bag.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-tie",
+     "type": "write",
+     "mode": "letters",
+     "word": "tie",
+     "vi": "cái cà vạt",
+     "img": "img/e-1f454.webp",
+     "audio": "audio/w-tie.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-ring",
+     "type": "write",
+     "mode": "letters",
+     "word": "ring",
+     "vi": "cái nhẫn",
+     "img": "img/e-1f48d.webp",
+     "audio": "audio/w-ring.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-jacket",
+     "type": "write",
+     "mode": "type",
+     "word": "jacket",
+     "vi": "cái áo khoác",
+     "img": "img/e-1f9e5.webp",
+     "audio": "audio/w-jacket.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-jeans",
+     "type": "write",
+     "mode": "type",
+     "word": "jeans",
+     "vi": "cái quần bò",
+     "img": "img/e-1f456.webp",
+     "audio": "audio/w-jeans.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-shorts",
+     "type": "write",
+     "mode": "type",
+     "word": "shorts",
+     "vi": "cái quần soóc",
+     "img": "img/e-1fa73.webp",
+     "audio": "audio/w-shorts.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "socks",
+     "vi": "đôi tất",
+     "img": "img/e-1f9e6.webp",
+     "frame": "I wear ___ on my feet, inside my shoes.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "cashier",
+     "vi": "thu ngân",
+     "img": "🧑‍💼",
+     "frame": "The ___ takes my money.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "T-shirt",
+     "vi": "Mình muốn mua một ...",
+     "frame": "I want to buy a ___.",
+     "accept": [
+      "T-shirt",
+      "tie",
+      "jacket",
+      "skirt",
+      "hat",
+      "bag"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "jeans",
+     "vi": "Mình muốn mua ... mới.",
+     "frame": "I want to buy new ___.",
+     "accept": [
+      "jeans",
+      "shorts",
+      "shoes",
+      "socks",
+      "sandals"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "a T-shirt",
+     "vi": "Trong phòng mình có ...",
+     "frame": "In my room, I have ___.",
+     "accept": [
+      "a T-shirt",
+      "a jacket",
+      "jeans",
+      "shorts",
+      "a skirt"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "tie",
+       "img": "img/e-1f454.webp",
+       "audio": "audio/w-tie.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the tie!",
+        "audio": "audio/find-the-tie.mp3"
+       }
+      },
+      {
+       "word": "jacket",
+       "img": "img/e-1f9e5.webp",
+       "audio": "audio/w-jacket.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the jacket!",
+        "audio": "audio/find-the-jacket.mp3"
+       }
+      },
+      {
+       "word": "jeans",
+       "img": "img/e-1f456.webp",
+       "audio": "audio/w-jeans.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the jeans!",
+        "audio": "audio/find-the-jeans.mp3"
+       }
+      },
+      {
+       "word": "shorts",
+       "img": "img/e-1fa73.webp",
+       "audio": "audio/w-shorts.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the shorts!",
+        "audio": "audio/find-the-shorts.mp3"
+       }
+      },
+      {
+       "word": "skirt",
+       "img": "img/e-1f457.webp",
+       "audio": "audio/w-skirt.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the skirt!",
+        "audio": "audio/find-the-skirt.mp3"
+       }
+      },
+      {
+       "word": "socks",
+       "img": "img/e-1f9e6.webp",
+       "audio": "audio/w-socks.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the socks!",
+        "audio": "audio/find-the-socks.mp3"
+       }
+      },
+      {
+       "word": "ring",
+       "img": "img/e-1f48d.webp",
+       "audio": "audio/w-ring.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the ring!",
+        "audio": "audio/find-the-ring.mp3"
+       }
+      },
+      {
+       "word": "necklace",
+       "img": "img/e-1f4ff.webp",
+       "audio": "audio/w-necklace.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the necklace!",
+        "audio": "audio/find-the-necklace.mp3"
+       }
+      },
+      {
+       "word": "purse",
+       "img": "img/e-1f45b.webp",
+       "audio": "audio/w-purse.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the purse!",
+        "audio": "audio/find-the-purse.mp3"
+       }
+      },
+      {
+       "word": "hat",
+       "img": "img/e-1f9e2.webp",
+       "audio": "audio/w-hat.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the hat!",
+        "audio": "audio/find-the-hat.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Window display! Put the cards in the shop.",
+     "promptVi": "Trưng bày cửa kính! Đặt các thẻ vào cửa hàng nào.",
+     "seller": "🧑‍🎨",
+     "basket": "🏬",
+     "stall": [
+      {
+       "word": "T-shirt",
+       "img": "img/e-1f455.webp",
+       "audio": "audio/w-t-shirt.mp3"
+      },
+      {
+       "word": "tie",
+       "img": "img/e-1f454.webp",
+       "audio": "audio/w-tie.mp3"
+      },
+      {
+       "word": "jacket",
+       "img": "img/e-1f9e5.webp",
+       "audio": "audio/w-jacket.mp3"
+      },
+      {
+       "word": "jeans",
+       "img": "img/e-1f456.webp",
+       "audio": "audio/w-jeans.mp3"
+      },
+      {
+       "word": "shorts",
+       "img": "img/e-1fa73.webp",
+       "audio": "audio/w-shorts.mp3"
+      },
+      {
+       "word": "skirt",
+       "img": "img/e-1f457.webp",
+       "audio": "audio/w-skirt.mp3"
+      },
+      {
+       "word": "shoes",
+       "img": "img/e-1f45f.webp",
+       "audio": "audio/w-shoes.mp3"
+      },
+      {
+       "word": "socks",
+       "img": "img/e-1f9e6.webp",
+       "audio": "audio/w-socks.mp3"
+      },
+      {
+       "word": "sandals",
+       "img": "img/e-1fa74.webp",
+       "audio": "audio/w-sandals.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "I need a T-shirt and shorts for camp.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "T-shirt",
+        "shorts"
+       ]
+      },
+      {
+       "say": "He wears a tie and jeans.",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "tie",
+        "jeans"
+       ]
+      },
+      {
+       "say": "He has shoes, socks and sandals.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "shoes",
+        "socks",
+        "sandals"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Window display! Put the cards in the shop.",
+     "promptVi": "Trưng bày cửa kính! Đặt các thẻ vào cửa hàng nào.",
+     "seller": "🧑‍🎨",
+     "basket": "🏬",
+     "stall": [
+      {
+       "word": "hat",
+       "img": "img/e-1f9e2.webp",
+       "audio": "audio/w-hat.mp3"
+      },
+      {
+       "word": "bag",
+       "img": "img/e-1f45c.webp",
+       "audio": "audio/w-bag.mp3"
+      },
+      {
+       "word": "ring",
+       "img": "img/e-1f48d.webp",
+       "audio": "audio/w-ring.mp3"
+      },
+      {
+       "word": "purse",
+       "img": "img/e-1f45b.webp",
+       "audio": "audio/w-purse.mp3"
+      },
+      {
+       "word": "price tag",
+       "img": "🏷️",
+       "audio": "audio/w-price-tag.mp3"
+      },
+      {
+       "word": "money",
+       "img": "img/e-1f4b5.webp",
+       "audio": "audio/w-money.mp3"
+      },
+      {
+       "word": "receipt",
+       "img": "🧾",
+       "audio": "audio/w-receipt.mp3"
+      },
+      {
+       "word": "size",
+       "img": "img/e-1f4cf.webp",
+       "audio": "audio/w-size.mp3"
+      },
+      {
+       "word": "sale",
+       "img": "💲",
+       "audio": "audio/w-sale.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "The hat has a price tag.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "hat",
+        "price tag"
+       ]
+      },
+      {
+       "say": "The ring is in the purse.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "ring",
+        "purse"
+       ]
+      },
+      {
+       "say": "The bag is on sale, but check the size.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "bag",
+        "sale",
+        "size"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

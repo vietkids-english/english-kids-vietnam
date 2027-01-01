@@ -1,0 +1,129 @@
+{
+  "id": "m-g3-roman",
+  "strand": "C",
+  "level": "g3",
+  "title": "Roman numerals",
+  "titleVi": "Chữ số La Mã",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "multiplication-mountain",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g3-roman",
+  "bytes": 311338,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 572,
+      "sha": "0a7d005947c16f15"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 62637,
+      "sha": "9fb50eb44fba0bc5"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 11277,
+      "sha": "7e16af3ad8a880d1"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 13389,
+      "sha": "a54d6494e55b2c4c"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 10797,
+      "sha": "05cb17f32c75e186"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 21453,
+      "sha": "7e9de761f3616a74"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 14061,
+      "sha": "5ec33ad762f20db0"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 9452,
+      "sha": "2aa2a7e7c674099d"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 13005,
+      "sha": "1cb705250b442d84"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 13197,
+      "sha": "107093c7c8315de6"
+    },
+    {
+      "path": "audio/q-nu-3.mp3",
+      "bytes": 12141,
+      "sha": "586b3603e5f3f6ef"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 11469,
+      "sha": "1ad54f941bbfb92c"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 12188,
+      "sha": "f160cd9cfb6faf74"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 13340,
+      "sha": "96e3cd77769b9601"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 17229,
+      "sha": "fbc591f20977bc90"
+    },
+    {
+      "path": "audio/w-clock-face.mp3",
+      "bytes": 12332,
+      "sha": "d7e3a8662d5a183f"
+    },
+    {
+      "path": "audio/w-i.mp3",
+      "bytes": 8012,
+      "sha": "4da60ee8e01c6859"
+    },
+    {
+      "path": "audio/w-roman-numerals.mp3",
+      "bytes": 13196,
+      "sha": "cdae3552bd97b65b"
+    },
+    {
+      "path": "audio/w-v.mp3",
+      "bytes": 9884,
+      "sha": "5bdc813892684ef2"
+    },
+    {
+      "path": "audio/w-x.mp3",
+      "bytes": 7868,
+      "sha": "87849d493478489e"
+    },
+    {
+      "path": "img/e-1f570.webp",
+      "bytes": 18200,
+      "sha": "f62416f97f95d44d"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 5639,
+      "sha": "83242a6cc574a50c"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

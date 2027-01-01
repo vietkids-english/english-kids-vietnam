@@ -1,0 +1,447 @@
+{
+ "id": "k-body-3",
+ "strand": "A",
+ "level": "k",
+ "title": "Clean and healthy",
+ "titleVi": "Sạch sẽ, khỏe mạnh",
+ "emoji": "🧼",
+ "parentTip": "Bố mẹ chơi cùng con: rửa tay trước khi ăn và nói \"Wash your hands with soap!\". Đánh răng sáng tối cùng con: \"Brush, brush, brush!\".",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-soap",
+     "type": "flashcard",
+     "word": "soap",
+     "vi": "xà phòng",
+     "img": "img/e-1f9fc.webp",
+     "audio": "audio/w-soap.mp3"
+    },
+    {
+     "id": "fl-toothbrush",
+     "type": "flashcard",
+     "word": "toothbrush",
+     "vi": "bàn chải đánh răng",
+     "img": "img/e-1faa5.webp",
+     "audio": "audio/w-toothbrush.mp3"
+    },
+    {
+     "id": "fl-bath",
+     "type": "flashcard",
+     "word": "bath",
+     "vi": "bồn tắm",
+     "img": "img/e-1f6c1.webp",
+     "audio": "audio/w-bath.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-toothbrush.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f6c1.webp"
+      },
+      {
+       "img": "img/e-1faa5.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-shower",
+     "type": "flashcard",
+     "word": "shower",
+     "vi": "vòi hoa sen",
+     "img": "🚿",
+     "audio": "audio/w-shower.mp3"
+    },
+    {
+     "id": "fl-toilet",
+     "type": "flashcard",
+     "word": "toilet",
+     "vi": "nhà vệ sinh",
+     "img": "img/e-1f6bd.webp",
+     "audio": "audio/w-toilet.mp3"
+    },
+    {
+     "id": "fl-doctor",
+     "type": "flashcard",
+     "word": "doctor",
+     "vi": "bác sĩ",
+     "img": "🧑‍⚕️",
+     "audio": "audio/w-doctor.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-doctor.mp3",
+     "choices": [
+      {
+       "img": "🧑‍⚕️"
+      },
+      {
+       "img": "img/e-1f6bd.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-plaster",
+     "type": "flashcard",
+     "word": "plaster",
+     "vi": "băng dán",
+     "img": "img/e-1fa79.webp",
+     "audio": "audio/w-plaster.mp3"
+    },
+    {
+     "id": "fl-mask",
+     "type": "flashcard",
+     "word": "mask",
+     "vi": "khẩu trang",
+     "img": "😷",
+     "audio": "audio/w-mask.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Wash your hands with soap.",
+     "audio": "audio/s1.mp3",
+     "img": "img/e-1f9fc.webp"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Brush, brush, brush!",
+     "audio": "audio/s2.mp3",
+     "img": "img/e-1faa5.webp"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Bath time!",
+     "audio": "audio/s3.mp3",
+     "img": "img/e-1f6c1.webp"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Hello, doctor!",
+     "audio": "audio/s4.mp3",
+     "img": "🧑‍⚕️"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Wear your mask.",
+     "audio": "audio/s5.mp3",
+     "img": "😷"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "🧼",
+     "text": "Rub your hands with soap! Rub, rub!",
+     "audio": "audio/t1.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🪥",
+     "text": "Brush your teeth! Up and down!",
+     "audio": "audio/t2.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-3",
+     "emoji": "🚿",
+     "text": "Splash in the shower!",
+     "audio": "audio/t3.mp3",
+     "move": "swim"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🛁",
+     "text": "Wash your tummy! Round and round!",
+     "audio": "audio/t4.mp3",
+     "move": "spin"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "🚿"
+       },
+       "right": "shower",
+       "audio": "audio/w-shower.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f6bd.webp"
+       },
+       "right": "toilet",
+       "audio": "audio/w-toilet.mp3"
+      },
+      {
+       "left": {
+        "img": "🧑‍⚕️"
+       },
+       "right": "doctor",
+       "audio": "audio/w-doctor.mp3"
+      }
+     ]
+    },
+    {
+     "id": "pl-2",
+     "type": "find",
+     "scene": "room",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "soap",
+       "img": "img/e-1f9fc.webp",
+       "audio": "audio/w-soap.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the soap!",
+        "audio": "audio/w-soap.mp3"
+       }
+      },
+      {
+       "word": "toothbrush",
+       "img": "img/e-1faa5.webp",
+       "audio": "audio/w-toothbrush.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the toothbrush!",
+        "audio": "audio/w-toothbrush.mp3"
+       }
+      },
+      {
+       "word": "bath",
+       "img": "img/e-1f6c1.webp",
+       "audio": "audio/w-bath.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the bath!",
+        "audio": "audio/w-bath.mp3"
+       }
+      },
+      {
+       "word": "shower",
+       "img": "🚿",
+       "audio": "audio/w-shower.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the shower!",
+        "audio": "audio/w-shower.mp3"
+       }
+      },
+      {
+       "word": "toilet",
+       "img": "img/e-1f6bd.webp",
+       "audio": "audio/w-toilet.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the toilet!",
+        "audio": "audio/w-toilet.mp3"
+       }
+      },
+      {
+       "word": "doctor",
+       "img": "🧑‍⚕️",
+       "audio": "audio/w-doctor.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the doctor!",
+        "audio": "audio/w-doctor.mp3"
+       }
+      },
+      {
+       "word": "plaster",
+       "img": "img/e-1fa79.webp",
+       "audio": "audio/w-plaster.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the plaster!",
+        "audio": "audio/w-plaster.mp3"
+       }
+      },
+      {
+       "word": "mask",
+       "img": "😷",
+       "audio": "audio/w-mask.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the mask!",
+        "audio": "audio/w-mask.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "sort",
+     "prompt": "Bathroom or bedroom?",
+     "promptVi": "Phòng tắm hay phòng ngủ?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "🛁 bathroom",
+      "🛏️ bedroom"
+     ],
+     "items": [
+      {
+       "img": "img/e-1f6bd.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f9f8.webp",
+       "bin": 1
+      },
+      {
+       "img": "🧴",
+       "bin": 0
+      },
+      {
+       "img": "🌙",
+       "bin": 1
+      }
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "listen",
+     "audio": "audio/w-toothbrush.mp3",
+     "choices": [
+      {
+       "img": "img/e-1faa5.webp"
+      },
+      {
+       "img": "😷"
+      },
+      {
+       "img": "img/e-1f6bd.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "pl-5",
+     "type": "count",
+     "prompt": "How many bars of soap?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "img/e-1f9fc.webp",
+     "n": 3,
+     "choices": [
+      2,
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Take a bath.",
+     "promptVi": "Đi tắm nào.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f6c1.webp"
+      },
+      {
+       "img": "🧑‍⚕️"
+      },
+      {
+       "img": "img/e-1fa79.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Wash with soap.",
+     "promptVi": "Rửa bằng xà phòng.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "😷"
+      },
+      {
+       "img": "img/e-1f9fc.webp"
+      },
+      {
+       "img": "img/e-1f6c1.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "My toothbrush.",
+     "promptVi": "Bàn chải đánh răng của con.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "My",
+      "toothbrush 🪥"
+     ]
+    }
+   ]
+  }
+ ]
+}

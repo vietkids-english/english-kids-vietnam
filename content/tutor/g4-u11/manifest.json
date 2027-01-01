@@ -1,0 +1,34 @@
+{
+  "id": "tutor-g4-u11",
+  "strand": "B",
+  "level": "g4",
+  "title": "Mr. Mia · Unit 11 · My home",
+  "titleVi": "Thầy Mía · Lớp 4 Unit 11 · Nhà của em",
+  "version": "0.4.1",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Hội thoại rẽ nhánh, đố vui, truyện chọn nhánh và hát theo cho Thầy Mía 2.0 (chạy trong máy). Tự soạn.",
+  "bundle": "v",
+  "path": "tutor/g4-u11",
+  "bytes": 2239962,
+  "files": [
+    {
+      "path": "tutor.json",
+      "bytes": 37288,
+      "sha": "2c9ffd2a6fc185bc"
+    },
+    {
+      "path": "v.bin",
+      "bytes": 2194304,
+      "sha": "b232f1611167d808"
+    },
+    {
+      "path": "v.json",
+      "bytes": 8370,
+      "sha": "423481d8830b7338"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

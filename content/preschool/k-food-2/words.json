@@ -1,0 +1,82 @@
+[
+ {
+  "id": "orange",
+  "en": "orange",
+  "vi": "quả cam",
+  "img": "img/e-1f34a.webp",
+  "audio": "audio/w-orange.mp3",
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "id": "mango",
+  "en": "mango",
+  "vi": "quả xoài",
+  "img": "img/e-1f96d.webp",
+  "audio": "audio/w-mango.mp3",
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "id": "grapes",
+  "en": "grapes",
+  "vi": "quả nho",
+  "img": "img/e-1f347.webp",
+  "audio": "audio/w-grapes.mp3",
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "id": "watermelon",
+  "en": "watermelon",
+  "vi": "quả dưa hấu",
+  "img": "img/e-1f349.webp",
+  "audio": "audio/w-watermelon.mp3",
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "id": "strawberry",
+  "en": "strawberry",
+  "vi": "quả dâu tây",
+  "img": "img/e-1f353.webp",
+  "audio": "audio/w-strawberry.mp3",
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "id": "pineapple",
+  "en": "pineapple",
+  "vi": "quả dứa",
+  "img": "img/e-1f34d.webp",
+  "audio": "audio/w-pineapple.mp3",
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "id": "coconut",
+  "en": "coconut",
+  "vi": "quả dừa",
+  "img": "img/e-1f965.webp",
+  "audio": "audio/w-coconut.mp3",
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "id": "lemon",
+  "en": "lemon",
+  "vi": "quả chanh",
+  "img": "img/e-1f34b.webp",
+  "audio": "audio/w-lemon.mp3",
+  "tags": [
+   "food"
+  ]
+ }
+]

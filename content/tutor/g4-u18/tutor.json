@@ -1,0 +1,1764 @@
+{
+ "id": "g4-u18",
+ "lesson": "g4-u18-shopping-centre",
+ "title": "At the shopping centre",
+ "titleVi": "Ở trung tâm mua sắm",
+ "topic": "shopping",
+ "topicVi": "mua sắm",
+ "unitActs": [
+  "tshirt",
+  "jacket",
+  "skirt",
+  "hat",
+  "bag",
+  "tie",
+  "school_bag",
+  "necklace",
+  "ring",
+  "jeans",
+  "shorts",
+  "shoes",
+  "socks",
+  "sandals",
+  "gift_shop",
+  "food_shop",
+  "pet_shop",
+  "bookstore",
+  "price_tag",
+  "money",
+  "receipt",
+  "cashier",
+  "purse",
+  "flowers",
+  "toy",
+  "ball",
+  "pencil"
+ ],
+ "acts": [
+  {
+   "id": "tshirt",
+   "say": "a T-shirt",
+   "vi": "áo phông",
+   "emoji": "👕",
+   "cat": "wear",
+   "kw": [
+    "t shirt*",
+    "tshirt*",
+    "shirt*"
+   ],
+   "c": "A T-shirt is cool to wear.",
+   "cVi": "Mặc áo phông rất mát.",
+   "q": "Do you like T-shirts?",
+   "qVi": "Em có thích áo phông không?",
+   "yes": "Me too! They are comfy.",
+   "yesVi": "Thầy cũng vậy! Mặc thoải mái lắm.",
+   "no": "That is OK. Pick something else.",
+   "noVi": "Không sao. Em chọn đồ khác nhé.",
+   "what": "a shirt with short sleeves",
+   "whatVi": "áo ngắn tay"
+  },
+  {
+   "id": "jacket",
+   "say": "a jacket",
+   "vi": "áo khoác",
+   "emoji": "🧥",
+   "cat": "wear",
+   "kw": [
+    "jacket*"
+   ],
+   "c": "A jacket keeps you warm.",
+   "cVi": "Áo khoác giữ ấm cho em.",
+   "q": "Do you wear a jacket sometimes?",
+   "qVi": "Thỉnh thoảng em có mặc áo khoác không?",
+   "yes": "Good! It helps on cold days.",
+   "yesVi": "Tốt! Ngày lạnh rất có ích.",
+   "no": "That is OK. Warm days are nice.",
+   "noVi": "Không sao. Ngày ấm cũng thích.",
+   "what": "a short warm coat",
+   "whatVi": "áo ngắn mặc cho ấm"
+  },
+  {
+   "id": "skirt",
+   "say": "a skirt",
+   "vi": "chân váy",
+   "emoji": "👗",
+   "cat": "wear",
+   "kw": [
+    "skirt*"
+   ],
+   "c": "A skirt can have pretty colors.",
+   "cVi": "Chân váy có thể nhiều màu đẹp.",
+   "what": "clothes that hang from the waist",
+   "whatVi": "đồ mặc từ eo xuống"
+  },
+  {
+   "id": "hat",
+   "say": "a hat",
+   "vi": "cái mũ",
+   "emoji": "🧢",
+   "cat": "wear",
+   "kw": [
+    "hat",
+    "hats",
+    "cap",
+    "caps"
+   ],
+   "c": "A hat is good in sunshine.",
+   "cVi": "Trời nắng đội mũ rất tốt.",
+   "q": "Do you like big hats?",
+   "qVi": "Em có thích mũ to không?",
+   "yes": "Fun! Big hats make big shade.",
+   "yesVi": "Vui quá! Mũ to che mát nhiều.",
+   "no": "That is OK. Small hats are nice.",
+   "noVi": "Không sao. Mũ nhỏ cũng đẹp.",
+   "what": "a thing on your head",
+   "whatVi": "đồ đội trên đầu"
+  },
+  {
+   "id": "bag",
+   "say": "a bag",
+   "vi": "cái túi",
+   "emoji": "👜",
+   "cat": "wear",
+   "kw": [
+    "bag",
+    "bags"
+   ],
+   "c": "A bag can carry many things.",
+   "cVi": "Cái túi đựng được nhiều đồ.",
+   "q": "Do you carry a bag?",
+   "qVi": "Em có mang túi không?",
+   "yes": "Good! Keep it light.",
+   "yesVi": "Tốt! Đừng để nặng quá nhé.",
+   "no": "That is OK. Hands can help.",
+   "noVi": "Không sao. Cầm tay cũng được.",
+   "what": "a thing to carry things",
+   "whatVi": "đồ để đựng và mang theo"
+  },
+  {
+   "id": "tie",
+   "say": "a tie",
+   "vi": "cà vạt",
+   "emoji": "👔",
+   "cat": "wear",
+   "kw": [
+    "tie",
+    "ties",
+    "necktie*"
+   ],
+   "c": "A tie goes under a collar.",
+   "cVi": "Cà vạt thắt dưới cổ áo.",
+   "what": "a long cloth for shirt collars",
+   "whatVi": "dải vải dài thắt ở cổ áo"
+  },
+  {
+   "id": "school_bag",
+   "say": "a school bag",
+   "vi": "cặp sách",
+   "emoji": "🎒",
+   "cat": "wear",
+   "kw": [
+    "school bag*",
+    "backpack*",
+    "schoolbag*"
+   ],
+   "c": "A school bag holds your books.",
+   "cVi": "Cặp sách đựng sách của em.",
+   "q": "Do you pack your school bag?",
+   "qVi": "Em có tự xếp cặp không?",
+   "yes": "Great job! That is very helpful.",
+   "yesVi": "Giỏi lắm! Em biết tự lo rồi.",
+   "no": "Try it tonight with help.",
+   "noVi": "Tối nay em thử, nhờ giúp nhé.",
+   "what": "a bag for school",
+   "whatVi": "túi mang đi học"
+  },
+  {
+   "id": "necklace",
+   "say": "a necklace",
+   "vi": "dây chuyền",
+   "emoji": "📿",
+   "cat": "wear",
+   "kw": [
+    "necklace*"
+   ],
+   "c": "A necklace goes around the neck.",
+   "cVi": "Dây chuyền đeo quanh cổ.",
+   "q": "Can you make a paper necklace?",
+   "qVi": "Em làm được dây chuyền giấy không?",
+   "yes": "Lovely! Use bright colors.",
+   "yesVi": "Hay quá! Em dùng màu sáng nhé.",
+   "no": "Ask an adult to help you.",
+   "noVi": "Em nhờ người lớn giúp nhé.",
+   "what": "a pretty chain for the neck",
+   "whatVi": "chuỗi đẹp đeo cổ"
+  },
+  {
+   "id": "ring",
+   "say": "a ring",
+   "vi": "cái nhẫn",
+   "emoji": "💍",
+   "cat": "wear",
+   "kw": [
+    "ring",
+    "rings"
+   ],
+   "c": "A ring goes on a finger.",
+   "cVi": "Nhẫn đeo vào ngón tay.",
+   "what": "a small circle for a finger",
+   "whatVi": "vòng nhỏ đeo ngón tay"
+  },
+  {
+   "id": "jeans",
+   "say": "jeans",
+   "vi": "quần bò",
+   "emoji": "👖",
+   "cat": "pair",
+   "kw": [
+    "jeans",
+    "jean"
+   ],
+   "c": "Jeans are strong and useful.",
+   "cVi": "Quần bò bền và tiện.",
+   "what": "strong blue trousers",
+   "whatVi": "quần xanh vải dày"
+  },
+  {
+   "id": "shorts",
+   "say": "shorts",
+   "vi": "quần soóc",
+   "emoji": "🩳",
+   "cat": "pair",
+   "kw": [
+    "shorts"
+   ],
+   "c": "Shorts are nice on hot days.",
+   "cVi": "Ngày nóng mặc quần soóc rất mát.",
+   "q": "Do you wear shorts on hot days?",
+   "qVi": "Ngày nóng em mặc quần soóc không?",
+   "yes": "Nice! Stay cool and happy.",
+   "yesVi": "Hay đấy! Mát mẻ và vui nhé.",
+   "no": "That is OK. Wear what feels good.",
+   "noVi": "Không sao. Em mặc đồ thoải mái nhé.",
+   "what": "short trousers",
+   "whatVi": "quần ngắn"
+  },
+  {
+   "id": "shoes",
+   "say": "shoes",
+   "vi": "đôi giày",
+   "emoji": "👟",
+   "cat": "pair",
+   "kw": [
+    "shoes",
+    "shoe"
+   ],
+   "c": "Shoes keep your feet safe.",
+   "cVi": "Giày giữ chân em an toàn.",
+   "q": "Can you tie your shoes?",
+   "qVi": "Em tự buộc dây giày được không?",
+   "yes": "Well done! That is a skill.",
+   "yesVi": "Giỏi lắm! Đó là một kỹ năng đấy.",
+   "no": "Keep trying. You can learn it.",
+   "noVi": "Cứ tập đi. Em sẽ làm được.",
+   "what": "things you wear on feet",
+   "whatVi": "đồ mang ở chân"
+  },
+  {
+   "id": "socks",
+   "say": "socks",
+   "vi": "đôi tất",
+   "emoji": "🧦",
+   "cat": "pair",
+   "kw": [
+    "socks",
+    "sock"
+   ],
+   "c": "Socks keep your feet warm.",
+   "cVi": "Tất giữ ấm bàn chân.",
+   "q": "Do you like funny socks?",
+   "qVi": "Em có thích tất ngộ nghĩnh không?",
+   "yes": "Me too! Stripes are fun.",
+   "yesVi": "Thầy cũng vậy! Tất kẻ sọc vui mắt.",
+   "no": "That is OK. Plain socks are fine.",
+   "noVi": "Không sao. Tất trơn cũng tốt.",
+   "what": "soft things for your feet",
+   "whatVi": "đồ mềm mang ở chân"
+  },
+  {
+   "id": "sandals",
+   "say": "sandals",
+   "vi": "đôi dép quai hậu",
+   "emoji": "👡",
+   "cat": "pair",
+   "kw": [
+    "sandal*"
+   ],
+   "c": "Sandals are cool for your feet.",
+   "cVi": "Dép quai hậu giúp chân mát.",
+   "what": "open shoes for warm days",
+   "whatVi": "giày hở cho ngày ấm"
+  },
+  {
+   "id": "gift_shop",
+   "say": "a gift shop",
+   "vi": "cửa hàng quà tặng",
+   "emoji": "🎁",
+   "cat": "shop",
+   "kw": [
+    "gift shop*"
+   ],
+   "c": "A gift shop has nice presents.",
+   "cVi": "Cửa hàng quà có nhiều món hay.",
+   "q": "Do you like giving gifts?",
+   "qVi": "Em có thích tặng quà không?",
+   "yes": "How kind! A card is great too.",
+   "yesVi": "Em tốt quá! Tấm thiệp cũng hay.",
+   "no": "That is OK. Kind words help.",
+   "noVi": "Không sao. Lời hay cũng quý.",
+   "what": "a shop with presents",
+   "whatVi": "cửa hàng bán quà"
+  },
+  {
+   "id": "food_shop",
+   "say": "a food shop",
+   "vi": "cửa hàng thực phẩm",
+   "emoji": "🍎",
+   "cat": "shop",
+   "kw": [
+    "food shop*",
+    "food store*"
+   ],
+   "c": "A food shop sells things to eat.",
+   "cVi": "Cửa hàng thực phẩm bán đồ ăn.",
+   "what": "a shop with things to eat",
+   "whatVi": "cửa hàng bán đồ ăn"
+  },
+  {
+   "id": "pet_shop",
+   "say": "a pet shop",
+   "vi": "cửa hàng thú cưng",
+   "emoji": "🐠",
+   "cat": "shop",
+   "kw": [
+    "pet shop*",
+    "pet store*"
+   ],
+   "c": "A pet shop can have fish.",
+   "cVi": "Cửa hàng thú cưng có thể bán cá.",
+   "q": "Do you like small animals?",
+   "qVi": "Em có thích con vật nhỏ không?",
+   "yes": "Me too! Be gentle with them.",
+   "yesVi": "Thầy cũng vậy! Nhẹ nhàng với chúng nhé.",
+   "no": "That is OK. Just watch them.",
+   "noVi": "Không sao. Em ngắm thôi cũng được.",
+   "what": "a shop for pets",
+   "whatVi": "cửa hàng cho vật nuôi"
+  },
+  {
+   "id": "bookstore",
+   "say": "a bookstore",
+   "vi": "hiệu sách",
+   "emoji": "📚",
+   "cat": "shop",
+   "kw": [
+    "bookstore*",
+    "bookshop*",
+    "book store*",
+    "book shop*"
+   ],
+   "c": "A bookstore has many stories.",
+   "cVi": "Hiệu sách có nhiều truyện.",
+   "what": "a shop with books",
+   "whatVi": "cửa hàng bán sách"
+  },
+  {
+   "id": "price_tag",
+   "say": "a price tag",
+   "vi": "nhãn giá",
+   "emoji": "🏷️",
+   "cat": "thing",
+   "kw": [
+    "price tag*",
+    "tag",
+    "tags"
+   ],
+   "c": "A price tag shows the price.",
+   "cVi": "Nhãn giá cho biết giá tiền.",
+   "what": "a small paper with the price",
+   "whatVi": "mảnh giấy nhỏ ghi giá"
+  },
+  {
+   "id": "money",
+   "say": "money",
+   "vi": "tiền",
+   "emoji": "💵",
+   "cat": "thing",
+   "kw": [
+    "money"
+   ],
+   "c": "Ask an adult to count money.",
+   "cVi": "Nhờ người lớn đếm tiền cùng em.",
+   "q": "Do you save coins sometimes?",
+   "qVi": "Em có hay để dành tiền xu không?",
+   "yes": "Smart! Little by little helps.",
+   "yesVi": "Khôn lắm! Góp từng chút là tốt.",
+   "no": "That is OK. Saving paper helps, too.",
+   "noVi": "Không sao. Tiết kiệm giấy cũng tốt.",
+   "what": "what you pay with",
+   "whatVi": "thứ dùng để trả khi mua"
+  },
+  {
+   "id": "receipt",
+   "say": "a receipt",
+   "vi": "hóa đơn",
+   "emoji": "🧾",
+   "cat": "thing",
+   "kw": [
+    "receipt*"
+   ],
+   "c": "A receipt shows what you paid.",
+   "cVi": "Hóa đơn ghi số tiền đã trả.",
+   "what": "a paper you get after paying",
+   "whatVi": "giấy nhận sau khi trả tiền"
+  },
+  {
+   "id": "cashier",
+   "say": "a cashier",
+   "vi": "thu ngân",
+   "emoji": "🧑‍💼",
+   "cat": "thing",
+   "kw": [
+    "cashier*"
+   ],
+   "c": "A cashier takes the money.",
+   "cVi": "Thu ngân là người thu tiền.",
+   "q": "Do you say hello to cashiers?",
+   "qVi": "Em có chào cô chú thu ngân không?",
+   "yes": "That is very polite.",
+   "yesVi": "Em lễ phép quá.",
+   "no": "Try a smile and hello.",
+   "noVi": "Em thử cười và chào nhé.",
+   "what": "a person who takes money",
+   "whatVi": "người thu tiền"
+  },
+  {
+   "id": "purse",
+   "say": "a purse",
+   "vi": "cái ví",
+   "emoji": "👛",
+   "cat": "thing",
+   "kw": [
+    "purse*",
+    "wallet*"
+   ],
+   "c": "A purse keeps coins safe.",
+   "cVi": "Cái ví giữ tiền xu cẩn thận.",
+   "what": "a small bag for money",
+   "whatVi": "túi nhỏ đựng tiền"
+  },
+  {
+   "id": "flowers",
+   "say": "flowers",
+   "vi": "hoa",
+   "emoji": "💐",
+   "cat": "gift",
+   "kw": [
+    "flower*"
+   ],
+   "c": "Flowers make people smile.",
+   "cVi": "Hoa làm người ta mỉm cười.",
+   "what": "pretty parts of plants",
+   "whatVi": "phần xinh đẹp của cây"
+  },
+  {
+   "id": "toy",
+   "say": "a toy",
+   "vi": "đồ chơi",
+   "emoji": "🧸",
+   "cat": "gift",
+   "kw": [
+    "toy",
+    "toys"
+   ],
+   "c": "A toy is fun to share.",
+   "cVi": "Đồ chơi chơi chung rất vui.",
+   "what": "a thing to play with",
+   "whatVi": "đồ để chơi"
+  },
+  {
+   "id": "ball",
+   "say": "a ball",
+   "vi": "quả bóng",
+   "emoji": "⚽",
+   "cat": "gift",
+   "kw": [
+    "ball",
+    "balls"
+   ],
+   "c": "A ball is great for games.",
+   "cVi": "Bóng chơi trò gì cũng vui.",
+   "what": "a round thing to play with",
+   "whatVi": "vật tròn để chơi"
+  },
+  {
+   "id": "pencil",
+   "say": "a pencil",
+   "vi": "bút chì",
+   "emoji": "✏️",
+   "cat": "gift",
+   "kw": [
+    "pencil*"
+   ],
+   "c": "A pencil helps you draw.",
+   "cVi": "Bút chì giúp em vẽ.",
+   "what": "a thing for writing",
+   "whatVi": "đồ để viết"
+  }
+ ],
+ "cats": {},
+ "beats": [
+  {
+   "id": "see",
+   "q": [
+    {
+     "en": "What do you see in the shop?",
+     "vi": "Em thấy gì trong cửa hàng?"
+    },
+    {
+     "en": "My pretend shop! What do you see?",
+     "vi": "Cửa hàng của thầy! Em thấy gì?"
+    }
+   ],
+   "hint": "I see ___.",
+   "cat": "wear",
+   "say": "I see {a}.",
+   "you": {
+    "en": "You saw {a}.",
+    "vi": "em thấy {a}."
+   },
+   "open": [
+    "i see",
+    "i can see",
+    "there is"
+   ],
+   "any": {
+    "en": "Thank you for telling me!",
+    "vi": "Cảm ơn em đã kể cho thầy!"
+   }
+  },
+  {
+   "id": "price",
+   "q": [
+    {
+     "en": "How much is the hat?",
+     "vi": "Cái mũ bao nhiêu tiền?"
+    },
+    {
+     "en": "You are the seller. How much?",
+     "vi": "Em làm người bán. Bao nhiêu tiền?"
+    }
+   ],
+   "hint": "It is ___ dong.",
+   "opts": [
+    {
+     "en": "It is twenty thousand dong.",
+     "vi": "Giá hai mươi nghìn đồng.",
+     "emoji": "🪙",
+     "kw": [
+      "twenty"
+     ],
+     "r": {
+      "en": "Twenty thousand. I will take it!",
+      "vi": "Hai mươi nghìn. Thầy mua nhé!"
+     },
+     "next": "shoes"
+    },
+    {
+     "en": "It is fifty thousand dong.",
+     "vi": "Giá năm mươi nghìn đồng.",
+     "emoji": "💵",
+     "kw": [
+      "fifty"
+     ],
+     "r": {
+      "en": "Fifty thousand. Here you are!",
+      "vi": "Năm mươi nghìn. Gửi em nhé!"
+     },
+     "next": "shoes"
+    },
+    {
+     "en": "It is ninety thousand dong.",
+     "vi": "Giá chín mươi nghìn đồng.",
+     "emoji": "💰",
+     "kw": [
+      "ninety"
+     ],
+     "r": {
+      "en": "Ninety thousand. Let me count.",
+      "vi": "Chín mươi nghìn. Để thầy đếm."
+     },
+     "next": "shoes"
+    }
+   ],
+   "open": [
+    "it is",
+    "the hat is"
+   ],
+   "any": {
+    "en": "Thank you, my little seller!",
+    "vi": "Cảm ơn người bán hàng nhỏ!"
+   }
+  },
+  {
+   "id": "shoes",
+   "q": [
+    {
+     "en": "How much are the shoes?",
+     "vi": "Đôi giày bao nhiêu tiền?"
+    }
+   ],
+   "sub": true,
+   "hint": "They are ___ dong.",
+   "opts": [
+    {
+     "en": "They are thirty thousand dong.",
+     "vi": "Giá ba mươi nghìn đồng.",
+     "emoji": "🪙",
+     "kw": [
+      "thirty"
+     ],
+     "r": {
+      "en": "A good price for shoes!",
+      "vi": "Giá giày thế là được!"
+     }
+    },
+    {
+     "en": "They are sixty thousand dong.",
+     "vi": "Giá sáu mươi nghìn đồng.",
+     "emoji": "💵",
+     "kw": [
+      "sixty"
+     ],
+     "r": {
+      "en": "OK. I want to try them.",
+      "vi": "Được. Thầy muốn thử xem."
+     }
+    },
+    {
+     "en": "They are eighty thousand dong.",
+     "vi": "Giá tám mươi nghìn đồng.",
+     "emoji": "💰",
+     "kw": [
+      "eighty"
+     ],
+     "r": {
+      "en": "Hmm. Let me think first.",
+      "vi": "Ừm. Để thầy nghĩ đã."
+     }
+    }
+   ],
+   "open": [
+    "they are",
+    "the shoes are"
+   ],
+   "any": {
+    "en": "Thank you for the price!",
+    "vi": "Cảm ơn em đã báo giá!"
+   }
+  },
+  {
+   "id": "where",
+   "q": [
+    {
+     "en": "Where is the gift shop?",
+     "vi": "Cửa hàng quà tặng ở đâu?"
+    },
+    {
+     "en": "Imagine a gift shop. Where is it?",
+     "vi": "Tưởng tượng cửa hàng quà. Nó ở đâu?"
+    }
+   ],
+   "hint": "It is near ___.",
+   "opts": [
+    {
+     "en": "It is near the door.",
+     "vi": "Nó ở gần cửa.",
+     "emoji": "🚪",
+     "kw": [
+      "near"
+     ],
+     "r": {
+      "en": "Near the door. Easy to find!",
+      "vi": "Gần cửa. Dễ tìm ghê!"
+     }
+    },
+    {
+     "en": "It is behind the bookstore.",
+     "vi": "Nó ở sau hiệu sách.",
+     "emoji": "📚",
+     "kw": [
+      "behind"
+     ],
+     "r": {
+      "en": "Behind it! Let's walk around.",
+      "vi": "Ở phía sau! Mình đi vòng nhé."
+     }
+    },
+    {
+     "en": "It is opposite the food shop.",
+     "vi": "Nó đối diện cửa hàng thực phẩm.",
+     "emoji": "↔️",
+     "kw": [
+      "opposite"
+     ],
+     "r": {
+      "en": "Opposite! We look across.",
+      "vi": "Đối diện! Mình nhìn sang bên kia."
+     }
+    },
+    {
+     "en": "It is between two shops.",
+     "vi": "Nó ở giữa hai cửa hàng.",
+     "emoji": "🏬",
+     "kw": [
+      "between"
+     ],
+     "r": {
+      "en": "Between them. I see it!",
+      "vi": "Ở giữa. Thầy thấy rồi!"
+     }
+    }
+   ],
+   "open": [
+    "it is",
+    "in"
+   ],
+   "any": {
+    "en": "Thank you. Let's look together.",
+    "vi": "Cảm ơn em. Mình cùng tìm nhé."
+   }
+  },
+  {
+   "id": "gift",
+   "q": [
+    {
+     "en": "What do you want for your family?",
+     "vi": "Em muốn gì cho gia đình?"
+    },
+    {
+     "en": "Pretend shop! A gift for family?",
+     "vi": "Cửa hàng tưởng tượng! Quà cho nhà?"
+    }
+   ],
+   "hint": "I want ___.",
+   "opts": [
+    {
+     "en": "I want a hat.",
+     "vi": "Em muốn một cái mũ.",
+     "emoji": "🧢",
+     "kw": [
+      "hat",
+      "cap"
+     ],
+     "r": {
+      "en": "A hat is a useful gift.",
+      "vi": "Mũ là món quà có ích."
+     },
+     "next": "color"
+    },
+    {
+     "en": "I want new shoes.",
+     "vi": "Em muốn đôi giày mới.",
+     "emoji": "👟",
+     "kw": [
+      "shoes",
+      "shoe"
+     ],
+     "r": {
+      "en": "Good shoes help people walk.",
+      "vi": "Giày tốt giúp đi lại êm."
+     }
+    },
+    {
+     "en": "I want some flowers.",
+     "vi": "Em muốn vài bông hoa.",
+     "emoji": "💐",
+     "kw": [
+      "flower*"
+     ],
+     "r": {
+      "en": "Flowers make people happy.",
+      "vi": "Hoa làm mọi người vui."
+     }
+    },
+    {
+     "en": "I want to give a hug.",
+     "vi": "Em muốn tặng một cái ôm.",
+     "emoji": "🤗",
+     "kw": [
+      "hug*"
+     ],
+     "r": {
+      "en": "A hug is free and lovely!",
+      "vi": "Cái ôm chẳng tốn tiền mà quý!"
+     }
+    }
+   ],
+   "open": [
+    "i want",
+    "i would like",
+    "i will",
+    "a",
+    "nothing"
+   ],
+   "any": {
+    "en": "Kind words are gifts, too.",
+    "vi": "Lời yêu thương cũng là món quà."
+   }
+  },
+  {
+   "id": "color",
+   "q": [
+    {
+     "en": "What color hat do you want?",
+     "vi": "Em muốn mũ màu gì?"
+    }
+   ],
+   "sub": true,
+   "hint": "A ___ one.",
+   "opts": [
+    {
+     "en": "A red one.",
+     "vi": "Một cái màu đỏ.",
+     "emoji": "🔴",
+     "kw": [
+      "red"
+     ],
+     "r": {
+      "en": "Red is bright and happy.",
+      "vi": "Màu đỏ tươi vui."
+     }
+    },
+    {
+     "en": "A blue one.",
+     "vi": "Một cái màu xanh dương.",
+     "emoji": "🔵",
+     "kw": [
+      "blue"
+     ],
+     "r": {
+      "en": "Blue is like the sky.",
+      "vi": "Màu xanh như bầu trời."
+     }
+    },
+    {
+     "en": "A yellow one.",
+     "vi": "Một cái màu vàng.",
+     "emoji": "🟡",
+     "kw": [
+      "yellow"
+     ],
+     "r": {
+      "en": "Yellow is sunny and warm.",
+      "vi": "Màu vàng ấm như nắng."
+     }
+    }
+   ],
+   "open": [
+    "a",
+    "i want",
+    "i like"
+   ],
+   "any": {
+    "en": "Nice color idea. Thank you!",
+    "vi": "Ý chọn màu hay đấy. Cảm ơn em!"
+   }
+  },
+  {
+   "id": "better",
+   "q": [
+    {
+     "en": "Cheap or useful: which is better?",
+     "vi": "Đồ rẻ hay đồ có ích hơn?"
+    },
+    {
+     "en": "You buy one thing. Which kind?",
+     "vi": "Em mua một món. Loại nào?"
+    }
+   ],
+   "hint": "A ___ one.",
+   "opts": [
+    {
+     "en": "A cheap one.",
+     "vi": "Một món rẻ.",
+     "emoji": "🪙",
+     "kw": [
+      "cheap"
+     ],
+     "r": {
+      "en": "Cheap is nice if it works.",
+      "vi": "Rẻ mà dùng được thì tốt."
+     }
+    },
+    {
+     "en": "An expensive one.",
+     "vi": "Một món đắt.",
+     "emoji": "💰",
+     "kw": [
+      "expensive"
+     ],
+     "r": {
+      "en": "Expensive is not always better.",
+      "vi": "Đắt chưa chắc đã tốt hơn."
+     }
+    },
+    {
+     "en": "A useful one.",
+     "vi": "Một món có ích.",
+     "emoji": "🛠️",
+     "kw": [
+      "useful",
+      "good"
+     ],
+     "r": {
+      "en": "Yes! Useful is a smart choice.",
+      "vi": "Đúng! Chọn đồ có ích là khôn."
+     }
+    }
+   ],
+   "open": [
+    "a",
+    "an",
+    "i like",
+    "i want"
+   ],
+   "any": {
+    "en": "Useful things are good choices.",
+    "vi": "Đồ có ích là lựa chọn hay."
+   }
+  },
+  {
+   "id": "say",
+   "q": [
+    {
+     "en": "What do you say in a shop?",
+     "vi": "Vào cửa hàng em nói gì?"
+    },
+    {
+     "en": "A seller helps you. What do you say?",
+     "vi": "Người bán giúp em. Em nói...?"
+    }
+   ],
+   "hint": "Thank you. / Excuse me, please.",
+   "opts": [
+    {
+     "en": "Thank you very much.",
+     "vi": "Cảm ơn rất nhiều.",
+     "emoji": "🙏",
+     "kw": [
+      "thank*"
+     ],
+     "r": {
+      "en": "That is very polite!",
+      "vi": "Em lịch sự quá!"
+     }
+    },
+    {
+     "en": "Excuse me, please.",
+     "vi": "Xin lỗi, cho em hỏi.",
+     "emoji": "🙋",
+     "kw": [
+      "excuse",
+      "please"
+     ],
+     "r": {
+      "en": "Nice manners! Then ask your question.",
+      "vi": "Ngoan lắm! Rồi em hỏi nhé."
+     }
+    },
+    {
+     "en": "I say hello first.",
+     "vi": "Em chào trước ạ.",
+     "emoji": "👋",
+     "kw": [
+      "hello",
+      "hi"
+     ],
+     "r": {
+      "en": "A friendly hello. Very nice!",
+      "vi": "Lời chào thân thiện. Hay lắm!"
+     }
+    }
+   ],
+   "open": [
+    "i say",
+    "thank",
+    "please",
+    "hello",
+    "good"
+   ],
+   "any": {
+    "en": "Polite words are always good.",
+    "vi": "Lời lịch sự luôn đáng quý."
+   }
+  },
+  {
+   "id": "old",
+   "q": [
+    {
+     "en": "Do you like old family clothes?",
+     "vi": "Em có thích đồ cũ người nhà cho?"
+    },
+    {
+     "en": "Old clothes from family. Do you like them?",
+     "vi": "Đồ cũ người nhà cho. Em thích không?"
+    }
+   ],
+   "hint": "Yes, I do. / No, I don't.",
+   "opts": [
+    {
+     "en": "Yes, I do.",
+     "vi": "Có, em thích.",
+     "emoji": "😊",
+     "kw": [
+      "yes",
+      "i do",
+      "ok"
+     ],
+     "r": {
+      "en": "Great! Using them helps the Earth.",
+      "vi": "Tuyệt! Dùng lại là giúp Trái Đất."
+     }
+    },
+    {
+     "en": "No, I don't.",
+     "vi": "Không, em không thích.",
+     "emoji": "🙂",
+     "kw": [
+      "no",
+      "not"
+     ],
+     "r": {
+      "en": "That is OK. Thank you anyway.",
+      "vi": "Không sao. Cảm ơn em đã nói."
+     }
+    }
+   ],
+   "open": [
+    "yes",
+    "no",
+    "i",
+    "sometimes"
+   ],
+   "any": {
+    "en": "Thank you. Sharing is kind.",
+    "vi": "Cảm ơn em. Chia sẻ là tử tế."
+   }
+  },
+  {
+   "id": "tell",
+   "q": [
+    {
+     "en": "Tell me about your pretend shopping.",
+     "vi": "Kể thầy nghe em đi mua sắm thử."
+    },
+    {
+     "en": "Say two sentences about the shop.",
+     "vi": "Nói hai câu về cửa hàng."
+    }
+   ],
+   "hint": "I see ___. I like it.",
+   "cat": "wear",
+   "say": "I see {a}. It is nice.",
+   "you": {
+    "en": "You saw {a}.",
+    "vi": "em thấy {a}."
+   },
+   "open": [
+    "i see",
+    "i like",
+    "i want",
+    "there is"
+   ],
+   "any": {
+    "en": "Thank you! You shop very politely.",
+    "vi": "Cảm ơn em! Em mua sắm lịch sự lắm."
+   }
+  }
+ ],
+ "askme": [
+  "What do you want to buy?",
+  "How much is the hat?",
+  "How much are the shoes?",
+  "Where is the bookstore?",
+  "Do you like shopping?",
+  "What is a cashier?",
+  "What is a sale?"
+ ],
+ "faq": [
+  {
+   "q": [
+    "how are you",
+    "how are you today",
+    "are you ok"
+   ],
+   "a": "I am great, thank you! I am happy to talk with you.|Thầy khỏe, cảm ơn em! Thầy vui vì được nói chuyện với em."
+  },
+  {
+   "q": [
+    "what is your name",
+    "who are you"
+   ],
+   "a": "I am Mr. Mia, your English teacher in this app.|Thầy là thầy Mía, thầy dạy tiếng Anh trong app này."
+  },
+  {
+   "q": [
+    "how old are you"
+   ],
+   "a": "I am as old as this app. Ha ha!|Thầy bằng tuổi app này. Ha ha!"
+  },
+  {
+   "q": [
+    "are you a robot",
+    "are you real",
+    "are you a real person",
+    "are you human"
+   ],
+   "a": "I am not a real person. I am a teacher inside this app.|Thầy không phải người thật. Thầy là thầy giáo ở trong app này."
+  },
+  {
+   "q": [
+    "do you like me",
+    "do you love me"
+   ],
+   "a": "I like talking with you. You try hard!|Thầy thích nói chuyện với em. Em rất cố gắng!"
+  },
+  {
+   "q": [
+    "when is your birthday"
+   ],
+   "a": "My birthday is the first day we talk. Today is a good day!|Sinh nhật thầy là ngày đầu tiên mình nói chuyện. Hôm nay cũng là ngày vui!"
+  },
+  {
+   "q": [
+    "can you see me",
+    "do you see me"
+   ],
+   "a": "No, I cannot see you. I only hear your words.|Không, thầy không nhìn thấy em. Thầy chỉ nghe lời em nói."
+  },
+  {
+   "q": [
+    "where are you",
+    "where do you live"
+   ],
+   "a": "I live inside this app. It is a small home!|Thầy sống trong app này. Ngôi nhà nhỏ xíu!"
+  },
+  {
+   "q": [
+    "what do you like",
+    "what do you like doing"
+   ],
+   "a": "I like good questions, like yours!|Thầy thích những câu hỏi hay, như câu của em!"
+  },
+  {
+   "q": [
+    "what do you want to buy",
+    "what would you like to buy"
+   ],
+   "a": "I want a book. Stories are fun.|Thầy muốn một cuốn sách. Truyện vui lắm."
+  },
+  {
+   "q": [
+    "how much is the hat",
+    "how much is it"
+   ],
+   "a": "It is fifty thousand dong.|Giá năm mươi nghìn đồng."
+  },
+  {
+   "q": [
+    "how much are the shoes",
+    "how much are they"
+   ],
+   "a": "They are ninety thousand dong.|Giá chín mươi nghìn đồng."
+  },
+  {
+   "q": [
+    "where is the bookstore"
+   ],
+   "a": "In our pretend shop, near me.|Trong cửa hàng tưởng tượng, gần thầy."
+  },
+  {
+   "q": [
+    "do you like shopping"
+   ],
+   "a": "Yes. I like pretend shopping.|Có. Thầy thích mua sắm tưởng tượng."
+  },
+  {
+   "q": [
+    "what is a cashier"
+   ],
+   "a": "A cashier takes your money.|Thu ngân là người thu tiền của em."
+  },
+  {
+   "q": [
+    "what is a sale"
+   ],
+   "a": "A sale means lower prices.|Giảm giá là giá rẻ hơn."
+  },
+  {
+   "q": [
+    "what is a size"
+   ],
+   "a": "Size tells how big clothes are.|Cỡ cho biết quần áo to hay nhỏ."
+  }
+ ],
+ "riddleText": {
+  "ask": {
+   "en": "Listen and guess the word!",
+   "vi": "Nghe rồi đoán từ nhé!"
+  },
+  "chip": "You can see {a}.",
+  "hint": "You can see ___."
+ },
+ "riddles": [
+  {
+   "a": "hat",
+   "clues": [
+    {
+     "en": "You can wear me.",
+     "vi": "Em mặc, đội được."
+    },
+    {
+     "en": "I help in sunshine.",
+     "vi": "Có ích khi nắng."
+    },
+    {
+     "en": "I sit on your head.",
+     "vi": "Nằm trên đầu em."
+    }
+   ]
+  },
+  {
+   "a": "socks",
+   "clues": [
+    {
+     "en": "We are soft.",
+     "vi": "Bọn mình mềm."
+    },
+    {
+     "en": "We are a pair.",
+     "vi": "Bọn mình có đôi."
+    },
+    {
+     "en": "You wear us inside your shoes.",
+     "vi": "Em mang bên trong giày."
+    }
+   ]
+  },
+  {
+   "a": "sandals",
+   "clues": [
+    {
+     "en": "We are a pair.",
+     "vi": "Bọn mình có đôi."
+    },
+    {
+     "en": "We are good in summer.",
+     "vi": "Hợp với mùa hè."
+    },
+    {
+     "en": "Your toes can peek out.",
+     "vi": "Ngón chân em ló ra được."
+    }
+   ]
+  },
+  {
+   "a": "ring",
+   "clues": [
+    {
+     "en": "I am very small.",
+     "vi": "Rất nhỏ."
+    },
+    {
+     "en": "I can be gold.",
+     "vi": "Có thể bằng vàng."
+    },
+    {
+     "en": "You wear me on a finger.",
+     "vi": "Em đeo ở ngón tay."
+    }
+   ]
+  },
+  {
+   "a": "school_bag",
+   "clues": [
+    {
+     "en": "I have two straps.",
+     "vi": "Có hai quai."
+    },
+    {
+     "en": "You carry me on your back.",
+     "vi": "Em đeo trên lưng."
+    },
+    {
+     "en": "I hold your class books.",
+     "vi": "Đựng sách đi học."
+    }
+   ]
+  },
+  {
+   "a": "jacket",
+   "clues": [
+    {
+     "en": "You can wear me.",
+     "vi": "Em mặc được."
+    },
+    {
+     "en": "I have two long arms.",
+     "vi": "Có hai tay áo dài."
+    },
+    {
+     "en": "I go over a shirt, for warmth.",
+     "vi": "Mặc ngoài áo cho ấm."
+    }
+   ]
+  },
+  {
+   "a": "price_tag",
+   "clues": [
+    {
+     "en": "I am small.",
+     "vi": "Nhỏ thôi."
+    },
+    {
+     "en": "I hang on new things.",
+     "vi": "Treo trên đồ mới."
+    },
+    {
+     "en": "I show how much to pay.",
+     "vi": "Cho biết phải trả bao nhiêu."
+    }
+   ]
+  },
+  {
+   "a": "cashier",
+   "clues": [
+    {
+     "en": "I work in a shop.",
+     "vi": "Làm việc trong cửa hàng."
+    },
+    {
+     "en": "I am a person.",
+     "vi": "Là một người."
+    },
+    {
+     "en": "You pay me at the counter.",
+     "vi": "Em trả tiền ở quầy."
+    }
+   ]
+  },
+  {
+   "a": "receipt",
+   "clues": [
+    {
+     "en": "I am thin and light.",
+     "vi": "Mỏng và nhẹ."
+    },
+    {
+     "en": "I have many small words.",
+     "vi": "Có nhiều chữ nhỏ."
+    },
+    {
+     "en": "You get this paper after paying.",
+     "vi": "Tờ giấy nhận sau khi trả."
+    }
+   ]
+  },
+  {
+   "a": "purse",
+   "clues": [
+    {
+     "en": "I am small.",
+     "vi": "Nhỏ thôi."
+    },
+    {
+     "en": "I can open and close.",
+     "vi": "Mở ra, đóng vào được."
+    },
+    {
+     "en": "People keep coins inside me.",
+     "vi": "Người ta đựng tiền xu trong đó."
+    }
+   ]
+  },
+  {
+   "a": "pet_shop",
+   "clues": [
+    {
+     "en": "I am a shop.",
+     "vi": "Là một cửa hàng."
+    },
+    {
+     "en": "It can be noisy here.",
+     "vi": "Có khi ồn ào."
+    },
+    {
+     "en": "Small animals wait for homes here.",
+     "vi": "Thú nhỏ ở đây chờ có nhà."
+    }
+   ]
+  },
+  {
+   "a": "necklace",
+   "clues": [
+    {
+     "en": "I am pretty.",
+     "vi": "Xinh đẹp."
+    },
+    {
+     "en": "I can have many beads.",
+     "vi": "Có nhiều hạt."
+    },
+    {
+     "en": "You wear me around your neck.",
+     "vi": "Em đeo quanh cổ."
+    }
+   ]
+  }
+ ],
+ "song": {
+  "mp3": "audio/chant.mp3",
+  "lines": [
+   {
+    "en": "How much is the T-shirt? Fifty thousand dong!",
+    "vi": "Áo phông bao nhiêu tiền? Năm mươi nghìn đồng!"
+   },
+   {
+    "en": "How much are the shoes? Let's sing a song!",
+    "vi": "Đôi giày bao nhiêu tiền? Mình hát một bài nào!"
+   },
+   {
+    "en": "A jacket, a skirt, a hat for me!",
+    "vi": "Áo khoác, chân váy, mũ cho mình nữa!"
+   },
+   {
+    "en": "Shopping, shopping, one, two, three!",
+    "vi": "Mua sắm, mua sắm, một, hai, ba!"
+   }
+  ]
+ },
+ "story": {
+  "title": "One Hundred Thousand Dong",
+  "titleVi": "Một trăm nghìn đồng",
+  "start": "a",
+  "pages": {
+   "a": {
+    "img": "💵👨",
+    "lines": [
+     {
+      "en": "Nam has one hundred thousand dong.",
+      "vi": "Nam có một trăm nghìn đồng."
+     },
+     {
+      "en": "He and Mom shop for Dad's gift.",
+      "vi": "Nam và mẹ đi mua quà cho bố."
+     }
+    ],
+    "q": {
+     "en": "Which shop: clothes or gift shop?",
+     "vi": "Vào hàng nào: quần áo hay quà tặng?"
+    },
+    "opts": [
+     {
+      "en": "They visit the clothes shop.",
+      "vi": "Họ vào cửa hàng quần áo.",
+      "emoji": "👕",
+      "kw": [
+       "clothes*",
+       "clothing"
+      ],
+      "to": "b"
+     },
+     {
+      "en": "They visit the gift shop.",
+      "vi": "Họ vào cửa hàng quà tặng.",
+      "emoji": "🎁",
+      "kw": [
+       "gift*"
+      ],
+      "to": "c"
+     }
+    ]
+   },
+   "b": {
+    "img": "👕🧦",
+    "lines": [
+     {
+      "en": "A hat is ninety thousand dong.",
+      "vi": "Một cái mũ giá chín mươi nghìn đồng."
+     },
+     {
+      "en": "Warm socks are thirty thousand dong.",
+      "vi": "Đôi tất ấm giá ba mươi nghìn đồng."
+     }
+    ],
+    "q": {
+     "en": "Does Nam choose the hat or socks?",
+     "vi": "Nam chọn mũ hay tất?"
+    },
+    "opts": [
+     {
+      "en": "He chooses the hat.",
+      "vi": "Bạn ấy chọn cái mũ.",
+      "emoji": "🧢",
+      "kw": [
+       "hat"
+      ],
+      "to": "d"
+     },
+     {
+      "en": "He chooses the socks.",
+      "vi": "Bạn ấy chọn đôi tất.",
+      "emoji": "🧦",
+      "kw": [
+       "sock*"
+      ],
+      "to": "e"
+     }
+    ]
+   },
+   "c": {
+    "img": "🎁🌼",
+    "lines": [
+     {
+      "en": "A cup is fifty thousand dong.",
+      "vi": "Một cái cốc giá năm mươi nghìn đồng."
+     },
+     {
+      "en": "A flower is twenty thousand dong.",
+      "vi": "Một bông hoa giá hai mươi nghìn đồng."
+     }
+    ],
+    "q": {
+     "en": "Does Nam choose the cup or flower?",
+     "vi": "Nam chọn cốc hay hoa?"
+    },
+    "opts": [
+     {
+      "en": "He chooses the cup.",
+      "vi": "Bạn ấy chọn cái cốc.",
+      "emoji": "☕",
+      "kw": [
+       "cup*"
+      ],
+      "to": "f"
+     },
+     {
+      "en": "He chooses the flower.",
+      "vi": "Bạn ấy chọn bông hoa.",
+      "emoji": "🌼",
+      "kw": [
+       "flower*"
+      ],
+      "to": "g"
+     }
+    ]
+   },
+   "d": {
+    "img": "🧢💵",
+    "lines": [
+     {
+      "en": "Nam buys the hat for sunny days.",
+      "vi": "Nam mua mũ để bố đội ngày nắng."
+     },
+     {
+      "en": "He has ten thousand dong left.",
+      "vi": "Bạn còn lại mười nghìn đồng."
+     }
+    ],
+    "q": {
+     "en": "Save it, or buy a card?",
+     "vi": "Nam để dành hay mua thiệp?"
+    },
+    "opts": [
+     {
+      "en": "He saves the money.",
+      "vi": "Bạn ấy để dành tiền.",
+      "emoji": "🐷",
+      "kw": [
+       "save*"
+      ],
+      "to": "h"
+     },
+     {
+      "en": "He buys a card.",
+      "vi": "Bạn ấy mua thiệp.",
+      "emoji": "💌",
+      "kw": [
+       "card*"
+      ],
+      "to": "i"
+     }
+    ]
+   },
+   "e": {
+    "img": "🧦😊",
+    "lines": [
+     {
+      "en": "Nam pays for the warm socks.",
+      "vi": "Nam trả tiền đôi tất ấm."
+     },
+     {
+      "en": "He saves seventy thousand dong for later.",
+      "vi": "Bạn để dành bảy mươi nghìn đồng."
+     }
+    ],
+    "end": {
+     "en": "Dad loves the warm socks. The end.",
+     "vi": "Bố rất thích đôi tất ấm. Hết."
+    }
+   },
+   "f": {
+    "img": "☕🎀",
+    "lines": [
+     {
+      "en": "Dad drinks tea every morning.",
+      "vi": "Sáng nào bố cũng uống trà."
+     },
+     {
+      "en": "Nam buys the cup for him.",
+      "vi": "Nam mua cái cốc tặng bố."
+     }
+    ],
+    "q": {
+     "en": "Does Nam wrap it or hide it?",
+     "vi": "Nam gói quà hay giấu quà?"
+    },
+    "opts": [
+     {
+      "en": "He wraps it.",
+      "vi": "Bạn ấy gói quà.",
+      "emoji": "🎀",
+      "kw": [
+       "wrap*"
+      ],
+      "to": "j"
+     },
+     {
+      "en": "He hides it.",
+      "vi": "Bạn ấy giấu quà.",
+      "emoji": "📦",
+      "kw": [
+       "hide*",
+       "hides"
+      ],
+      "to": "k"
+     }
+    ]
+   },
+   "g": {
+    "img": "🌼🏡",
+    "lines": [
+     {
+      "en": "Nam buys the flower and goes home.",
+      "vi": "Nam mua bông hoa rồi về nhà."
+     },
+     {
+      "en": "He puts it in some water.",
+      "vi": "Bạn cắm hoa vào chút nước."
+     }
+    ],
+    "end": {
+     "en": "Dad smiles at the flower. The end.",
+     "vi": "Bố mỉm cười ngắm hoa. Hết."
+    }
+   },
+   "h": {
+    "img": "🐷🪙",
+    "lines": [
+     {
+      "en": "Nam puts ten thousand in his piggy bank.",
+      "vi": "Nam bỏ mười nghìn vào lợn đất."
+     },
+     {
+      "en": "Next time, he can buy more.",
+      "vi": "Lần sau bạn có thể mua thêm."
+     }
+    ],
+    "end": {
+     "en": "Dad loves his new hat. The end.",
+     "vi": "Bố rất thích cái mũ mới. Hết."
+    }
+   },
+   "i": {
+    "img": "💌❤️",
+    "lines": [
+     {
+      "en": "Nam draws a big heart on the card.",
+      "vi": "Nam vẽ một trái tim to lên thiệp."
+     },
+     {
+      "en": "He writes, \"I love you, Dad.\"",
+      "vi": "Bạn viết: \"Con yêu bố.\""
+     }
+    ],
+    "end": {
+     "en": "Dad keeps the card forever. The end.",
+     "vi": "Bố giữ tấm thiệp mãi mãi. Hết."
+    }
+   },
+   "j": {
+    "img": "🎀📰",
+    "lines": [
+     {
+      "en": "He wraps the cup in old paper.",
+      "vi": "Bạn gói cốc bằng giấy cũ."
+     },
+     {
+      "en": "Old paper can look very pretty.",
+      "vi": "Giấy cũ cũng có thể rất đẹp."
+     }
+    ],
+    "end": {
+     "en": "Dad opens it and smiles. The end.",
+     "vi": "Bố mở quà và mỉm cười. Hết."
+    }
+   },
+   "k": {
+    "img": "📦🎉",
+    "lines": [
+     {
+      "en": "He hides the cup in a box.",
+      "vi": "Bạn giấu cái cốc trong hộp."
+     },
+     {
+      "en": "At dinner, Nam says, \"Surprise!\"",
+      "vi": "Bữa tối, Nam reo: \"Bất ngờ chưa!\""
+     }
+    ],
+    "end": {
+     "en": "Dad is so happy. The end.",
+     "vi": "Bố vui ơi là vui. Hết."
+    }
+   }
+  }
+ },
+ "noFix": [
+  "once"
+ ],
+ "fix": [
+  {
+   "key": "how-much-are",
+   "re": "\\bhow much is the (shoes|socks|jeans|shorts|sandals)\\b",
+   "to": "how much are the $1",
+   "tip": "Đồ có đôi dùng \"are\": How much are the shoes?"
+  },
+  {
+   "key": "how-much-is",
+   "re": "\\bhow much are the (hat|bag|skirt|jacket|tie|ring|t shirt)\\b",
+   "to": "how much is the $1",
+   "tip": "Một món dùng \"is\": How much is the hat?"
+  }
+ ]
+}

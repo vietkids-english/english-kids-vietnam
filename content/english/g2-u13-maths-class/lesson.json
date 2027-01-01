@@ -1,0 +1,1241 @@
+{
+ "id": "g2-u13",
+ "strand": "B",
+ "grade": "g2",
+ "unit": 13,
+ "title": "In the maths class",
+ "titleVi": "Trong giờ toán",
+ "emoji": "🔢",
+ "words": [
+  {
+   "word": "eleven",
+   "vi": "mười một",
+   "img": "1️⃣1️⃣",
+   "audio": "audio/w-eleven.mp3",
+   "tags": [
+    "n1"
+   ]
+  },
+  {
+   "word": "twelve",
+   "vi": "mười hai",
+   "img": "1️⃣2️⃣",
+   "audio": "audio/w-twelve.mp3",
+   "tags": [
+    "n1"
+   ]
+  },
+  {
+   "word": "thirteen",
+   "vi": "mười ba",
+   "img": "1️⃣3️⃣",
+   "audio": "audio/w-thirteen.mp3",
+   "tags": [
+    "n1"
+   ]
+  },
+  {
+   "word": "fourteen",
+   "vi": "mười bốn",
+   "img": "1️⃣4️⃣",
+   "audio": "audio/w-fourteen.mp3",
+   "tags": [
+    "n1"
+   ]
+  },
+  {
+   "word": "fifteen",
+   "vi": "mười lăm",
+   "img": "1️⃣5️⃣",
+   "audio": "audio/w-fifteen.mp3",
+   "tags": [
+    "n1"
+   ]
+  },
+  {
+   "word": "sixteen",
+   "vi": "mười sáu",
+   "img": "1️⃣6️⃣",
+   "audio": "audio/w-sixteen.mp3",
+   "tags": [
+    "n2"
+   ]
+  },
+  {
+   "word": "seventeen",
+   "vi": "mười bảy",
+   "img": "1️⃣7️⃣",
+   "audio": "audio/w-seventeen.mp3",
+   "tags": [
+    "n2"
+   ]
+  },
+  {
+   "word": "eighteen",
+   "vi": "mười tám",
+   "img": "1️⃣8️⃣",
+   "audio": "audio/w-eighteen.mp3",
+   "tags": [
+    "n2"
+   ]
+  },
+  {
+   "word": "nineteen",
+   "vi": "mười chín",
+   "img": "1️⃣9️⃣",
+   "audio": "audio/w-nineteen.mp3",
+   "tags": [
+    "n2"
+   ]
+  },
+  {
+   "word": "twenty",
+   "vi": "hai mươi",
+   "img": "2️⃣0️⃣",
+   "audio": "audio/w-twenty.mp3",
+   "tags": [
+    "n2"
+   ]
+  },
+  {
+   "word": "circle",
+   "vi": "hình tròn",
+   "img": "⭕",
+   "audio": "audio/w-circle.mp3",
+   "tags": [
+    "shape"
+   ]
+  },
+  {
+   "word": "triangle",
+   "vi": "hình tam giác",
+   "img": "🔺",
+   "audio": "audio/w-triangle.mp3",
+   "tags": [
+    "shape"
+   ]
+  },
+  {
+   "word": "square",
+   "vi": "hình vuông",
+   "img": "🟦",
+   "audio": "audio/w-square.mp3",
+   "tags": [
+    "shape"
+   ]
+  },
+  {
+   "word": "diamond",
+   "vi": "hình thoi",
+   "img": "🔷",
+   "audio": "audio/w-diamond.mp3",
+   "tags": [
+    "shape"
+   ]
+  },
+  {
+   "word": "heart",
+   "vi": "hình trái tim",
+   "img": "❤️",
+   "audio": "audio/w-heart.mp3",
+   "tags": [
+    "shape"
+   ]
+  },
+  {
+   "word": "cube",
+   "vi": "khối lập phương",
+   "img": "img/e-1f4e6.webp",
+   "audio": "audio/w-cube.mp3",
+   "tags": [
+    "shape"
+   ]
+  },
+  {
+   "word": "plus",
+   "vi": "cộng",
+   "img": "➕",
+   "audio": "audio/w-plus.mp3",
+   "tags": [
+    "maths"
+   ]
+  },
+  {
+   "word": "minus",
+   "vi": "trừ",
+   "img": "➖",
+   "audio": "audio/w-minus.mp3",
+   "tags": [
+    "maths"
+   ]
+  },
+  {
+   "word": "times",
+   "vi": "nhân",
+   "img": "✖️",
+   "audio": "audio/w-times.mp3",
+   "tags": [
+    "maths"
+   ]
+  },
+  {
+   "word": "divide",
+   "vi": "chia",
+   "img": "➗",
+   "audio": "audio/w-divide.mp3",
+   "tags": [
+    "maths"
+   ]
+  },
+  {
+   "word": "abacus",
+   "vi": "bàn tính",
+   "img": "img/e-1f9ee.webp",
+   "audio": "audio/w-abacus.mp3",
+   "tags": [
+    "maths"
+   ]
+  },
+  {
+   "word": "number",
+   "vi": "con số",
+   "img": "🔢",
+   "audio": "audio/w-number.mp3",
+   "tags": [
+    "maths"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "n1",
+   "name": "Numbers 11-15",
+   "vi": "Số từ 11 đến 15",
+   "img": "🔟",
+   "audio": "audio/k-numbers-11-15.mp3"
+  },
+  {
+   "id": "n2",
+   "name": "Numbers 16-20",
+   "vi": "Số từ 16 đến 20",
+   "img": "💯",
+   "audio": "audio/k-numbers-16-20.mp3"
+  },
+  {
+   "id": "shape",
+   "name": "Shapes",
+   "vi": "Hình khối",
+   "img": "🧩",
+   "audio": "audio/k-shapes.mp3"
+  },
+  {
+   "id": "maths",
+   "name": "Maths words",
+   "vi": "Từ trong toán",
+   "img": "img/e-1f4d0.webp",
+   "audio": "audio/k-maths-words.mp3"
+  }
+ ],
+ "patterns": [
+  "How many ___? – ___.",
+  "Let's count!",
+  "What number is it? – It's ___."
+ ],
+ "review": "Đếm bậc cầu thang, cúc áo hay hạt đậu từ 11 đến 20 bằng tiếng Anh: \"Let's count!\" rồi hỏi \"How many?\". Cùng con xếp hình tròn, vuông, tam giác, thử phép cộng trừ đơn giản như \"Twelve plus one is thirteen.\"",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Eleven, twelve, thirteen, go!",
+     "Fourteen, fifteen, nice and slow!",
+     "Sixteen, seventeen, eighteen, more!",
+     "Nineteen, twenty, what a score!"
+    ],
+    "imgs": [
+     "1️⃣3️⃣",
+     "1️⃣5️⃣",
+     "1️⃣8️⃣",
+     "2️⃣0️⃣"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "ma-n1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "1️⃣1️⃣"
+       },
+       "right": "eleven",
+       "audio": "audio/w-eleven.mp3"
+      },
+      {
+       "left": {
+        "img": "1️⃣2️⃣"
+       },
+       "right": "twelve",
+       "audio": "audio/w-twelve.mp3"
+      },
+      {
+       "left": {
+        "img": "1️⃣3️⃣"
+       },
+       "right": "thirteen",
+       "audio": "audio/w-thirteen.mp3"
+      },
+      {
+       "left": {
+        "img": "1️⃣4️⃣"
+       },
+       "right": "fourteen",
+       "audio": "audio/w-fourteen.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-n2",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "1️⃣6️⃣"
+       },
+       "right": "sixteen",
+       "audio": "audio/w-sixteen.mp3"
+      },
+      {
+       "left": {
+        "img": "1️⃣7️⃣"
+       },
+       "right": "seventeen",
+       "audio": "audio/w-seventeen.mp3"
+      },
+      {
+       "left": {
+        "img": "1️⃣8️⃣"
+       },
+       "right": "eighteen",
+       "audio": "audio/w-eighteen.mp3"
+      },
+      {
+       "left": {
+        "img": "1️⃣9️⃣"
+       },
+       "right": "nineteen",
+       "audio": "audio/w-nineteen.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-shape",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "⭕"
+       },
+       "right": "circle",
+       "audio": "audio/w-circle.mp3"
+      },
+      {
+       "left": {
+        "img": "🔺"
+       },
+       "right": "triangle",
+       "audio": "audio/w-triangle.mp3"
+      },
+      {
+       "left": {
+        "img": "🟦"
+       },
+       "right": "square",
+       "audio": "audio/w-square.mp3"
+      },
+      {
+       "left": {
+        "img": "🔷"
+       },
+       "right": "diamond",
+       "audio": "audio/w-diamond.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-maths",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "➕"
+       },
+       "right": "plus",
+       "audio": "audio/w-plus.mp3"
+      },
+      {
+       "left": {
+        "img": "➖"
+       },
+       "right": "minus",
+       "audio": "audio/w-minus.mp3"
+      },
+      {
+       "left": {
+        "img": "✖️"
+       },
+       "right": "times",
+       "audio": "audio/w-times.mp3"
+      },
+      {
+       "left": {
+        "img": "➗"
+       },
+       "right": "divide",
+       "audio": "audio/w-divide.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-n1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-fifteen.mp3",
+     "choices": [
+      {
+       "img": "➖"
+      },
+      {
+       "img": "2️⃣0️⃣"
+      },
+      {
+       "img": "1️⃣5️⃣"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-n2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-twenty.mp3",
+     "choices": [
+      {
+       "img": "2️⃣0️⃣"
+      },
+      {
+       "img": "✖️"
+      },
+      {
+       "img": "img/e-1f4e6.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-shape",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-cube.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f4e6.webp"
+      },
+      {
+       "img": "1️⃣4️⃣"
+      },
+      {
+       "img": "1️⃣7️⃣"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-maths",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-number.mp3",
+     "choices": [
+      {
+       "img": "🔢"
+      },
+      {
+       "img": "1️⃣3️⃣"
+      },
+      {
+       "img": "🔷"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "scene": {
+    "text": "Nam and Mai are in the maths class.",
+    "vi": "Nam và Mai đang ở trong giờ toán.",
+    "img": "img/t.webp",
+    "audio": "audio/scene.mp3"
+   },
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Let's count! How many stars?",
+     "vi": "Cùng đếm nào! Có bao nhiêu ngôi sao?",
+     "img": "img/d00.webp",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Eleven, twelve. Twelve stars!",
+     "vi": "Mười một, mười hai. Mười hai ngôi sao!",
+     "img": "img/d01.webp",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "How many hearts?",
+     "vi": "Có bao nhiêu trái tim?",
+     "img": "❤️",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Thirteen hearts!",
+     "vi": "Mười ba trái tim!",
+     "img": "img/d03.webp",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Look at the circle and the triangle.",
+     "vi": "Nhìn hình tròn và hình tam giác kìa.",
+     "img": "img/d04.webp",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "How many squares? Fifteen!",
+     "vi": "Có bao nhiêu hình vuông? Mười lăm!",
+     "img": "img/d05.webp",
+     "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Twelve plus one is thirteen.",
+     "vi": "Mười hai cộng một bằng mười ba.",
+     "img": "img/d06.webp",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Twenty minus one is nineteen.",
+     "vi": "Hai mươi trừ một bằng mười chín.",
+     "img": "2️⃣0️⃣➖1️⃣➡️1️⃣9️⃣",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Two times ten is twenty.",
+     "vi": "Hai nhân mười bằng hai mươi.",
+     "img": "2️⃣✖️🔟➡️2️⃣0️⃣",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Look at the abacus!",
+     "vi": "Nhìn bàn tính kìa!",
+     "img": "img/d09.webp",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "How many diamonds? Eighteen!",
+     "vi": "Có bao nhiêu hình thoi? Mười tám!",
+     "img": "img/d10.webp",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Pick a number, Nam!",
+     "vi": "Chọn một con số đi Nam!",
+     "img": "🔢",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Let's count the cubes! Seventeen!",
+     "vi": "Cùng đếm khối lập phương! Mười bảy!",
+     "img": "img/d12.webp",
+     "audio": "audio/d13.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🔷"
+      },
+      {
+       "img": "🟦"
+      },
+      {
+       "img": "img/e-1f4e6.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "4️⃣0️⃣"
+      },
+      {
+       "img": "1️⃣4️⃣"
+      },
+      {
+       "img": "1️⃣5️⃣"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "9️⃣0️⃣"
+      },
+      {
+       "img": "1️⃣6️⃣"
+      },
+      {
+       "img": "1️⃣9️⃣"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "➗"
+      },
+      {
+       "img": "➖"
+      },
+      {
+       "img": "✖️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "🔷"
+      },
+      {
+       "img": "🔺"
+      },
+      {
+       "img": "🟦"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "\"-teen\" và \"-ty\"",
+   "note": "thirteen nhấn cuối \"TEEN\", thirty nhấn đầu \"THIR\".",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-thirteen.mp3",
+     "choices": [
+      {
+       "img": "1️⃣3️⃣",
+       "text": "thirteen"
+      },
+      {
+       "img": "3️⃣0️⃣",
+       "text": "thirty"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-fifteen.mp3",
+     "choices": [
+      {
+       "img": "5️⃣0️⃣",
+       "text": "fifty"
+      },
+      {
+       "img": "1️⃣5️⃣",
+       "text": "fifteen"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-fifty.mp3",
+     "choices": [
+      {
+       "img": "1️⃣3️⃣",
+       "text": "thirteen"
+      },
+      {
+       "img": "5️⃣0️⃣",
+       "text": "fifty"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-forty.mp3",
+     "choices": [
+      {
+       "img": "4️⃣0️⃣",
+       "text": "forty"
+      },
+      {
+       "img": "1️⃣5️⃣",
+       "text": "fifteen"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "1️⃣4️⃣",
+     "audio": "audio/p-fourteen.mp3",
+     "say": "fourteen"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "4️⃣0️⃣",
+     "audio": "audio/p-forty.mp3",
+     "say": "forty"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "2️⃣0️⃣",
+     "audio": "audio/s1.mp3",
+     "say": "Let's count to twenty!",
+     "promptVi": "Rủ: Cùng đếm đến hai mươi nào!"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "⭕⭕⭕⭕⭕",
+     "audio": "audio/s2.mp3",
+     "say": "How many circles?",
+     "promptVi": "Hỏi: Có bao nhiêu hình tròn?"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "1️⃣4️⃣📦",
+     "audio": "audio/s3.mp3",
+     "say": "I have fourteen cubes.",
+     "promptVi": "Nói: Mình có mười bốn khối lập phương"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "1️⃣7️⃣➖2️⃣➡️1️⃣5️⃣",
+     "audio": "audio/s4.mp3",
+     "say": "Seventeen minus two is fifteen.",
+     "promptVi": "Nói: Mười bảy trừ hai bằng mười lăm"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "9️⃣➕9️⃣➡️1️⃣8️⃣",
+     "audio": "audio/s5.mp3",
+     "say": "Nine plus nine is eighteen.",
+     "promptVi": "Nói: Chín cộng chín bằng mười tám"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "🔢",
+     "audio": "audio/s6.mp3",
+     "say": "What number is it?",
+     "promptVi": "Hỏi: Đây là số mấy?"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "1️⃣1️⃣",
+     "audio": "audio/s7.mp3",
+     "say": "It's eleven.",
+     "promptVi": "Trả lời: Là số mười một"
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Huy counts",
+     "img": "🔢",
+     "sentences": [
+      {
+       "text": "Hi, I'm Huy.",
+       "vi": "Chào bạn, mình là Huy.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "Let's count the stars!",
+       "vi": "Cùng đếm sao nào!",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "I see twelve stars.",
+       "vi": "Mình thấy mười hai ngôi sao.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "I see fifteen squares.",
+       "vi": "Mình thấy mười lăm hình vuông.",
+       "audio": "audio/r4.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Hi, I'm Huy.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "Let's count the stars!",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I see twelve stars.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I see fifteen squares.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What can we count?",
+     "promptVi": "Chúng ta đếm gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "Hi, I'm Huy. Let's count the stars! I see twelve stars. I see fifteen squares.",
+     "choices": [
+      {
+       "text": "the stars"
+      },
+      {
+       "text": "the cubes"
+      },
+      {
+       "text": "the hearts"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "How many stars are there?",
+     "promptVi": "Có mấy ngôi sao?",
+     "audio": "audio/q2.mp3",
+     "passage": "Hi, I'm Huy. Let's count the stars! I see twelve stars. I see fifteen squares.",
+     "choices": [
+      {
+       "text": "eleven"
+      },
+      {
+       "text": "twelve"
+      },
+      {
+       "text": "twenty"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "How many squares are there?",
+     "promptVi": "Có mấy hình vuông?",
+     "audio": "audio/q3.mp3",
+     "passage": "Hi, I'm Huy. Let's count the stars! I see twelve stars. I see fifteen squares.",
+     "choices": [
+      {
+       "text": "thirteen"
+      },
+      {
+       "text": "sixteen"
+      },
+      {
+       "text": "fifteen"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-eleven",
+     "type": "write",
+     "mode": "letters",
+     "word": "eleven",
+     "vi": "mười một",
+     "img": "1️⃣1️⃣",
+     "audio": "audio/w-eleven.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-twelve",
+     "type": "write",
+     "mode": "letters",
+     "word": "twelve",
+     "vi": "mười hai",
+     "img": "1️⃣2️⃣",
+     "audio": "audio/w-twelve.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-circle",
+     "type": "write",
+     "mode": "letters",
+     "word": "circle",
+     "vi": "hình tròn",
+     "img": "⭕",
+     "audio": "audio/w-circle.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-cube",
+     "type": "write",
+     "mode": "type",
+     "word": "cube",
+     "vi": "khối lập phương",
+     "img": "img/e-1f4e6.webp",
+     "audio": "audio/w-cube.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-plus",
+     "type": "write",
+     "mode": "type",
+     "word": "plus",
+     "vi": "cộng",
+     "img": "➕",
+     "audio": "audio/w-plus.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "nineteen",
+     "vi": "mười chín",
+     "img": "1️⃣9️⃣",
+     "frame": "Twenty minus one is ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Maths shop!",
+     "promptVi": "Nghe rồi chạm đúng thẻ số hoặc hình khối nào!",
+     "seller": "🧑‍🏫",
+     "basket": "🧺",
+     "stall": [
+      {
+       "word": "circle",
+       "img": "⭕",
+       "audio": "audio/w-circle.mp3"
+      },
+      {
+       "word": "triangle",
+       "img": "🔺",
+       "audio": "audio/w-triangle.mp3"
+      },
+      {
+       "word": "square",
+       "img": "🟦",
+       "audio": "audio/w-square.mp3"
+      },
+      {
+       "word": "diamond",
+       "img": "🔷",
+       "audio": "audio/w-diamond.mp3"
+      },
+      {
+       "word": "heart",
+       "img": "❤️",
+       "audio": "audio/w-heart.mp3"
+      },
+      {
+       "word": "cube",
+       "img": "img/e-1f4e6.webp",
+       "audio": "audio/w-cube.mp3"
+      },
+      {
+       "word": "plus",
+       "img": "➕",
+       "audio": "audio/w-plus.mp3"
+      },
+      {
+       "word": "minus",
+       "img": "➖",
+       "audio": "audio/w-minus.mp3"
+      },
+      {
+       "word": "abacus",
+       "img": "img/e-1f9ee.webp",
+       "audio": "audio/w-abacus.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "I need a circle and a triangle.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "circle",
+        "triangle"
+       ]
+      },
+      {
+       "say": "Can I have a plus and a minus, please?",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "plus",
+        "minus"
+       ]
+      },
+      {
+       "say": "Can I have a diamond, a cube and an abacus?",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "diamond",
+        "cube",
+        "abacus"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Maths shop!",
+     "promptVi": "Nghe rồi chạm đúng thẻ số hoặc hình khối nào!",
+     "seller": "🧑‍🏫",
+     "basket": "🧺",
+     "stall": [
+      {
+       "word": "eleven",
+       "img": "1️⃣1️⃣",
+       "audio": "audio/w-eleven.mp3"
+      },
+      {
+       "word": "twelve",
+       "img": "1️⃣2️⃣",
+       "audio": "audio/w-twelve.mp3"
+      },
+      {
+       "word": "thirteen",
+       "img": "1️⃣3️⃣",
+       "audio": "audio/w-thirteen.mp3"
+      },
+      {
+       "word": "fourteen",
+       "img": "1️⃣4️⃣",
+       "audio": "audio/w-fourteen.mp3"
+      },
+      {
+       "word": "fifteen",
+       "img": "1️⃣5️⃣",
+       "audio": "audio/w-fifteen.mp3"
+      },
+      {
+       "word": "sixteen",
+       "img": "1️⃣6️⃣",
+       "audio": "audio/w-sixteen.mp3"
+      },
+      {
+       "word": "seventeen",
+       "img": "1️⃣7️⃣",
+       "audio": "audio/w-seventeen.mp3"
+      },
+      {
+       "word": "eighteen",
+       "img": "1️⃣8️⃣",
+       "audio": "audio/w-eighteen.mp3"
+      },
+      {
+       "word": "twenty",
+       "img": "2️⃣0️⃣",
+       "audio": "audio/w-twenty.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "Let's count! Eleven and twelve, please.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "eleven",
+        "twelve"
+       ]
+      },
+      {
+       "say": "I need fifteen and twenty.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "fifteen",
+        "twenty"
+       ]
+      },
+      {
+       "say": "Give me sixteen, seventeen and eighteen.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "sixteen",
+        "seventeen",
+        "eighteen"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+  "id": "k-school-2",
+  "strand": "A",
+  "level": "k",
+  "title": "My classroom",
+  "titleVi": "Lớp học của con",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Chủ đề Trường mầm non · bài 2 theo Thông tư 50 (lĩnh vực làm quen tiếng Anh tự chọn). Hình: emoji. Lời, chant, truyện tự soạn. Giọng: Kokoro-82M.",
+  "path": "preschool/k-school-2",
+  "bytes": 614992,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 986,
+      "sha": "b26e0eb70766b23b"
+    },
+    {
+      "path": "audio/done.mp3",
+      "bytes": 16844,
+      "sha": "1032b4a54cd15485"
+    },
+    {
+      "path": "audio/l-move.mp3",
+      "bytes": 71564,
+      "sha": "1000bbb4bd14bda6"
+    },
+    {
+      "path": "audio/l-words.mp3",
+      "bytes": 92108,
+      "sha": "a5d07758fe3c7662"
+    },
+    {
+      "path": "audio/p1.mp3",
+      "bytes": 11900,
+      "sha": "75107a55325dd46f"
+    },
+    {
+      "path": "audio/p2.mp3",
+      "bytes": 12476,
+      "sha": "3c73ec19ce01aea8"
+    },
+    {
+      "path": "audio/p3.mp3",
+      "bytes": 10124,
+      "sha": "d6b6fa3204931894"
+    },
+    {
+      "path": "audio/q-count.mp3",
+      "bytes": 12332,
+      "sha": "c015c3c6c8fd37b0"
+    },
+    {
+      "path": "audio/q-sort.mp3",
+      "bytes": 11036,
+      "sha": "df6ae1e414a3f39b"
+    },
+    {
+      "path": "audio/q-where.mp3",
+      "bytes": 10412,
+      "sha": "62232c07a439d63a"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 8684,
+      "sha": "7a7a85f42115fe22"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 11180,
+      "sha": "2175218043b9e45a"
+    },
+    {
+      "path": "audio/s3.mp3",
+      "bytes": 11612,
+      "sha": "88d90c100681447f"
+    },
+    {
+      "path": "audio/s4.mp3",
+      "bytes": 11612,
+      "sha": "79fce96bf9edfe70"
+    },
+    {
+      "path": "audio/s5.mp3",
+      "bytes": 10604,
+      "sha": "1612fdc9cf5b7a79"
+    },
+    {
+      "path": "audio/step-listen.mp3",
+      "bytes": 12620,
+      "sha": "7f70c1d33d2e9c49"
+    },
+    {
+      "path": "audio/step-move.mp3",
+      "bytes": 12044,
+      "sha": "d32c041cc2fd4d6e"
+    },
+    {
+      "path": "audio/step-phrase.mp3",
+      "bytes": 15356,
+      "sha": "3b26c909e73d9ae6"
+    },
+    {
+      "path": "audio/step-play.mp3",
+      "bytes": 12332,
+      "sha": "5b7c7cb141991a52"
+    },
+    {
+      "path": "audio/step-repeat.mp3",
+      "bytes": 9740,
+      "sha": "06e677ac4cfda7aa"
+    },
+    {
+      "path": "audio/t1.mp3",
+      "bytes": 19340,
+      "sha": "bb328d0576d174f1"
+    },
+    {
+      "path": "audio/t2.mp3",
+      "bytes": 19052,
+      "sha": "7ebef8c418f3a7c3"
+    },
+    {
+      "path": "audio/t3.mp3",
+      "bytes": 11756,
+      "sha": "6b935945b3aaf425"
+    },
+    {
+      "path": "audio/t4.mp3",
+      "bytes": 20876,
+      "sha": "f480ffac7bc50694"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 13628,
+      "sha": "e20b8f9304ca856e"
+    },
+    {
+      "path": "audio/w-clock.mp3",
+      "bytes": 9452,
+      "sha": "bb2d114a8168ca37"
+    },
+    {
+      "path": "audio/w-computer.mp3",
+      "bytes": 10604,
+      "sha": "bb04547a17f6b522"
+    },
+    {
+      "path": "audio/w-globe.mp3",
+      "bytes": 9884,
+      "sha": "4186d32adfaf17f9"
+    },
+    {
+      "path": "audio/w-goldfish.mp3",
+      "bytes": 11612,
+      "sha": "4d43541162887842"
+    },
+    {
+      "path": "audio/w-music.mp3",
+      "bytes": 9884,
+      "sha": "68836e7095c7f661"
+    },
+    {
+      "path": "audio/w-piano.mp3",
+      "bytes": 10172,
+      "sha": "23d57ac951d2c053"
+    },
+    {
+      "path": "audio/w-picture.mp3",
+      "bytes": 9884,
+      "sha": "da89aac2adff066b"
+    },
+    {
+      "path": "audio/w-scissors.mp3",
+      "bytes": 10460,
+      "sha": "db2566ad0ac10855"
+    },
+    {
+      "path": "img/e-1f3b9.webp",
+      "bytes": 14176,
+      "sha": "1ce9154687412237"
+    },
+    {
+      "path": "img/e-1f420.webp",
+      "bytes": 8052,
+      "sha": "9fa8dcace57fb47b"
+    },
+    {
+      "path": "img/e-1f4bb.webp",
+      "bytes": 13382,
+      "sha": "48f357fa22dc8bfd"
+    },
+    {
+      "path": "img/e-1f570.webp",
+      "bytes": 18200,
+      "sha": "f62416f97f95d44d"
+    },
+    {
+      "path": "img/e-1f58d.webp",
+      "bytes": 9664,
+      "sha": "75b3317db6c79613"
+    },
+    {
+      "path": "img/e-1f5bc.webp",
+      "bytes": 9026,
+      "sha": "24e63b891218e09b"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 8803,
+      "sha": "273e694d36bac5c1"
+    },
+    {
+      "path": "listening.json",
+      "bytes": 292,
+      "sha": "bde647733403a04d"
+    },
+    {
+      "path": "words.json",
+      "bytes": 1227,
+      "sha": "ffe73a33c9fd3a4d"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

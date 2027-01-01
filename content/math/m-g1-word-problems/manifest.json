@@ -1,0 +1,129 @@
+{
+  "id": "m-g1-word-problems",
+  "strand": "C",
+  "level": "g1",
+  "title": "Word problems",
+  "titleVi": "Bài toán có lời văn",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "number-garden",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g1-word-problems",
+  "bytes": 407141,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 573,
+      "sha": "1300c1c3cd33566b"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 64365,
+      "sha": "4133ed523a4ec558"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 28365,
+      "sha": "e0aaa1017a9f057c"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 12717,
+      "sha": "04fcb56b2920a3f4"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 14157,
+      "sha": "9d696c777326535e"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 13581,
+      "sha": "3085d59a116ee38c"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 27597,
+      "sha": "5211eb5712c3ba94"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 26829,
+      "sha": "c3909dad49c7a117"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 11468,
+      "sha": "50e06fb84257d40a"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 31341,
+      "sha": "f88090e7547399f6"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 35085,
+      "sha": "d083e1157ddfe9c5"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 18669,
+      "sha": "9e4e917db4d7508b"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 14637,
+      "sha": "22455afb79cbc744"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 12476,
+      "sha": "9eefa4489f403e10"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 28461,
+      "sha": "470343ac0913b3cf"
+    },
+    {
+      "path": "audio/w-answer.mp3",
+      "bytes": 10460,
+      "sha": "2ceaeee613520a2f"
+    },
+    {
+      "path": "audio/w-how-many.mp3",
+      "bytes": 11036,
+      "sha": "9f6096ee5a5b3ef2"
+    },
+    {
+      "path": "audio/w-in-all.mp3",
+      "bytes": 9308,
+      "sha": "c4a1e26e6ad039c2"
+    },
+    {
+      "path": "audio/w-left.mp3",
+      "bytes": 9308,
+      "sha": "028a4ee1f68cf73c"
+    },
+    {
+      "path": "audio/w-more.mp3",
+      "bytes": 8588,
+      "sha": "41de08c3f32c86d6"
+    },
+    {
+      "path": "img/e-1f34e.webp",
+      "bytes": 12024,
+      "sha": "bbb62fa77443a023"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6096,
+      "sha": "ae496d44f70ce8a7"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

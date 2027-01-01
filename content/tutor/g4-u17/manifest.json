@@ -1,0 +1,34 @@
+{
+  "id": "tutor-g4-u17",
+  "strand": "B",
+  "level": "g4",
+  "title": "Mr. Mia · Unit 17 · In the city",
+  "titleVi": "Thầy Mía · Lớp 4 Unit 17 · Trong thành phố",
+  "version": "0.4.1",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Hội thoại rẽ nhánh, đố vui, truyện chọn nhánh và hát theo cho Thầy Mía 2.0 (chạy trong máy). Tự soạn.",
+  "bundle": "v",
+  "path": "tutor/g4-u17",
+  "bytes": 2396955,
+  "files": [
+    {
+      "path": "tutor.json",
+      "bytes": 39226,
+      "sha": "aa002935ccf4beb0"
+    },
+    {
+      "path": "v.bin",
+      "bytes": 2348632,
+      "sha": "f95b92793666916d"
+    },
+    {
+      "path": "v.json",
+      "bytes": 9097,
+      "sha": "85dfe28175c778ac"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

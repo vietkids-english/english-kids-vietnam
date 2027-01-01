@@ -1,0 +1,139 @@
+{
+  "id": "m-g2-lines-quads",
+  "strand": "C",
+  "level": "g2",
+  "title": "Lines, quadrilaterals",
+  "titleVi": "Đường thẳng, tứ giác",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "clock-tower-town",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g2-lines-quads",
+  "bytes": 369722,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 616,
+      "sha": "7ea767e620e66fe8"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 68109,
+      "sha": "6cee96495cddd735"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 16173,
+      "sha": "fd843df294f338cf"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 21357,
+      "sha": "0701b8383c2200c8"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 13965,
+      "sha": "f8b7bd64c4f4715c"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 19629,
+      "sha": "c323a05369ab4a6f"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 12909,
+      "sha": "b8532bb047a13a9f"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 15789,
+      "sha": "7a7c67c312607790"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 12909,
+      "sha": "6544ea5e091b4b70"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 16941,
+      "sha": "b84e54a67c6f5652"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 21357,
+      "sha": "68a86f153ffbe5b3"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 14157,
+      "sha": "1654e7fce2d8b920"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 17037,
+      "sha": "5061bcf65cd31c19"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 13293,
+      "sha": "18aa8e979f431fe5"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 22221,
+      "sha": "41033892cdd9473a"
+    },
+    {
+      "path": "audio/w-curve.mp3",
+      "bytes": 9452,
+      "sha": "bcb5f681900bce9c"
+    },
+    {
+      "path": "audio/w-line.mp3",
+      "bytes": 9596,
+      "sha": "10fc4a6c23298039"
+    },
+    {
+      "path": "audio/w-point.mp3",
+      "bytes": 8876,
+      "sha": "e2c61be7b4695dfb"
+    },
+    {
+      "path": "audio/w-quadrilateral.mp3",
+      "bytes": 12620,
+      "sha": "89dd71602e7bc896"
+    },
+    {
+      "path": "audio/w-side.mp3",
+      "bytes": 10172,
+      "sha": "4ce3f4f3abca1fc5"
+    },
+    {
+      "path": "audio/w-straight-line.mp3",
+      "bytes": 12188,
+      "sha": "5a6390b7ccfaf04b"
+    },
+    {
+      "path": "img/e-1f4cf.webp",
+      "bytes": 5308,
+      "sha": "8168dcf04e654e36"
+    },
+    {
+      "path": "img/e-1f4d0.webp",
+      "bytes": 8658,
+      "sha": "f499954a2a947649"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6390,
+      "sha": "a05782e920ecff9d"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

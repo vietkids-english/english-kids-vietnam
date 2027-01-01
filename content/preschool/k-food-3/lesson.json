@@ -1,0 +1,492 @@
+{
+ "id": "k-food-3",
+ "strand": "A",
+ "level": "k",
+ "title": "Yummy food",
+ "titleVi": "Món ngon",
+ "emoji": "🍜",
+ "parentTip": "Bố mẹ chơi cùng con: trong bữa ăn gọi tên \"noodles, soup, carrot\". Cho con chọn món tráng miệng: \"Ice cream or cookie?\".",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-noodles",
+     "type": "flashcard",
+     "word": "noodles",
+     "vi": "mì, phở",
+     "img": "img/e-1f35c.webp",
+     "audio": "audio/w-noodles.mp3"
+    },
+    {
+     "id": "fl-soup",
+     "type": "flashcard",
+     "word": "soup",
+     "vi": "canh",
+     "img": "img/e-1f372.webp",
+     "audio": "audio/w-soup.mp3"
+    },
+    {
+     "id": "fl-carrot",
+     "type": "flashcard",
+     "word": "carrot",
+     "vi": "củ cà rốt",
+     "img": "img/e-1f955.webp",
+     "audio": "audio/w-carrot.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-soup.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f372.webp"
+      },
+      {
+       "img": "img/e-1f955.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-corn",
+     "type": "flashcard",
+     "word": "corn",
+     "vi": "bắp ngô",
+     "img": "img/e-1f33d.webp",
+     "audio": "audio/w-corn.mp3"
+    },
+    {
+     "id": "fl-cookie",
+     "type": "flashcard",
+     "word": "cookie",
+     "vi": "bánh quy",
+     "img": "img/e-1f36a.webp",
+     "audio": "audio/w-cookie.mp3"
+    },
+    {
+     "id": "fl-ice-cream",
+     "type": "flashcard",
+     "word": "ice cream",
+     "vi": "kem",
+     "img": "img/e-1f366.webp",
+     "audio": "audio/w-ice-cream.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-ice-cream.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f33d.webp"
+      },
+      {
+       "img": "img/e-1f366.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-sweets",
+     "type": "flashcard",
+     "word": "sweets",
+     "vi": "kẹo",
+     "img": "img/e-1f36c.webp",
+     "audio": "audio/w-sweets.mp3"
+    },
+    {
+     "id": "fl-juice",
+     "type": "flashcard",
+     "word": "juice",
+     "vi": "nước ép",
+     "img": "img/e-1f9c3.webp",
+     "audio": "audio/w-juice.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I like noodles.",
+     "audio": "audio/s1.mp3",
+     "img": "img/e-1f35c.webp"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Hot soup!",
+     "audio": "audio/s2.mp3",
+     "img": "img/e-1f372.webp"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Crunch! A carrot.",
+     "audio": "audio/s3.mp3",
+     "img": "img/e-1f955.webp"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Ice cream, please!",
+     "audio": "audio/s4.mp3",
+     "img": "img/e-1f366.webp"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Yummy juice!",
+     "audio": "audio/s5.mp3",
+     "img": "img/e-1f9c3.webp"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "🍜",
+     "text": "Slurp the noodles! Slurp, slurp!",
+     "audio": "audio/t1.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🍦",
+     "text": "Lick the ice cream and spin!",
+     "audio": "audio/t2.mp3",
+     "move": "spin"
+    },
+    {
+     "id": "t-3",
+     "emoji": "🥕",
+     "text": "Hop like a bunny and eat a carrot!",
+     "audio": "audio/t3.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🌽",
+     "text": "Stand tall like corn!",
+     "audio": "audio/t4.mp3",
+     "move": "fly"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f33d.webp"
+       },
+       "right": "corn",
+       "audio": "audio/w-corn.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f36a.webp"
+       },
+       "right": "cookie",
+       "audio": "audio/w-cookie.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f366.webp"
+       },
+       "right": "ice cream",
+       "audio": "audio/w-ice-cream.mp3"
+      }
+     ]
+    },
+    {
+     "id": "pl-2",
+     "type": "shop",
+     "seller": "🧑‍🍳",
+     "basket": "🧺",
+     "stall": [
+      {
+       "word": "noodles",
+       "img": "img/e-1f35c.webp",
+       "audio": "audio/w-noodles.mp3"
+      },
+      {
+       "word": "soup",
+       "img": "img/e-1f372.webp",
+       "audio": "audio/w-soup.mp3"
+      },
+      {
+       "word": "carrot",
+       "img": "img/e-1f955.webp",
+       "audio": "audio/w-carrot.mp3"
+      },
+      {
+       "word": "corn",
+       "img": "img/e-1f33d.webp",
+       "audio": "audio/w-corn.mp3"
+      },
+      {
+       "word": "cookie",
+       "img": "img/e-1f36a.webp",
+       "audio": "audio/w-cookie.mp3"
+      },
+      {
+       "word": "juice",
+       "img": "img/e-1f9c3.webp",
+       "audio": "audio/w-juice.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "carrot",
+       "audio": "audio/w-carrot.mp3",
+       "want": [
+        "carrot"
+       ]
+      },
+      {
+       "say": "cookie",
+       "audio": "audio/w-cookie.mp3",
+       "want": [
+        "cookie"
+       ]
+      },
+      {
+       "say": "corn",
+       "audio": "audio/w-corn.mp3",
+       "want": [
+        "corn"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "find",
+     "scene": "room",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "noodles",
+       "img": "img/e-1f35c.webp",
+       "audio": "audio/w-noodles.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the noodles!",
+        "audio": "audio/w-noodles.mp3"
+       }
+      },
+      {
+       "word": "soup",
+       "img": "img/e-1f372.webp",
+       "audio": "audio/w-soup.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the soup!",
+        "audio": "audio/w-soup.mp3"
+       }
+      },
+      {
+       "word": "carrot",
+       "img": "img/e-1f955.webp",
+       "audio": "audio/w-carrot.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the carrot!",
+        "audio": "audio/w-carrot.mp3"
+       }
+      },
+      {
+       "word": "corn",
+       "img": "img/e-1f33d.webp",
+       "audio": "audio/w-corn.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the corn!",
+        "audio": "audio/w-corn.mp3"
+       }
+      },
+      {
+       "word": "cookie",
+       "img": "img/e-1f36a.webp",
+       "audio": "audio/w-cookie.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the cookie!",
+        "audio": "audio/w-cookie.mp3"
+       }
+      },
+      {
+       "word": "ice cream",
+       "img": "img/e-1f366.webp",
+       "audio": "audio/w-ice-cream.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the ice cream!",
+        "audio": "audio/w-ice-cream.mp3"
+       }
+      },
+      {
+       "word": "sweets",
+       "img": "img/e-1f36c.webp",
+       "audio": "audio/w-sweets.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the sweets!",
+        "audio": "audio/w-sweets.mp3"
+       }
+      },
+      {
+       "word": "juice",
+       "img": "img/e-1f9c3.webp",
+       "audio": "audio/w-juice.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the juice!",
+        "audio": "audio/w-juice.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "sort",
+     "prompt": "Hot or cold?",
+     "promptVi": "Nóng hay lạnh?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "🔥 hot",
+      "🧊 cold"
+     ],
+     "items": [
+      {
+       "img": "img/e-1f35c.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f366.webp",
+       "bin": 1
+      },
+      {
+       "img": "img/e-1f372.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f9c3.webp",
+       "bin": 1
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "count",
+     "prompt": "How many cookies?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "img/e-1f36a.webp",
+     "n": 4,
+     "choices": [
+      3,
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "A big carrot.",
+     "promptVi": "Một củ cà rốt to.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f36a.webp"
+      },
+      {
+       "img": "img/e-1f372.webp"
+      },
+      {
+       "img": "img/e-1f955.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "I like corn.",
+     "promptVi": "Con thích ngô.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f955.webp"
+      },
+      {
+       "img": "img/e-1f33d.webp"
+      },
+      {
+       "img": "img/e-1f9c3.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I like cookies.",
+     "promptVi": "Con thích bánh quy.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I",
+      "like",
+      "cookies 🍪"
+     ]
+    }
+   ]
+  }
+ ]
+}

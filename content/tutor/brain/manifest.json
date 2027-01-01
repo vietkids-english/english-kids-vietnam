@@ -1,0 +1,40 @@
+{
+  "id": "tutor-brain",
+  "strand": "B",
+  "level": "g5",
+  "title": "Mr. Mia · word sense",
+  "titleVi": "Thầy Mía · tủ nghĩa từ",
+  "version": "0.4.1",
+  "sources": [
+    "explosion-vectors",
+    "wordfreq",
+    "kokoro-82m"
+  ],
+  "note": "20.000 từ thông dụng × 128 số int8, giúp Thầy Mía đoán từ lạ thuộc chủ đề nào mà không cần mạng. Sinh bằng tools/gen/tutor_vectors.py.",
+  "bundle": "v",
+  "path": "tutor/brain",
+  "bytes": 3481638,
+  "files": [
+    {
+      "path": "v.bin",
+      "bytes": 759716,
+      "sha": "508075e324b66581"
+    },
+    {
+      "path": "v.json",
+      "bytes": 3013,
+      "sha": "dd184becdc86f97a"
+    },
+    {
+      "path": "vec.bin",
+      "bytes": 2560000,
+      "sha": "6a32171b9595669b"
+    },
+    {
+      "path": "words.txt",
+      "bytes": 158909,
+      "sha": "a807fd3695e9bd5f"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

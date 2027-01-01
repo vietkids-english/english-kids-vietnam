@@ -1,0 +1,1748 @@
+{
+ "id": "g4-u2",
+ "lesson": "g4-u2-time-routines",
+ "title": "Time and daily routines",
+ "titleVi": "Giờ giấc và việc hằng ngày",
+ "topic": "your day",
+ "topicVi": "một ngày của em",
+ "unitActs": [
+  "getup",
+  "brush",
+  "dressed",
+  "breakfast",
+  "school",
+  "wakeup",
+  "washface",
+  "lunch",
+  "gohome",
+  "homework",
+  "football",
+  "read",
+  "tv",
+  "music",
+  "helpmom",
+  "chickens",
+  "nap",
+  "dinner",
+  "bath",
+  "bed",
+  "sleep",
+  "yawn",
+  "clock",
+  "alarm",
+  "watch",
+  "sunrise",
+  "midnight",
+  "minute",
+  "dream",
+  "halfpast"
+ ],
+ "acts": [
+  {
+   "id": "getup",
+   "say": "get up",
+   "vi": "thức dậy",
+   "emoji": "🌅",
+   "cat": "am",
+   "kw": [
+    "get up",
+    "gets up",
+    "getting up"
+   ],
+   "c": "Getting up early gives you time.",
+   "cVi": "Dậy sớm thì em có thêm thời gian.",
+   "q": "Is it easy to get up?",
+   "qVi": "Em dậy có dễ không?",
+   "yes": "Great! You start the day well.",
+   "yesVi": "Tuyệt! Em bắt đầu ngày thật tốt.",
+   "no": "That is OK. Stretch your arms first.",
+   "noVi": "Không sao. Em vươn vai trước nhé.",
+   "what": "to leave your bed",
+   "whatVi": "rời khỏi giường"
+  },
+  {
+   "id": "brush",
+   "say": "brush my teeth",
+   "vi": "đánh răng",
+   "emoji": "🪥",
+   "cat": "am",
+   "kw": [
+    "brush teeth",
+    "brushing teeth",
+    "brush your teeth"
+   ],
+   "c": "Clean teeth make a bright smile.",
+   "cVi": "Răng sạch cho nụ cười tươi.",
+   "q": "Do you brush your teeth at night?",
+   "qVi": "Buổi tối em có đánh răng không?",
+   "yes": "Good job! Your teeth are happy.",
+   "yesVi": "Giỏi lắm! Răng em vui đấy.",
+   "no": "Try it tonight before bed.",
+   "noVi": "Tối nay em thử trước khi ngủ nhé.",
+   "what": "to clean your teeth",
+   "whatVi": "làm sạch răng"
+  },
+  {
+   "id": "dressed",
+   "say": "get dressed",
+   "vi": "mặc quần áo",
+   "emoji": "👕",
+   "cat": "am",
+   "kw": [
+    "get dressed",
+    "getting dressed"
+   ],
+   "c": "We get dressed before school.",
+   "cVi": "Mình mặc quần áo trước khi đi học.",
+   "q": "Can you get dressed by yourself?",
+   "qVi": "Em tự mặc quần áo được không?",
+   "yes": "Well done! You are growing up.",
+   "yesVi": "Giỏi quá! Em lớn rồi đấy.",
+   "no": "That is OK. Try one button.",
+   "noVi": "Không sao. Em thử cài một cúc nhé.",
+   "what": "to put on your clothes",
+   "whatVi": "mặc đồ vào người"
+  },
+  {
+   "id": "breakfast",
+   "say": "have breakfast",
+   "vi": "ăn sáng",
+   "emoji": "🍳",
+   "cat": "am",
+   "kw": [
+    "have breakfast",
+    "eat breakfast",
+    "having breakfast"
+   ],
+   "c": "Breakfast gives you energy.",
+   "cVi": "Bữa sáng cho em năng lượng.",
+   "q": "Do you like rice for breakfast?",
+   "qVi": "Em có thích ăn cơm buổi sáng không?",
+   "yes": "Yum! Rice makes you strong.",
+   "yesVi": "Ngon! Cơm giúp em khỏe.",
+   "no": "That is OK. Bread is good, too.",
+   "noVi": "Không sao. Bánh mì cũng ngon.",
+   "what": "to eat in the morning",
+   "whatVi": "ăn bữa sáng"
+  },
+  {
+   "id": "school",
+   "say": "go to school",
+   "vi": "đi học",
+   "emoji": "🏫",
+   "cat": "am",
+   "kw": [
+    "go to school",
+    "going to school"
+   ],
+   "c": "At school, we learn new things.",
+   "cVi": "Ở trường ta học nhiều điều mới.",
+   "q": "Do you walk to school?",
+   "qVi": "Em có đi bộ đến trường không?",
+   "yes": "Nice! Walk on the safe side.",
+   "yesVi": "Hay đấy! Em đi sát lề an toàn nhé.",
+   "no": "That is OK. Stay safe.",
+   "noVi": "Không sao. Đi đường an toàn nhé.",
+   "what": "to travel to your class",
+   "whatVi": "đến lớp học"
+  },
+  {
+   "id": "wakeup",
+   "say": "wake up",
+   "vi": "tỉnh giấc",
+   "emoji": "⏰",
+   "cat": "am",
+   "kw": [
+    "wake up",
+    "wakes up",
+    "waking up"
+   ],
+   "c": "Wake up and say good morning.",
+   "cVi": "Tỉnh dậy và chào buổi sáng nhé.",
+   "what": "to stop sleeping",
+   "whatVi": "thôi ngủ"
+  },
+  {
+   "id": "washface",
+   "say": "wash my face",
+   "vi": "rửa mặt",
+   "emoji": "🧼",
+   "cat": "am",
+   "kw": [
+    "wash face",
+    "washing face",
+    "wash your face"
+   ],
+   "c": "Cool water on your face feels good.",
+   "cVi": "Nước mát rửa mặt thật dễ chịu.",
+   "what": "to clean your face with water",
+   "whatVi": "rửa sạch mặt bằng nước"
+  },
+  {
+   "id": "lunch",
+   "say": "have lunch",
+   "vi": "ăn trưa",
+   "emoji": "🍚",
+   "cat": "pm",
+   "kw": [
+    "have lunch",
+    "eat lunch",
+    "having lunch"
+   ],
+   "c": "Lunch is in the middle of the day.",
+   "cVi": "Bữa trưa ở giữa ngày.",
+   "q": "Do you like soup for lunch?",
+   "qVi": "Em có thích ăn canh bữa trưa không?",
+   "yes": "Warm soup is very nice.",
+   "yesVi": "Canh nóng ngon lắm.",
+   "no": "That is OK. Eat some vegetables.",
+   "noVi": "Không sao. Em nhớ ăn rau nhé.",
+   "what": "to eat at noon",
+   "whatVi": "ăn vào buổi trưa"
+  },
+  {
+   "id": "gohome",
+   "say": "go home",
+   "vi": "về nhà",
+   "emoji": "🏠",
+   "cat": "pm",
+   "kw": [
+    "go home",
+    "goes home",
+    "going home"
+   ],
+   "c": "Home is a nice place to rest.",
+   "cVi": "Nhà là nơi nghỉ ngơi dễ chịu.",
+   "what": "to return to your house",
+   "whatVi": "trở về nhà mình"
+  },
+  {
+   "id": "homework",
+   "say": "do homework",
+   "vi": "làm bài tập",
+   "emoji": "📝",
+   "cat": "pm",
+   "kw": [
+    "do homework",
+    "do my homework",
+    "doing homework",
+    "homework"
+   ],
+   "c": "Homework helps you remember lessons.",
+   "cVi": "Bài tập giúp em nhớ bài.",
+   "q": "Do you do homework with someone?",
+   "qVi": "Em có làm bài cùng ai không?",
+   "yes": "Great! Helping each other is nice.",
+   "yesVi": "Tuyệt! Giúp nhau thật hay.",
+   "no": "You work by yourself. Good!",
+   "noVi": "Em tự làm một mình. Giỏi!",
+   "what": "to study at home",
+   "whatVi": "học bài ở nhà"
+  },
+  {
+   "id": "football",
+   "say": "play football",
+   "vi": "chơi bóng đá",
+   "emoji": "⚽",
+   "cat": "pm",
+   "kw": [
+    "play football",
+    "playing football",
+    "play soccer"
+   ],
+   "c": "Football is good exercise.",
+   "cVi": "Đá bóng là vận động tốt.",
+   "q": "Do you like running fast?",
+   "qVi": "Em có thích chạy nhanh không?",
+   "yes": "Great! Run in a safe place.",
+   "yesVi": "Tuyệt! Em chạy ở chỗ an toàn nhé.",
+   "no": "That is OK. Walking is fun, too.",
+   "noVi": "Không sao. Đi bộ cũng vui.",
+   "what": "to kick a ball in a game",
+   "whatVi": "đá bóng theo trận"
+  },
+  {
+   "id": "read",
+   "say": "read a book",
+   "vi": "đọc sách",
+   "emoji": "📖",
+   "cat": "pm",
+   "kw": [
+    "read book",
+    "read books",
+    "reading book",
+    "reading"
+   ],
+   "c": "A book takes you to new places.",
+   "cVi": "Sách đưa em đến những nơi mới.",
+   "q": "Do you like animal stories?",
+   "qVi": "Em có thích truyện về loài vật không?",
+   "yes": "Me too! Animals are great friends.",
+   "yesVi": "Thầy cũng vậy! Con vật đáng yêu lắm.",
+   "no": "Pick a story you like.",
+   "noVi": "Em chọn truyện em thích nhé.",
+   "what": "to look at words in books",
+   "whatVi": "xem chữ trong sách"
+  },
+  {
+   "id": "tv",
+   "say": "watch TV",
+   "vi": "xem ti vi",
+   "emoji": "📺",
+   "cat": "pm",
+   "kw": [
+    "watch tv",
+    "watching tv",
+    "watch television"
+   ],
+   "c": "Do not sit too close to the TV.",
+   "cVi": "Đừng ngồi sát ti vi quá nhé.",
+   "q": "Do you watch TV with family?",
+   "qVi": "Em có xem ti vi cùng gia đình không?",
+   "yes": "Lovely! Family time is special.",
+   "yesVi": "Thích quá! Giờ bên gia đình rất quý.",
+   "no": "That is OK. Ask them to play.",
+   "noVi": "Không sao. Em rủ cả nhà chơi nhé.",
+   "what": "to see shows on a screen",
+   "whatVi": "xem chương trình trên màn hình"
+  },
+  {
+   "id": "music",
+   "say": "listen to music",
+   "vi": "nghe nhạc",
+   "emoji": "🎧",
+   "cat": "pm",
+   "kw": [
+    "listen to music",
+    "listening to music",
+    "music"
+   ],
+   "c": "Music can make you feel calm.",
+   "cVi": "Âm nhạc giúp em thấy dịu lòng.",
+   "q": "Do you sing along?",
+   "qVi": "Em có hát theo không?",
+   "yes": "La la la! I love it.",
+   "yesVi": "La la la! Thầy thích lắm.",
+   "no": "That is OK. Just enjoy it.",
+   "noVi": "Không sao. Em cứ thưởng thức nhé.",
+   "what": "to hear songs",
+   "whatVi": "nghe bài hát"
+  },
+  {
+   "id": "helpmom",
+   "say": "help Mom",
+   "vi": "giúp mẹ",
+   "emoji": "🤝",
+   "cat": "pm",
+   "kw": [
+    "help mom",
+    "help my mom",
+    "help my mother",
+    "helping mom"
+   ],
+   "c": "Helping at home is very kind.",
+   "cVi": "Giúp việc nhà thật ngoan.",
+   "what": "to do things for your mother",
+   "whatVi": "làm việc đỡ mẹ"
+  },
+  {
+   "id": "chickens",
+   "say": "feed the chickens",
+   "vi": "cho gà ăn",
+   "emoji": "🐔",
+   "cat": "pm",
+   "kw": [
+    "feed chickens",
+    "feed the chickens",
+    "feeding chickens"
+   ],
+   "c": "Chickens like corn and rice.",
+   "cVi": "Gà thích ăn ngô và thóc.",
+   "what": "to give food to chickens",
+   "whatVi": "cho gà thức ăn"
+  },
+  {
+   "id": "nap",
+   "say": "take a nap",
+   "vi": "ngủ trưa",
+   "emoji": "💤",
+   "cat": "pm",
+   "kw": [
+    "take nap",
+    "take a nap",
+    "taking a nap"
+   ],
+   "c": "A short nap helps you rest.",
+   "cVi": "Ngủ trưa một chút cho đỡ mệt.",
+   "what": "to sleep a short time",
+   "whatVi": "ngủ một giấc ngắn"
+  },
+  {
+   "id": "dinner",
+   "say": "have dinner",
+   "vi": "ăn tối",
+   "emoji": "🍲",
+   "cat": "night",
+   "kw": [
+    "have dinner",
+    "eat dinner",
+    "having dinner"
+   ],
+   "c": "Dinner is a happy family time.",
+   "cVi": "Bữa tối là lúc cả nhà vui vẻ.",
+   "q": "Do you help set the table?",
+   "qVi": "Em có giúp dọn cơm không?",
+   "yes": "Well done! That is very helpful.",
+   "yesVi": "Giỏi lắm! Em được việc ghê.",
+   "no": "You can bring the spoons.",
+   "noVi": "Em có thể lấy thìa giúp nhé.",
+   "what": "to eat in the evening",
+   "whatVi": "ăn bữa tối"
+  },
+  {
+   "id": "bath",
+   "say": "take a bath",
+   "vi": "tắm",
+   "emoji": "🛁",
+   "cat": "night",
+   "kw": [
+    "take bath",
+    "take a bath",
+    "taking a bath",
+    "take a shower"
+   ],
+   "c": "A warm bath feels very nice.",
+   "cVi": "Tắm nước ấm rất dễ chịu.",
+   "what": "to wash your body",
+   "whatVi": "tắm rửa cơ thể"
+  },
+  {
+   "id": "bed",
+   "say": "go to bed",
+   "vi": "đi ngủ",
+   "emoji": "🛏️",
+   "cat": "night",
+   "kw": [
+    "go to bed",
+    "going to bed"
+   ],
+   "c": "Sleep helps you grow strong.",
+   "cVi": "Ngủ giúp em lớn khỏe.",
+   "what": "to get into bed to sleep",
+   "whatVi": "lên giường để ngủ"
+  },
+  {
+   "id": "sleep",
+   "say": "sleep",
+   "vi": "ngủ",
+   "emoji": "😴",
+   "cat": "night",
+   "kw": [
+    "sleep",
+    "sleeps",
+    "sleeping"
+   ],
+   "c": "A good sleep helps your brain.",
+   "cVi": "Ngủ ngon giúp đầu óc tỉnh táo.",
+   "what": "to rest with your eyes closed",
+   "whatVi": "nhắm mắt nghỉ ngơi"
+  },
+  {
+   "id": "yawn",
+   "say": "yawn",
+   "vi": "ngáp",
+   "emoji": "🥱",
+   "cat": "night",
+   "kw": [
+    "yawn*"
+   ],
+   "c": "A big yawn means you are tired.",
+   "cVi": "Ngáp to là em buồn ngủ rồi.",
+   "what": "to open your mouth when sleepy",
+   "whatVi": "há miệng khi buồn ngủ"
+  },
+  {
+   "id": "clock",
+   "say": "a clock",
+   "vi": "đồng hồ treo tường",
+   "emoji": "🕰️",
+   "cat": "time",
+   "kw": [
+    "clock",
+    "clocks"
+   ],
+   "c": "A clock tells us the time.",
+   "cVi": "Đồng hồ cho ta biết giờ.",
+   "what": "a thing that shows the time",
+   "whatVi": "vật chỉ giờ"
+  },
+  {
+   "id": "alarm",
+   "say": "an alarm clock",
+   "vi": "đồng hồ báo thức",
+   "emoji": "⏰",
+   "cat": "time",
+   "kw": [
+    "alarm clock",
+    "alarm"
+   ],
+   "c": "An alarm clock rings to wake you.",
+   "cVi": "Đồng hồ báo thức reo gọi em dậy.",
+   "what": "a clock that rings",
+   "whatVi": "đồng hồ biết reo"
+  },
+  {
+   "id": "watch",
+   "say": "a watch",
+   "vi": "đồng hồ đeo tay",
+   "emoji": "⌚",
+   "cat": "time",
+   "kw": [
+    "a watch",
+    "watch",
+    "watches"
+   ],
+   "c": "You wear a watch on your wrist.",
+   "cVi": "Đồng hồ đeo tay đeo ở cổ tay.",
+   "what": "a small clock on your arm",
+   "whatVi": "đồng hồ nhỏ đeo tay"
+  },
+  {
+   "id": "sunrise",
+   "say": "sunrise",
+   "vi": "bình minh",
+   "emoji": "🌄",
+   "cat": "time",
+   "kw": [
+    "sunrise"
+   ],
+   "c": "At sunrise, the sun comes up.",
+   "cVi": "Bình minh là lúc mặt trời mọc.",
+   "what": "when the sun comes up",
+   "whatVi": "lúc mặt trời mọc"
+  },
+  {
+   "id": "midnight",
+   "say": "midnight",
+   "vi": "nửa đêm",
+   "emoji": "🌃",
+   "cat": "time",
+   "kw": [
+    "midnight"
+   ],
+   "c": "At midnight, most people are sleeping.",
+   "cVi": "Nửa đêm hầu hết mọi người đang ngủ.",
+   "what": "twelve o'clock at night",
+   "whatVi": "mười hai giờ đêm"
+  },
+  {
+   "id": "minute",
+   "say": "a minute",
+   "vi": "một phút",
+   "emoji": "⏱️",
+   "cat": "time",
+   "kw": [
+    "minute",
+    "minutes"
+   ],
+   "c": "A minute has sixty seconds.",
+   "cVi": "Một phút có sáu mươi giây.",
+   "what": "sixty seconds",
+   "whatVi": "sáu mươi giây"
+  },
+  {
+   "id": "dream",
+   "say": "a dream",
+   "vi": "giấc mơ",
+   "emoji": "💭",
+   "cat": "time",
+   "kw": [
+    "dream",
+    "dreams"
+   ],
+   "c": "A dream comes when we sleep.",
+   "cVi": "Giấc mơ đến khi ta ngủ.",
+   "what": "pictures in your mind at night",
+   "whatVi": "hình ảnh trong đầu khi ngủ"
+  },
+  {
+   "id": "halfpast",
+   "say": "half past seven",
+   "vi": "bảy giờ rưỡi",
+   "emoji": "🕢",
+   "cat": "time",
+   "kw": [
+    "half past*"
+   ],
+   "c": "Half past seven is seven thirty.",
+   "cVi": "Half past seven là bảy rưỡi.",
+   "what": "thirty minutes after seven",
+   "whatVi": "bảy giờ ba mươi phút"
+  }
+ ],
+ "cats": {},
+ "beats": [
+  {
+   "id": "morning",
+   "q": [
+    {
+     "en": "What do you do in the morning?",
+     "vi": "Buổi sáng em làm gì?"
+    },
+    {
+     "en": "Good morning! What do you do first?",
+     "vi": "Chào buổi sáng! Đầu tiên em làm gì?"
+    }
+   ],
+   "hint": "I ___ in the morning.",
+   "cat": "am",
+   "say": "I {a} in the morning.",
+   "open": [
+    "i",
+    "in the morning i"
+   ],
+   "any": {
+    "en": "Thank you for telling me!",
+    "vi": "Cảm ơn em đã kể cho thầy!"
+   }
+  },
+  {
+   "id": "wake",
+   "q": [
+    {
+     "en": "What time do you get up?",
+     "vi": "Em thức dậy lúc mấy giờ?"
+    },
+    {
+     "en": "It is morning. When do you get up?",
+     "vi": "Sáng rồi. Em dậy lúc nào?"
+    }
+   ],
+   "hint": "I get up at ___.",
+   "opts": [
+    {
+     "en": "I get up at six.",
+     "vi": "Em dậy lúc sáu giờ.",
+     "emoji": "🕕",
+     "kw": [
+      "six"
+     ],
+     "r": {
+      "en": "Six is a good time.",
+      "vi": "Sáu giờ là giờ đẹp đấy."
+     }
+    },
+    {
+     "en": "I get up at six thirty.",
+     "vi": "Em dậy lúc sáu rưỡi.",
+     "emoji": "🕡",
+     "kw": [
+      "six thirty",
+      "half past six"
+     ],
+     "r": {
+      "en": "Half past six. Nice!",
+      "vi": "Sáu rưỡi. Hay đấy!"
+     }
+    },
+    {
+     "en": "I get up at five.",
+     "vi": "Em dậy lúc năm giờ.",
+     "emoji": "🕔",
+     "kw": [
+      "five"
+     ],
+     "r": {
+      "en": "Wow! That is very early.",
+      "vi": "Ồ! Sớm thật đấy."
+     }
+    },
+    {
+     "en": "I get up at seven.",
+     "vi": "Em dậy lúc bảy giờ.",
+     "emoji": "🕖",
+     "kw": [
+      "seven"
+     ],
+     "r": {
+      "en": "Seven. Good morning to you!",
+      "vi": "Bảy giờ. Chào buổi sáng em!"
+     }
+    }
+   ],
+   "open": [
+    "i get up",
+    "at",
+    "i wake up"
+   ],
+   "any": {
+    "en": "Thank you. Mornings are fresh.",
+    "vi": "Cảm ơn em. Buổi sáng thật trong lành."
+   }
+  },
+  {
+   "id": "after",
+   "q": [
+    {
+     "en": "What do you do after school?",
+     "vi": "Tan học em làm gì?"
+    },
+    {
+     "en": "School is over. What do you do?",
+     "vi": "Tan học rồi. Em làm gì nào?"
+    }
+   ],
+   "hint": "I ___ after school.",
+   "cat": "pm",
+   "say": "I {a} after school.",
+   "you": {
+    "en": "You {a} after school.",
+    "vi": "tan học em {a}."
+   },
+   "open": [
+    "i",
+    "after school i"
+   ],
+   "any": {
+    "en": "I see. Thank you!",
+    "vi": "Thầy hiểu rồi. Cảm ơn em!"
+   }
+  },
+  {
+   "id": "bed",
+   "q": [
+    {
+     "en": "What time do you go to bed?",
+     "vi": "Em đi ngủ lúc mấy giờ?"
+    },
+    {
+     "en": "It is night. When is bedtime?",
+     "vi": "Tối rồi. Mấy giờ em đi ngủ?"
+    }
+   ],
+   "hint": "I go to bed at ___.",
+   "opts": [
+    {
+     "en": "I go to bed at eight.",
+     "vi": "Em đi ngủ lúc tám giờ.",
+     "emoji": "🕗",
+     "kw": [
+      "eight"
+     ],
+     "r": {
+      "en": "Eight is a great bedtime.",
+      "vi": "Tám giờ đi ngủ rất tốt."
+     }
+    },
+    {
+     "en": "I go to bed at nine.",
+     "vi": "Em đi ngủ lúc chín giờ.",
+     "emoji": "🕘",
+     "kw": [
+      "nine"
+     ],
+     "r": {
+      "en": "Nine. Sleep well tonight!",
+      "vi": "Chín giờ. Tối nay ngủ ngon nhé!"
+     }
+    },
+    {
+     "en": "I go to bed at ten.",
+     "vi": "Em đi ngủ lúc mười giờ.",
+     "emoji": "🕙",
+     "kw": [
+      "ten"
+     ],
+     "r": {
+      "en": "Try to sleep a bit earlier.",
+      "vi": "Em cố ngủ sớm hơn chút nhé."
+     }
+    }
+   ],
+   "open": [
+    "i go to bed",
+    "at",
+    "i sleep"
+   ],
+   "any": {
+    "en": "Thank you. Sleep well, my friend.",
+    "vi": "Cảm ơn em. Chúc em ngủ ngon."
+   }
+  },
+  {
+   "id": "alarm",
+   "q": [
+    {
+     "en": "Do you have an alarm clock?",
+     "vi": "Em có đồng hồ báo thức không?"
+    },
+    {
+     "en": "What wakes you up? A clock?",
+     "vi": "Cái gì gọi em dậy? Đồng hồ à?"
+    }
+   ],
+   "hint": "Yes, I do. / No, I do not.",
+   "opts": [
+    {
+     "en": "Yes, I do.",
+     "vi": "Em có.",
+     "emoji": "⏰",
+     "kw": [
+      "yes"
+     ],
+     "r": {
+      "en": "Ring, ring! Time to get up!",
+      "vi": "Reng, reng! Dậy thôi nào!"
+     }
+    },
+    {
+     "en": "No, I do not.",
+     "vi": "Em không có.",
+     "emoji": "🙂",
+     "kw": [
+      "no",
+      "do not"
+     ],
+     "r": {
+      "en": "That is OK. You still get up!",
+      "vi": "Không sao. Em vẫn dậy được mà!"
+     }
+    },
+    {
+     "en": "My mom wakes me up.",
+     "vi": "Mẹ gọi em dậy.",
+     "emoji": "👩",
+     "kw": [
+      "mom",
+      "mum",
+      "mother",
+      "dad",
+      "grandma",
+      "grandpa"
+     ],
+     "r": {
+      "en": "That is a sweet wake-up call.",
+      "vi": "Được người thân gọi thật ấm áp."
+     }
+    },
+    {
+     "en": "A rooster wakes me up.",
+     "vi": "Gà trống gọi em dậy.",
+     "emoji": "🐓",
+     "kw": [
+      "rooster",
+      "chicken*"
+     ],
+     "r": {
+      "en": "Cock-a-doodle-doo! A natural clock!",
+      "vi": "Ò ó o! Đồng hồ tự nhiên đấy!"
+     }
+    }
+   ],
+   "open": [
+    "i have",
+    "no but",
+    "my"
+   ],
+   "any": {
+    "en": "Thank you. Good morning to you!",
+    "vi": "Cảm ơn em. Chúc em buổi sáng vui!"
+   }
+  },
+  {
+   "id": "help",
+   "q": [
+    {
+     "en": "Do you help at home after dinner?",
+     "vi": "Ăn tối xong em có giúp nhà không?"
+    },
+    {
+     "en": "After dinner, what do you help with?",
+     "vi": "Sau bữa tối, em giúp việc gì?"
+    }
+   ],
+   "hint": "I ___. / No, I do not.",
+   "opts": [
+    {
+     "en": "I wash the dishes.",
+     "vi": "Em rửa bát.",
+     "emoji": "🍽️",
+     "kw": [
+      "dishes"
+     ],
+     "r": {
+      "en": "Clean dishes! Great job.",
+      "vi": "Bát sạch! Giỏi lắm."
+     }
+    },
+    {
+     "en": "I sweep the floor.",
+     "vi": "Em quét nhà.",
+     "emoji": "🧹",
+     "kw": [
+      "sweep*"
+     ],
+     "r": {
+      "en": "A clean floor feels nice.",
+      "vi": "Sàn sạch thật thích."
+     }
+    },
+    {
+     "en": "Yes, I do.",
+     "vi": "Có ạ.",
+     "emoji": "👍",
+     "kw": [
+      "yes"
+     ],
+     "r": {
+      "en": "Great! Small jobs help a lot.",
+      "vi": "Tuyệt! Việc nhỏ giúp được nhiều."
+     }
+    },
+    {
+     "en": "No, I do not.",
+     "vi": "Không ạ.",
+     "emoji": "🙂",
+     "kw": [
+      "no",
+      "do not"
+     ],
+     "r": {
+      "en": "That is OK. Try one small job.",
+      "vi": "Không sao. Em thử một việc nhỏ nhé."
+     }
+    }
+   ],
+   "open": [
+    "i",
+    "we",
+    "sometimes i"
+   ],
+   "any": {
+    "en": "Thank you. Helping is very kind.",
+    "vi": "Cảm ơn em. Giúp đỡ thật tốt bụng."
+   }
+  },
+  {
+   "id": "fav",
+   "q": [
+    {
+     "en": "What is your favorite time of day?",
+     "vi": "Em thích lúc nào trong ngày nhất?"
+    },
+    {
+     "en": "Morning, afternoon, or evening? You choose.",
+     "vi": "Sáng, chiều hay tối? Em chọn nhé."
+    }
+   ],
+   "hint": "I like the ___.",
+   "opts": [
+    {
+     "en": "I like the morning.",
+     "vi": "Em thích buổi sáng.",
+     "emoji": "🌅",
+     "kw": [
+      "morning*"
+     ],
+     "r": {
+      "en": "Mornings are fresh and new.",
+      "vi": "Buổi sáng trong lành và mới mẻ."
+     },
+     "next": "why"
+    },
+    {
+     "en": "I like the afternoon.",
+     "vi": "Em thích buổi chiều.",
+     "emoji": "☀️",
+     "kw": [
+      "afternoon*"
+     ],
+     "r": {
+      "en": "Afternoons are good for playing.",
+      "vi": "Buổi chiều chơi thích lắm."
+     },
+     "next": "why"
+    },
+    {
+     "en": "I like the evening.",
+     "vi": "Em thích buổi tối.",
+     "emoji": "🌙",
+     "kw": [
+      "evening*",
+      "night"
+     ],
+     "r": {
+      "en": "Evenings are calm and cozy.",
+      "vi": "Buổi tối yên và ấm cúng."
+     },
+     "next": "why"
+    }
+   ],
+   "open": [
+    "i like",
+    "my favorite"
+   ],
+   "any": {
+    "en": "Thank you for telling me.",
+    "vi": "Cảm ơn em đã kể cho thầy."
+   }
+  },
+  {
+   "id": "why",
+   "q": [
+    {
+     "en": "Why do you like it?",
+     "vi": "Vì sao em thích lúc đó?"
+    }
+   ],
+   "sub": true,
+   "hint": "Because ___.",
+   "opts": [
+    {
+     "en": "I can play.",
+     "vi": "Em được chơi.",
+     "emoji": "🎈",
+     "kw": [
+      "play*"
+     ],
+     "r": {
+      "en": "Play time is happy time!",
+      "vi": "Giờ chơi là giờ vui!"
+     }
+    },
+    {
+     "en": "I see my family.",
+     "vi": "Em được gặp gia đình.",
+     "emoji": "👨‍👩‍👧",
+     "kw": [
+      "family",
+      "mom",
+      "dad",
+      "grandma",
+      "grandpa"
+     ],
+     "r": {
+      "en": "Family time is very special.",
+      "vi": "Giờ bên gia đình thật quý."
+     }
+    },
+    {
+     "en": "It is quiet.",
+     "vi": "Lúc đó yên tĩnh.",
+     "emoji": "🤫",
+     "kw": [
+      "quiet"
+     ],
+     "r": {
+      "en": "Quiet time helps you think.",
+      "vi": "Yên tĩnh giúp em suy nghĩ."
+     }
+    }
+   ],
+   "open": [
+    "because",
+    "i can",
+    "it is"
+   ],
+   "any": {
+    "en": "I see. That sounds nice.",
+    "vi": "Thầy hiểu rồi. Nghe hay đấy."
+   }
+  },
+  {
+   "id": "tell",
+   "q": [
+    {
+     "en": "Tell me about your day.",
+     "vi": "Kể thầy nghe về một ngày của em."
+    },
+    {
+     "en": "Say two sentences about your day.",
+     "vi": "Nói hai câu về ngày của em nhé."
+    }
+   ],
+   "hint": "I ___ every day. It is ___.",
+   "cat": "pm",
+   "say": "I {a} every day. It is fun.",
+   "you": {
+    "en": "You {a} every day.",
+    "vi": "ngày nào em cũng {a}."
+   },
+   "open": [
+    "i",
+    "every day i",
+    "first i"
+   ],
+   "any": {
+    "en": "Thank you! You told me a lot.",
+    "vi": "Cảm ơn em! Em kể được nhiều lắm."
+   }
+  }
+ ],
+ "askme": [
+  "What time is it?",
+  "What time do you get up?",
+  "When do you go to bed?",
+  "What do you do in the morning?",
+  "Do you like mornings?"
+ ],
+ "faq": [
+  {
+   "q": [
+    "how are you",
+    "how are you today",
+    "are you ok"
+   ],
+   "a": "I am great, thank you! I am happy to talk with you.|Thầy khỏe, cảm ơn em! Thầy vui vì được nói chuyện với em."
+  },
+  {
+   "q": [
+    "what is your name",
+    "who are you"
+   ],
+   "a": "I am Mr. Mia, your English teacher in this app.|Thầy là thầy Mía, thầy dạy tiếng Anh trong app này."
+  },
+  {
+   "q": [
+    "how old are you"
+   ],
+   "a": "I am as old as this app. Ha ha!|Thầy bằng tuổi app này. Ha ha!"
+  },
+  {
+   "q": [
+    "are you a robot",
+    "are you real",
+    "are you a real person",
+    "are you human"
+   ],
+   "a": "I am not a real person. I am a teacher inside this app.|Thầy không phải người thật. Thầy là thầy giáo ở trong app này."
+  },
+  {
+   "q": [
+    "do you like me",
+    "do you love me"
+   ],
+   "a": "I like talking with you. You try hard!|Thầy thích nói chuyện với em. Em rất cố gắng!"
+  },
+  {
+   "q": [
+    "when is your birthday"
+   ],
+   "a": "My birthday is the first day we talk. Today is a good day!|Sinh nhật thầy là ngày đầu tiên mình nói chuyện. Hôm nay cũng là ngày vui!"
+  },
+  {
+   "q": [
+    "can you see me",
+    "do you see me"
+   ],
+   "a": "No, I cannot see you. I only hear your words.|Không, thầy không nhìn thấy em. Thầy chỉ nghe lời em nói."
+  },
+  {
+   "q": [
+    "where are you",
+    "where do you live"
+   ],
+   "a": "I live inside this app. It is a small home!|Thầy sống trong app này. Ngôi nhà nhỏ xíu!"
+  },
+  {
+   "q": [
+    "what do you like",
+    "what do you like doing"
+   ],
+   "a": "I like good questions, like yours!|Thầy thích những câu hỏi hay, như câu của em!"
+  },
+  {
+   "q": [
+    "what time is it"
+   ],
+   "a": "I have no clock. Can you look?|Thầy không có đồng hồ. Em xem giúp nhé?"
+  },
+  {
+   "q": [
+    "what time do you get up",
+    "when do you get up"
+   ],
+   "a": "I wake up when you open me!|Em mở app là thầy thức dậy!"
+  },
+  {
+   "q": [
+    "when do you go to bed",
+    "what time do you go to bed"
+   ],
+   "a": "I rest when you close the app.|Em đóng app là thầy nghỉ."
+  },
+  {
+   "q": [
+    "what do you do in the morning"
+   ],
+   "a": "I think of good questions for you.|Thầy nghĩ câu hỏi hay cho em."
+  },
+  {
+   "q": [
+    "do you like mornings",
+    "do you like the morning"
+   ],
+   "a": "Yes! Mornings are a fresh start.|Có! Buổi sáng là khởi đầu mới."
+  },
+  {
+   "q": [
+    "what is half past six"
+   ],
+   "a": "It means six thirty.|Nghĩa là sáu giờ ba mươi."
+  }
+ ],
+ "riddleText": {
+  "ask": {
+   "en": "Listen and guess the word!",
+   "vi": "Nghe rồi đoán từ nhé!"
+  },
+  "chip": "It is \"{a}\".",
+  "hint": "It is \"___\"."
+ },
+ "riddles": [
+  {
+   "a": "clock",
+   "clues": [
+    {
+     "en": "It often has a round face.",
+     "vi": "Nó thường có mặt tròn."
+    },
+    {
+     "en": "It hangs on the wall.",
+     "vi": "Nó treo trên tường."
+    },
+    {
+     "en": "Its hands show the time.",
+     "vi": "Kim của nó chỉ giờ."
+    }
+   ]
+  },
+  {
+   "a": "alarm",
+   "clues": [
+    {
+     "en": "It can sit by your bed.",
+     "vi": "Nó có thể đặt cạnh giường."
+    },
+    {
+     "en": "It can make a loud ring.",
+     "vi": "Nó có thể reo rất to."
+    },
+    {
+     "en": "It rings to wake you up.",
+     "vi": "Nó reo để gọi em dậy."
+    }
+   ]
+  },
+  {
+   "a": "watch",
+   "clues": [
+    {
+     "en": "It is small and has numbers.",
+     "vi": "Nó nhỏ và có số."
+    },
+    {
+     "en": "It shows the time.",
+     "vi": "Nó chỉ giờ."
+    },
+    {
+     "en": "You wear it on your wrist.",
+     "vi": "Em đeo nó ở cổ tay."
+    }
+   ]
+  },
+  {
+   "a": "sunrise",
+   "clues": [
+    {
+     "en": "It happens very early.",
+     "vi": "Nó diễn ra rất sớm."
+    },
+    {
+     "en": "The sky turns pink and orange.",
+     "vi": "Trời chuyển hồng và cam."
+    },
+    {
+     "en": "The sun comes up then.",
+     "vi": "Lúc đó mặt trời mọc."
+    }
+   ]
+  },
+  {
+   "a": "midnight",
+   "clues": [
+    {
+     "en": "It is very dark then.",
+     "vi": "Lúc đó trời rất tối."
+    },
+    {
+     "en": "Most children are asleep.",
+     "vi": "Trẻ em hầu hết đang ngủ."
+    },
+    {
+     "en": "It is twelve at night.",
+     "vi": "Đó là mười hai giờ đêm."
+    }
+   ]
+  },
+  {
+   "a": "yawn",
+   "clues": [
+    {
+     "en": "You do this with your mouth.",
+     "vi": "Em làm việc này bằng miệng."
+    },
+    {
+     "en": "You open it very wide.",
+     "vi": "Em há miệng thật to."
+    },
+    {
+     "en": "You do it when you are tired.",
+     "vi": "Em làm vậy khi buồn ngủ."
+    }
+   ]
+  },
+  {
+   "a": "breakfast",
+   "clues": [
+    {
+     "en": "You do this in the morning.",
+     "vi": "Việc này làm buổi sáng."
+    },
+    {
+     "en": "You sit down and eat.",
+     "vi": "Em ngồi xuống và ăn."
+    },
+    {
+     "en": "It is the first meal.",
+     "vi": "Đó là bữa ăn đầu tiên."
+    }
+   ]
+  },
+  {
+   "a": "brush",
+   "clues": [
+    {
+     "en": "You do this with water.",
+     "vi": "Việc này cần có nước."
+    },
+    {
+     "en": "You use a small brush.",
+     "vi": "Em dùng một bàn chải nhỏ."
+    },
+    {
+     "en": "It keeps your mouth clean.",
+     "vi": "Nó giữ miệng em sạch."
+    }
+   ]
+  },
+  {
+   "a": "read",
+   "clues": [
+    {
+     "en": "You can do this quietly.",
+     "vi": "Việc này làm yên lặng được."
+    },
+    {
+     "en": "You turn many pages.",
+     "vi": "Em lật nhiều trang."
+    },
+    {
+     "en": "You enjoy a story with words.",
+     "vi": "Em thưởng thức truyện qua chữ."
+    }
+   ]
+  },
+  {
+   "a": "music",
+   "clues": [
+    {
+     "en": "You use your ears.",
+     "vi": "Em dùng đôi tai."
+    },
+    {
+     "en": "You may sing and dance, too.",
+     "vi": "Em có thể hát và nhảy theo."
+    },
+    {
+     "en": "You hear songs.",
+     "vi": "Em nghe các bài hát."
+    }
+   ]
+  },
+  {
+   "a": "school",
+   "clues": [
+    {
+     "en": "You do this on school days.",
+     "vi": "Việc này làm vào ngày đi học."
+    },
+    {
+     "en": "You carry your bag.",
+     "vi": "Em mang cặp theo."
+    },
+    {
+     "en": "You go to your class.",
+     "vi": "Em đến lớp của mình."
+    }
+   ]
+  },
+  {
+   "a": "football",
+   "clues": [
+    {
+     "en": "You do this with friends.",
+     "vi": "Em làm việc này cùng bạn."
+    },
+    {
+     "en": "You run and kick.",
+     "vi": "Em chạy và đá."
+    },
+    {
+     "en": "You try to score a goal.",
+     "vi": "Em cố ghi bàn thắng."
+    }
+   ]
+  }
+ ],
+ "song": {
+  "mp3": "audio/chant.mp3",
+  "lines": [
+   {
+    "en": "What time is it? It's seven o'clock!",
+    "vi": "Mấy giờ rồi? Bảy giờ rồi!"
+   },
+   {
+    "en": "Get up, get up, tick, tock, tock!",
+    "vi": "Dậy đi, dậy đi, tích, tắc, tắc!"
+   },
+   {
+    "en": "What time is it? It's nine o'clock!",
+    "vi": "Mấy giờ rồi? Chín giờ rồi!"
+   },
+   {
+    "en": "Time for bed, I hear the clock!",
+    "vi": "Đến giờ ngủ rồi, mình nghe tiếng đồng hồ!"
+   }
+  ]
+ },
+ "story": {
+  "title": "The Clock That Stopped",
+  "titleVi": "Chiếc đồng hồ đứng kim",
+  "start": "a",
+  "pages": {
+   "a": {
+    "img": "🏡🕰️",
+    "lines": [
+     {
+      "en": "Tim wakes up at Grandpa's house.",
+      "vi": "Tim thức dậy ở nhà ông."
+     },
+     {
+      "en": "Oh! The old clock has stopped.",
+      "vi": "Ôi! Chiếc đồng hồ cũ đứng rồi."
+     }
+    ],
+    "q": {
+     "en": "Does Tim ask Grandpa or look outside?",
+     "vi": "Tim hỏi ông hay nhìn ra ngoài?"
+    },
+    "opts": [
+     {
+      "en": "Tim asks Grandpa.",
+      "vi": "Tim hỏi ông.",
+      "emoji": "👴",
+      "kw": [
+       "ask",
+       "grandpa"
+      ],
+      "to": "b"
+     },
+     {
+      "en": "Tim looks outside.",
+      "vi": "Tim nhìn ra ngoài.",
+      "emoji": "🌤️",
+      "kw": [
+       "outside"
+      ],
+      "to": "c"
+     }
+    ]
+   },
+   "b": {
+    "img": "👴🔋",
+    "lines": [
+     {
+      "en": "Grandpa says, “It needs a new battery.”",
+      "vi": "Ông nói: “Nó cần pin mới.”"
+     },
+     {
+      "en": "They want to find one.",
+      "vi": "Hai ông cháu đi tìm pin."
+     }
+    ],
+    "q": {
+     "en": "Do they check the drawer or shop?",
+     "vi": "Hai ông cháu tìm ngăn kéo hay cửa hàng?"
+    },
+    "opts": [
+     {
+      "en": "They check the drawer.",
+      "vi": "Hai ông cháu tìm ngăn kéo.",
+      "emoji": "🗄️",
+      "kw": [
+       "drawer"
+      ],
+      "to": "d"
+     },
+     {
+      "en": "They go to the shop.",
+      "vi": "Hai ông cháu ra cửa hàng.",
+      "emoji": "🏪",
+      "kw": [
+       "shop"
+      ],
+      "to": "e"
+     }
+    ]
+   },
+   "c": {
+    "img": "🌅🐓",
+    "lines": [
+     {
+      "en": "The sun is coming up.",
+      "vi": "Mặt trời đang lên."
+     },
+     {
+      "en": "A rooster sings on the wall.",
+      "vi": "Một chú gà trống gáy trên tường."
+     }
+    ],
+    "q": {
+     "en": "Does Tim have breakfast or feed hens?",
+     "vi": "Tim ăn sáng hay cho gà ăn?"
+    },
+    "opts": [
+     {
+      "en": "Tim has breakfast.",
+      "vi": "Tim ăn sáng.",
+      "emoji": "🍳",
+      "kw": [
+       "breakfast"
+      ],
+      "to": "f"
+     },
+     {
+      "en": "Tim feeds the hens.",
+      "vi": "Tim cho gà ăn.",
+      "emoji": "🐔",
+      "kw": [
+       "hens",
+       "feeds"
+      ],
+      "to": "g"
+     }
+    ]
+   },
+   "d": {
+    "img": "🗄️🔋",
+    "lines": [
+     {
+      "en": "There is one battery in the drawer.",
+      "vi": "Trong ngăn kéo có một cục pin."
+     },
+     {
+      "en": "Grandpa puts it in. What time is it?",
+      "vi": "Ông lắp pin vào. Giờ là mấy giờ nhỉ?"
+     }
+    ],
+    "q": {
+     "en": "Do they use the radio or phone?",
+     "vi": "Hai ông cháu nghe đài hay xem điện thoại?"
+    },
+    "opts": [
+     {
+      "en": "They use the radio.",
+      "vi": "Hai ông cháu nghe đài.",
+      "emoji": "📻",
+      "kw": [
+       "radio"
+      ],
+      "to": "h"
+     },
+     {
+      "en": "They use the phone.",
+      "vi": "Hai ông cháu xem điện thoại.",
+      "emoji": "📱",
+      "kw": [
+       "phone"
+      ],
+      "to": "i"
+     }
+    ]
+   },
+   "e": {
+    "img": "🏪👩",
+    "lines": [
+     {
+      "en": "They walk to the little shop.",
+      "vi": "Hai ông cháu đi bộ đến tiệm nhỏ."
+     },
+     {
+      "en": "Ms. Rosa sells batteries there.",
+      "vi": "Cô Rosa bán pin ở đó."
+     }
+    ],
+    "q": {
+     "en": "Does Grandpa buy one or two?",
+     "vi": "Ông mua một cục hay hai cục?"
+    },
+    "opts": [
+     {
+      "en": "Grandpa buys one.",
+      "vi": "Ông mua một cục.",
+      "emoji": "1️⃣",
+      "kw": [
+       "one"
+      ],
+      "to": "j"
+     },
+     {
+      "en": "Grandpa buys two.",
+      "vi": "Ông mua hai cục.",
+      "emoji": "2️⃣",
+      "kw": [
+       "two"
+      ],
+      "to": "k"
+     }
+    ]
+   },
+   "f": {
+    "img": "🍳🚌",
+    "lines": [
+     {
+      "en": "Tim eats rice and eggs.",
+      "vi": "Tim ăn cơm với trứng."
+     },
+     {
+      "en": "Then the school bus comes.",
+      "vi": "Rồi xe buýt của trường đến."
+     }
+    ],
+    "end": {
+     "en": "Tim is right on time! The end.",
+     "vi": "Tim đến vừa kịp giờ! Hết."
+    }
+   },
+   "g": {
+    "img": "🐔🌽",
+    "lines": [
+     {
+      "en": "Tim gives corn to the hens.",
+      "vi": "Tim rải ngô cho gà."
+     },
+     {
+      "en": "Grandpa says, “You are a good helper.”",
+      "vi": "Ông nói: “Cháu giúp việc giỏi quá.”"
+     }
+    ],
+    "end": {
+     "en": "The hens are his morning clock! The end.",
+     "vi": "Đàn gà là đồng hồ buổi sáng! Hết."
+    }
+   },
+   "h": {
+    "img": "📻🕖",
+    "lines": [
+     {
+      "en": "The radio says, “It is seven o'clock.”",
+      "vi": "Đài báo: “Bảy giờ rồi.”"
+     },
+     {
+      "en": "Tim turns the hands to seven.",
+      "vi": "Tim vặn kim đến số bảy."
+     }
+    ],
+    "end": {
+     "en": "Tick, tock! The clock works. The end.",
+     "vi": "Tích tắc! Đồng hồ chạy rồi. Hết."
+    }
+   },
+   "i": {
+    "img": "📱🕖",
+    "lines": [
+     {
+      "en": "Grandpa's phone shows seven o'clock.",
+      "vi": "Điện thoại của ông chỉ bảy giờ."
+     },
+     {
+      "en": "Tim turns the hands to seven.",
+      "vi": "Tim vặn kim đến số bảy."
+     }
+    ],
+    "end": {
+     "en": "The old clock is happy again. The end.",
+     "vi": "Chiếc đồng hồ cũ vui trở lại. Hết."
+    }
+   },
+   "j": {
+    "img": "🔋🕰️",
+    "lines": [
+     {
+      "en": "Grandpa buys one new battery.",
+      "vi": "Ông mua một cục pin mới."
+     },
+     {
+      "en": "They walk home and put it in.",
+      "vi": "Hai ông cháu về nhà và lắp pin."
+     }
+    ],
+    "end": {
+     "en": "Tick, tock! The clock is back. The end.",
+     "vi": "Tích tắc! Đồng hồ chạy lại rồi. Hết."
+    }
+   },
+   "k": {
+    "img": "🔋🔋",
+    "lines": [
+     {
+      "en": "Grandpa buys two new batteries.",
+      "vi": "Ông mua hai cục pin mới."
+     },
+     {
+      "en": "At home, one goes in the clock.",
+      "vi": "Về nhà, một cục được lắp vào đồng hồ."
+     }
+    ],
+    "end": {
+     "en": "One is for next time. The end.",
+     "vi": "Cục còn lại để dành lần sau. Hết."
+    }
+   }
+  }
+ },
+ "noFix": [
+  "once"
+ ],
+ "fix": [
+  {
+   "key": "at-time",
+   "re": "\\bi (get up|have breakfast|go to school|have lunch|go home|have dinner|go to bed) (one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\\b",
+   "to": "i $1 at $2",
+   "tip": "Nói giờ cần có \"at\": I get up at six."
+  },
+  {
+   "key": "to-school",
+   "re": "\\bi go school\\b",
+   "to": "i go to school",
+   "tip": "Đi học là \"go to school\"."
+  },
+  {
+   "key": "to-bed",
+   "re": "\\bi (?:go bed|go to sleep bed)\\b",
+   "to": "i go to bed",
+   "tip": "Đi ngủ là \"go to bed\"."
+  }
+ ]
+}

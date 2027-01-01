@@ -1,0 +1,139 @@
+{
+  "id": "m-g4-fraction-times-divide",
+  "strand": "C",
+  "level": "g4",
+  "title": "Multiplying and dividing fractions",
+  "titleVi": "Nhân, chia phân số",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "fraction-falls",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g4-fraction-times-divide",
+  "bytes": 387543,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 682,
+      "sha": "19973db953ac772a"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 57932,
+      "sha": "ab8b9515cfef8478"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 12236,
+      "sha": "5f82d2074591a0e7"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 20396,
+      "sha": "f563b0c2b7925473"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 13388,
+      "sha": "8c95637de48b14b7"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 22028,
+      "sha": "bbc071a223a1864a"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 12908,
+      "sha": "956c70f89a31416d"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 12332,
+      "sha": "f4024360fe815033"
+    },
+    {
+      "path": "audio/q-ch-3.mp3",
+      "bytes": 12812,
+      "sha": "2a5e761988a0e47e"
+    },
+    {
+      "path": "audio/q-ch-4.mp3",
+      "bytes": 15308,
+      "sha": "408bc5d4e63881b2"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 11084,
+      "sha": "51bd50396e7a8a55"
+    },
+    {
+      "path": "audio/q-fi-2.mp3",
+      "bytes": 13292,
+      "sha": "7fe9c55ffba06fad"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 25772,
+      "sha": "801d6a6e340ac9da"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 32588,
+      "sha": "fe1b92a70cb85485"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 12524,
+      "sha": "c054d90db90b845d"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 14060,
+      "sha": "dde54be3701d8d25"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 13868,
+      "sha": "9b23a10d72d8f0d4"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 19724,
+      "sha": "d30088feaf6dc927"
+    },
+    {
+      "path": "audio/w-denominator.mp3",
+      "bytes": 12044,
+      "sha": "9615bed1a03ac3cd"
+    },
+    {
+      "path": "audio/w-divide.mp3",
+      "bytes": 10172,
+      "sha": "1e63830ebeded5e6"
+    },
+    {
+      "path": "audio/w-multiply.mp3",
+      "bytes": 11612,
+      "sha": "fa5ace7c43c015c1"
+    },
+    {
+      "path": "audio/w-numerator.mp3",
+      "bytes": 11612,
+      "sha": "72d954aca7d41204"
+    },
+    {
+      "path": "audio/w-reciprocal.mp3",
+      "bytes": 11612,
+      "sha": "c3a14a37b581d13d"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 7557,
+      "sha": "e9cfd1a9c1a79d6a"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

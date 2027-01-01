@@ -1,0 +1,430 @@
+{
+ "id": "k-numbers-3",
+ "strand": "A",
+ "level": "k",
+ "title": "Shapes",
+ "titleVi": "Hình khối",
+ "emoji": "🔺",
+ "parentTip": "Bố mẹ chơi cùng con: tìm hình trong nhà \"Circle! The clock is a circle.\". Vẽ hình tròn, hình vuông, hình tam giác cùng con.",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-circle",
+     "type": "flashcard",
+     "word": "circle",
+     "vi": "hình tròn",
+     "img": "⭕",
+     "audio": "audio/w-circle.mp3"
+    },
+    {
+     "id": "fl-square",
+     "type": "flashcard",
+     "word": "square",
+     "vi": "hình vuông",
+     "img": "🟦",
+     "audio": "audio/w-square.mp3"
+    },
+    {
+     "id": "fl-triangle",
+     "type": "flashcard",
+     "word": "triangle",
+     "vi": "hình tam giác",
+     "img": "🔺",
+     "audio": "audio/w-triangle.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-square.mp3",
+     "choices": [
+      {
+       "img": "🟦"
+      },
+      {
+       "img": "⭕"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-star",
+     "type": "flashcard",
+     "word": "star",
+     "vi": "ngôi sao",
+     "img": "img/e-2b50.webp",
+     "audio": "audio/w-star.mp3"
+    },
+    {
+     "id": "fl-heart",
+     "type": "flashcard",
+     "word": "heart",
+     "vi": "trái tim",
+     "img": "❤️",
+     "audio": "audio/w-heart.mp3"
+    },
+    {
+     "id": "fl-diamond",
+     "type": "flashcard",
+     "word": "diamond",
+     "vi": "hình thoi",
+     "img": "🔷",
+     "audio": "audio/w-diamond.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-diamond.mp3",
+     "choices": [
+      {
+       "img": "🔷"
+      },
+      {
+       "img": "❤️"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-arrow",
+     "type": "flashcard",
+     "word": "arrow",
+     "vi": "mũi tên",
+     "img": "⬆️",
+     "audio": "audio/w-arrow.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A circle!",
+     "audio": "audio/s1.mp3",
+     "img": "⭕"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A square!",
+     "audio": "audio/s2.mp3",
+     "img": "🟦"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A triangle!",
+     "audio": "audio/s3.mp3",
+     "img": "🔺"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A red heart.",
+     "audio": "audio/s4.mp3",
+     "img": "❤️"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Twinkle, little star!",
+     "audio": "audio/s5.mp3",
+     "img": "img/e-2b50.webp"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "⭕",
+     "text": "Draw a circle in the air!",
+     "audio": "audio/t1.mp3",
+     "move": "spin"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🔺",
+     "text": "Make a triangle with your hands!",
+     "audio": "audio/t2.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-3",
+     "emoji": "⭐",
+     "text": "Be a star! Arms and legs out!",
+     "audio": "audio/t3.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-4",
+     "emoji": "❤️",
+     "text": "Blow a kiss! Send a heart!",
+     "audio": "audio/t4.mp3",
+     "move": "fly"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-2b50.webp"
+       },
+       "right": "star",
+       "audio": "audio/w-star.mp3"
+      },
+      {
+       "left": {
+        "img": "❤️"
+       },
+       "right": "heart",
+       "audio": "audio/w-heart.mp3"
+      },
+      {
+       "left": {
+        "img": "🔷"
+       },
+       "right": "diamond",
+       "audio": "audio/w-diamond.mp3"
+      }
+     ]
+    },
+    {
+     "id": "pl-2",
+     "type": "find",
+     "scene": "room",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "circle",
+       "img": "⭕",
+       "audio": "audio/w-circle.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the circle!",
+        "audio": "audio/w-circle.mp3"
+       }
+      },
+      {
+       "word": "square",
+       "img": "🟦",
+       "audio": "audio/w-square.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the square!",
+        "audio": "audio/w-square.mp3"
+       }
+      },
+      {
+       "word": "triangle",
+       "img": "🔺",
+       "audio": "audio/w-triangle.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the triangle!",
+        "audio": "audio/w-triangle.mp3"
+       }
+      },
+      {
+       "word": "star",
+       "img": "img/e-2b50.webp",
+       "audio": "audio/w-star.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the star!",
+        "audio": "audio/w-star.mp3"
+       }
+      },
+      {
+       "word": "heart",
+       "img": "❤️",
+       "audio": "audio/w-heart.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the heart!",
+        "audio": "audio/w-heart.mp3"
+       }
+      },
+      {
+       "word": "diamond",
+       "img": "🔷",
+       "audio": "audio/w-diamond.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the diamond!",
+        "audio": "audio/w-diamond.mp3"
+       }
+      },
+      {
+       "word": "arrow",
+       "img": "⬆️",
+       "audio": "audio/w-arrow.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the arrow!",
+        "audio": "audio/w-arrow.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "sort",
+     "prompt": "Round or not round?",
+     "promptVi": "Tròn hay không tròn?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "⭕ round",
+      "🔺 not round"
+     ],
+     "items": [
+      {
+       "img": "img/e-1f34a.webp",
+       "bin": 0
+      },
+      {
+       "img": "🟦",
+       "bin": 1
+      },
+      {
+       "img": "img/e-26bd.webp",
+       "bin": 0
+      },
+      {
+       "img": "🔷",
+       "bin": 1
+      }
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "choice",
+     "prompt": "Where is the triangle?",
+     "promptVi": "Hình tam giác đâu?",
+     "audio": "audio/q-where.mp3",
+     "choices": [
+      {
+       "img": "🔷"
+      },
+      {
+       "img": "🔺"
+      },
+      {
+       "img": "🟦"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "pl-5",
+     "type": "count",
+     "prompt": "How many triangles?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "🔺",
+     "n": 4,
+     "choices": [
+      3,
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "It's a circle.",
+     "promptVi": "Đó là hình tròn.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "❤️"
+      },
+      {
+       "img": "⭕"
+      },
+      {
+       "img": "⬆️"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "A big heart.",
+     "promptVi": "Một trái tim to.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "❤️"
+      },
+      {
+       "img": "🔺"
+      },
+      {
+       "img": "🟦"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I see a star.",
+     "promptVi": "Con thấy một ngôi sao.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I",
+      "see",
+      "a star ⭐"
+     ]
+    }
+   ]
+  }
+ ]
+}

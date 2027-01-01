@@ -1,0 +1,129 @@
+{
+  "id": "m-g2-odd-even",
+  "strand": "C",
+  "level": "g2",
+  "title": "Odd and even",
+  "titleVi": "Số chẵn, số lẻ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "clock-tower-town",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g2-odd-even",
+  "bytes": 318306,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 573,
+      "sha": "13cfc536ea1d94bd"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 59661,
+      "sha": "c0f93d84afcff0df"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 10701,
+      "sha": "2d2197eb4940abd3"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 21741,
+      "sha": "afabd6fe28f7a5ce"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 11036,
+      "sha": "d05b1733fcab80dc"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 21069,
+      "sha": "42665fdd4d412576"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 11181,
+      "sha": "79acfb307fdbdd3f"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 12621,
+      "sha": "f3eaa78c2b2f37b4"
+    },
+    {
+      "path": "audio/q-ch-3.mp3",
+      "bytes": 12909,
+      "sha": "f43755e3ffd2c186"
+    },
+    {
+      "path": "audio/q-ch-4.mp3",
+      "bytes": 12237,
+      "sha": "d43b7538150b4803"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 9308,
+      "sha": "3e54f0e716693e0c"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 12909,
+      "sha": "ed693d6a945767c3"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 13869,
+      "sha": "463602178964c615"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 14733,
+      "sha": "6a89c2e4db5605d1"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 28941,
+      "sha": "40fbec07b81e3fea"
+    },
+    {
+      "path": "audio/w-even.mp3",
+      "bytes": 10172,
+      "sha": "ddc1a2dd17c988db"
+    },
+    {
+      "path": "audio/w-every-other.mp3",
+      "bytes": 10460,
+      "sha": "3b22f269e2367237"
+    },
+    {
+      "path": "audio/w-number.mp3",
+      "bytes": 9452,
+      "sha": "8fa21fe4fde8195c"
+    },
+    {
+      "path": "audio/w-odd.mp3",
+      "bytes": 8876,
+      "sha": "2d3d76ca9f4e3381"
+    },
+    {
+      "path": "audio/w-pair.mp3",
+      "bytes": 9596,
+      "sha": "37537b80fac1e2e5"
+    },
+    {
+      "path": "img/e-1f9e6.webp",
+      "bytes": 10114,
+      "sha": "c5308132a7ed5f9b"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6147,
+      "sha": "5d74d60bf03380b1"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

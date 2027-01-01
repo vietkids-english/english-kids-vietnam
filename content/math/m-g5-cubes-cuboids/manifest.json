@@ -1,0 +1,144 @@
+{
+  "id": "m-g5-cubes-cuboids",
+  "strand": "C",
+  "level": "g5",
+  "title": "Cubes and cuboids",
+  "titleVi": "Hình lập phương, hộp chữ nhật",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "decimal-space-station",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g5-cubes-cuboids",
+  "bytes": 366164,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 608,
+      "sha": "7d88fae6f1e65a1e"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 61581,
+      "sha": "f88e20bf7385f875"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 12813,
+      "sha": "f8ec3c72f4203141"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 15213,
+      "sha": "e80f57f259a8dc2c"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 12188,
+      "sha": "f529d5806da6c286"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 17421,
+      "sha": "f6d8d965a4b6cccd"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 10893,
+      "sha": "035a34ce6168ba23"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 14157,
+      "sha": "de5cfa93ff64c398"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 13965,
+      "sha": "d7a49b1fcec31f06"
+    },
+    {
+      "path": "audio/q-nu-3.mp3",
+      "bytes": 14445,
+      "sha": "3f28f802b3e4151d"
+    },
+    {
+      "path": "audio/q-nu-4.mp3",
+      "bytes": 32301,
+      "sha": "e53b40fb34fca3b2"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 21933,
+      "sha": "8272d220f14e04d5"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 12621,
+      "sha": "85053cd727dadfb7"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 12621,
+      "sha": "efecad4525d5439a"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 24429,
+      "sha": "e65fef7af684d2de"
+    },
+    {
+      "path": "audio/w-cube.mp3",
+      "bytes": 9020,
+      "sha": "ee7c918fd6bfc416"
+    },
+    {
+      "path": "audio/w-cuboid.mp3",
+      "bytes": 10316,
+      "sha": "5f131bb2bcbe7d93"
+    },
+    {
+      "path": "audio/w-edge.mp3",
+      "bytes": 9164,
+      "sha": "e15b218c8f2b4737"
+    },
+    {
+      "path": "audio/w-face.mp3",
+      "bytes": 9740,
+      "sha": "09cd95a7a620803a"
+    },
+    {
+      "path": "audio/w-surface-area.mp3",
+      "bytes": 13196,
+      "sha": "baaa27261d900ca0"
+    },
+    {
+      "path": "audio/w-vertex.mp3",
+      "bytes": 11612,
+      "sha": "8f469f25c32d3b8e"
+    },
+    {
+      "path": "img/e-1f4cf.webp",
+      "bytes": 5308,
+      "sha": "8168dcf04e654e36"
+    },
+    {
+      "path": "img/e-1f4e6.webp",
+      "bytes": 6346,
+      "sha": "7dcd1aa05f7f000e"
+    },
+    {
+      "path": "img/e-1f9ca.webp",
+      "bytes": 8000,
+      "sha": "04bda7e68a7ae13f"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6273,
+      "sha": "d72f62259a6515d9"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

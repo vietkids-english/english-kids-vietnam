@@ -1,0 +1,1720 @@
+{
+ "id": "g4-u6",
+ "lesson": "g4-u6-school-facilities",
+ "title": "Our school facilities",
+ "titleVi": "Cơ sở vật chất của trường",
+ "topic": "our school",
+ "topicVi": "trường học của em",
+ "unitActs": [
+  "classroom",
+  "computerroom",
+  "artroom",
+  "musicroom",
+  "library",
+  "gym",
+  "canteen",
+  "garden",
+  "playground",
+  "footballfield",
+  "gate",
+  "toilet",
+  "pool",
+  "computer",
+  "piano",
+  "paintbrush",
+  "bell",
+  "flagpole",
+  "fountain",
+  "microphone",
+  "projector",
+  "chair",
+  "tree",
+  "book",
+  "village",
+  "town",
+  "city",
+  "mountains"
+ ],
+ "acts": [
+  {
+   "id": "classroom",
+   "say": "a classroom",
+   "vi": "phòng học",
+   "emoji": "🏫",
+   "cat": "place",
+   "kw": [
+    "classroom*"
+   ],
+   "c": "We learn lessons in a classroom.",
+   "cVi": "Chúng ta học bài trong phòng học.",
+   "q": "Do you like your classroom?",
+   "qVi": "Em có thích phòng học của em không?",
+   "yes": "Great! Help keep it clean.",
+   "yesVi": "Tuyệt! Em cùng giữ lớp sạch nhé.",
+   "no": "That is OK. Pictures make it nicer.",
+   "noVi": "Không sao. Thêm tranh lớp đẹp hơn.",
+   "what": "a room for lessons",
+   "whatVi": "căn phòng để học bài"
+  },
+  {
+   "id": "computerroom",
+   "say": "a computer room",
+   "vi": "phòng máy tính",
+   "emoji": "🖥️",
+   "cat": "place",
+   "kw": [
+    "computer room*"
+   ],
+   "c": "A computer room has many computers.",
+   "cVi": "Phòng máy tính có nhiều máy tính.",
+   "what": "a room with computers",
+   "whatVi": "căn phòng có máy tính"
+  },
+  {
+   "id": "artroom",
+   "say": "an art room",
+   "vi": "phòng mỹ thuật",
+   "emoji": "🎨",
+   "cat": "place",
+   "kw": [
+    "art room*"
+   ],
+   "c": "We draw and paint in art rooms.",
+   "cVi": "Chúng ta vẽ trong phòng mỹ thuật.",
+   "q": "Do you like drawing?",
+   "qVi": "Em có thích vẽ không?",
+   "yes": "Lovely! Draw your school one day.",
+   "yesVi": "Hay quá! Hôm nào em vẽ trường nhé.",
+   "no": "That is OK. Try one color.",
+   "noVi": "Không sao. Em thử một màu thôi.",
+   "what": "a room for drawing and painting",
+   "whatVi": "căn phòng để vẽ"
+  },
+  {
+   "id": "musicroom",
+   "say": "a music room",
+   "vi": "phòng nhạc",
+   "emoji": "🎵",
+   "cat": "place",
+   "kw": [
+    "music room*"
+   ],
+   "c": "We sing songs in a music room.",
+   "cVi": "Chúng ta hát trong phòng nhạc.",
+   "q": "Do you like singing?",
+   "qVi": "Em có thích hát không?",
+   "yes": "Great! Sing a song today.",
+   "yesVi": "Tuyệt! Hôm nay em hát một bài nhé.",
+   "no": "That is OK. Just listen.",
+   "noVi": "Không sao. Em cứ nghe thôi.",
+   "what": "a room for music lessons",
+   "whatVi": "căn phòng học nhạc"
+  },
+  {
+   "id": "library",
+   "say": "a library",
+   "vi": "thư viện",
+   "emoji": "📚",
+   "cat": "place",
+   "kw": [
+    "library",
+    "libraries"
+   ],
+   "c": "A library has many books.",
+   "cVi": "Thư viện có nhiều sách.",
+   "q": "Do you like reading books?",
+   "qVi": "Em có thích đọc sách không?",
+   "yes": "Great! Books tell fun stories.",
+   "yesVi": "Tuyệt! Sách kể nhiều chuyện vui.",
+   "no": "Picture books are fun, too.",
+   "noVi": "Truyện tranh cũng vui lắm.",
+   "what": "a room full of books",
+   "whatVi": "căn phòng nhiều sách"
+  },
+  {
+   "id": "gym",
+   "say": "a gym",
+   "vi": "phòng thể dục",
+   "emoji": "🤸",
+   "cat": "place",
+   "kw": [
+    "gym",
+    "gyms"
+   ],
+   "c": "We do exercise in a gym.",
+   "cVi": "Chúng ta tập thể dục trong phòng tập.",
+   "q": "Do you like sports?",
+   "qVi": "Em có thích thể thao không?",
+   "yes": "Great! Sports make you strong.",
+   "yesVi": "Tuyệt! Thể thao giúp em khỏe.",
+   "no": "That is OK. Walking is good.",
+   "noVi": "Không sao. Đi bộ cũng tốt.",
+   "what": "a big room for sports",
+   "whatVi": "phòng rộng để chơi thể thao"
+  },
+  {
+   "id": "canteen",
+   "say": "a canteen",
+   "vi": "căng-tin",
+   "emoji": "🍱",
+   "cat": "place",
+   "kw": [
+    "canteen*"
+   ],
+   "c": "We can eat in a canteen.",
+   "cVi": "Chúng ta có thể ăn ở căng-tin.",
+   "q": "Do you eat rice for lunch?",
+   "qVi": "Bữa trưa em có ăn cơm không?",
+   "yes": "Yum! Rice gives you energy.",
+   "yesVi": "Ngon! Cơm cho em năng lượng.",
+   "no": "That is OK. Eat good food.",
+   "noVi": "Không sao. Em ăn món tốt nhé.",
+   "what": "a place to eat at school",
+   "whatVi": "chỗ ăn ở trường"
+  },
+  {
+   "id": "garden",
+   "say": "a school garden",
+   "vi": "vườn trường",
+   "emoji": "🌻",
+   "cat": "place",
+   "kw": [
+    "school garden*",
+    "garden",
+    "gardens"
+   ],
+   "c": "Flowers and plants grow in gardens.",
+   "cVi": "Hoa và cây mọc trong vườn.",
+   "q": "Do you like flowers?",
+   "qVi": "Em có thích hoa không?",
+   "yes": "Me too! Look, do not pick.",
+   "yesVi": "Thầy cũng vậy! Ngắm thôi, đừng hái nhé.",
+   "no": "That is OK. Trees are nice.",
+   "noVi": "Không sao. Cây xanh cũng đẹp.",
+   "what": "a school place with plants",
+   "whatVi": "chỗ trồng cây ở trường"
+  },
+  {
+   "id": "playground",
+   "say": "a playground",
+   "vi": "sân chơi",
+   "emoji": "🛝",
+   "cat": "place",
+   "kw": [
+    "playground*",
+    "school yard",
+    "schoolyard"
+   ],
+   "c": "A playground is fun at break.",
+   "cVi": "Giờ ra chơi, sân chơi rất vui.",
+   "q": "Do you play with your friends?",
+   "qVi": "Em có chơi với bạn không?",
+   "yes": "Lovely! Play safely together.",
+   "yesVi": "Thích quá! Các em chơi an toàn nhé.",
+   "no": "You can ask one to play.",
+   "noVi": "Em thử rủ một bạn chơi nhé.",
+   "what": "an outside place to play",
+   "whatVi": "chỗ chơi ngoài trời"
+  },
+  {
+   "id": "footballfield",
+   "say": "a football field",
+   "vi": "sân bóng đá",
+   "emoji": "⚽",
+   "cat": "place",
+   "kw": [
+    "football field*",
+    "soccer field*",
+    "football pitch*"
+   ],
+   "c": "A football field has two goals.",
+   "cVi": "Sân bóng đá có hai khung thành.",
+   "q": "Can you kick a ball?",
+   "qVi": "Em đá bóng được không?",
+   "yes": "Great kick! Have fun.",
+   "yesVi": "Đá hay lắm! Chúc em chơi vui.",
+   "no": "That is OK. You can cheer.",
+   "noVi": "Không sao. Em cổ vũ cũng được.",
+   "what": "a big field for football",
+   "whatVi": "sân rộng để đá bóng"
+  },
+  {
+   "id": "gate",
+   "say": "a school gate",
+   "vi": "cổng trường",
+   "emoji": "🚪",
+   "cat": "place",
+   "kw": [
+    "school gate*",
+    "gate",
+    "gates"
+   ],
+   "c": "We walk through the school gate.",
+   "cVi": "Chúng ta đi qua cổng trường.",
+   "what": "the door to the school",
+   "whatVi": "cửa ra vào trường"
+  },
+  {
+   "id": "toilet",
+   "say": "a toilet",
+   "vi": "nhà vệ sinh",
+   "emoji": "🚽",
+   "cat": "place",
+   "kw": [
+    "toilet*",
+    "restroom*",
+    "bathroom*"
+   ],
+   "c": "Wash your hands after the toilet.",
+   "cVi": "Đi vệ sinh xong nhớ rửa tay.",
+   "what": "a place to use and wash",
+   "whatVi": "chỗ đi vệ sinh"
+  },
+  {
+   "id": "pool",
+   "say": "a swimming pool",
+   "vi": "bể bơi",
+   "emoji": "🏊",
+   "cat": "thing",
+   "kw": [
+    "swimming pool*",
+    "pool",
+    "pools"
+   ],
+   "c": "Swim in pools with an adult.",
+   "cVi": "Bơi ở bể thì cần người lớn.",
+   "what": "a place for swimming",
+   "whatVi": "nơi để bơi"
+  },
+  {
+   "id": "computer",
+   "say": "a computer",
+   "vi": "máy vi tính",
+   "emoji": "💻",
+   "cat": "thing",
+   "kw": [
+    "computer",
+    "computers"
+   ],
+   "c": "A computer can show many things.",
+   "cVi": "Máy tính cho ta xem nhiều thứ.",
+   "q": "Do you like computer lessons?",
+   "qVi": "Em có thích giờ Tin học không?",
+   "yes": "Great! Learn something new there.",
+   "yesVi": "Tuyệt! Em học thêm điều mới nhé.",
+   "no": "That is OK. Books help, too.",
+   "noVi": "Không sao. Sách cũng giúp ích.",
+   "what": "a machine for work and learning",
+   "whatVi": "máy để làm việc và học"
+  },
+  {
+   "id": "piano",
+   "say": "a piano",
+   "vi": "đàn piano",
+   "emoji": "🎹",
+   "cat": "thing",
+   "kw": [
+    "piano*"
+   ],
+   "c": "A piano has black and white keys.",
+   "cVi": "Đàn piano có phím đen và trắng.",
+   "q": "Do you like piano music?",
+   "qVi": "Em có thích tiếng đàn piano không?",
+   "yes": "Me too! It sounds sweet.",
+   "yesVi": "Thầy cũng vậy! Nghe êm tai lắm.",
+   "no": "That is OK. Drums are fun.",
+   "noVi": "Không sao. Trống cũng vui.",
+   "what": "a big music instrument with keys",
+   "whatVi": "nhạc cụ lớn có phím"
+  },
+  {
+   "id": "paintbrush",
+   "say": "a paintbrush",
+   "vi": "cọ vẽ",
+   "emoji": "🖌️",
+   "cat": "thing",
+   "kw": [
+    "paintbrush*",
+    "paint brush*",
+    "brush",
+    "brushes"
+   ],
+   "c": "We paint pictures with a paintbrush.",
+   "cVi": "Chúng ta vẽ tranh bằng cọ.",
+   "q": "Can you draw a flower?",
+   "qVi": "Em vẽ được bông hoa không?",
+   "yes": "Nice! Give it bright colors.",
+   "yesVi": "Hay quá! Em tô màu thật tươi nhé.",
+   "no": "Start with a small circle.",
+   "noVi": "Em bắt đầu bằng vòng tròn nhỏ nhé.",
+   "what": "a tool for painting",
+   "whatVi": "dụng cụ để vẽ màu"
+  },
+  {
+   "id": "bell",
+   "say": "a school bell",
+   "vi": "chuông trường",
+   "emoji": "🔔",
+   "cat": "thing",
+   "kw": [
+    "school bell*",
+    "bell",
+    "bells"
+   ],
+   "c": "A school bell rings very loudly.",
+   "cVi": "Chuông trường reo rất to.",
+   "q": "Can you hear the school bell?",
+   "qVi": "Em nghe được chuông trường không?",
+   "yes": "Good! Time for class then.",
+   "yesVi": "Tốt! Nghe chuông là vào lớp nhé.",
+   "no": "Listen for it next time.",
+   "noVi": "Lần sau em lắng nghe nhé.",
+   "what": "a bell for class time",
+   "whatVi": "chuông báo giờ học"
+  },
+  {
+   "id": "flagpole",
+   "say": "a flagpole",
+   "vi": "cột cờ",
+   "emoji": "🚩",
+   "cat": "thing",
+   "kw": [
+    "flagpole*",
+    "flag pole*"
+   ],
+   "c": "A flagpole is very tall.",
+   "cVi": "Cột cờ rất cao.",
+   "what": "a tall pole for a flag",
+   "whatVi": "cột cao để treo cờ"
+  },
+  {
+   "id": "fountain",
+   "say": "a drinking fountain",
+   "vi": "vòi nước uống",
+   "emoji": "🚰",
+   "cat": "thing",
+   "kw": [
+    "drinking fountain*",
+    "water fountain*",
+    "fountain*"
+   ],
+   "c": "A drinking fountain gives us water.",
+   "cVi": "Vòi nước uống cho ta nước.",
+   "q": "Do you drink water at school?",
+   "qVi": "Ở trường em có uống nước không?",
+   "yes": "Good! Water keeps you well.",
+   "yesVi": "Tốt! Uống nước giúp em khỏe.",
+   "no": "Drink when you are thirsty.",
+   "noVi": "Khát thì em nhớ uống nhé.",
+   "what": "a place to drink water",
+   "whatVi": "chỗ lấy nước uống"
+  },
+  {
+   "id": "microphone",
+   "say": "a microphone",
+   "vi": "cái micro",
+   "emoji": "🎤",
+   "cat": "thing",
+   "kw": [
+    "microphone*",
+    "mic"
+   ],
+   "c": "A microphone makes your voice loud.",
+   "cVi": "Micro làm giọng em to hơn.",
+   "what": "it makes your voice louder",
+   "whatVi": "nó làm giọng nói to hơn"
+  },
+  {
+   "id": "projector",
+   "say": "a projector",
+   "vi": "máy chiếu",
+   "emoji": "📽️",
+   "cat": "thing",
+   "kw": [
+    "projector*"
+   ],
+   "c": "A projector shows big pictures.",
+   "cVi": "Máy chiếu chiếu hình thật to.",
+   "what": "a machine that shows pictures",
+   "whatVi": "máy chiếu hình lên tường"
+  },
+  {
+   "id": "chair",
+   "say": "a chair",
+   "vi": "cái ghế",
+   "emoji": "🪑",
+   "cat": "thing",
+   "kw": [
+    "chair*"
+   ],
+   "c": "We sit on a chair.",
+   "cVi": "Chúng ta ngồi trên ghế.",
+   "what": "a seat for one person",
+   "whatVi": "chỗ ngồi cho một người"
+  },
+  {
+   "id": "tree",
+   "say": "a tree",
+   "vi": "cái cây",
+   "emoji": "🌳",
+   "cat": "thing",
+   "kw": [
+    "tree",
+    "trees"
+   ],
+   "c": "A big tree gives cool shade.",
+   "cVi": "Cây to cho bóng mát.",
+   "what": "a tall plant with leaves",
+   "whatVi": "cây cao có nhiều lá"
+  },
+  {
+   "id": "book",
+   "say": "a book",
+   "vi": "quyển sách",
+   "emoji": "📖",
+   "cat": "thing",
+   "kw": [
+    "book",
+    "books"
+   ],
+   "c": "A book has many pages.",
+   "cVi": "Quyển sách có nhiều trang.",
+   "what": "pages that we read",
+   "whatVi": "những trang giấy để đọc"
+  },
+  {
+   "id": "village",
+   "say": "a village",
+   "vi": "làng quê",
+   "emoji": "🏡",
+   "cat": "area",
+   "kw": [
+    "village*",
+    "countryside"
+   ],
+   "c": "A village is often quiet.",
+   "cVi": "Làng quê thường yên bình.",
+   "what": "a small place in the country",
+   "whatVi": "nơi nhỏ ở nông thôn"
+  },
+  {
+   "id": "town",
+   "say": "a town",
+   "vi": "thị trấn",
+   "emoji": "🏘️",
+   "cat": "area",
+   "kw": [
+    "town",
+    "towns"
+   ],
+   "c": "A town has houses and shops.",
+   "cVi": "Thị trấn có nhà và cửa hàng.",
+   "what": "bigger than a village",
+   "whatVi": "lớn hơn một ngôi làng"
+  },
+  {
+   "id": "city",
+   "say": "a city",
+   "vi": "thành phố",
+   "emoji": "🏙️",
+   "cat": "area",
+   "kw": [
+    "city",
+    "cities"
+   ],
+   "c": "A city has many tall buildings.",
+   "cVi": "Thành phố có nhiều nhà cao tầng.",
+   "what": "a very big, busy place",
+   "whatVi": "nơi rất lớn và đông đúc"
+  },
+  {
+   "id": "mountains",
+   "say": "the mountains",
+   "vi": "vùng núi",
+   "emoji": "⛰️",
+   "cat": "area",
+   "kw": [
+    "mountain*"
+   ],
+   "c": "The air in the mountains is cool.",
+   "cVi": "Không khí vùng núi mát mẻ.",
+   "what": "very high land",
+   "whatVi": "vùng đất rất cao"
+  }
+ ],
+ "cats": {},
+ "beats": [
+  {
+   "id": "what",
+   "q": [
+    {
+     "en": "What is there at your school?",
+     "vi": "Ở trường em có gì?"
+    },
+    {
+     "en": "Tell me one place at school.",
+     "vi": "Kể thầy nghe một nơi ở trường."
+    }
+   ],
+   "hint": "There is ___.",
+   "cat": "place",
+   "say": "There is {a}.",
+   "you": {
+    "en": "Your school has {a}.",
+    "vi": "trường em có {a}."
+   },
+   "open": [
+    "there is",
+    "at my school there is",
+    "we have",
+    "my school has"
+   ],
+   "any": {
+    "en": "Thank you for telling me!",
+    "vi": "Cảm ơn em đã kể cho thầy!"
+   }
+  },
+  {
+   "id": "garden",
+   "q": [
+    {
+     "en": "Is there a garden at school?",
+     "vi": "Trường em có vườn không?"
+    },
+    {
+     "en": "Think of your school. Is there a garden?",
+     "vi": "Nghĩ về trường em. Có vườn không?"
+    }
+   ],
+   "hint": "Yes, there is. / No, there isn't.",
+   "opts": [
+    {
+     "en": "Yes, there is.",
+     "vi": "Có ạ.",
+     "emoji": "🌻",
+     "kw": [
+      "yes"
+     ],
+     "r": {
+      "en": "A garden! How nice.",
+      "vi": "Có vườn à! Thích quá."
+     },
+     "next": "see"
+    },
+    {
+     "en": "No, there isn't.",
+     "vi": "Không ạ.",
+     "emoji": "🪴",
+     "kw": [
+      "no",
+      "not"
+     ],
+     "r": {
+      "en": "That is OK. Pots can grow plants.",
+      "vi": "Không sao. Chậu cũng trồng cây được."
+     }
+    }
+   ],
+   "open": [
+    "there is",
+    "we have",
+    "my school has"
+   ],
+   "any": {
+    "en": "Thank you for telling me.",
+    "vi": "Cảm ơn em đã kể cho thầy."
+   }
+  },
+  {
+   "id": "see",
+   "q": [
+    {
+     "en": "What can you see in it?",
+     "vi": "Em thấy gì trong vườn?"
+    }
+   ],
+   "sub": true,
+   "hint": "I can see ___.",
+   "opts": [
+    {
+     "en": "I can see flowers.",
+     "vi": "Em thấy hoa.",
+     "emoji": "🌸",
+     "kw": [
+      "flower*"
+     ],
+     "r": {
+      "en": "Flowers make the school pretty.",
+      "vi": "Hoa làm ngôi trường xinh đẹp."
+     }
+    },
+    {
+     "en": "I can see trees.",
+     "vi": "Em thấy cây.",
+     "emoji": "🌳",
+     "kw": [
+      "tree",
+      "trees"
+     ],
+     "r": {
+      "en": "Trees give us cool shade.",
+      "vi": "Cây cho ta bóng mát."
+     }
+    },
+    {
+     "en": "I can see vegetables.",
+     "vi": "Em thấy rau.",
+     "emoji": "🥬",
+     "kw": [
+      "vegetable*"
+     ],
+     "r": {
+      "en": "Fresh vegetables are good to eat.",
+      "vi": "Rau tươi ăn rất tốt."
+     }
+    }
+   ],
+   "open": [
+    "i can see",
+    "i see",
+    "there are"
+   ],
+   "any": {
+    "en": "Thank you. Take care of plants.",
+    "vi": "Cảm ơn em. Nhớ chăm sóc cây nhé."
+   }
+  },
+  {
+   "id": "where",
+   "q": [
+    {
+     "en": "Where is your school?",
+     "vi": "Trường em ở đâu?"
+    },
+    {
+     "en": "Is it in a village or city?",
+     "vi": "Trường ở làng hay thành phố?"
+    }
+   ],
+   "hint": "It's in ___.",
+   "opts": [
+    {
+     "en": "It's in a village.",
+     "vi": "Trường ở một làng quê.",
+     "emoji": "🏡",
+     "kw": [
+      "village*",
+      "countryside"
+     ],
+     "r": {
+      "en": "A village school. How lovely!",
+      "vi": "Trường làng. Dễ thương quá!"
+     }
+    },
+    {
+     "en": "It's in a town.",
+     "vi": "Trường ở thị trấn.",
+     "emoji": "🏘️",
+     "kw": [
+      "town"
+     ],
+     "r": {
+      "en": "A school in a town. Good.",
+      "vi": "Trường ở thị trấn. Hay đấy."
+     }
+    },
+    {
+     "en": "It's in a city.",
+     "vi": "Trường ở thành phố.",
+     "emoji": "🏙️",
+     "kw": [
+      "city"
+     ],
+     "r": {
+      "en": "A city school. I see.",
+      "vi": "Trường thành phố. Thầy hiểu rồi."
+     }
+    },
+    {
+     "en": "It's in the mountains.",
+     "vi": "Trường ở vùng núi.",
+     "emoji": "⛰️",
+     "kw": [
+      "mountain*"
+     ],
+     "r": {
+      "en": "A school in the mountains. Nice!",
+      "vi": "Trường vùng núi. Hay quá!"
+     }
+    }
+   ],
+   "open": [
+    "it is in",
+    "my school is in",
+    "in"
+   ],
+   "any": {
+    "en": "Thank you. Every school is special.",
+    "vi": "Cảm ơn em. Trường nào cũng đặc biệt."
+   }
+  },
+  {
+   "id": "rooms",
+   "q": [
+    {
+     "en": "How many classrooms are there?",
+     "vi": "Có bao nhiêu phòng học?"
+    },
+    {
+     "en": "Count the classrooms. How many?",
+     "vi": "Đếm phòng học nhé. Bao nhiêu phòng?"
+    }
+   ],
+   "hint": "There are ___ classrooms.",
+   "opts": [
+    {
+     "en": "There are a few classrooms.",
+     "vi": "Có vài phòng học.",
+     "emoji": "🖐️",
+     "kw": [
+      "few",
+      "one",
+      "two",
+      "three",
+      "four",
+      "five"
+     ],
+     "r": {
+      "en": "A small school can be cozy.",
+      "vi": "Trường nhỏ cũng rất ấm cúng."
+     }
+    },
+    {
+     "en": "There are ten classrooms.",
+     "vi": "Có mười phòng học.",
+     "emoji": "🔟",
+     "kw": [
+      "ten",
+      "six",
+      "seven",
+      "eight",
+      "nine"
+     ],
+     "r": {
+      "en": "Good counting! That is nice.",
+      "vi": "Em đếm giỏi! Hay đấy."
+     }
+    },
+    {
+     "en": "There are many classrooms.",
+     "vi": "Có nhiều phòng học.",
+     "emoji": "🏫",
+     "kw": [
+      "many",
+      "lot",
+      "lots",
+      "eleven",
+      "twelve",
+      "thirteen",
+      "fourteen",
+      "fifteen",
+      "sixteen",
+      "seventeen",
+      "eighteen",
+      "nineteen",
+      "twenty",
+      "thirty",
+      "forty",
+      "fifty",
+      "hundred",
+      "one hundred"
+     ],
+     "r": {
+      "en": "So many rooms for learning!",
+      "vi": "Nhiều phòng để học quá!"
+     }
+    }
+   ],
+   "open": [
+    "there are",
+    "there is",
+    "we have"
+   ],
+   "any": {
+    "en": "Thank you for counting.",
+    "vi": "Cảm ơn em đã đếm."
+   }
+  },
+  {
+   "id": "play",
+   "q": [
+    {
+     "en": "Where do you like to play?",
+     "vi": "Em thích chơi ở đâu?"
+    },
+    {
+     "en": "At break, where do you play?",
+     "vi": "Giờ ra chơi, em chơi ở đâu?"
+    }
+   ],
+   "hint": "I play ___.",
+   "opts": [
+    {
+     "en": "I play on the playground.",
+     "vi": "Em chơi ở sân chơi.",
+     "emoji": "🛝",
+     "kw": [
+      "playground*",
+      "yard",
+      "schoolyard",
+      "outside"
+     ],
+     "r": {
+      "en": "Playing outside is fun.",
+      "vi": "Chơi ngoài trời vui lắm."
+     }
+    },
+    {
+     "en": "I play on the football field.",
+     "vi": "Em chơi ở sân bóng.",
+     "emoji": "⚽",
+     "kw": [
+      "football*",
+      "soccer*"
+     ],
+     "r": {
+      "en": "Run, kick, and have fun!",
+      "vi": "Chạy, đá bóng và vui nhé!"
+     }
+    },
+    {
+     "en": "I play in the gym.",
+     "vi": "Em chơi trong phòng thể dục.",
+     "emoji": "🤸",
+     "kw": [
+      "gym"
+     ],
+     "r": {
+      "en": "A gym is good for games.",
+      "vi": "Phòng tập chơi trò chơi rất hợp."
+     }
+    },
+    {
+     "en": "I play in the classroom.",
+     "vi": "Em chơi trong lớp.",
+     "emoji": "🏫",
+     "kw": [
+      "classroom*"
+     ],
+     "r": {
+      "en": "Play quiet games in class.",
+      "vi": "Trong lớp, em chơi nhẹ nhàng nhé."
+     }
+    }
+   ],
+   "open": [
+    "i play",
+    "i like",
+    "we play",
+    "at"
+   ],
+   "any": {
+    "en": "Thank you. Play safely, please.",
+    "vi": "Cảm ơn em. Em chơi an toàn nhé."
+   }
+  },
+  {
+   "id": "want",
+   "q": [
+    {
+     "en": "What do you want at school?",
+     "vi": "Em muốn trường có gì?"
+    },
+    {
+     "en": "Make a wish. What do you want?",
+     "vi": "Ước đi nào. Em muốn gì?"
+    }
+   ],
+   "hint": "I want ___.",
+   "cat": "thing",
+   "say": "I want {a} at school.",
+   "you": {
+    "en": "You want {a} at school.",
+    "vi": "em muốn trường có {a}."
+   },
+   "open": [
+    "i want",
+    "i would like"
+   ],
+   "any": {
+    "en": "That is a nice wish.",
+    "vi": "Đó là một điều ước đẹp."
+   }
+  },
+  {
+   "id": "clean",
+   "q": [
+    {
+     "en": "How can we keep school clean?",
+     "vi": "Làm sao giữ trường sạch?"
+    },
+    {
+     "en": "What can you do for school?",
+     "vi": "Em làm được gì cho trường?"
+    }
+   ],
+   "hint": "I can ___.",
+   "opts": [
+    {
+     "en": "I put trash in the bin.",
+     "vi": "Em bỏ rác vào thùng.",
+     "emoji": "🗑️",
+     "kw": [
+      "trash",
+      "bin",
+      "rubbish"
+     ],
+     "r": {
+      "en": "Great! The bin is its home.",
+      "vi": "Tuyệt! Rác ở đúng chỗ rồi."
+     }
+    },
+    {
+     "en": "I sweep the floor.",
+     "vi": "Em quét sàn.",
+     "emoji": "🧹",
+     "kw": [
+      "sweep",
+      "broom"
+     ],
+     "r": {
+      "en": "A clean floor looks so nice.",
+      "vi": "Sàn sạch trông thích quá."
+     }
+    },
+    {
+     "en": "I water the plants.",
+     "vi": "Em tưới cây.",
+     "emoji": "💧",
+     "kw": [
+      "water",
+      "plants"
+     ],
+     "r": {
+      "en": "Plants need water to grow.",
+      "vi": "Cây cần nước để lớn."
+     }
+    }
+   ],
+   "open": [
+    "i",
+    "we",
+    "pick",
+    "clean",
+    "do not"
+   ],
+   "any": {
+    "en": "Thank you for helping school.",
+    "vi": "Cảm ơn em đã giúp trường."
+   }
+  },
+  {
+   "id": "tell",
+   "q": [
+    {
+     "en": "Tell me about your school.",
+     "vi": "Kể thầy nghe về trường em."
+    },
+    {
+     "en": "Say two sentences about school.",
+     "vi": "Nói hai câu về trường nhé."
+    }
+   ],
+   "hint": "There is ___. I love my school.",
+   "cat": "place",
+   "say": "There is {a}. I love my school.",
+   "you": {
+    "en": "Your school has {a}.",
+    "vi": "trường em có {a}."
+   },
+   "open": [
+    "there is",
+    "there are",
+    "my school",
+    "i love",
+    "i like"
+   ],
+   "any": {
+    "en": "Thank you! You told me a lot.",
+    "vi": "Cảm ơn em! Em kể được nhiều lắm."
+   }
+  }
+ ],
+ "askme": [
+  "Where is your school?",
+  "What is your favorite place?",
+  "Do you like your school?",
+  "What is a canteen?",
+  "What is a gym?",
+  "What is a flagpole?"
+ ],
+ "faq": [
+  {
+   "q": [
+    "how are you",
+    "how are you today",
+    "are you ok"
+   ],
+   "a": "I am great, thank you! I am happy to talk with you.|Thầy khỏe, cảm ơn em! Thầy vui vì được nói chuyện với em."
+  },
+  {
+   "q": [
+    "what is your name",
+    "who are you"
+   ],
+   "a": "I am Mr. Mia, your English teacher in this app.|Thầy là thầy Mía, thầy dạy tiếng Anh trong app này."
+  },
+  {
+   "q": [
+    "how old are you"
+   ],
+   "a": "I am as old as this app. Ha ha!|Thầy bằng tuổi app này. Ha ha!"
+  },
+  {
+   "q": [
+    "are you a robot",
+    "are you real",
+    "are you a real person",
+    "are you human"
+   ],
+   "a": "I am not a real person. I am a teacher inside this app.|Thầy không phải người thật. Thầy là thầy giáo ở trong app này."
+  },
+  {
+   "q": [
+    "do you like me",
+    "do you love me"
+   ],
+   "a": "I like talking with you. You try hard!|Thầy thích nói chuyện với em. Em rất cố gắng!"
+  },
+  {
+   "q": [
+    "when is your birthday"
+   ],
+   "a": "My birthday is the first day we talk. Today is a good day!|Sinh nhật thầy là ngày đầu tiên mình nói chuyện. Hôm nay cũng là ngày vui!"
+  },
+  {
+   "q": [
+    "can you see me",
+    "do you see me"
+   ],
+   "a": "No, I cannot see you. I only hear your words.|Không, thầy không nhìn thấy em. Thầy chỉ nghe lời em nói."
+  },
+  {
+   "q": [
+    "where are you",
+    "where do you live"
+   ],
+   "a": "I live inside this app. It is a small home!|Thầy sống trong app này. Ngôi nhà nhỏ xíu!"
+  },
+  {
+   "q": [
+    "what do you like",
+    "what do you like doing"
+   ],
+   "a": "I like good questions, like yours!|Thầy thích những câu hỏi hay, như câu của em!"
+  },
+  {
+   "q": [
+    "where is your school"
+   ],
+   "a": "My school is inside this app!|Trường của thầy ở trong app này!"
+  },
+  {
+   "q": [
+    "what is your favorite place",
+    "what is your favorite room"
+   ],
+   "a": "I like the library. Books are fun.|Thầy thích thư viện. Sách vui lắm."
+  },
+  {
+   "q": [
+    "do you like your school",
+    "do you like school"
+   ],
+   "a": "Yes, I do. I like learning.|Có chứ. Thầy thích học hỏi."
+  },
+  {
+   "q": [
+    "what is a canteen",
+    "what is the canteen"
+   ],
+   "a": "It is a place to eat.|Đó là chỗ để ăn ở trường."
+  },
+  {
+   "q": [
+    "what is a gym"
+   ],
+   "a": "It is a big room for sports.|Đó là phòng rộng để chơi thể thao."
+  },
+  {
+   "q": [
+    "what is a flagpole"
+   ],
+   "a": "It is a tall pole for flags.|Đó là cây cột cao để treo cờ."
+  },
+  {
+   "q": [
+    "is there a library at your school"
+   ],
+   "a": "Yes, there is, in this app!|Có chứ, ở trong app này!"
+  }
+ ],
+ "riddleText": {
+  "ask": {
+   "en": "Listen and guess the word!",
+   "vi": "Nghe rồi đoán từ nhé!"
+  },
+  "chip": "It is {a}.",
+  "hint": "It is ___."
+ },
+ "riddles": [
+  {
+   "a": "library",
+   "clues": [
+    {
+     "en": "It is a quiet room.",
+     "vi": "Đó là một căn phòng yên tĩnh."
+    },
+    {
+     "en": "It has many shelves.",
+     "vi": "Ở đó có nhiều kệ."
+    },
+    {
+     "en": "You can borrow books here.",
+     "vi": "Em có thể mượn sách ở đây."
+    }
+   ]
+  },
+  {
+   "a": "canteen",
+   "clues": [
+    {
+     "en": "It is busy at break.",
+     "vi": "Giờ ra chơi ở đó đông vui."
+    },
+    {
+     "en": "It has tables and chairs.",
+     "vi": "Ở đó có bàn và ghế."
+    },
+    {
+     "en": "You buy and eat food here.",
+     "vi": "Em mua và ăn đồ ăn ở đây."
+    }
+   ]
+  },
+  {
+   "a": "gym",
+   "clues": [
+    {
+     "en": "It is a big room.",
+     "vi": "Đó là một phòng rộng."
+    },
+    {
+     "en": "You move a lot here.",
+     "vi": "Em vận động nhiều ở đây."
+    },
+    {
+     "en": "You do sports inside this room.",
+     "vi": "Em chơi thể thao trong phòng này."
+    }
+   ]
+  },
+  {
+   "a": "garden",
+   "clues": [
+    {
+     "en": "It is outside and green.",
+     "vi": "Nó ở ngoài trời và xanh mát."
+    },
+    {
+     "en": "Butterflies like to visit it.",
+     "vi": "Bướm thích ghé đến đây."
+    },
+    {
+     "en": "People grow flowers and vegetables here.",
+     "vi": "Người ta trồng hoa và rau ở đây."
+    }
+   ]
+  },
+  {
+   "a": "musicroom",
+   "clues": [
+    {
+     "en": "It is a room.",
+     "vi": "Đó là một căn phòng."
+    },
+    {
+     "en": "It can be very noisy.",
+     "vi": "Ở đó có thể rất rộn ràng."
+    },
+    {
+     "en": "You learn to sing here.",
+     "vi": "Em học hát ở đây."
+    }
+   ]
+  },
+  {
+   "a": "artroom",
+   "clues": [
+    {
+     "en": "It is a room.",
+     "vi": "Đó là một căn phòng."
+    },
+    {
+     "en": "It has many colors.",
+     "vi": "Ở đó có nhiều màu sắc."
+    },
+    {
+     "en": "You draw and paint here.",
+     "vi": "Em vẽ tranh ở đây."
+    }
+   ]
+  },
+  {
+   "a": "gate",
+   "clues": [
+    {
+     "en": "It is outside.",
+     "vi": "Nó ở ngoài trời."
+    },
+    {
+     "en": "It can open and close.",
+     "vi": "Nó mở ra, đóng vào được."
+    },
+    {
+     "en": "You walk through it into school.",
+     "vi": "Em đi qua nó để vào trường."
+    }
+   ]
+  },
+  {
+   "a": "bell",
+   "clues": [
+    {
+     "en": "It is often made of metal.",
+     "vi": "Nó thường làm bằng kim loại."
+    },
+    {
+     "en": "It is very loud.",
+     "vi": "Nó kêu rất to."
+    },
+    {
+     "en": "It rings when class starts.",
+     "vi": "Nó reo khi vào học."
+    }
+   ]
+  },
+  {
+   "a": "flagpole",
+   "clues": [
+    {
+     "en": "It is tall and thin.",
+     "vi": "Nó cao và gầy."
+    },
+    {
+     "en": "It stands outside.",
+     "vi": "Nó đứng ngoài sân."
+    },
+    {
+     "en": "The flag flies on it.",
+     "vi": "Lá cờ bay trên đó."
+    }
+   ]
+  },
+  {
+   "a": "piano",
+   "clues": [
+    {
+     "en": "It is big and heavy.",
+     "vi": "Nó to và nặng."
+    },
+    {
+     "en": "It has black and white keys.",
+     "vi": "Nó có phím đen và trắng."
+    },
+    {
+     "en": "You play music with your fingers.",
+     "vi": "Em dùng ngón tay chơi nhạc trên đó."
+    }
+   ]
+  },
+  {
+   "a": "paintbrush",
+   "clues": [
+    {
+     "en": "It is small and long.",
+     "vi": "Nó nhỏ và dài."
+    },
+    {
+     "en": "It has soft hair.",
+     "vi": "Nó có lông mềm."
+    },
+    {
+     "en": "You paint with it.",
+     "vi": "Em dùng nó để vẽ màu."
+    }
+   ]
+  },
+  {
+   "a": "microphone",
+   "clues": [
+    {
+     "en": "You can hold it.",
+     "vi": "Em có thể cầm nó."
+    },
+    {
+     "en": "Singers often use it.",
+     "vi": "Ca sĩ hay dùng nó."
+    },
+    {
+     "en": "It makes your voice loud.",
+     "vi": "Nó làm giọng em to lên."
+    }
+   ]
+  }
+ ],
+ "song": {
+  "mp3": "audio/chant.mp3",
+  "lines": [
+   {
+    "en": "Is there a library? Yes, there is!",
+    "vi": "Có thư viện không? Có, có đấy!"
+   },
+   {
+    "en": "Is there a garden? Yes, there is!",
+    "vi": "Có khu vườn không? Có, có đấy!"
+   },
+   {
+    "en": "Is there a gym? No, there isn't!",
+    "vi": "Có phòng thể dục không? Không, không có!"
+   },
+   {
+    "en": "I love my school, it's the best, it is!",
+    "vi": "Mình yêu trường mình, trường tuyệt nhất, đúng thế!"
+   }
+  ]
+ },
+ "story": {
+  "title": "The Silent School Bell",
+  "titleVi": "Tiếng chuông trường im lặng",
+  "start": "a",
+  "pages": {
+   "a": {
+    "img": "🏫🔔",
+    "lines": [
+     {
+      "en": "The school bell does not ring today.",
+      "vi": "Hôm nay chuông trường không reo."
+     },
+     {
+      "en": "Nam and his friend Sara want to help.",
+      "vi": "Nam và bạn Sara muốn giúp một tay."
+     }
+    ],
+    "q": {
+     "en": "Do they go to the bell or library?",
+     "vi": "Hai bạn đến chỗ chuông hay thư viện?"
+    },
+    "opts": [
+     {
+      "en": "They go to the bell.",
+      "vi": "Hai bạn đến chỗ chuông.",
+      "emoji": "🔔",
+      "kw": [
+       "bell*"
+      ],
+      "to": "b"
+     },
+     {
+      "en": "They go to the library.",
+      "vi": "Hai bạn đến thư viện.",
+      "emoji": "📚",
+      "kw": [
+       "library"
+      ],
+      "to": "c"
+     }
+    ]
+   },
+   "b": {
+    "img": "🔔❓",
+    "lines": [
+     {
+      "en": "The bell hangs under a big tree.",
+      "vi": "Chuông treo dưới một cây to."
+     },
+     {
+      "en": "But the bell stick is not there!",
+      "vi": "Nhưng dùi đánh chuông không còn đó!"
+     }
+    ],
+    "q": {
+     "en": "Do they look in the garden or gym?",
+     "vi": "Hai bạn tìm ở vườn hay phòng thể dục?"
+    },
+    "opts": [
+     {
+      "en": "They look in the garden.",
+      "vi": "Hai bạn tìm trong vườn.",
+      "emoji": "🌻",
+      "kw": [
+       "garden*"
+      ],
+      "to": "d"
+     },
+     {
+      "en": "They look in the gym.",
+      "vi": "Hai bạn tìm trong phòng thể dục.",
+      "emoji": "🤸",
+      "kw": [
+       "gym"
+      ],
+      "to": "e"
+     }
+    ]
+   },
+   "c": {
+    "img": "📚👨",
+    "lines": [
+     {
+      "en": "Mr. Ba rings the bell every day.",
+      "vi": "Ngày nào bác Ba cũng đánh chuông."
+     },
+     {
+      "en": "Now he is reading in the library.",
+      "vi": "Lúc này bác đang đọc sách ở thư viện."
+     }
+    ],
+    "q": {
+     "en": "Do they talk to him or draw?",
+     "vi": "Hai bạn nói với bác hay vẽ tranh?"
+    },
+    "opts": [
+     {
+      "en": "They talk to Mr. Ba.",
+      "vi": "Hai bạn nói với bác Ba.",
+      "emoji": "🗣️",
+      "kw": [
+       "talk*",
+       "tell"
+      ],
+      "to": "f"
+     },
+     {
+      "en": "They draw a picture.",
+      "vi": "Hai bạn vẽ một bức tranh.",
+      "emoji": "🖍️",
+      "kw": [
+       "draw*",
+       "picture"
+      ],
+      "to": "g"
+     }
+    ]
+   },
+   "d": {
+    "img": "🌻🥢",
+    "lines": [
+     {
+      "en": "The bell stick holds up a flower!",
+      "vi": "Dùi chuông đang đỡ một cây hoa!"
+     },
+     {
+      "en": "Nam has a ruler. Sara has a pencil.",
+      "vi": "Nam có cái thước. Sara có cái bút chì."
+     }
+    ],
+    "q": {
+     "en": "Do they use the ruler or pencil?",
+     "vi": "Hai bạn dùng thước hay bút chì?"
+    },
+    "opts": [
+     {
+      "en": "They use the ruler.",
+      "vi": "Hai bạn dùng cái thước.",
+      "emoji": "📏",
+      "kw": [
+       "ruler"
+      ],
+      "to": "h"
+     },
+     {
+      "en": "They use the pencil.",
+      "vi": "Hai bạn dùng cái bút chì.",
+      "emoji": "✏️",
+      "kw": [
+       "pencil"
+      ],
+      "to": "i"
+     }
+    ]
+   },
+   "e": {
+    "img": "🤸🥁",
+    "lines": [
+     {
+      "en": "There is a drum in the gym.",
+      "vi": "Trong phòng thể dục có một cái trống."
+     },
+     {
+      "en": "The bell stick is next to it!",
+      "vi": "Dùi chuông nằm ngay bên cạnh trống!"
+     }
+    ],
+    "end": {
+     "en": "Now the bell can ring. The end.",
+     "vi": "Giờ chuông lại reo được rồi. Hết."
+    }
+   },
+   "f": {
+    "img": "📚⏰",
+    "lines": [
+     {
+      "en": "Mr. Ba says, “Oh! I forgot the time!”",
+      "vi": "Bác Ba nói: “Ôi! Bác quên mất giờ!”"
+     },
+     {
+      "en": "They all walk to the bell together.",
+      "vi": "Cả ba cùng đi ra chỗ chuông."
+     }
+    ],
+    "q": {
+     "en": "Does Nam or Sara ring the bell?",
+     "vi": "Nam hay Sara đánh chuông?"
+    },
+    "opts": [
+     {
+      "en": "Nam rings the bell.",
+      "vi": "Nam đánh chuông.",
+      "emoji": "👦",
+      "kw": [
+       "nam"
+      ],
+      "to": "j"
+     },
+     {
+      "en": "Sara rings the bell.",
+      "vi": "Sara đánh chuông.",
+      "emoji": "👧",
+      "kw": [
+       "sara"
+      ],
+      "to": "k"
+     }
+    ]
+   },
+   "g": {
+    "img": "🖍️⏰",
+    "lines": [
+     {
+      "en": "Nam and Sara draw a big clock.",
+      "vi": "Nam và Sara vẽ một đồng hồ to."
+     },
+     {
+      "en": "Mr. Ba sees it and jumps up.",
+      "vi": "Bác Ba thấy tranh liền đứng bật dậy."
+     }
+    ],
+    "end": {
+     "en": "He rings the bell at once. The end.",
+     "vi": "Bác đánh chuông ngay. Hết."
+    }
+   },
+   "h": {
+    "img": "📏🌻",
+    "lines": [
+     {
+      "en": "The ruler holds the flower very well.",
+      "vi": "Cái thước đỡ cây hoa rất chắc."
+     },
+     {
+      "en": "They take the bell stick back. DING!",
+      "vi": "Hai bạn lấy lại dùi chuông. KENG!"
+     }
+    ],
+    "end": {
+     "en": "Now everyone is happy. The end.",
+     "vi": "Giờ ai cũng vui. Hết."
+    }
+   },
+   "i": {
+    "img": "✏️🌻",
+    "lines": [
+     {
+      "en": "The long pencil helps the flower stand.",
+      "vi": "Cây bút chì dài giúp hoa đứng thẳng."
+     },
+     {
+      "en": "Sara takes the bell stick back. DING!",
+      "vi": "Sara lấy lại dùi chuông. KENG!"
+     }
+    ],
+    "end": {
+     "en": "Class can start now. The end.",
+     "vi": "Giờ vào học được rồi. Hết."
+    }
+   },
+   "j": {
+    "img": "👦🔔",
+    "lines": [
+     {
+      "en": "Nam hits the bell with Mr. Ba.",
+      "vi": "Nam cùng bác Ba đánh chuông."
+     },
+     {
+      "en": "DING, DING! Everyone goes to class.",
+      "vi": "KENG, KENG! Mọi người vào lớp."
+     }
+    ],
+    "end": {
+     "en": "Nam is a great helper. The end.",
+     "vi": "Nam giúp được nhiều lắm. Hết."
+    }
+   },
+   "k": {
+    "img": "👧🔔",
+    "lines": [
+     {
+      "en": "Sara hits the bell with Mr. Ba.",
+      "vi": "Sara cùng bác Ba đánh chuông."
+     },
+     {
+      "en": "DING, DING! The children smile and listen.",
+      "vi": "KENG, KENG! Các bạn nhỏ cười và nghe."
+     }
+    ],
+    "end": {
+     "en": "Sara is a great helper. The end.",
+     "vi": "Sara giúp được nhiều lắm. Hết."
+    }
+   }
+  }
+ },
+ "noFix": [
+  "once"
+ ],
+ "fix": [
+  {
+   "key": "there-is",
+   "re": "\\b(?:have|has) an? (library|gym|canteen|garden|playground|computer room|music room|art room) (?:in|at) my school\\b",
+   "to": "there is a $1 at my school",
+   "tip": "Nói ở trường có gì dùng \"There is\": There is a library at my school."
+  },
+  {
+   "key": "there-are",
+   "re": "\\bthere is (two|three|four|five|six|seven|eight|nine|ten|many)\\b",
+   "to": "there are $1",
+   "tip": "Nhiều thứ thì dùng \"There are\": There are two gardens."
+  }
+ ]
+}

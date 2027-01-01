@@ -1,0 +1,124 @@
+{
+  "id": "m-g3-big-multiply",
+  "strand": "C",
+  "level": "g3",
+  "title": "Multiplying and dividing big numbers",
+  "titleVi": "Nhân, chia số có nhiều chữ số",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "multiplication-mountain",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g3-big-multiply",
+  "bytes": 389755,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 582,
+      "sha": "393fba66e229d314"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 59277,
+      "sha": "f3d69b871223ba9b"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 14829,
+      "sha": "41b7442680fa6ad0"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 45741,
+      "sha": "efd8a51558585931"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 14733,
+      "sha": "083757a612afa0b9"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 15932,
+      "sha": "b9cbae9dddaa6936"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 19053,
+      "sha": "4e7dd5e865d2f3b0"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 15597,
+      "sha": "2f02b297f829a044"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 17901,
+      "sha": "81ea0a0aafde7798"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 17613,
+      "sha": "c6e2c84fa2881328"
+    },
+    {
+      "path": "audio/q-nu-3.mp3",
+      "bytes": 22029,
+      "sha": "272e28ff5d250ee8"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 20685,
+      "sha": "c5e60d25c87e0d6b"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 27885,
+      "sha": "cd16bcece226daf7"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 14060,
+      "sha": "8cfc4bf808cfea98"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 25389,
+      "sha": "0e929f77d4cef9ba"
+    },
+    {
+      "path": "audio/w-column.mp3",
+      "bytes": 10172,
+      "sha": "477a4dedc886bb70"
+    },
+    {
+      "path": "audio/w-divide.mp3",
+      "bytes": 9308,
+      "sha": "870d914e862030d3"
+    },
+    {
+      "path": "audio/w-estimate.mp3",
+      "bytes": 10604,
+      "sha": "16f457ce659cdab9"
+    },
+    {
+      "path": "audio/w-multiply.mp3",
+      "bytes": 12332,
+      "sha": "0589afb97a4e2c1f"
+    },
+    {
+      "path": "audio/w-remainder.mp3",
+      "bytes": 9740,
+      "sha": "f18f054cb2224bc2"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6293,
+      "sha": "d15ce20fa9a6417d"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

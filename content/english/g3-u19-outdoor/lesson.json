@@ -1,0 +1,1627 @@
+{
+ "id": "g3-u19",
+ "strand": "B",
+ "grade": "g3",
+ "unit": 19,
+ "title": "Outdoor activities",
+ "titleVi": "Hoạt động ngoài trời",
+ "emoji": "🚴",
+ "words": [
+  {
+   "word": "cycling",
+   "vi": "đạp xe",
+   "img": "🚴",
+   "audio": "audio/w-cycling.mp3",
+   "tags": [
+    "park"
+   ]
+  },
+  {
+   "word": "skating",
+   "vi": "trượt băng",
+   "img": "img/e-26f8.webp",
+   "audio": "audio/w-skating.mp3",
+   "tags": [
+    "park"
+   ]
+  },
+  {
+   "word": "flying a kite",
+   "vi": "thả diều",
+   "img": "img/e-1fa81.webp",
+   "audio": "audio/w-flying-a-kite.mp3",
+   "tags": [
+    "park"
+   ]
+  },
+  {
+   "word": "playing badminton",
+   "vi": "chơi cầu lông",
+   "img": "img/e-1f3f8.webp",
+   "audio": "audio/w-playing-badminton.mp3",
+   "tags": [
+    "park"
+   ]
+  },
+  {
+   "word": "walking",
+   "vi": "đi bộ",
+   "img": "img/e-1f6b6.webp",
+   "audio": "audio/w-walking.mp3",
+   "tags": [
+    "park"
+   ]
+  },
+  {
+   "word": "running",
+   "vi": "chạy",
+   "img": "🏃",
+   "audio": "audio/w-running.mp3",
+   "tags": [
+    "park"
+   ]
+  },
+  {
+   "word": "walking the dog",
+   "vi": "dắt chó đi dạo",
+   "img": "img/e-1f415.webp",
+   "audio": "audio/w-walking-the-dog.mp3",
+   "tags": [
+    "park"
+   ]
+  },
+  {
+   "word": "swimming",
+   "vi": "bơi",
+   "img": "🏊",
+   "audio": "audio/w-swimming.mp3",
+   "tags": [
+    "water"
+   ]
+  },
+  {
+   "word": "fishing",
+   "vi": "câu cá",
+   "img": "🎣",
+   "audio": "audio/w-fishing.mp3",
+   "tags": [
+    "water"
+   ]
+  },
+  {
+   "word": "rowing a boat",
+   "vi": "chèo thuyền",
+   "img": "img/e-1f6a3.webp",
+   "audio": "audio/w-rowing-a-boat.mp3",
+   "tags": [
+    "water"
+   ]
+  },
+  {
+   "word": "surfing",
+   "vi": "lướt sóng",
+   "img": "img/e-1f3c4.webp",
+   "audio": "audio/w-surfing.mp3",
+   "tags": [
+    "water"
+   ]
+  },
+  {
+   "word": "sailing",
+   "vi": "đi thuyền buồm",
+   "img": "img/e-26f5.webp",
+   "audio": "audio/w-sailing.mp3",
+   "tags": [
+    "water"
+   ]
+  },
+  {
+   "word": "diving",
+   "vi": "lặn",
+   "img": "🤿",
+   "audio": "audio/w-diving.mp3",
+   "tags": [
+    "water"
+   ]
+  },
+  {
+   "word": "building a sandcastle",
+   "vi": "xây lâu đài cát",
+   "img": "img/e-1f3d6.webp",
+   "audio": "audio/w-building-a-sandcastle.mp3",
+   "tags": [
+    "water"
+   ]
+  },
+  {
+   "word": "camping",
+   "vi": "cắm trại",
+   "img": "img/e-26fa.webp",
+   "audio": "audio/w-camping.mp3",
+   "tags": [
+    "camp"
+   ]
+  },
+  {
+   "word": "hiking",
+   "vi": "đi bộ đường dài",
+   "img": "img/e-1f97e.webp",
+   "audio": "audio/w-hiking.mp3",
+   "tags": [
+    "camp"
+   ]
+  },
+  {
+   "word": "having a picnic",
+   "vi": "đi dã ngoại",
+   "img": "🧺",
+   "audio": "audio/w-having-a-picnic.mp3",
+   "tags": [
+    "camp"
+   ]
+  },
+  {
+   "word": "picking flowers",
+   "vi": "hái hoa",
+   "img": "img/e-1f338.webp",
+   "audio": "audio/w-picking-flowers.mp3",
+   "tags": [
+    "camp"
+   ]
+  },
+  {
+   "word": "playing frisbee",
+   "vi": "chơi ném đĩa",
+   "img": "🥏",
+   "audio": "audio/w-playing-frisbee.mp3",
+   "tags": [
+    "camp"
+   ]
+  },
+  {
+   "word": "riding a horse",
+   "vi": "cưỡi ngựa",
+   "img": "img/e-1f3c7.webp",
+   "audio": "audio/w-riding-a-horse.mp3",
+   "tags": [
+    "camp"
+   ]
+  },
+  {
+   "word": "watching birds",
+   "vi": "ngắm chim",
+   "img": "img/e-1f426.webp",
+   "audio": "audio/w-watching-birds.mp3",
+   "tags": [
+    "camp"
+   ]
+  },
+  {
+   "word": "painting",
+   "vi": "vẽ tranh màu",
+   "img": "img/e-1f3a8.webp",
+   "audio": "audio/w-painting.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "skipping",
+   "vi": "nhảy dây",
+   "img": "🏃🪢",
+   "audio": "audio/w-skipping.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "playing football",
+   "vi": "chơi bóng đá",
+   "img": "img/e-26bd.webp",
+   "audio": "audio/w-playing-football.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "playing volleyball",
+   "vi": "chơi bóng chuyền",
+   "img": "img/e-1f3d0.webp",
+   "audio": "audio/w-playing-volleyball.mp3",
+   "tags": [
+    "sgk"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "park",
+   "name": "In the park",
+   "vi": "Ở công viên",
+   "img": "img/e-1f3de.webp",
+   "audio": "audio/k-in-the-park.mp3"
+  },
+  {
+   "id": "water",
+   "name": "By the water",
+   "vi": "Bên mặt nước",
+   "img": "🌊",
+   "audio": "audio/k-by-the-water.mp3"
+  },
+  {
+   "id": "camp",
+   "name": "Camp and trails",
+   "vi": "Cắm trại, dã ngoại",
+   "img": "img/e-26fa.webp",
+   "audio": "audio/k-camp-and-trails.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "img/e-1f4d7.webp",
+   "audio": "audio/k-in-your-textbook.mp3"
+  }
+ ],
+ "patterns": [
+  "What's he / she doing? – He's / She's ___.",
+  "Is he / she ___? – Yes, he / she is."
+ ],
+ "review": "Ra công viên, chỉ người đang chơi và hỏi \"What's he/she doing?\". Cùng con vẽ một bưu thiếp và kể \"He's cycling. She's flying a kite.\"",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "In the park, what do you see?",
+     "He's cycling, one, two, three!",
+     "She's flying a kite up in the sky!",
+     "We're running, running, waving hi!"
+    ],
+    "imgs": [
+     "🏞️👀",
+     "🚴",
+     "🪁",
+     "🏃👋"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "ma-park",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🚴"
+       },
+       "right": "cycling",
+       "audio": "audio/w-cycling.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-26f8.webp"
+       },
+       "right": "skating",
+       "audio": "audio/w-skating.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1fa81.webp"
+       },
+       "right": "flying a kite",
+       "audio": "audio/w-flying-a-kite.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f3f8.webp"
+       },
+       "right": "playing badminton",
+       "audio": "audio/w-playing-badminton.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-water",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🏊"
+       },
+       "right": "swimming",
+       "audio": "audio/w-swimming.mp3"
+      },
+      {
+       "left": {
+        "img": "🎣"
+       },
+       "right": "fishing",
+       "audio": "audio/w-fishing.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f6a3.webp"
+       },
+       "right": "rowing a boat",
+       "audio": "audio/w-rowing-a-boat.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f3c4.webp"
+       },
+       "right": "surfing",
+       "audio": "audio/w-surfing.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-camp",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-26fa.webp"
+       },
+       "right": "camping",
+       "audio": "audio/w-camping.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f97e.webp"
+       },
+       "right": "hiking",
+       "audio": "audio/w-hiking.mp3"
+      },
+      {
+       "left": {
+        "img": "🧺"
+       },
+       "right": "having a picnic",
+       "audio": "audio/w-having-a-picnic.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f338.webp"
+       },
+       "right": "picking flowers",
+       "audio": "audio/w-picking-flowers.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f3a8.webp"
+       },
+       "right": "painting",
+       "audio": "audio/w-painting.mp3"
+      },
+      {
+       "left": {
+        "img": "🏃🪢"
+       },
+       "right": "skipping",
+       "audio": "audio/w-skipping.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-26bd.webp"
+       },
+       "right": "playing football",
+       "audio": "audio/w-playing-football.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f3d0.webp"
+       },
+       "right": "playing volleyball",
+       "audio": "audio/w-playing-volleyball.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-park",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-walking-the-dog.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f3f8.webp"
+      },
+      {
+       "img": "img/e-1f415.webp"
+      },
+      {
+       "img": "🚴"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "li-water",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-building-a-sandcastle.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f3d6.webp"
+      },
+      {
+       "img": "img/e-26fa.webp"
+      },
+      {
+       "img": "🏃🪢"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-camp",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-playing-frisbee.mp3",
+     "choices": [
+      {
+       "img": "🥏"
+      },
+      {
+       "img": "img/e-1f6b6.webp"
+      },
+      {
+       "img": "img/e-26f8.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-playing-volleyball.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f415.webp"
+      },
+      {
+       "img": "img/e-1f3d0.webp"
+      },
+      {
+       "img": "img/e-1f6a3.webp"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "scene": {
+    "text": "Nam and Lan go to the park on Sunday.",
+    "vi": "Nam và Lan đi công viên vào Chủ nhật.",
+    "img": "img/t.webp",
+    "audio": "audio/scene.mp3"
+   },
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "Look at the park, Lan!",
+     "vi": "Nhìn công viên kìa Lan!",
+     "img": "img/e-1f3de.webp",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "What's that boy doing?",
+     "vi": "Bạn trai kia đang làm gì?",
+     "img": "img/e-1f466.webp",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "He's cycling.",
+     "vi": "Bạn ấy đang đạp xe.",
+     "img": "img/d02.webp",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Is that girl skating?",
+     "vi": "Bạn gái kia đang trượt băng à?",
+     "img": "img/e-26f8.webp",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "No, she isn't. She's flying a kite.",
+     "vi": "Không phải. Bạn ấy đang thả diều.",
+     "img": "img/d04.webp",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Is her brother playing badminton?",
+     "vi": "Anh trai bạn ấy đang chơi cầu lông à?",
+     "img": "img/d05.webp",
+     "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Yes, he is. His mom's walking.",
+     "vi": "Đúng. Mẹ bạn ấy đang đi bộ.",
+     "img": "img/d06.webp",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "And that man is running.",
+     "vi": "Còn chú kia đang chạy.",
+     "img": "img/d07.webp",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Look at the lake! He's fishing.",
+     "vi": "Nhìn cái hồ kìa! Bạn ấy đang câu cá.",
+     "img": "img/d08.webp",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "She's rowing a boat. He's swimming!",
+     "vi": "Bạn ấy đang chèo thuyền. Bạn kia đang bơi!",
+     "img": "img/d09.webp",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Is that girl sailing?",
+     "vi": "Bạn gái kia đang đi thuyền buồm à?",
+     "img": "img/e-26f5.webp",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "No, she isn't. She's diving!",
+     "vi": "Không phải. Bạn ấy đang lặn!",
+     "img": "img/d11.webp",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Let's go camping! I like hiking.",
+     "vi": "Cùng đi cắm trại nào! Mình thích đi bộ đường dài.",
+     "img": "⛺🥾",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Great! Tomorrow we're having a picnic!",
+     "vi": "Tuyệt! Mai chúng ta đi dã ngoại!",
+     "img": "img/d13.webp",
+     "audio": "audio/d14.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "🚴"
+      },
+      {
+       "img": "img/e-1f415.webp"
+      },
+      {
+       "img": "🏊"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f6a3.webp"
+      },
+      {
+       "img": "🏊"
+      },
+      {
+       "img": "img/e-1f3c4.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🚴"
+      },
+      {
+       "img": "img/e-1f3c7.webp"
+      },
+      {
+       "img": "img/e-1f415.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "🥏"
+      },
+      {
+       "img": "img/e-1f3f8.webp"
+      },
+      {
+       "img": "img/e-1fa81.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f426.webp"
+      },
+      {
+       "img": "🧺"
+      },
+      {
+       "img": "img/e-1f338.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "or-1",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "What's",
+      "she",
+      "doing?"
+     ]
+    },
+    {
+     "id": "or-2",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "He's",
+      "building",
+      "a",
+      "sandcastle."
+     ]
+    },
+    {
+     "id": "or-3",
+     "type": "order",
+     "prompt": "Put the words in order.",
+     "promptVi": "Xếp từ thành câu.",
+     "words": [
+      "Is",
+      "he",
+      "watching",
+      "birds?"
+     ]
+    },
+    {
+     "id": "fi-1",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "👧🏖️",
+     "sentence": "She's building a ___.",
+     "choices": [
+      "sandcastle",
+      "picnic"
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fi-2",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "img/e-1f97e.webp",
+     "sentence": "Is he hiking? Yes, he ___.",
+     "choices": [
+      "does",
+      "is"
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fi-3",
+     "type": "fill",
+     "prompt": "Choose the word.",
+     "promptVi": "Chọn từ đúng.",
+     "img": "img/e-1f426.webp",
+     "sentence": "They're ___ birds.",
+     "choices": [
+      "watching",
+      "picking"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /sk/ và /k/",
+   "note": "skating đọc liền /sk/, không chèn \"xơ\".",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-skating.mp3",
+     "choices": [
+      {
+       "img": "img/e-26f8.webp",
+       "text": "skating"
+      },
+      {
+       "img": "img/e-1fa81.webp",
+       "text": "kite"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-sky.mp3",
+     "choices": [
+      {
+       "img": "🦵",
+       "text": "kick"
+      },
+      {
+       "img": "🌌",
+       "text": "sky"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-kick.mp3",
+     "choices": [
+      {
+       "img": "🦵",
+       "text": "kick"
+      },
+      {
+       "img": "img/e-26f8.webp",
+       "text": "skating"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-key.mp3",
+     "choices": [
+      {
+       "img": "🌌",
+       "text": "sky"
+      },
+      {
+       "img": "img/e-1f511.webp",
+       "text": "key"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "img/e-1f938.webp",
+     "audio": "audio/p-skip.mp3",
+     "say": "skip"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "img/e-1f511.webp",
+     "audio": "audio/p-key.mp3",
+     "say": "key"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "img/e-1f3c7.webp",
+     "audio": "audio/s1.mp3",
+     "say": "What's he doing?",
+     "promptVi": "Hỏi: Bạn ấy đang làm gì?"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "img/e-1f3c7.webp",
+     "audio": "audio/s2.mp3",
+     "say": "He's riding a horse.",
+     "promptVi": "Trả lời: Bạn ấy đang cưỡi ngựa"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "img/e-1f338.webp",
+     "audio": "audio/s3.mp3",
+     "say": "Is she picking flowers?",
+     "promptVi": "Hỏi: Bạn ấy đang hái hoa à?"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "👍",
+     "audio": "audio/s4.mp3",
+     "say": "Yes, she is.",
+     "promptVi": "Trả lời: Đúng rồi"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "🥏",
+     "audio": "audio/s5.mp3",
+     "say": "She's playing frisbee.",
+     "promptVi": "Nói: Bạn ấy đang chơi ném đĩa"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "img/e-1f415.webp",
+     "audio": "audio/s6.mp3",
+     "say": "He's walking the dog.",
+     "promptVi": "Nói: Bạn ấy đang dắt chó đi dạo"
+    },
+    {
+     "id": "so-1",
+     "type": "speak",
+     "prompt": "What do you like doing at the park?",
+     "promptVi": "Ở công viên bạn thích làm gì?",
+     "say": "I like cycling.",
+     "accept": [
+      "I like running.",
+      "I like flying a kite.",
+      "I like playing badminton.",
+      "I like walking the dog."
+     ],
+     "frame": "I like ___.",
+     "bank": [
+      "cycling",
+      "running",
+      "flying a kite",
+      "playing badminton",
+      "walking the dog"
+     ],
+     "audio": "audio/o1.mp3"
+    },
+    {
+     "id": "so-2",
+     "type": "speak",
+     "prompt": "What do you like doing at the beach?",
+     "promptVi": "Ở bãi biển bạn thích làm gì?",
+     "say": "I like swimming.",
+     "accept": [
+      "I like building a sandcastle.",
+      "I like fishing.",
+      "I like sailing.",
+      "I like walking."
+     ],
+     "frame": "I like ___.",
+     "bank": [
+      "swimming",
+      "building a sandcastle",
+      "fishing",
+      "sailing",
+      "walking"
+     ],
+     "audio": "audio/o2.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "listening",
+   "icon": "🎧",
+   "title": "Listening",
+   "vi": "Nghe đoạn dài",
+   "activities": [
+    {
+     "id": "ld-1",
+     "type": "read",
+     "hidden": true,
+     "prompt": "Listen to the talk.",
+     "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
+     "title": "Vi and Henry",
+     "img": "🎧",
+     "sentences": [
+      {
+       "text": "Henry, look at that girl!",
+       "vi": "Henry ơi, nhìn bạn gái kia!",
+       "audio": "audio/n1.mp3"
+      },
+      {
+       "text": "What's she doing, Vi?",
+       "vi": "Bạn ấy đang làm gì, Vi?",
+       "audio": "audio/n2.mp3"
+      },
+      {
+       "text": "She's flying a kite.",
+       "vi": "Bạn ấy đang thả diều.",
+       "audio": "audio/n3.mp3"
+      },
+      {
+       "text": "Look, Vi! That boy is fishing.",
+       "vi": "Nhìn kìa, Vi! Bạn trai kia đang câu cá.",
+       "audio": "audio/n4.mp3"
+      },
+      {
+       "text": "Is your dad running, Henry?",
+       "vi": "Henry ơi, bố bạn đang chạy à?",
+       "audio": "audio/n5.mp3"
+      },
+      {
+       "text": "No, he isn't. He's swimming.",
+       "vi": "Không. Bố đang bơi.",
+       "audio": "audio/n6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "lq-1",
+     "type": "choice",
+     "prompt": "What is the girl doing?",
+     "promptVi": "Bạn gái đang làm gì?",
+     "audio": "audio/lq1.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Skating"
+      },
+      {
+       "text": "Cycling"
+      },
+      {
+       "text": "Flying a kite"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "lq-2",
+     "type": "choice",
+     "prompt": "What is the boy doing?",
+     "promptVi": "Bạn trai đang làm gì?",
+     "audio": "audio/lq2.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Fishing"
+      },
+      {
+       "text": "Diving"
+      },
+      {
+       "text": "Running"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "lq-3",
+     "type": "choice",
+     "prompt": "What is Henry's dad doing?",
+     "promptVi": "Bố Henry đang làm gì?",
+     "audio": "audio/lq3.mp3",
+     "again": [
+      "audio/n1.mp3",
+      "audio/n2.mp3",
+      "audio/n3.mp3",
+      "audio/n4.mp3",
+      "audio/n5.mp3",
+      "audio/n6.mp3"
+     ],
+     "choices": [
+      {
+       "text": "Running"
+      },
+      {
+       "text": "Swimming"
+      },
+      {
+       "text": "Fishing"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "reading",
+   "icon": "📖",
+   "title": "Reading",
+   "vi": "Đọc hiểu",
+   "activities": [
+    {
+     "id": "rd-1",
+     "type": "read",
+     "prompt": "Listen and read.",
+     "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
+     "title": "Tony at the park",
+     "img": "img/e-1f3de.webp",
+     "sentences": [
+      {
+       "text": "I'm Tony.",
+       "vi": "Mình là Tony.",
+       "audio": "audio/r1.mp3"
+      },
+      {
+       "text": "I'm at the park today.",
+       "vi": "Hôm nay mình ở công viên.",
+       "audio": "audio/r2.mp3"
+      },
+      {
+       "text": "My dad is running.",
+       "vi": "Bố mình đang chạy.",
+       "audio": "audio/r3.mp3"
+      },
+      {
+       "text": "My mom is picking flowers.",
+       "vi": "Mẹ mình đang hái hoa.",
+       "audio": "audio/r4.mp3"
+      },
+      {
+       "text": "My sister is flying a kite.",
+       "vi": "Em gái mình đang thả diều.",
+       "audio": "audio/r5.mp3"
+      },
+      {
+       "text": "I'm playing frisbee with my friend.",
+       "vi": "Mình đang chơi ném đĩa với bạn.",
+       "audio": "audio/r6.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ra-1",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm Tony.",
+     "audio": "audio/r1.mp3"
+    },
+    {
+     "id": "ra-2",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm at the park today.",
+     "audio": "audio/r2.mp3"
+    },
+    {
+     "id": "ra-3",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My dad is running.",
+     "audio": "audio/r3.mp3"
+    },
+    {
+     "id": "ra-4",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My mom is picking flowers.",
+     "audio": "audio/r4.mp3"
+    },
+    {
+     "id": "ra-5",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "My sister is flying a kite.",
+     "audio": "audio/r5.mp3"
+    },
+    {
+     "id": "ra-6",
+     "type": "speak",
+     "silent": true,
+     "prompt": "Read aloud.",
+     "promptVi": "Con tự đọc to câu này.",
+     "say": "I'm playing frisbee with my friend.",
+     "audio": "audio/r6.mp3"
+    },
+    {
+     "id": "rq-1",
+     "type": "choice",
+     "prompt": "What is Tony's dad doing?",
+     "promptVi": "Bố Tony đang làm gì?",
+     "audio": "audio/q1.mp3",
+     "passage": "I'm Tony. I'm at the park today. My dad is running. My mom is picking flowers. My sister is flying a kite. I'm playing frisbee with my friend.",
+     "choices": [
+      {
+       "text": "Running"
+      },
+      {
+       "text": "Fishing"
+      },
+      {
+       "text": "Walking"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "rq-2",
+     "type": "choice",
+     "prompt": "Who is flying a kite?",
+     "promptVi": "Ai đang thả diều?",
+     "audio": "audio/q2.mp3",
+     "passage": "I'm Tony. I'm at the park today. My dad is running. My mom is picking flowers. My sister is flying a kite. I'm playing frisbee with my friend.",
+     "choices": [
+      {
+       "text": "Tony's mom"
+      },
+      {
+       "text": "Tony's sister"
+      },
+      {
+       "text": "Tony"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "rq-3",
+     "type": "choice",
+     "prompt": "What is Tony doing?",
+     "promptVi": "Tony đang làm gì?",
+     "audio": "audio/q3.mp3",
+     "passage": "I'm Tony. I'm at the park today. My dad is running. My mom is picking flowers. My sister is flying a kite. I'm playing frisbee with my friend.",
+     "choices": [
+      {
+       "text": "Riding a horse"
+      },
+      {
+       "text": "Watching birds"
+      },
+      {
+       "text": "Playing frisbee"
+      }
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-cycling",
+     "type": "write",
+     "mode": "letters",
+     "word": "cycling",
+     "vi": "đạp xe",
+     "img": "🚴",
+     "audio": "audio/w-cycling.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-running",
+     "type": "write",
+     "mode": "letters",
+     "word": "running",
+     "vi": "chạy",
+     "img": "🏃",
+     "audio": "audio/w-running.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-fishing",
+     "type": "write",
+     "mode": "letters",
+     "word": "fishing",
+     "vi": "câu cá",
+     "img": "🎣",
+     "audio": "audio/w-fishing.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wt-walking",
+     "type": "write",
+     "mode": "type",
+     "word": "walking",
+     "vi": "đi bộ",
+     "img": "img/e-1f6b6.webp",
+     "audio": "audio/w-walking.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-swimming",
+     "type": "write",
+     "mode": "type",
+     "word": "swimming",
+     "vi": "bơi",
+     "img": "🏊",
+     "audio": "audio/w-swimming.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wt-camping",
+     "type": "write",
+     "mode": "type",
+     "word": "camping",
+     "vi": "cắm trại",
+     "img": "img/e-26fa.webp",
+     "audio": "audio/w-camping.mp3",
+     "prompt": "Listen and type.",
+     "promptVi": "Nghe rồi gõ từ."
+    },
+    {
+     "id": "wf-1",
+     "type": "write",
+     "mode": "type",
+     "word": "skating",
+     "vi": "trượt băng",
+     "img": "img/e-26f8.webp",
+     "frame": "He's ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-2",
+     "type": "write",
+     "mode": "type",
+     "word": "sailing",
+     "vi": "đi thuyền buồm",
+     "img": "img/e-26f5.webp",
+     "frame": "She's ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "wf-3",
+     "type": "write",
+     "mode": "type",
+     "word": "hiking",
+     "vi": "đi bộ đường dài",
+     "img": "img/e-1f97e.webp",
+     "frame": "They're ___.",
+     "prompt": "Look and write.",
+     "promptVi": "Nhìn hình, viết từ còn thiếu."
+    },
+    {
+     "id": "ws-1",
+     "type": "write",
+     "mode": "type",
+     "word": "cycling",
+     "vi": "Mình thích ...",
+     "frame": "I like ___.",
+     "accept": [
+      "cycling",
+      "skating",
+      "swimming",
+      "camping",
+      "hiking",
+      "flying a kite"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-2",
+     "type": "write",
+     "mode": "type",
+     "word": "walking",
+     "vi": "Ở công viên, mình thích ...",
+     "frame": "At the park, I like ___.",
+     "accept": [
+      "walking",
+      "running",
+      "cycling",
+      "playing badminton",
+      "playing frisbee"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    },
+    {
+     "id": "ws-3",
+     "type": "write",
+     "mode": "type",
+     "word": "swimming",
+     "vi": "Bạn mình thích ...",
+     "frame": "My friend likes ___.",
+     "accept": [
+      "swimming",
+      "fishing",
+      "skating",
+      "having a picnic",
+      "picking flowers"
+     ],
+     "prompt": "Write about you.",
+     "promptVi": "Viết câu về chính con, chọn một ý bên dưới."
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Postcard to Grandma!",
+     "promptVi": "Nghe bạn nhỏ kể chuyện ngoài trời rồi chạm đúng thẻ hình để dán lên bưu thiếp gửi bà!",
+     "seller": "👧",
+     "basket": "✉️",
+     "stall": [
+      {
+       "word": "cycling",
+       "img": "🚴",
+       "audio": "audio/w-cycling.mp3"
+      },
+      {
+       "word": "skating",
+       "img": "img/e-26f8.webp",
+       "audio": "audio/w-skating.mp3"
+      },
+      {
+       "word": "flying a kite",
+       "img": "img/e-1fa81.webp",
+       "audio": "audio/w-flying-a-kite.mp3"
+      },
+      {
+       "word": "playing badminton",
+       "img": "img/e-1f3f8.webp",
+       "audio": "audio/w-playing-badminton.mp3"
+      },
+      {
+       "word": "running",
+       "img": "🏃",
+       "audio": "audio/w-running.mp3"
+      },
+      {
+       "word": "walking the dog",
+       "img": "img/e-1f415.webp",
+       "audio": "audio/w-walking-the-dog.mp3"
+      },
+      {
+       "word": "swimming",
+       "img": "🏊",
+       "audio": "audio/w-swimming.mp3"
+      },
+      {
+       "word": "fishing",
+       "img": "🎣",
+       "audio": "audio/w-fishing.mp3"
+      },
+      {
+       "word": "playing frisbee",
+       "img": "🥏",
+       "audio": "audio/w-playing-frisbee.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "Look! He's cycling and she's skating.",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "cycling",
+        "skating"
+       ]
+      },
+      {
+       "say": "Dad's flying a kite and I'm playing badminton.",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "flying a kite",
+        "playing badminton"
+       ]
+      },
+      {
+       "say": "We're swimming, fishing and walking the dog.",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "swimming",
+        "fishing",
+        "walking the dog"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Postcard to Grandma!",
+     "promptVi": "Nghe bạn nhỏ kể chuyện ngoài trời rồi chạm đúng thẻ hình để dán lên bưu thiếp gửi bà!",
+     "seller": "👧",
+     "basket": "✉️",
+     "stall": [
+      {
+       "word": "rowing a boat",
+       "img": "img/e-1f6a3.webp",
+       "audio": "audio/w-rowing-a-boat.mp3"
+      },
+      {
+       "word": "surfing",
+       "img": "img/e-1f3c4.webp",
+       "audio": "audio/w-surfing.mp3"
+      },
+      {
+       "word": "sailing",
+       "img": "img/e-26f5.webp",
+       "audio": "audio/w-sailing.mp3"
+      },
+      {
+       "word": "diving",
+       "img": "🤿",
+       "audio": "audio/w-diving.mp3"
+      },
+      {
+       "word": "camping",
+       "img": "img/e-26fa.webp",
+       "audio": "audio/w-camping.mp3"
+      },
+      {
+       "word": "hiking",
+       "img": "img/e-1f97e.webp",
+       "audio": "audio/w-hiking.mp3"
+      },
+      {
+       "word": "having a picnic",
+       "img": "🧺",
+       "audio": "audio/w-having-a-picnic.mp3"
+      },
+      {
+       "word": "picking flowers",
+       "img": "img/e-1f338.webp",
+       "audio": "audio/w-picking-flowers.mp3"
+      },
+      {
+       "word": "riding a horse",
+       "img": "img/e-1f3c7.webp",
+       "audio": "audio/w-riding-a-horse.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "She's surfing and he's sailing.",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "surfing",
+        "sailing"
+       ]
+      },
+      {
+       "say": "We're camping and hiking.",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "camping",
+        "hiking"
+       ]
+      },
+      {
+       "say": "Today I'm riding a horse, rowing a boat and diving.",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "riding a horse",
+        "rowing a boat",
+        "diving"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

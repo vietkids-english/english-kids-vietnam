@@ -1,0 +1,134 @@
+{
+  "id": "m-k-shapes",
+  "strand": "C",
+  "level": "k",
+  "title": "Circles, squares, triangles",
+  "titleVi": "Hình tròn, vuông, tam giác",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "counting-cove",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-k-shapes",
+  "bytes": 381009,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 579,
+      "sha": "6b8406dfb361c763"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 62445,
+      "sha": "c154a4296fa5e2c8"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 12141,
+      "sha": "c15c05f4de1ec9cd"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 20589,
+      "sha": "fd21166ba478cfae"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 11900,
+      "sha": "a1413dcf2e37dead"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 23085,
+      "sha": "b131af06b6c56738"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 14061,
+      "sha": "be3541d4f62a5d42"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 13581,
+      "sha": "446f59f735dc080f"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 16173,
+      "sha": "238c4880bb511eba"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 18189,
+      "sha": "a4dfc2f432d1b415"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 16749,
+      "sha": "5158e348e7563af1"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 17997,
+      "sha": "756d2a49c031bc22"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 11900,
+      "sha": "094c2f45ab4aa63f"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 16077,
+      "sha": "84186a72f61d1794"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 20013,
+      "sha": "b5a0f04365410f1f"
+    },
+    {
+      "path": "audio/w-circle.mp3",
+      "bytes": 10316,
+      "sha": "aee496ad183d2507"
+    },
+    {
+      "path": "audio/w-rectangle.mp3",
+      "bytes": 12332,
+      "sha": "952d93fe7d964b01"
+    },
+    {
+      "path": "audio/w-shape.mp3",
+      "bytes": 9596,
+      "sha": "4b35ec28d5b38102"
+    },
+    {
+      "path": "audio/w-square.mp3",
+      "bytes": 10172,
+      "sha": "ea82f0195b027829"
+    },
+    {
+      "path": "audio/w-triangle.mp3",
+      "bytes": 11180,
+      "sha": "20ff2239318b9852"
+    },
+    {
+      "path": "img/e-1f355.webp",
+      "bytes": 24142,
+      "sha": "b3ada3aa8ff0a572"
+    },
+    {
+      "path": "img/e-1f550.webp",
+      "bytes": 21814,
+      "sha": "dfe792c4aee20029"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 5978,
+      "sha": "290fc76e9b64ceaa"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

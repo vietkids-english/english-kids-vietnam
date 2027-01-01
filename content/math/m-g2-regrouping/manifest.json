@@ -1,0 +1,124 @@
+{
+  "id": "m-g2-regrouping",
+  "strand": "C",
+  "level": "g2",
+  "title": "Adding and subtracting to 100 with regrouping",
+  "titleVi": "Cộng, trừ có nhớ trong phạm vi 100",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "clock-tower-town",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g2-regrouping",
+  "bytes": 359593,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 571,
+      "sha": "f337e62b04f8c362"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 61965,
+      "sha": "cb0d67987842e094"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 12909,
+      "sha": "60e9afa48aed1dcd"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 29229,
+      "sha": "b383c172105c2706"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 22989,
+      "sha": "e768f4a5a50b69a7"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 10892,
+      "sha": "cddffaca8fe68c86"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 17229,
+      "sha": "9351d8a1995a47fe"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 15500,
+      "sha": "0dfad1a42929dd14"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 18669,
+      "sha": "3c52e968e53dddf4"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 18189,
+      "sha": "8037bb6bba01b44d"
+    },
+    {
+      "path": "audio/q-nu-3.mp3",
+      "bytes": 17229,
+      "sha": "6a906cb5c03a91a9"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 15501,
+      "sha": "706d2d582fa9d89e"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 16557,
+      "sha": "3262ac1981b5a57d"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 14637,
+      "sha": "c77f3aaed41e09fe"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 31341,
+      "sha": "c967b8d13856c443"
+    },
+    {
+      "path": "audio/w-carry.mp3",
+      "bytes": 9740,
+      "sha": "b29dde53e749afc5"
+    },
+    {
+      "path": "audio/w-minus.mp3",
+      "bytes": 11036,
+      "sha": "1941f5ff80d95eb6"
+    },
+    {
+      "path": "audio/w-plus.mp3",
+      "bytes": 9452,
+      "sha": "4ba575431cd36e40"
+    },
+    {
+      "path": "audio/w-regroup.mp3",
+      "bytes": 10028,
+      "sha": "95a47891c9a39a79"
+    },
+    {
+      "path": "audio/w-total.mp3",
+      "bytes": 10028,
+      "sha": "fc8c72d9d710edfe"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 5902,
+      "sha": "d446ed8b365b5ba1"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

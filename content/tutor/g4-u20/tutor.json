@@ -1,0 +1,1616 @@
+{
+ "id": "g4-u20",
+ "lesson": "g4-u20-summer-camp",
+ "title": "At summer camp",
+ "titleVi": "Ở trại hè",
+ "topic": "summer camp",
+ "topicVi": "trại hè",
+ "unitActs": [
+  "singing",
+  "telling",
+  "dancing",
+  "playing",
+  "crafts",
+  "cards",
+  "tug",
+  "putting",
+  "photo",
+  "tent",
+  "flashlight",
+  "compass",
+  "campfire",
+  "canoe",
+  "counselor",
+  "forest",
+  "stars",
+  "moon",
+  "butterfly",
+  "mushroom",
+  "hedgehog",
+  "squirrel",
+  "ladybug",
+  "corn",
+  "apple",
+  "sandwich",
+  "pancake",
+  "hotdog",
+  "river",
+  "bird",
+  "water"
+ ],
+ "acts": [
+  {
+   "id": "singing",
+   "say": "singing songs",
+   "vi": "hát",
+   "emoji": "🎤",
+   "cat": "ing",
+   "kw": [
+    "sing",
+    "sings",
+    "singing"
+   ],
+   "c": "Singing songs makes camp happy.",
+   "cVi": "Hát làm trại hè rộn ràng.",
+   "q": "Do you like singing?",
+   "qVi": "Em có thích hát không?",
+   "yes": "Great! Sing with a big smile.",
+   "yesVi": "Tuyệt! Em vừa hát vừa cười nhé.",
+   "no": "That is OK. You can listen.",
+   "noVi": "Không sao. Em nghe cũng được.",
+   "what": "making music with your voice",
+   "whatVi": "dùng giọng để hát"
+  },
+  {
+   "id": "telling",
+   "say": "telling stories",
+   "vi": "kể chuyện",
+   "emoji": "🗣️",
+   "cat": "ing",
+   "kw": [
+    "tell stories",
+    "tells stories",
+    "telling stories",
+    "story",
+    "stories"
+   ],
+   "c": "Telling stories is fun at night.",
+   "cVi": "Kể chuyện buổi tối rất vui.",
+   "q": "Do you like stories?",
+   "qVi": "Em có thích nghe chuyện không?",
+   "yes": "Me too! Stories take us far.",
+   "yesVi": "Thầy cũng vậy! Truyện đưa ta đi xa.",
+   "no": "That is OK. Songs are nice.",
+   "noVi": "Không sao. Bài hát cũng hay.",
+   "what": "saying what happens in tales",
+   "whatVi": "kể lại một câu chuyện"
+  },
+  {
+   "id": "dancing",
+   "say": "dancing",
+   "vi": "nhảy múa",
+   "emoji": "💃",
+   "cat": "ing",
+   "kw": [
+    "dance",
+    "dances",
+    "dancing"
+   ],
+   "c": "Dancing is fun with friends.",
+   "cVi": "Nhảy múa cùng bạn rất vui.",
+   "q": "Can you dance?",
+   "qVi": "Em biết nhảy múa không?",
+   "yes": "Great! Show your best move.",
+   "yesVi": "Tuyệt! Em khoe điệu hay nhất đi.",
+   "no": "That is OK. Just clap along.",
+   "noVi": "Không sao. Em vỗ tay theo nhé.",
+   "what": "moving your body to music",
+   "whatVi": "chuyển động theo nhạc"
+  },
+  {
+   "id": "playing",
+   "say": "playing games",
+   "vi": "chơi trò chơi",
+   "emoji": "🎲",
+   "cat": "ing",
+   "kw": [
+    "play games",
+    "plays games",
+    "playing games"
+   ],
+   "c": "Playing games helps us make friends.",
+   "cVi": "Chơi trò chơi giúp kết bạn.",
+   "q": "Do you like playing games?",
+   "qVi": "Em có thích chơi trò chơi không?",
+   "yes": "Fun! Play fair and be kind.",
+   "yesVi": "Vui quá! Chơi công bằng và tử tế.",
+   "no": "That is OK. Watching is fine.",
+   "noVi": "Không sao. Đứng xem cũng được.",
+   "what": "having fun with rules",
+   "whatVi": "vui chơi theo luật"
+  },
+  {
+   "id": "crafts",
+   "say": "making crafts",
+   "vi": "làm đồ thủ công",
+   "emoji": "✂️",
+   "cat": "ing",
+   "kw": [
+    "make crafts",
+    "makes crafts",
+    "making crafts",
+    "craft",
+    "crafts"
+   ],
+   "c": "Making crafts keeps hands busy.",
+   "cVi": "Làm thủ công giúp tay khéo léo.",
+   "q": "Do you like making things?",
+   "qVi": "Em có thích tự làm đồ không?",
+   "yes": "Nice! Use scissors with care.",
+   "yesVi": "Hay đấy! Dùng kéo cẩn thận nhé.",
+   "no": "That is OK. Try drawing.",
+   "noVi": "Không sao. Em thử vẽ nhé.",
+   "what": "making things with your hands",
+   "whatVi": "tự tay làm đồ"
+  },
+  {
+   "id": "cards",
+   "say": "playing card games",
+   "vi": "chơi bài",
+   "emoji": "🃏",
+   "cat": "ing",
+   "kw": [
+    "card games",
+    "card game",
+    "playing cards",
+    "play cards"
+   ],
+   "c": "Card games need quiet thinking.",
+   "cVi": "Chơi bài cần chịu khó nghĩ.",
+   "what": "playing games with cards",
+   "whatVi": "chơi trò với các lá bài"
+  },
+  {
+   "id": "tug",
+   "say": "playing tug of war",
+   "vi": "chơi kéo co",
+   "emoji": "🪢",
+   "cat": "ing",
+   "kw": [
+    "tug of war"
+   ],
+   "c": "Tug of war needs a team.",
+   "cVi": "Kéo co cần cả đội.",
+   "q": "Do you like team games?",
+   "qVi": "Em có thích trò chơi đồng đội không?",
+   "yes": "Great! Teams help each other.",
+   "yesVi": "Tuyệt! Cả đội giúp nhau.",
+   "no": "That is OK. Cheer for them.",
+   "noVi": "Không sao. Em cổ vũ cho các bạn.",
+   "what": "two teams pull a rope",
+   "whatVi": "hai đội kéo một sợi dây"
+  },
+  {
+   "id": "putting",
+   "say": "putting up a tent",
+   "vi": "dựng lều",
+   "emoji": "🏕️",
+   "cat": "ing",
+   "kw": [
+    "putting up",
+    "put up",
+    "puts up"
+   ],
+   "c": "Putting up a tent takes teamwork.",
+   "cVi": "Dựng lều cần cả nhóm làm cùng.",
+   "what": "making a tent stand",
+   "whatVi": "làm cho lều đứng lên"
+  },
+  {
+   "id": "photo",
+   "say": "taking a photo",
+   "vi": "chụp ảnh",
+   "emoji": "📸",
+   "cat": "ing",
+   "kw": [
+    "take a photo",
+    "takes a photo",
+    "taking a photo",
+    "photo",
+    "photos"
+   ],
+   "c": "A photo keeps a happy moment.",
+   "cVi": "Bức ảnh giữ lại phút vui.",
+   "what": "using a camera for pictures",
+   "whatVi": "dùng máy ảnh để chụp"
+  },
+  {
+   "id": "tent",
+   "say": "a tent",
+   "vi": "cái lều",
+   "emoji": "⛺",
+   "cat": "thing",
+   "kw": [
+    "tent",
+    "tents"
+   ],
+   "c": "A tent is a small house.",
+   "cVi": "Lều là ngôi nhà nhỏ.",
+   "q": "Do you want to sleep in a tent?",
+   "qVi": "Em có muốn ngủ trong lều không?",
+   "yes": "Fun! Go with your family.",
+   "yesVi": "Vui đấy! Em đi cùng gia đình nhé.",
+   "no": "That is OK. Beds are cozy.",
+   "noVi": "Không sao. Giường êm mà.",
+   "what": "a cloth house for camping",
+   "whatVi": "nhà vải để cắm trại"
+  },
+  {
+   "id": "flashlight",
+   "say": "a flashlight",
+   "vi": "đèn pin",
+   "emoji": "🔦",
+   "cat": "thing",
+   "kw": [
+    "flashlight*",
+    "torch*",
+    "flash light*"
+   ],
+   "c": "A flashlight helps in the dark.",
+   "cVi": "Đèn pin giúp ta trong bóng tối.",
+   "q": "Do you have a flashlight?",
+   "qVi": "Em có đèn pin không?",
+   "yes": "Good! Do not shine in eyes.",
+   "yesVi": "Tốt! Đừng chiếu vào mắt nhé.",
+   "no": "That is OK. Ask an adult.",
+   "noVi": "Không sao. Em nhờ người lớn nhé.",
+   "what": "a small light you hold",
+   "whatVi": "đèn nhỏ cầm tay"
+  },
+  {
+   "id": "compass",
+   "say": "a compass",
+   "vi": "la bàn",
+   "emoji": "🧭",
+   "cat": "thing",
+   "kw": [
+    "compass*"
+   ],
+   "c": "A compass shows the way.",
+   "cVi": "La bàn chỉ đường.",
+   "what": "a tool that shows north",
+   "whatVi": "dụng cụ chỉ hướng bắc"
+  },
+  {
+   "id": "campfire",
+   "say": "a campfire",
+   "vi": "lửa trại",
+   "emoji": "🔥",
+   "cat": "thing",
+   "kw": [
+    "campfire*",
+    "camp fire*"
+   ],
+   "c": "Only adults make a campfire.",
+   "cVi": "Chỉ người lớn mới nhóm lửa trại.",
+   "q": "Do you like warm fires?",
+   "qVi": "Em có thích lửa ấm không?",
+   "yes": "Sit far back with an adult.",
+   "yesVi": "Em ngồi xa, cạnh người lớn nhé.",
+   "no": "That is OK. Fire is hot.",
+   "noVi": "Không sao. Lửa nóng lắm.",
+   "what": "a fire at a camp",
+   "whatVi": "đống lửa ở trại"
+  },
+  {
+   "id": "canoe",
+   "say": "a canoe",
+   "vi": "cái xuồng",
+   "emoji": "🛶",
+   "cat": "thing",
+   "kw": [
+    "canoe*"
+   ],
+   "c": "In a canoe, wear a life jacket.",
+   "cVi": "Đi xuồng phải mặc áo phao.",
+   "q": "Do you want to try a canoe?",
+   "qVi": "Em có muốn đi xuồng thử không?",
+   "yes": "Go with adults. Wear a life jacket.",
+   "yesVi": "Đi cùng người lớn. Nhớ mặc áo phao.",
+   "no": "That is OK. Watch from land.",
+   "noVi": "Không sao. Em ngắm trên bờ nhé.",
+   "what": "a small narrow boat",
+   "whatVi": "chiếc thuyền nhỏ và hẹp"
+  },
+  {
+   "id": "counselor",
+   "say": "a counselor",
+   "vi": "người hướng dẫn trại",
+   "emoji": "🧑‍🏫",
+   "cat": "thing",
+   "kw": [
+    "counselor*",
+    "counsellor*"
+   ],
+   "c": "A counselor helps children at camp.",
+   "cVi": "Người hướng dẫn giúp các bạn ở trại.",
+   "what": "a camp helper and leader",
+   "whatVi": "người dẫn dắt ở trại"
+  },
+  {
+   "id": "forest",
+   "say": "a forest",
+   "vi": "khu rừng",
+   "emoji": "🌲",
+   "cat": "nature",
+   "kw": [
+    "forest*"
+   ],
+   "c": "A forest has many trees.",
+   "cVi": "Rừng có rất nhiều cây.",
+   "q": "Do you like green trees?",
+   "qVi": "Em có thích cây xanh không?",
+   "yes": "Me too! Trees give us shade.",
+   "yesVi": "Thầy cũng vậy! Cây cho bóng mát.",
+   "no": "That is OK. Flowers are pretty.",
+   "noVi": "Không sao. Hoa cũng đẹp.",
+   "what": "a place with many trees",
+   "whatVi": "nơi có nhiều cây"
+  },
+  {
+   "id": "stars",
+   "say": "stars",
+   "vi": "những ngôi sao",
+   "emoji": "⭐",
+   "cat": "nature",
+   "kw": [
+    "star",
+    "stars"
+   ],
+   "c": "Stars shine in the night sky.",
+   "cVi": "Sao lấp lánh trên trời đêm.",
+   "q": "Do you look at stars?",
+   "qVi": "Em có hay ngắm sao không?",
+   "yes": "Lovely! They look so bright.",
+   "yesVi": "Thích quá! Chúng sáng lắm.",
+   "no": "Look up tonight with family.",
+   "noVi": "Tối nay ngắm cùng gia đình nhé.",
+   "what": "tiny lights in night skies",
+   "whatVi": "đốm sáng trên trời đêm"
+  },
+  {
+   "id": "moon",
+   "say": "the moon",
+   "vi": "mặt trăng",
+   "emoji": "🌙",
+   "cat": "nature",
+   "kw": [
+    "moon"
+   ],
+   "c": "The moon changes its shape.",
+   "cVi": "Trăng thay đổi hình dạng.",
+   "q": "Can you draw the moon?",
+   "qVi": "Em vẽ được mặt trăng không?",
+   "yes": "Great! Make it round or thin.",
+   "yesVi": "Tuyệt! Vẽ tròn hay khuyết đều được.",
+   "no": "Try a circle. That is easy.",
+   "noVi": "Vẽ một vòng tròn. Dễ lắm.",
+   "what": "the big light at night",
+   "whatVi": "vầng sáng to ban đêm"
+  },
+  {
+   "id": "butterfly",
+   "say": "a butterfly",
+   "vi": "con bướm",
+   "emoji": "🦋",
+   "cat": "nature",
+   "kw": [
+    "butterfly",
+    "butterflies"
+   ],
+   "c": "A butterfly has pretty wings.",
+   "cVi": "Con bướm có đôi cánh đẹp.",
+   "what": "an insect with colorful wings",
+   "whatVi": "côn trùng có cánh nhiều màu"
+  },
+  {
+   "id": "mushroom",
+   "say": "a mushroom",
+   "vi": "cây nấm",
+   "emoji": "🍄",
+   "cat": "nature",
+   "kw": [
+    "mushroom*"
+   ],
+   "c": "Never touch or eat wild mushrooms.",
+   "cVi": "Đừng chạm hay ăn nấm dại.",
+   "what": "a soft thing with a cap",
+   "whatVi": "vật mềm có mũ nấm"
+  },
+  {
+   "id": "hedgehog",
+   "say": "a hedgehog",
+   "vi": "con nhím",
+   "emoji": "🦔",
+   "cat": "nature",
+   "kw": [
+    "hedgehog*"
+   ],
+   "c": "A hedgehog has sharp spines.",
+   "cVi": "Con nhím có gai nhọn.",
+   "what": "a small animal with spines",
+   "whatVi": "con vật nhỏ đầy gai"
+  },
+  {
+   "id": "squirrel",
+   "say": "a squirrel",
+   "vi": "con sóc",
+   "emoji": "🐿️",
+   "cat": "nature",
+   "kw": [
+    "squirrel*"
+   ],
+   "c": "A squirrel climbs trees fast.",
+   "cVi": "Sóc leo cây rất nhanh.",
+   "what": "a small animal with fluffy tail",
+   "whatVi": "con vật nhỏ đuôi xù"
+  },
+  {
+   "id": "ladybug",
+   "say": "a ladybug",
+   "vi": "con bọ rùa",
+   "emoji": "🐞",
+   "cat": "nature",
+   "kw": [
+    "ladybug*",
+    "ladybird*",
+    "lady bug*"
+   ],
+   "c": "A ladybug is small and red.",
+   "cVi": "Bọ rùa nhỏ và màu đỏ.",
+   "what": "a red bug with dots",
+   "whatVi": "bọ đỏ có chấm đen"
+  },
+  {
+   "id": "corn",
+   "say": "corn",
+   "vi": "bắp ngô",
+   "emoji": "🌽",
+   "cat": "food",
+   "kw": [
+    "corn"
+   ],
+   "c": "Hot corn is tasty.",
+   "cVi": "Bắp nóng ngon lắm.",
+   "q": "Do you like corn?",
+   "qVi": "Em có thích ăn bắp không?",
+   "yes": "Yum! It is sweet.",
+   "yesVi": "Ngon quá! Ngọt lắm.",
+   "no": "That is OK. Pick another food.",
+   "noVi": "Không sao. Em chọn món khác nhé.",
+   "what": "yellow food with many seeds",
+   "whatVi": "món vàng nhiều hạt"
+  },
+  {
+   "id": "apple",
+   "say": "an apple",
+   "vi": "quả táo",
+   "emoji": "🍎",
+   "cat": "food",
+   "kw": [
+    "apple*"
+   ],
+   "c": "An apple is a good snack.",
+   "cVi": "Táo là món ăn vặt tốt.",
+   "what": "a round sweet fruit",
+   "whatVi": "quả tròn và ngọt"
+  },
+  {
+   "id": "sandwich",
+   "say": "a sandwich",
+   "vi": "bánh mì kẹp",
+   "emoji": "🥪",
+   "cat": "food",
+   "kw": [
+    "sandwich*"
+   ],
+   "c": "A sandwich is easy to carry.",
+   "cVi": "Bánh mì kẹp dễ mang theo.",
+   "what": "bread with food inside",
+   "whatVi": "bánh mì có nhân"
+  },
+  {
+   "id": "pancake",
+   "say": "a pancake",
+   "vi": "bánh kếp",
+   "emoji": "🥞",
+   "cat": "food",
+   "kw": [
+    "pancake*"
+   ],
+   "c": "A pancake is soft and round.",
+   "cVi": "Bánh kếp mềm và tròn.",
+   "what": "a flat cake from pans",
+   "whatVi": "bánh dẹt làm trên chảo"
+  },
+  {
+   "id": "hotdog",
+   "say": "a hot dog",
+   "vi": "bánh mì xúc xích",
+   "emoji": "🌭",
+   "cat": "food",
+   "kw": [
+    "hot dog*",
+    "hotdog*"
+   ],
+   "c": "A hot dog is warm food.",
+   "cVi": "Bánh mì xúc xích ăn nóng.",
+   "what": "a sausage in bread",
+   "whatVi": "xúc xích kẹp bánh mì"
+  },
+  {
+   "id": "river",
+   "say": "a river",
+   "vi": "dòng sông",
+   "emoji": "🏞️",
+   "cat": "nature",
+   "kw": [
+    "river*"
+   ],
+   "c": "Stay with adults near rivers.",
+   "cVi": "Gần sông phải ở cạnh người lớn.",
+   "what": "water that flows a long way",
+   "whatVi": "dòng nước chảy dài"
+  },
+  {
+   "id": "bird",
+   "say": "a bird",
+   "vi": "con chim",
+   "emoji": "🐦",
+   "cat": "nature",
+   "kw": [
+    "bird",
+    "birds"
+   ],
+   "c": "A bird sings in the trees.",
+   "cVi": "Chim hót trên cây.",
+   "what": "an animal with wings",
+   "whatVi": "con vật có cánh"
+  },
+  {
+   "id": "water",
+   "say": "water",
+   "vi": "nước uống",
+   "emoji": "💧",
+   "cat": "food",
+   "kw": [
+    "water"
+   ],
+   "c": "Drink clean water at camp.",
+   "cVi": "Ở trại em uống nước sạch nhé.",
+   "what": "what we drink",
+   "whatVi": "thứ ta uống"
+  }
+ ],
+ "cats": {},
+ "beats": [
+  {
+   "id": "doing",
+   "q": [
+    {
+     "en": "Pretend camp! What are you doing?",
+     "vi": "Trại hè tưởng tượng! Em đang làm gì?"
+    },
+    {
+     "en": "Imagine a camp. What are you doing?",
+     "vi": "Tưởng tượng trại hè. Em đang làm gì?"
+    }
+   ],
+   "hint": "I am ___.",
+   "cat": "ing",
+   "say": "I am {a}.",
+   "you": {
+    "en": "You were {a}.",
+    "vi": "em đang {a}."
+   },
+   "open": [
+    "i am",
+    "we are"
+   ],
+   "any": {
+    "en": "Thank you for telling me!",
+    "vi": "Cảm ơn em đã kể cho thầy!"
+   }
+  },
+  {
+   "id": "friends",
+   "q": [
+    {
+     "en": "What are your camp friends doing?",
+     "vi": "Các bạn ở trại đang làm gì?"
+    },
+    {
+     "en": "Look! What are your friends doing?",
+     "vi": "Nhìn kìa! Các bạn đang làm gì?"
+    }
+   ],
+   "hint": "They are ___.",
+   "cat": "ing",
+   "say": "They are {a}.",
+   "open": [
+    "they are",
+    "he is",
+    "she is"
+   ],
+   "any": {
+    "en": "I see. Thank you!",
+    "vi": "Thầy hiểu rồi. Cảm ơn em!"
+   }
+  },
+  {
+   "id": "need",
+   "q": [
+    {
+     "en": "What do you need for camp?",
+     "vi": "Đi trại em cần gì?"
+    },
+    {
+     "en": "Pack your bag. What do you need?",
+     "vi": "Xếp túi đi nào. Em cần gì?"
+    }
+   ],
+   "hint": "I need ___.",
+   "cat": "thing",
+   "say": "I need {a}.",
+   "you": {
+    "en": "You needed {a}.",
+    "vi": "em cần {a}."
+   },
+   "open": [
+    "i need",
+    "i want",
+    "i bring",
+    "i take"
+   ],
+   "any": {
+    "en": "Thank you. Pack with an adult.",
+    "vi": "Cảm ơn em. Xếp đồ cùng người lớn nhé."
+   }
+  },
+  {
+   "id": "see",
+   "q": [
+    {
+     "en": "Look around the forest! What is there?",
+     "vi": "Nhìn quanh rừng xem! Có gì nào?"
+    },
+    {
+     "en": "What do you see at camp?",
+     "vi": "Ở trại em thấy gì?"
+    }
+   ],
+   "hint": "I see ___.",
+   "cat": "nature",
+   "say": "I see {a}.",
+   "you": {
+    "en": "You saw {a}.",
+    "vi": "em thấy {a}."
+   },
+   "open": [
+    "i see",
+    "i can see",
+    "there is",
+    "there are"
+   ],
+   "any": {
+    "en": "Thank you. Look, but do not touch.",
+    "vi": "Cảm ơn em. Ngắm thôi, đừng chạm nhé."
+   }
+  },
+  {
+   "id": "eat",
+   "q": [
+    {
+     "en": "What do you want for lunch?",
+     "vi": "Bữa trưa em muốn gì?"
+    },
+    {
+     "en": "Lunch time! What do you want?",
+     "vi": "Giờ ăn trưa! Em muốn gì?"
+    }
+   ],
+   "hint": "I want ___.",
+   "cat": "food",
+   "say": "I want {a}.",
+   "you": {
+    "en": "You wanted {a}.",
+    "vi": "em muốn {a}."
+   },
+   "open": [
+    "i want",
+    "i would like",
+    "i like",
+    "i eat"
+   ],
+   "any": {
+    "en": "Thank you. Eat food from adults.",
+    "vi": "Cảm ơn em. Ăn đồ người lớn đưa nhé."
+   }
+  },
+  {
+   "id": "dark",
+   "q": [
+    {
+     "en": "It is dark. What do you do?",
+     "vi": "Trời tối rồi. Em làm gì?"
+    },
+    {
+     "en": "Night comes at camp. What now?",
+     "vi": "Đêm xuống ở trại. Giờ làm gì?"
+    }
+   ],
+   "hint": "I ___.",
+   "opts": [
+    {
+     "en": "I use a flashlight.",
+     "vi": "Em dùng đèn pin.",
+     "emoji": "🔦",
+     "kw": [
+      "flashlight*",
+      "torch*",
+      "light"
+     ],
+     "r": {
+      "en": "Good! It shows your way.",
+      "vi": "Tốt! Đèn soi đường cho em."
+     }
+    },
+    {
+     "en": "I stay with my friends.",
+     "vi": "Em ở cùng các bạn.",
+     "emoji": "🧑‍🤝‍🧑",
+     "kw": [
+      "stay*",
+      "friends",
+      "friend"
+     ],
+     "r": {
+      "en": "Smart! Stay with an adult, too.",
+      "vi": "Khôn đấy! Ở gần cả người lớn nhé."
+     },
+     "next": "fire"
+    },
+    {
+     "en": "I look at the stars.",
+     "vi": "Em ngắm sao.",
+     "emoji": "⭐",
+     "kw": [
+      "star",
+      "stars"
+     ],
+     "r": {
+      "en": "Lovely! Stay close to camp.",
+      "vi": "Thích quá! Nhớ ở gần trại nhé."
+     }
+    }
+   ],
+   "open": [
+    "i",
+    "we"
+   ],
+   "any": {
+    "en": "Stay close to an adult.",
+    "vi": "Nhớ ở gần người lớn nhé."
+   }
+  },
+  {
+   "id": "fire",
+   "q": [
+    {
+     "en": "Look, a campfire! What do you do?",
+     "vi": "Kìa, lửa trại! Em làm gì?"
+    }
+   ],
+   "sub": true,
+   "hint": "I ___.",
+   "opts": [
+    {
+     "en": "I sit far from it.",
+     "vi": "Em ngồi xa đống lửa.",
+     "emoji": "🪵",
+     "kw": [
+      "far",
+      "back"
+     ],
+     "r": {
+      "en": "Very good! That is safe.",
+      "vi": "Giỏi lắm! Vậy mới an toàn."
+     }
+    },
+    {
+     "en": "I stay with an adult.",
+     "vi": "Em ở cạnh người lớn.",
+     "emoji": "🧑",
+     "kw": [
+      "adult*"
+     ],
+     "r": {
+      "en": "Great! Adults look after the fire.",
+      "vi": "Tuyệt! Người lớn trông lửa."
+     }
+    }
+   ],
+   "open": [
+    "i",
+    "we"
+   ],
+   "any": {
+    "en": "Sit back. Adults watch the fire.",
+    "vi": "Ngồi lùi ra. Người lớn trông lửa."
+   }
+  },
+  {
+   "id": "play",
+   "q": [
+    {
+     "en": "Where do you like playing outside?",
+     "vi": "Em thích chơi ngoài trời ở đâu?"
+    },
+    {
+     "en": "You play outside. Where is it?",
+     "vi": "Em chơi ngoài trời. Ở đâu?"
+    }
+   ],
+   "hint": "In the ___.",
+   "opts": [
+    {
+     "en": "In the yard.",
+     "vi": "Ở sân nhà.",
+     "emoji": "🏡",
+     "kw": [
+      "yard",
+      "garden",
+      "home",
+      "house"
+     ],
+     "r": {
+      "en": "Home is a fun place.",
+      "vi": "Ở nhà chơi cũng vui."
+     }
+    },
+    {
+     "en": "In the park.",
+     "vi": "Ở công viên.",
+     "emoji": "🌳",
+     "kw": [
+      "park"
+     ],
+     "r": {
+      "en": "Parks have room to run.",
+      "vi": "Công viên rộng để chạy."
+     }
+    },
+    {
+     "en": "At school.",
+     "vi": "Ở trường.",
+     "emoji": "🏫",
+     "kw": [
+      "school*"
+     ],
+     "r": {
+      "en": "School friends make games fun.",
+      "vi": "Có bạn ở trường, chơi vui hơn."
+     }
+    }
+   ],
+   "open": [
+    "in",
+    "at",
+    "on",
+    "near",
+    "i like",
+    "i play"
+   ],
+   "any": {
+    "en": "Thank you. Stay near an adult.",
+    "vi": "Cảm ơn em. Nhớ ở gần người lớn nhé."
+   }
+  },
+  {
+   "id": "tell",
+   "q": [
+    {
+     "en": "Tell me about your pretend camp.",
+     "vi": "Kể thầy nghe về trại tưởng tượng."
+    },
+    {
+     "en": "Say two sentences. We are...",
+     "vi": "Nói hai câu. Bắt đầu: We are..."
+    }
+   ],
+   "hint": "We are ___. Camp is fun.",
+   "cat": "ing",
+   "say": "We are {a}. Camp is fun.",
+   "you": {
+    "en": "You were {a}.",
+    "vi": "em đang {a}."
+   },
+   "open": [
+    "we are",
+    "i am",
+    "camp is"
+   ],
+   "any": {
+    "en": "Thank you! What a fun camp.",
+    "vi": "Cảm ơn em! Trại vui quá."
+   }
+  }
+ ],
+ "askme": [
+  "What are you doing?",
+  "Do you like summer camp?",
+  "What do you do at camp?",
+  "What is a compass?",
+  "What is a counselor?",
+  "Can you ride a horse?"
+ ],
+ "faq": [
+  {
+   "q": [
+    "how are you",
+    "how are you today",
+    "are you ok"
+   ],
+   "a": "I am great, thank you! I am happy to talk with you.|Thầy khỏe, cảm ơn em! Thầy vui vì được nói chuyện với em."
+  },
+  {
+   "q": [
+    "what is your name",
+    "who are you"
+   ],
+   "a": "I am Mr. Mia, your English teacher in this app.|Thầy là thầy Mía, thầy dạy tiếng Anh trong app này."
+  },
+  {
+   "q": [
+    "how old are you"
+   ],
+   "a": "I am as old as this app. Ha ha!|Thầy bằng tuổi app này. Ha ha!"
+  },
+  {
+   "q": [
+    "are you a robot",
+    "are you real",
+    "are you a real person",
+    "are you human"
+   ],
+   "a": "I am not a real person. I am a teacher inside this app.|Thầy không phải người thật. Thầy là thầy giáo ở trong app này."
+  },
+  {
+   "q": [
+    "do you like me",
+    "do you love me"
+   ],
+   "a": "I like talking with you. You try hard!|Thầy thích nói chuyện với em. Em rất cố gắng!"
+  },
+  {
+   "q": [
+    "when is your birthday"
+   ],
+   "a": "My birthday is the first day we talk. Today is a good day!|Sinh nhật thầy là ngày đầu tiên mình nói chuyện. Hôm nay cũng là ngày vui!"
+  },
+  {
+   "q": [
+    "can you see me",
+    "do you see me"
+   ],
+   "a": "No, I cannot see you. I only hear your words.|Không, thầy không nhìn thấy em. Thầy chỉ nghe lời em nói."
+  },
+  {
+   "q": [
+    "where are you",
+    "where do you live"
+   ],
+   "a": "I live inside this app. It is a small home!|Thầy sống trong app này. Ngôi nhà nhỏ xíu!"
+  },
+  {
+   "q": [
+    "what do you like",
+    "what do you like doing"
+   ],
+   "a": "I like good questions, like yours!|Thầy thích những câu hỏi hay, như câu của em!"
+  },
+  {
+   "q": [
+    "what are you doing"
+   ],
+   "a": "I am talking with you.|Thầy đang nói chuyện với em."
+  },
+  {
+   "q": [
+    "do you like camping",
+    "do you like summer camp"
+   ],
+   "a": "Yes. I like our story camp.|Có. Thầy thích trại trong truyện."
+  },
+  {
+   "q": [
+    "what do you do at camp"
+   ],
+   "a": "We sing songs and tell stories.|Mình hát và kể chuyện."
+  },
+  {
+   "q": [
+    "what is a compass"
+   ],
+   "a": "It helps you find north.|Nó giúp em tìm hướng bắc."
+  },
+  {
+   "q": [
+    "what is a counselor"
+   ],
+   "a": "A grown-up who helps at camp.|Người lớn giúp các bạn ở trại."
+  },
+  {
+   "q": [
+    "can you ride a horse"
+   ],
+   "a": "No, but I like horses.|Không, nhưng thầy thích ngựa."
+  },
+  {
+   "q": [
+    "is a campfire safe",
+    "can children make a campfire"
+   ],
+   "a": "Only adults make fires. Stay back.|Chỉ người lớn nhóm lửa. Đứng xa nhé."
+  }
+ ],
+ "riddleText": {
+  "ask": {
+   "en": "Listen and guess the word!",
+   "vi": "Nghe rồi đoán từ nhé!"
+  },
+  "chip": "It is {a}.",
+  "hint": "It is ___."
+ },
+ "riddles": [
+  {
+   "a": "tent",
+   "clues": [
+    {
+     "en": "I am used at camp.",
+     "vi": "Dùng ở trại."
+    },
+    {
+     "en": "I am made of cloth.",
+     "vi": "Làm bằng vải."
+    },
+    {
+     "en": "You sleep inside me outdoors.",
+     "vi": "Em ngủ bên trong, ngoài trời."
+    }
+   ]
+  },
+  {
+   "a": "flashlight",
+   "clues": [
+    {
+     "en": "I am small.",
+     "vi": "Nhỏ thôi."
+    },
+    {
+     "en": "I help you at night.",
+     "vi": "Giúp em ban đêm."
+    },
+    {
+     "en": "You hold me, and I shine.",
+     "vi": "Em cầm, mình chiếu sáng."
+    }
+   ]
+  },
+  {
+   "a": "compass",
+   "clues": [
+    {
+     "en": "I am small and round.",
+     "vi": "Nhỏ và tròn."
+    },
+    {
+     "en": "I help lost hikers.",
+     "vi": "Giúp người đi bộ bị lạc."
+    },
+    {
+     "en": "My little needle points north.",
+     "vi": "Kim nhỏ chỉ hướng bắc."
+    }
+   ]
+  },
+  {
+   "a": "campfire",
+   "clues": [
+    {
+     "en": "I am bright at night.",
+     "vi": "Sáng trong đêm."
+    },
+    {
+     "en": "People sit around me.",
+     "vi": "Mọi người ngồi quanh."
+    },
+    {
+     "en": "I am hot, with orange flames.",
+     "vi": "Nóng, lửa màu cam."
+    }
+   ]
+  },
+  {
+   "a": "canoe",
+   "clues": [
+    {
+     "en": "I am long and narrow.",
+     "vi": "Dài và hẹp."
+    },
+    {
+     "en": "I go on water.",
+     "vi": "Đi trên mặt nước."
+    },
+    {
+     "en": "You paddle me on a lake.",
+     "vi": "Em chèo mình trên hồ."
+    }
+   ]
+  },
+  {
+   "a": "moon",
+   "clues": [
+    {
+     "en": "I am far away.",
+     "vi": "Ở rất xa."
+    },
+    {
+     "en": "You see me at night.",
+     "vi": "Ban đêm em thấy."
+    },
+    {
+     "en": "I can look round or thin.",
+     "vi": "Lúc tròn, lúc khuyết."
+    }
+   ]
+  },
+  {
+   "a": "butterfly",
+   "clues": [
+    {
+     "en": "I am small.",
+     "vi": "Nhỏ bé."
+    },
+    {
+     "en": "I visit flowers.",
+     "vi": "Hay ghé thăm hoa."
+    },
+    {
+     "en": "I was a caterpillar before.",
+     "vi": "Trước kia mình là sâu."
+    }
+   ]
+  },
+  {
+   "a": "mushroom",
+   "clues": [
+    {
+     "en": "I am small and quiet.",
+     "vi": "Nhỏ và im lìm."
+    },
+    {
+     "en": "I grow in wet places.",
+     "vi": "Mọc ở chỗ ẩm."
+    },
+    {
+     "en": "I look like a tiny umbrella.",
+     "vi": "Giống cái ô tí hon."
+    }
+   ]
+  },
+  {
+   "a": "hedgehog",
+   "clues": [
+    {
+     "en": "I am a small animal.",
+     "vi": "Con vật nhỏ."
+    },
+    {
+     "en": "I like the night.",
+     "vi": "Thích ban đêm."
+    },
+    {
+     "en": "I roll into a spiky ball.",
+     "vi": "Cuộn tròn thành quả cầu gai."
+    }
+   ]
+  },
+  {
+   "a": "squirrel",
+   "clues": [
+    {
+     "en": "I am a small animal.",
+     "vi": "Con vật nhỏ."
+    },
+    {
+     "en": "I like nuts.",
+     "vi": "Thích hạt."
+    },
+    {
+     "en": "I have a big, fluffy tail.",
+     "vi": "Có cái đuôi to xù."
+    }
+   ]
+  },
+  {
+   "a": "ladybug",
+   "clues": [
+    {
+     "en": "I am very small.",
+     "vi": "Rất nhỏ."
+    },
+    {
+     "en": "I can fly.",
+     "vi": "Biết bay."
+    },
+    {
+     "en": "I am red with black dots.",
+     "vi": "Đỏ, có chấm đen."
+    }
+   ]
+  },
+  {
+   "a": "corn",
+   "clues": [
+    {
+     "en": "You can eat me.",
+     "vi": "Ăn được."
+    },
+    {
+     "en": "I grow on a tall plant.",
+     "vi": "Mọc trên cây cao."
+    },
+    {
+     "en": "I have many yellow seeds in rows.",
+     "vi": "Nhiều hạt vàng xếp hàng."
+    }
+   ]
+  }
+ ],
+ "song": {
+  "mp3": "audio/chant.mp3",
+  "lines": [
+   {
+    "en": "At summer camp, what are we doing?",
+    "vi": "Ở trại hè, mình đang làm gì?"
+   },
+   {
+    "en": "We're singing songs, we're dancing, we're moving!",
+    "vi": "Mình đang hát, đang nhảy múa, đang vận động!"
+   },
+   {
+    "en": "Around the campfire, telling stories at night!",
+    "vi": "Quanh lửa trại, kể chuyện trong đêm!"
+   },
+   {
+    "en": "Summer camp, summer camp, what a delight!",
+    "vi": "Trại hè, trại hè, vui biết bao!"
+   }
+  ]
+ },
+ "story": {
+  "title": "The Night of a Thousand Stars",
+  "titleVi": "Đêm ngàn vì sao",
+  "start": "a",
+  "pages": {
+   "a": {
+    "img": "🏕️🌙",
+    "lines": [
+     {
+      "en": "Bi and Sara are at summer camp.",
+      "vi": "Bi và Sara đang ở trại hè."
+     },
+     {
+      "en": "Tonight, Ms. Rosa helps the children.",
+      "vi": "Tối nay, cô Rosa giúp các bạn."
+     }
+    ],
+    "q": {
+     "en": "Do they sing songs or make crafts?",
+     "vi": "Hai bạn hát hay làm đồ thủ công?"
+    },
+    "opts": [
+     {
+      "en": "They sing songs.",
+      "vi": "Hai bạn hát.",
+      "emoji": "🎤",
+      "kw": [
+       "sing*"
+      ],
+      "to": "b"
+     },
+     {
+      "en": "They make crafts.",
+      "vi": "Hai bạn làm đồ thủ công.",
+      "emoji": "✂️",
+      "kw": [
+       "craft*"
+      ],
+      "to": "c"
+     }
+    ]
+   },
+   "b": {
+    "img": "🔥🎶",
+    "lines": [
+     {
+      "en": "They sing near Ms. Rosa's campfire.",
+      "vi": "Hai bạn hát gần lửa trại của cô Rosa."
+     },
+     {
+      "en": "They sit far back from the fire.",
+      "vi": "Cả hai ngồi cách xa đống lửa."
+     }
+    ],
+    "q": {
+     "en": "Do they tell a story or dance?",
+     "vi": "Hai bạn kể chuyện hay nhảy múa?"
+    },
+    "opts": [
+     {
+      "en": "They tell a story.",
+      "vi": "Hai bạn kể chuyện.",
+      "emoji": "📖",
+      "kw": [
+       "story",
+       "stories"
+      ],
+      "to": "d"
+     },
+     {
+      "en": "They dance.",
+      "vi": "Hai bạn nhảy múa.",
+      "emoji": "💃",
+      "kw": [
+       "dance*",
+       "dancing"
+      ],
+      "to": "e"
+     }
+    ]
+   },
+   "c": {
+    "img": "✂️⭐",
+    "lines": [
+     {
+      "en": "They make stars from yellow paper.",
+      "vi": "Hai bạn làm sao bằng giấy vàng."
+     },
+     {
+      "en": "The paper stars look very pretty.",
+      "vi": "Những ngôi sao giấy đẹp lắm."
+     }
+    ],
+    "q": {
+     "en": "Do they hang stars or take photos?",
+     "vi": "Hai bạn treo sao hay chụp ảnh?"
+    },
+    "opts": [
+     {
+      "en": "They hang the stars.",
+      "vi": "Hai bạn treo sao.",
+      "emoji": "⭐",
+      "kw": [
+       "hang*"
+      ],
+      "to": "f"
+     },
+     {
+      "en": "They take photos.",
+      "vi": "Hai bạn chụp ảnh.",
+      "emoji": "📸",
+      "kw": [
+       "photo*"
+      ],
+      "to": "g"
+     }
+    ]
+   },
+   "d": {
+    "img": "📖🌌",
+    "lines": [
+     {
+      "en": "Sara tells a story about a star.",
+      "vi": "Sara kể chuyện về một ngôi sao."
+     },
+     {
+      "en": "Then everyone looks up at the sky.",
+      "vi": "Rồi mọi người ngước nhìn trời."
+     }
+    ],
+    "q": {
+     "en": "Do they count stars or draw them?",
+     "vi": "Hai bạn đếm sao hay vẽ sao?"
+    },
+    "opts": [
+     {
+      "en": "They count the stars.",
+      "vi": "Hai bạn đếm sao.",
+      "emoji": "🔢",
+      "kw": [
+       "count*"
+      ],
+      "to": "h"
+     },
+     {
+      "en": "They draw the stars.",
+      "vi": "Hai bạn vẽ sao.",
+      "emoji": "✏️",
+      "kw": [
+       "draw*"
+      ],
+      "to": "i"
+     }
+    ]
+   },
+   "e": {
+    "img": "💃🔥",
+    "lines": [
+     {
+      "en": "Ms. Rosa claps. The children dance.",
+      "vi": "Cô Rosa vỗ tay. Các bạn nhảy múa."
+     },
+     {
+      "en": "They stay far away from the fire.",
+      "vi": "Cả nhóm đứng xa đống lửa."
+     }
+    ],
+    "end": {
+     "en": "The stars seem to dance, too! The end.",
+     "vi": "Sao trên trời như cũng nhảy múa! Hết."
+    }
+   },
+   "f": {
+    "img": "⭐⛺",
+    "lines": [
+     {
+      "en": "Ms. Rosa helps them hang the stars.",
+      "vi": "Cô Rosa giúp hai bạn treo sao."
+     },
+     {
+      "en": "Now paper stars are on their tent.",
+      "vi": "Giờ sao giấy đã ở trên lều."
+     }
+    ],
+    "q": {
+     "en": "Do they sleep or watch the sky?",
+     "vi": "Hai bạn đi ngủ hay ngắm trời?"
+    },
+    "opts": [
+     {
+      "en": "They go to sleep.",
+      "vi": "Hai bạn đi ngủ.",
+      "emoji": "😴",
+      "kw": [
+       "sleep*"
+      ],
+      "to": "j"
+     },
+     {
+      "en": "They watch the sky.",
+      "vi": "Hai bạn ngắm trời.",
+      "emoji": "🌌",
+      "kw": [
+       "watch*",
+       "sky"
+      ],
+      "to": "k"
+     }
+    ]
+   },
+   "g": {
+    "img": "📸😊",
+    "lines": [
+     {
+      "en": "Sara takes a photo of Bi's star.",
+      "vi": "Sara chụp ảnh ngôi sao của Bi."
+     },
+     {
+      "en": "Bi smiles and holds the paper star.",
+      "vi": "Bi mỉm cười cầm ngôi sao giấy."
+     }
+    ],
+    "end": {
+     "en": "It is a happy camp photo. The end.",
+     "vi": "Thật là tấm ảnh trại hè vui. Hết."
+    }
+   },
+   "h": {
+    "img": "🔢✨",
+    "lines": [
+     {
+      "en": "They count: one, two, three, four...",
+      "vi": "Hai bạn đếm: một, hai, ba, bốn..."
+     },
+     {
+      "en": "There are too many stars to count!",
+      "vi": "Sao nhiều quá, đếm không xuể!"
+     }
+    ],
+    "end": {
+     "en": "They laugh under a thousand stars. The end.",
+     "vi": "Hai bạn cười dưới ngàn vì sao. Hết."
+    }
+   },
+   "i": {
+    "img": "✏️🔦",
+    "lines": [
+     {
+      "en": "Bi draws stars in a small book.",
+      "vi": "Bi vẽ sao vào cuốn sổ nhỏ."
+     },
+     {
+      "en": "Ms. Rosa holds a flashlight for Bi.",
+      "vi": "Cô Rosa cầm đèn pin soi cho Bi."
+     }
+    ],
+    "end": {
+     "en": "The picture is beautiful. The end.",
+     "vi": "Bức tranh đẹp quá. Hết."
+    }
+   },
+   "j": {
+    "img": "⛺😴",
+    "lines": [
+     {
+      "en": "They get into their warm tent.",
+      "vi": "Hai bạn chui vào lều ấm."
+     },
+     {
+      "en": "They close their eyes and smile.",
+      "vi": "Hai bạn nhắm mắt và mỉm cười."
+     }
+    ],
+    "end": {
+     "en": "Good night, summer camp! The end.",
+     "vi": "Chúc trại hè ngủ ngon! Hết."
+    }
+   },
+   "k": {
+    "img": "🌌⭐",
+    "lines": [
+     {
+      "en": "They look up with Ms. Rosa.",
+      "vi": "Hai bạn cùng cô Rosa ngước nhìn."
+     },
+     {
+      "en": "Real stars shine above the paper stars.",
+      "vi": "Sao thật sáng phía trên sao giấy."
+     }
+    ],
+    "end": {
+     "en": "What a wonderful night! The end.",
+     "vi": "Đêm tuyệt vời quá! Hết."
+    }
+   }
+  }
+ },
+ "noFix": [
+  "once"
+ ],
+ "fix": [
+  {
+   "key": "we-are-ing",
+   "re": "\\b(we|they) (singing|dancing|playing|telling|making|cooking|putting|taking|building)\\b",
+   "to": "$1 are $2",
+   "tip": "Nói đang làm gì cần có \"are\": We are singing."
+  },
+  {
+   "key": "i-am-ing",
+   "re": "\\bi (singing|dancing|playing|telling|making|cooking|taking|building)\\b",
+   "to": "i am $1",
+   "tip": "Cần có \"am\": I am singing."
+  }
+ ]
+}

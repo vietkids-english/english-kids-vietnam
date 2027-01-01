@@ -1,0 +1,124 @@
+{
+  "id": "m-g1-add-sub-100",
+  "strand": "C",
+  "level": "g1",
+  "title": "Adding and subtracting within 100",
+  "titleVi": "Cộng, trừ trong phạm vi 100",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "number-garden",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g1-add-sub-100",
+  "bytes": 336097,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 565,
+      "sha": "bd5c6f7b905f1a6f"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 57933,
+      "sha": "0f720869a109dc5c"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 12813,
+      "sha": "9fcdd556a15e9391"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 13293,
+      "sha": "fde6f1811cc2779b"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 14733,
+      "sha": "cc390d58b959b978"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 12044,
+      "sha": "56f023a1cf2f3108"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 17037,
+      "sha": "dcdd258771f4d09f"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 16269,
+      "sha": "faf2af6c327b43fb"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 18477,
+      "sha": "1e00e5abb9b24a66"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 18861,
+      "sha": "ad055fcce5c08399"
+    },
+    {
+      "path": "audio/q-nu-3.mp3",
+      "bytes": 16365,
+      "sha": "789494b12a892e0a"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 16173,
+      "sha": "c8b30cb758a74b2a"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 16077,
+      "sha": "a38658bf34137442"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 20109,
+      "sha": "0a64708bfdabbdbb"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 27981,
+      "sha": "4c35180fd3141161"
+    },
+    {
+      "path": "audio/w-minus.mp3",
+      "bytes": 11036,
+      "sha": "85674867aec97280"
+    },
+    {
+      "path": "audio/w-ones.mp3",
+      "bytes": 10460,
+      "sha": "a71800857351b8e3"
+    },
+    {
+      "path": "audio/w-plus.mp3",
+      "bytes": 9452,
+      "sha": "4ba575431cd36e40"
+    },
+    {
+      "path": "audio/w-sum.mp3",
+      "bytes": 9740,
+      "sha": "6a25d2bcd742ea8a"
+    },
+    {
+      "path": "audio/w-tens.mp3",
+      "bytes": 10892,
+      "sha": "94e851b69707cdc6"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 5787,
+      "sha": "ac6a9ada8ec505eb"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "tutor-g4-u9",
+  "strand": "B",
+  "level": "g4",
+  "title": "Mr. Mia · Unit 9 · Our sports day",
+  "titleVi": "Thầy Mía · Lớp 4 Unit 9 · Ngày hội thể thao",
+  "version": "0.4.1",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Hội thoại rẽ nhánh, đố vui, truyện chọn nhánh và hát theo cho Thầy Mía 2.0 (chạy trong máy). Tự soạn.",
+  "bundle": "v",
+  "path": "tutor/g4-u9",
+  "bytes": 2114621,
+  "files": [
+    {
+      "path": "tutor.json",
+      "bytes": 35782,
+      "sha": "9413ae6d35e566a8"
+    },
+    {
+      "path": "v.bin",
+      "bytes": 2070916,
+      "sha": "d5c8969c2ab6f3d9"
+    },
+    {
+      "path": "v.json",
+      "bytes": 7923,
+      "sha": "dc16c820920aad68"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,82 @@
+[
+ {
+  "id": "noodles",
+  "en": "noodles",
+  "vi": "mì, phở",
+  "img": "img/e-1f35c.webp",
+  "audio": "audio/w-noodles.mp3",
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "id": "soup",
+  "en": "soup",
+  "vi": "canh",
+  "img": "img/e-1f372.webp",
+  "audio": "audio/w-soup.mp3",
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "id": "carrot",
+  "en": "carrot",
+  "vi": "củ cà rốt",
+  "img": "img/e-1f955.webp",
+  "audio": "audio/w-carrot.mp3",
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "id": "corn",
+  "en": "corn",
+  "vi": "bắp ngô",
+  "img": "img/e-1f33d.webp",
+  "audio": "audio/w-corn.mp3",
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "id": "cookie",
+  "en": "cookie",
+  "vi": "bánh quy",
+  "img": "img/e-1f36a.webp",
+  "audio": "audio/w-cookie.mp3",
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "id": "ice-cream",
+  "en": "ice cream",
+  "vi": "kem",
+  "img": "img/e-1f366.webp",
+  "audio": "audio/w-ice-cream.mp3",
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "id": "sweets",
+  "en": "sweets",
+  "vi": "kẹo",
+  "img": "img/e-1f36c.webp",
+  "audio": "audio/w-sweets.mp3",
+  "tags": [
+   "food"
+  ]
+ },
+ {
+  "id": "juice",
+  "en": "juice",
+  "vi": "nước ép",
+  "img": "img/e-1f9c3.webp",
+  "audio": "audio/w-juice.mp3",
+  "tags": [
+   "food"
+  ]
+ }
+]

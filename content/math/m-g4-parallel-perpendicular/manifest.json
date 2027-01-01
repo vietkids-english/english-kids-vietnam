@@ -1,0 +1,139 @@
+{
+  "id": "m-g4-parallel-perpendicular",
+  "strand": "C",
+  "level": "g4",
+  "title": "Angles, parallel and perpendicular lines",
+  "titleVi": "Góc, đường song song, vuông góc",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "fraction-falls",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g4-parallel-perpendicular",
+  "bytes": 360764,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 636,
+      "sha": "4659be79c8ca3cf1"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 61101,
+      "sha": "3b0724a51dd4c747"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 11757,
+      "sha": "481e6fc842ee9e08"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 18957,
+      "sha": "8dae644800bf0c6c"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 11277,
+      "sha": "f8b051693ef8dd54"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 21165,
+      "sha": "377dd9ed62843406"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 17517,
+      "sha": "b5fadb694829b7ab"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 15789,
+      "sha": "b8c0d5f11d41355f"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 9308,
+      "sha": "541e7a948d07a81b"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 14733,
+      "sha": "37a474a5fb52dc46"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 15021,
+      "sha": "77afab4f02e2fbc7"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 13197,
+      "sha": "7e76e4ce262be5df"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 13293,
+      "sha": "826f0477d4462276"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 14445,
+      "sha": "30bbe7d1d915573b"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 22893,
+      "sha": "adcec1826efff3d4"
+    },
+    {
+      "path": "audio/w-acute-angle.mp3",
+      "bytes": 12908,
+      "sha": "ae16cc009ad98e8c"
+    },
+    {
+      "path": "audio/w-degree.mp3",
+      "bytes": 10172,
+      "sha": "47b3f7efd0cf4716"
+    },
+    {
+      "path": "audio/w-obtuse-angle.mp3",
+      "bytes": 13484,
+      "sha": "06d83a37c757ea42"
+    },
+    {
+      "path": "audio/w-parallel.mp3",
+      "bytes": 9596,
+      "sha": "fe6579daa9a82370"
+    },
+    {
+      "path": "audio/w-perpendicular.mp3",
+      "bytes": 13484,
+      "sha": "cea80a3a5e012290"
+    },
+    {
+      "path": "audio/w-straight-angle.mp3",
+      "bytes": 12620,
+      "sha": "0d6e7df46ccd3a9f"
+    },
+    {
+      "path": "img/e-1f4d0.webp",
+      "bytes": 8658,
+      "sha": "f499954a2a947649"
+    },
+    {
+      "path": "img/e-1f552.webp",
+      "bytes": 12058,
+      "sha": "012fd4143ab5f27b"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6695,
+      "sha": "1e26a0c0b9466d95"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

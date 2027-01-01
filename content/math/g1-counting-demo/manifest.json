@@ -1,0 +1,27 @@
+{
+  "id": "g1-counting-demo",
+  "strand": "C",
+  "level": "g1",
+  "title": "Counting to 10 (gói thử)",
+  "titleVi": "Đếm đến 10",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001"
+  ],
+  "note": "Gói thử cho M4, chỉ có chữ, không có âm thanh.",
+  "path": "math/g1-counting-demo",
+  "bytes": 503,
+  "files": [
+    {
+      "path": "activities.json",
+      "bytes": 232,
+      "sha": "68935d3ab012eb59"
+    },
+    {
+      "path": "terms.json",
+      "bytes": 271,
+      "sha": "1fffb23166cce46a"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

@@ -1,0 +1,1558 @@
+{
+ "id": "g1-u16",
+ "strand": "B",
+ "grade": "g1",
+ "unit": 16,
+ "title": "At home",
+ "titleVi": "Ở nhà",
+ "emoji": "🏠",
+ "words": [
+  {
+   "word": "house",
+   "vi": "ngôi nhà",
+   "img": "img/e-1f3e0.webp",
+   "audio": "audio/w-house.mp3",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "word": "living room",
+   "vi": "phòng khách",
+   "img": "🛋️",
+   "audio": "audio/w-living-room.mp3",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "word": "kitchen",
+   "vi": "phòng bếp",
+   "img": "🍳",
+   "audio": "audio/w-kitchen.mp3",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "word": "bedroom",
+   "vi": "phòng ngủ",
+   "img": "img/e-1f6cf.webp",
+   "audio": "audio/w-bedroom.mp3",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "word": "garage",
+   "vi": "nhà để xe",
+   "img": "img/e-1f697.webp",
+   "audio": "audio/w-garage.mp3",
+   "tags": [
+    "house"
+   ]
+  },
+  {
+   "word": "bathroom",
+   "vi": "phòng tắm",
+   "img": "🚿",
+   "audio": "audio/w-bathroom.mp3",
+   "tags": [
+    "bath"
+   ]
+  },
+  {
+   "word": "bathtub",
+   "vi": "bồn tắm",
+   "img": "img/e-1f6c1.webp",
+   "audio": "audio/w-bathtub.mp3",
+   "tags": [
+    "bath"
+   ]
+  },
+  {
+   "word": "toilet",
+   "vi": "bồn cầu",
+   "img": "img/e-1f6bd.webp",
+   "audio": "audio/w-toilet.mp3",
+   "tags": [
+    "bath"
+   ]
+  },
+  {
+   "word": "shampoo",
+   "vi": "dầu gội đầu",
+   "img": "🧴",
+   "audio": "audio/w-shampoo.mp3",
+   "tags": [
+    "bath"
+   ]
+  },
+  {
+   "word": "tap",
+   "vi": "vòi nước",
+   "img": "🚰",
+   "audio": "audio/w-tap.mp3",
+   "tags": [
+    "bath"
+   ]
+  },
+  {
+   "word": "TV",
+   "vi": "cái tivi",
+   "img": "img/e-1f4fa.webp",
+   "audio": "audio/w-tv.mp3",
+   "tags": [
+    "living"
+   ]
+  },
+  {
+   "word": "radio",
+   "vi": "cái đài",
+   "img": "img/e-1f4fb.webp",
+   "audio": "audio/w-radio.mp3",
+   "tags": [
+    "living"
+   ]
+  },
+  {
+   "word": "telephone",
+   "vi": "điện thoại",
+   "img": "img/e-260e.webp",
+   "audio": "audio/w-telephone.mp3",
+   "tags": [
+    "living"
+   ]
+  },
+  {
+   "word": "candle",
+   "vi": "cây nến",
+   "img": "img/e-1f56f.webp",
+   "audio": "audio/w-candle.mp3",
+   "tags": [
+    "living"
+   ]
+  },
+  {
+   "word": "flashlight",
+   "vi": "đèn pin",
+   "img": "img/e-1f526.webp",
+   "audio": "audio/w-flashlight.mp3",
+   "tags": [
+    "living"
+   ]
+  },
+  {
+   "word": "night",
+   "vi": "ban đêm",
+   "img": "🌃",
+   "audio": "audio/w-night.mp3",
+   "tags": [
+    "night"
+   ]
+  },
+  {
+   "word": "moon",
+   "vi": "mặt trăng",
+   "img": "🌙",
+   "audio": "audio/w-moon.mp3",
+   "tags": [
+    "night"
+   ]
+  },
+  {
+   "word": "star",
+   "vi": "ngôi sao",
+   "img": "img/e-2b50.webp",
+   "audio": "audio/w-star.mp3",
+   "tags": [
+    "night"
+   ]
+  },
+  {
+   "word": "sleep",
+   "vi": "ngủ",
+   "img": "😴",
+   "audio": "audio/w-sleep.mp3",
+   "tags": [
+    "night"
+   ]
+  },
+  {
+   "word": "dream",
+   "vi": "giấc mơ",
+   "img": "💭",
+   "audio": "audio/w-dream.mp3",
+   "tags": [
+    "night"
+   ]
+  },
+  {
+   "word": "dinner",
+   "vi": "bữa tối",
+   "img": "img/e-1f37d.webp",
+   "audio": "audio/w-dinner.mp3",
+   "tags": [
+    "night"
+   ]
+  },
+  {
+   "word": "story",
+   "vi": "câu chuyện",
+   "img": "img/e-1f4d6.webp",
+   "audio": "audio/w-story.mp3",
+   "tags": [
+    "night"
+   ]
+  },
+  {
+   "word": "wash",
+   "vi": "rửa",
+   "img": "img/e-1f9fc.webp",
+   "audio": "audio/w-wash.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "water",
+   "vi": "nước",
+   "img": "img/e-1f4a7.webp",
+   "audio": "audio/w-water.mp3",
+   "tags": [
+    "sgk"
+   ]
+  },
+  {
+   "word": "window",
+   "vi": "cửa sổ",
+   "img": "img/e-1fa9f.webp",
+   "audio": "audio/w-window.mp3",
+   "tags": [
+    "sgk"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "house",
+   "name": "House and rooms",
+   "vi": "Nhà và các phòng",
+   "img": "img/e-1f3e0.webp",
+   "audio": "audio/k-house-and-rooms.mp3"
+  },
+  {
+   "id": "bath",
+   "name": "Bathroom",
+   "vi": "Phòng tắm",
+   "img": "img/e-1f6c1.webp",
+   "audio": "audio/k-bathroom.mp3"
+  },
+  {
+   "id": "living",
+   "name": "Things at home",
+   "vi": "Đồ trong nhà",
+   "img": "img/e-1f4fa.webp",
+   "audio": "audio/k-things-at-home.mp3"
+  },
+  {
+   "id": "night",
+   "name": "Evening and night",
+   "vi": "Buổi tối",
+   "img": "🌙",
+   "audio": "audio/k-evening-and-night.mp3"
+  },
+  {
+   "id": "sgk",
+   "name": "In your textbook",
+   "vi": "Trong sách",
+   "img": "img/e-1f4d7.webp",
+   "audio": "audio/k-in-your-textbook.mp3"
+  }
+ ],
+ "patterns": [
+  "This is the ___.",
+  "Look at the ___!",
+  "Good night, ___.",
+  "How many ___ can you see?",
+  "I can see a ___.",
+  "She's washing."
+ ],
+ "review": "Buổi tối cùng con đi quanh nhà, chỉ từng phòng và nói \"This is the kitchen.\" Trước khi ngủ, nhắc \"Wash your hands!\" rồi chúc \"Good night, Mom and Dad!\"",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: hát nói",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "W, w, water, splash!",
+     "Wash your hands, quick as a flash!",
+     "Window, window, open wide!",
+     "Six, seven, eight, ten, come inside!"
+    ],
+    "imgs": [
+     "💧",
+     "🧼",
+     "🪟",
+     "🔟"
+    ]
+   }
+  },
+  {
+   "kind": "vocab",
+   "icon": "🃏",
+   "title": "Words",
+   "vi": "Từ vựng",
+   "activities": [
+    {
+     "id": "ma-house",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f3e0.webp"
+       },
+       "right": "house",
+       "audio": "audio/w-house.mp3"
+      },
+      {
+       "left": {
+        "img": "🛋️"
+       },
+       "right": "living room",
+       "audio": "audio/w-living-room.mp3"
+      },
+      {
+       "left": {
+        "img": "🍳"
+       },
+       "right": "kitchen",
+       "audio": "audio/w-kitchen.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f6cf.webp"
+       },
+       "right": "bedroom",
+       "audio": "audio/w-bedroom.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-bath",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🚿"
+       },
+       "right": "bathroom",
+       "audio": "audio/w-bathroom.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f6c1.webp"
+       },
+       "right": "bathtub",
+       "audio": "audio/w-bathtub.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f6bd.webp"
+       },
+       "right": "toilet",
+       "audio": "audio/w-toilet.mp3"
+      },
+      {
+       "left": {
+        "img": "🧴"
+       },
+       "right": "shampoo",
+       "audio": "audio/w-shampoo.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-living",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f4fa.webp"
+       },
+       "right": "TV",
+       "audio": "audio/w-tv.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f4fb.webp"
+       },
+       "right": "radio",
+       "audio": "audio/w-radio.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-260e.webp"
+       },
+       "right": "telephone",
+       "audio": "audio/w-telephone.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f56f.webp"
+       },
+       "right": "candle",
+       "audio": "audio/w-candle.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-night",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "🌃"
+       },
+       "right": "night",
+       "audio": "audio/w-night.mp3"
+      },
+      {
+       "left": {
+        "img": "🌙"
+       },
+       "right": "moon",
+       "audio": "audio/w-moon.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-2b50.webp"
+       },
+       "right": "star",
+       "audio": "audio/w-star.mp3"
+      },
+      {
+       "left": {
+        "img": "😴"
+       },
+       "right": "sleep",
+       "audio": "audio/w-sleep.mp3"
+      }
+     ]
+    },
+    {
+     "id": "ma-sgk",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối hình với từ.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f9fc.webp"
+       },
+       "right": "wash",
+       "audio": "audio/w-wash.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f4a7.webp"
+       },
+       "right": "water",
+       "audio": "audio/w-water.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1fa9f.webp"
+       },
+       "right": "window",
+       "audio": "audio/w-window.mp3"
+      }
+     ]
+    },
+    {
+     "id": "li-house",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-garage.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f526.webp"
+      },
+      {
+       "img": "🚰"
+      },
+      {
+       "img": "img/e-1f697.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-bath",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-tap.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f9fc.webp"
+      },
+      {
+       "img": "img/e-1f6bd.webp"
+      },
+      {
+       "img": "🚰"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-living",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-flashlight.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f526.webp"
+      },
+      {
+       "img": "img/e-1fa9f.webp"
+      },
+      {
+       "img": "img/e-1f37d.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "li-night",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-story.mp3",
+     "choices": [
+      {
+       "img": "🌙"
+      },
+      {
+       "img": "img/e-1f4fa.webp"
+      },
+      {
+       "img": "img/e-1f4d6.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "li-sgk",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn hình đúng.",
+     "audio": "audio/w-window.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f6cf.webp"
+      },
+      {
+       "img": "img/e-1fa9f.webp"
+      },
+      {
+       "img": "img/e-1f37d.webp"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "scene": {
+    "text": "Nam and Mai are at home in the evening.",
+    "vi": "Buổi tối, Nam và Mai ở nhà.",
+    "img": "img/t.webp",
+    "audio": "audio/scene.mp3"
+   },
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "This is my house.",
+     "vi": "Đây là nhà của mình.",
+     "img": "img/e-1f3e0.webp",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Come to the living room!",
+     "vi": "Vào phòng khách nào!",
+     "img": "img/d01.webp",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Let's watch TV!",
+     "vi": "Cùng xem tivi nào!",
+     "img": "img/d02.webp",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Turn on the radio.",
+     "vi": "Bật đài lên.",
+     "img": "img/d03.webp",
+     "audio": "audio/d4.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "The telephone! Ring, ring!",
+     "vi": "Điện thoại! Reng reng!",
+     "img": "img/d04.webp",
+     "audio": "audio/d5.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Dinner is in the kitchen.",
+     "vi": "Bữa tối ở trong bếp.",
+     "img": "img/d05.webp",
+     "audio": "audio/d6.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Wash your hands in the bathroom.",
+     "vi": "Rửa tay trong phòng tắm.",
+     "img": "🚿",
+     "audio": "audio/d7.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Fill the bathtub with water.",
+     "vi": "Xả nước đầy bồn tắm.",
+     "img": "img/d07.webp",
+     "audio": "audio/d8.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Use the shampoo!",
+     "vi": "Dùng dầu gội nào!",
+     "img": "img/d08.webp",
+     "audio": "audio/d9.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Turn off the tap!",
+     "vi": "Tắt vòi nước đi!",
+     "img": "🚰",
+     "audio": "audio/d10.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Look! The moon and a star!",
+     "vi": "Nhìn kìa! Mặt trăng và ngôi sao!",
+     "img": "img/d10.webp",
+     "audio": "audio/d11.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "It is night. Time to sleep!",
+     "vi": "Đêm rồi. Đến giờ đi ngủ!",
+     "img": "😴",
+     "audio": "audio/d12.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Take the flashlight!",
+     "vi": "Cầm đèn pin nào!",
+     "img": "img/d12.webp",
+     "audio": "audio/d13.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Sweet dreams, Nam!",
+     "vi": "Chúc bạn mơ đẹp nhé Nam!",
+     "img": "💭",
+     "audio": "audio/d14.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "ls-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f4d6.webp"
+      },
+      {
+       "img": "img/e-1f4fb.webp"
+      },
+      {
+       "img": "img/e-1f4fa.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ls-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l2.mp3",
+     "choices": [
+      {
+       "img": "🍳"
+      },
+      {
+       "img": "img/e-1f697.webp"
+      },
+      {
+       "img": "img/e-1f6cf.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l3.mp3",
+     "choices": [
+      {
+       "img": "🚰"
+      },
+      {
+       "img": "img/e-1f6c1.webp"
+      },
+      {
+       "img": "img/e-1f6bd.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ls-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l4.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f56f.webp"
+      },
+      {
+       "img": "img/e-1f526.webp"
+      },
+      {
+       "img": "img/e-2b50.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ls-5",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe câu rồi chọn hình đúng.",
+     "audio": "audio/l5.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f6c1.webp"
+      },
+      {
+       "img": "img/e-1f37d.webp"
+      },
+      {
+       "img": "😴"
+      }
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "kind": "phonics",
+   "icon": "🔤",
+   "title": "Sounds",
+   "vi": "Âm /w/ – chữ w",
+   "note": "Chu tròn môi rồi mở ra /w/: window, water, wash.",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-window.mp3",
+     "choices": [
+      {
+       "img": "img/e-1fa9f.webp",
+       "text": "window"
+      },
+      {
+       "img": "img/e-1f690.webp",
+       "text": "van"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-water.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f9ba.webp",
+       "text": "vest"
+      },
+      {
+       "img": "img/e-1f4a7.webp",
+       "text": "water"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-vest.mp3",
+     "choices": [
+      {
+       "img": "img/e-1fa9f.webp",
+       "text": "window"
+      },
+      {
+       "img": "img/e-1f9ba.webp",
+       "text": "vest"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-4",
+     "type": "listen",
+     "prompt": "Listen and choose.",
+     "promptVi": "Nghe và chọn từ đúng.",
+     "audio": "audio/p-violin.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f3bb.webp",
+       "text": "violin"
+      },
+      {
+       "img": "img/e-1f4a7.webp",
+       "text": "water"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ph-5",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "img/e-1f9fc.webp",
+     "audio": "audio/ps-wash.mp3",
+     "say": "wash"
+    },
+    {
+     "id": "ph-6",
+     "type": "speak",
+     "prompt": "Listen and say.",
+     "promptVi": "Nghe rồi nói theo.",
+     "img": "img/e-1f3bb.webp",
+     "audio": "audio/p-violin.mp3",
+     "say": "violin"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Speak",
+   "vi": "Thử thách nói",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "img/e-1f6cf.webp",
+     "audio": "audio/s1.mp3",
+     "say": "The bedroom is here.",
+     "promptVi": "Nói: Phòng ngủ ở đây"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "😴",
+     "audio": "audio/s2.mp3",
+     "say": "I sleep at night.",
+     "promptVi": "Nói: Mình ngủ vào ban đêm"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "img": "img/e-1f56f.webp",
+     "audio": "audio/s3.mp3",
+     "say": "A candle, please.",
+     "promptVi": "Nói: Cho mình cây nến"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "img": "🧴",
+     "audio": "audio/s4.mp3",
+     "say": "Shampoo, please!",
+     "promptVi": "Nói: Cho mình dầu gội!"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "img": "👪",
+     "audio": "audio/s5.mp3",
+     "say": "Good night, Mom and Dad!",
+     "promptVi": "Nói: Chúc bố mẹ ngủ ngon!"
+    },
+    {
+     "id": "sp-6",
+     "type": "speak",
+     "img": "⭐⭐⭐",
+     "audio": "audio/s6.mp3",
+     "say": "How many stars can you see?",
+     "promptVi": "Hỏi: Bạn thấy mấy ngôi sao?"
+    },
+    {
+     "id": "sp-7",
+     "type": "speak",
+     "img": "🕯️🕯️",
+     "audio": "audio/s7.mp3",
+     "say": "How many candles can you see?",
+     "promptVi": "Hỏi: Bạn thấy mấy cây nến?"
+    },
+    {
+     "id": "sp-8",
+     "type": "speak",
+     "img": "img/e-1fa9f.webp",
+     "audio": "audio/s8.mp3",
+     "say": "I can see a window.",
+     "promptVi": "Nói: Mình thấy cửa sổ"
+    },
+    {
+     "id": "sp-9",
+     "type": "speak",
+     "img": "🌙",
+     "audio": "audio/s9.mp3",
+     "say": "I can see a moon.",
+     "promptVi": "Nói: Mình thấy mặt trăng"
+    },
+    {
+     "id": "sp-10",
+     "type": "speak",
+     "img": "img/e-1f9fc.webp",
+     "audio": "audio/s10.mp3",
+     "say": "She's washing.",
+     "promptVi": "Nói: Bạn ấy đang rửa"
+    },
+    {
+     "id": "sp-11",
+     "type": "speak",
+     "img": "👦🧼",
+     "audio": "audio/s11.mp3",
+     "say": "He's washing.",
+     "promptVi": "Nói: Bạn ấy đang rửa"
+    }
+   ]
+  },
+  {
+   "kind": "writing",
+   "icon": "✏️",
+   "title": "Writing",
+   "vi": "Tập viết",
+   "activities": [
+    {
+     "id": "wl-house",
+     "type": "write",
+     "mode": "letters",
+     "word": "house",
+     "vi": "ngôi nhà",
+     "img": "img/e-1f3e0.webp",
+     "audio": "audio/w-house.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-toilet",
+     "type": "write",
+     "mode": "letters",
+     "word": "toilet",
+     "vi": "bồn cầu",
+     "img": "img/e-1f6bd.webp",
+     "audio": "audio/w-toilet.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-moon",
+     "type": "write",
+     "mode": "letters",
+     "word": "moon",
+     "vi": "mặt trăng",
+     "img": "🌙",
+     "audio": "audio/w-moon.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    },
+    {
+     "id": "wl-star",
+     "type": "write",
+     "mode": "letters",
+     "word": "star",
+     "vi": "ngôi sao",
+     "img": "img/e-2b50.webp",
+     "audio": "audio/w-star.mp3",
+     "prompt": "Spell the word.",
+     "promptVi": "Nghe rồi ghép chữ thành từ."
+    }
+   ]
+  },
+  {
+   "kind": "game",
+   "icon": "🎲",
+   "title": "Game",
+   "vi": "Trò chơi ôn tập",
+   "activities": [
+    {
+     "id": "find-1",
+     "type": "find",
+     "scene": "room",
+     "rounds": 5,
+     "items": [
+      {
+       "word": "radio",
+       "img": "img/e-1f4fb.webp",
+       "audio": "audio/w-radio.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the radio!",
+        "audio": "audio/find-the-radio.mp3"
+       }
+      },
+      {
+       "word": "TV",
+       "img": "img/e-1f4fa.webp",
+       "audio": "audio/w-tv.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the TV!",
+        "audio": "audio/find-the-tv.mp3"
+       }
+      },
+      {
+       "word": "candle",
+       "img": "img/e-1f56f.webp",
+       "audio": "audio/w-candle.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 62,
+       "ask": {
+        "text": "Find the candle!",
+        "audio": "audio/find-the-candle.mp3"
+       }
+      },
+      {
+       "word": "flashlight",
+       "img": "img/e-1f526.webp",
+       "audio": "audio/w-flashlight.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the flashlight!",
+        "audio": "audio/find-the-flashlight.mp3"
+       }
+      },
+      {
+       "word": "telephone",
+       "img": "img/e-260e.webp",
+       "audio": "audio/w-telephone.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the telephone!",
+        "audio": "audio/find-the-telephone.mp3"
+       }
+      },
+      {
+       "word": "shampoo",
+       "img": "🧴",
+       "audio": "audio/w-shampoo.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 62,
+       "ask": {
+        "text": "Find the shampoo!",
+        "audio": "audio/find-the-shampoo.mp3"
+       }
+      },
+      {
+       "word": "star",
+       "img": "img/e-2b50.webp",
+       "audio": "audio/w-star.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the star!",
+        "audio": "audio/find-the-star.mp3"
+       }
+      },
+      {
+       "word": "bathtub",
+       "img": "img/e-1f6c1.webp",
+       "audio": "audio/w-bathtub.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the bathtub!",
+        "audio": "audio/find-the-bathtub.mp3"
+       }
+      },
+      {
+       "word": "toilet",
+       "img": "img/e-1f6bd.webp",
+       "audio": "audio/w-toilet.mp3",
+       "x": 300,
+       "y": 310,
+       "size": 62,
+       "ask": {
+        "text": "Find the toilet!",
+        "audio": "audio/find-the-toilet.mp3"
+       }
+      },
+      {
+       "word": "moon",
+       "img": "🌙",
+       "audio": "audio/w-moon.mp3",
+       "x": 180,
+       "y": 390,
+       "size": 62,
+       "ask": {
+        "text": "Find the moon!",
+        "audio": "audio/find-the-moon.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "sh-1",
+     "type": "shop",
+     "prompt": "Photo, please!",
+     "promptVi": "Nhờ chú chụp ảnh giúp nào!",
+     "seller": "📸",
+     "basket": "🖼️",
+     "stall": [
+      {
+       "word": "house",
+       "img": "img/e-1f3e0.webp",
+       "audio": "audio/w-house.mp3"
+      },
+      {
+       "word": "living room",
+       "img": "🛋️",
+       "audio": "audio/w-living-room.mp3"
+      },
+      {
+       "word": "kitchen",
+       "img": "🍳",
+       "audio": "audio/w-kitchen.mp3"
+      },
+      {
+       "word": "bedroom",
+       "img": "img/e-1f6cf.webp",
+       "audio": "audio/w-bedroom.mp3"
+      },
+      {
+       "word": "garage",
+       "img": "img/e-1f697.webp",
+       "audio": "audio/w-garage.mp3"
+      },
+      {
+       "word": "bathroom",
+       "img": "🚿",
+       "audio": "audio/w-bathroom.mp3"
+      },
+      {
+       "word": "bathtub",
+       "img": "img/e-1f6c1.webp",
+       "audio": "audio/w-bathtub.mp3"
+      },
+      {
+       "word": "toilet",
+       "img": "img/e-1f6bd.webp",
+       "audio": "audio/w-toilet.mp3"
+      },
+      {
+       "word": "shampoo",
+       "img": "🧴",
+       "audio": "audio/w-shampoo.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "A house and a garage, please!",
+       "audio": "audio/m1o1.mp3",
+       "want": [
+        "house",
+        "garage"
+       ]
+      },
+      {
+       "say": "A kitchen and a bedroom, please!",
+       "audio": "audio/m1o2.mp3",
+       "want": [
+        "kitchen",
+        "bedroom"
+       ]
+      },
+      {
+       "say": "A living room, a bathroom and a bathtub, please!",
+       "audio": "audio/m1o3.mp3",
+       "want": [
+        "living room",
+        "bathroom",
+        "bathtub"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sh-2",
+     "type": "shop",
+     "prompt": "Photo, please!",
+     "promptVi": "Nhờ chú chụp ảnh giúp nào!",
+     "seller": "📸",
+     "basket": "🖼️",
+     "stall": [
+      {
+       "word": "tap",
+       "img": "🚰",
+       "audio": "audio/w-tap.mp3"
+      },
+      {
+       "word": "TV",
+       "img": "img/e-1f4fa.webp",
+       "audio": "audio/w-tv.mp3"
+      },
+      {
+       "word": "radio",
+       "img": "img/e-1f4fb.webp",
+       "audio": "audio/w-radio.mp3"
+      },
+      {
+       "word": "telephone",
+       "img": "img/e-260e.webp",
+       "audio": "audio/w-telephone.mp3"
+      },
+      {
+       "word": "candle",
+       "img": "img/e-1f56f.webp",
+       "audio": "audio/w-candle.mp3"
+      },
+      {
+       "word": "flashlight",
+       "img": "img/e-1f526.webp",
+       "audio": "audio/w-flashlight.mp3"
+      },
+      {
+       "word": "moon",
+       "img": "🌙",
+       "audio": "audio/w-moon.mp3"
+      },
+      {
+       "word": "star",
+       "img": "img/e-2b50.webp",
+       "audio": "audio/w-star.mp3"
+      },
+      {
+       "word": "dinner",
+       "img": "img/e-1f37d.webp",
+       "audio": "audio/w-dinner.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "A TV and a radio, please!",
+       "audio": "audio/m2o1.mp3",
+       "want": [
+        "TV",
+        "radio"
+       ]
+      },
+      {
+       "say": "The moon and a star, please!",
+       "audio": "audio/m2o2.mp3",
+       "want": [
+        "moon",
+        "star"
+       ]
+      },
+      {
+       "say": "A candle, a flashlight and a tap, please!",
+       "audio": "audio/m2o3.mp3",
+       "want": [
+        "candle",
+        "flashlight",
+        "tap"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "more": {
+  "kind": "more",
+  "icon": "🌟",
+  "title": "Learn more",
+  "vi": "Học thêm",
+  "note": "Từ mở rộng theo chủ đề của Unit (ngoài sách giáo khoa). Phần thêm, không bắt buộc để xong Unit.",
+  "words": [
+   {
+    "word": "clock",
+    "vi": "đồng hồ",
+    "img": "img/e-1f570.webp",
+    "audio": "audio/w-clock.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "lamp",
+    "vi": "cái đèn",
+    "img": "img/e-1f4a1.webp",
+    "audio": "audio/w-lamp.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "chair",
+    "vi": "cái ghế",
+    "img": "img/e-1fa91.webp",
+    "audio": "audio/w-chair.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "door",
+    "vi": "cửa ra vào",
+    "img": "img/e-1f6aa.webp",
+    "audio": "audio/w-door.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "mirror",
+    "vi": "cái gương",
+    "img": "img/e-1fa9e.webp",
+    "audio": "audio/w-mirror.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "toothbrush",
+    "vi": "bàn chải đánh răng",
+    "img": "img/e-1faa5.webp",
+    "audio": "audio/w-toothbrush.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "bubbles",
+    "vi": "bong bóng xà phòng",
+    "img": "🫧",
+    "audio": "audio/w-bubbles.mp3",
+    "tags": [
+     "more"
+    ]
+   },
+   {
+    "word": "photo",
+    "vi": "bức ảnh",
+    "img": "img/e-1f5bc.webp",
+    "audio": "audio/w-photo.mp3",
+    "tags": [
+     "more"
+    ]
+   }
+  ],
+  "activities": [
+   {
+    "id": "mo-fc-clock",
+    "type": "flashcard",
+    "word": "clock",
+    "vi": "đồng hồ",
+    "img": "img/e-1f570.webp",
+    "audio": "audio/w-clock.mp3"
+   },
+   {
+    "id": "mo-fc-lamp",
+    "type": "flashcard",
+    "word": "lamp",
+    "vi": "cái đèn",
+    "img": "img/e-1f4a1.webp",
+    "audio": "audio/w-lamp.mp3"
+   },
+   {
+    "id": "mo-fc-chair",
+    "type": "flashcard",
+    "word": "chair",
+    "vi": "cái ghế",
+    "img": "img/e-1fa91.webp",
+    "audio": "audio/w-chair.mp3"
+   },
+   {
+    "id": "mo-fc-door",
+    "type": "flashcard",
+    "word": "door",
+    "vi": "cửa ra vào",
+    "img": "img/e-1f6aa.webp",
+    "audio": "audio/w-door.mp3"
+   },
+   {
+    "id": "mo-fc-mirror",
+    "type": "flashcard",
+    "word": "mirror",
+    "vi": "cái gương",
+    "img": "img/e-1fa9e.webp",
+    "audio": "audio/w-mirror.mp3"
+   },
+   {
+    "id": "mo-fc-toothbrush",
+    "type": "flashcard",
+    "word": "toothbrush",
+    "vi": "bàn chải đánh răng",
+    "img": "img/e-1faa5.webp",
+    "audio": "audio/w-toothbrush.mp3"
+   },
+   {
+    "id": "mo-fc-bubbles",
+    "type": "flashcard",
+    "word": "bubbles",
+    "vi": "bong bóng xà phòng",
+    "img": "🫧",
+    "audio": "audio/w-bubbles.mp3"
+   },
+   {
+    "id": "mo-fc-photo",
+    "type": "flashcard",
+    "word": "photo",
+    "vi": "bức ảnh",
+    "img": "img/e-1f5bc.webp",
+    "audio": "audio/w-photo.mp3"
+   },
+   {
+    "id": "mo-ma",
+    "type": "match",
+    "prompt": "Match.",
+    "promptVi": "Nối hình với từ.",
+    "pairs": [
+     {
+      "left": {
+       "img": "img/e-1f570.webp"
+      },
+      "right": "clock",
+      "audio": "audio/w-clock.mp3"
+     },
+     {
+      "left": {
+       "img": "img/e-1f4a1.webp"
+      },
+      "right": "lamp",
+      "audio": "audio/w-lamp.mp3"
+     },
+     {
+      "left": {
+       "img": "img/e-1fa91.webp"
+      },
+      "right": "chair",
+      "audio": "audio/w-chair.mp3"
+     },
+     {
+      "left": {
+       "img": "img/e-1f6aa.webp"
+      },
+      "right": "door",
+      "audio": "audio/w-door.mp3"
+     }
+    ]
+   },
+   {
+    "id": "mo-li-1",
+    "type": "listen",
+    "prompt": "Listen and choose.",
+    "promptVi": "Nghe và chọn hình đúng.",
+    "audio": "audio/w-toothbrush.mp3",
+    "choices": [
+     {
+      "img": "img/e-1f570.webp"
+     },
+     {
+      "img": "img/e-1faa5.webp"
+     },
+     {
+      "img": "img/e-1f6aa.webp"
+     }
+    ],
+    "answer": 1
+   },
+   {
+    "id": "mo-li-2",
+    "type": "listen",
+    "prompt": "Listen and choose.",
+    "promptVi": "Nghe và chọn hình đúng.",
+    "audio": "audio/w-photo.mp3",
+    "choices": [
+     {
+      "img": "img/e-1f570.webp"
+     },
+     {
+      "img": "img/e-1f5bc.webp"
+     },
+     {
+      "img": "img/e-1f6aa.webp"
+     }
+    ],
+    "answer": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,243 @@
+{
+  "id": "k-animals-3",
+  "strand": "A",
+  "level": "k",
+  "title": "In the countryside",
+  "titleVi": "Ở làng quê",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Chủ đề Con vật · bài 3 theo Thông tư 50 (lĩnh vực làm quen tiếng Anh tự chọn). Hình: emoji. Lời, chant, truyện tự soạn. Giọng: Kokoro-82M.",
+  "path": "preschool/k-animals-3",
+  "bytes": 632602,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 976,
+      "sha": "3bce9e5fc1a2c7ff"
+    },
+    {
+      "path": "audio/done.mp3",
+      "bytes": 16844,
+      "sha": "50f71662a59a0cee"
+    },
+    {
+      "path": "audio/l-move.mp3",
+      "bytes": 70988,
+      "sha": "8cb7a3317b27de43"
+    },
+    {
+      "path": "audio/l-words.mp3",
+      "bytes": 85100,
+      "sha": "307e12ab663e441b"
+    },
+    {
+      "path": "audio/p1.mp3",
+      "bytes": 11612,
+      "sha": "542bcd4649872a42"
+    },
+    {
+      "path": "audio/p2.mp3",
+      "bytes": 12044,
+      "sha": "9bcc21ec76d6d917"
+    },
+    {
+      "path": "audio/p3.mp3",
+      "bytes": 9068,
+      "sha": "138fdfcf0d8fa503"
+    },
+    {
+      "path": "audio/q-count.mp3",
+      "bytes": 10892,
+      "sha": "543de0243470217e"
+    },
+    {
+      "path": "audio/q-sort.mp3",
+      "bytes": 10316,
+      "sha": "9a553e98b74acbc8"
+    },
+    {
+      "path": "audio/q-where.mp3",
+      "bytes": 10220,
+      "sha": "fb85923cac24c079"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 10316,
+      "sha": "eb7ee091727656b5"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 11468,
+      "sha": "21d397b710e54146"
+    },
+    {
+      "path": "audio/s3.mp3",
+      "bytes": 10124,
+      "sha": "fb1e62e0a60d3af5"
+    },
+    {
+      "path": "audio/s4.mp3",
+      "bytes": 10172,
+      "sha": "c0ba8cef7ab3b0c3"
+    },
+    {
+      "path": "audio/s5.mp3",
+      "bytes": 12764,
+      "sha": "33b1de702117e975"
+    },
+    {
+      "path": "audio/step-listen.mp3",
+      "bytes": 12620,
+      "sha": "9e6d74cccbad6a52"
+    },
+    {
+      "path": "audio/step-move.mp3",
+      "bytes": 12044,
+      "sha": "aa1952568027e8c4"
+    },
+    {
+      "path": "audio/step-phrase.mp3",
+      "bytes": 15356,
+      "sha": "c87de42a72d1c156"
+    },
+    {
+      "path": "audio/step-play.mp3",
+      "bytes": 12476,
+      "sha": "b59ab90992fa7d88"
+    },
+    {
+      "path": "audio/step-repeat.mp3",
+      "bytes": 9740,
+      "sha": "8ae4fa04c63b178a"
+    },
+    {
+      "path": "audio/t1.mp3",
+      "bytes": 19052,
+      "sha": "021d57d0f8b2a4f8"
+    },
+    {
+      "path": "audio/t2.mp3",
+      "bytes": 11372,
+      "sha": "e018da8ccdeb50ad"
+    },
+    {
+      "path": "audio/t3.mp3",
+      "bytes": 12428,
+      "sha": "ca30a6fa17e427eb"
+    },
+    {
+      "path": "audio/t4.mp3",
+      "bytes": 20012,
+      "sha": "5cde5dd35d00540e"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 14204,
+      "sha": "6504d9b7d75f5272"
+    },
+    {
+      "path": "audio/w-ant.mp3",
+      "bytes": 8876,
+      "sha": "4047851ba5c88411"
+    },
+    {
+      "path": "audio/w-bee.mp3",
+      "bytes": 9164,
+      "sha": "0926a033ce96b55f"
+    },
+    {
+      "path": "audio/w-buffalo.mp3",
+      "bytes": 10604,
+      "sha": "e7958136bdcfe078"
+    },
+    {
+      "path": "audio/w-butterfly.mp3",
+      "bytes": 11036,
+      "sha": "7772d0a3f9542c7f"
+    },
+    {
+      "path": "audio/w-crab.mp3",
+      "bytes": 9596,
+      "sha": "43fce3bcee062bee"
+    },
+    {
+      "path": "audio/w-frog.mp3",
+      "bytes": 10028,
+      "sha": "8d08499cb7d19035"
+    },
+    {
+      "path": "audio/w-snail.mp3",
+      "bytes": 10028,
+      "sha": "d3919af61260413d"
+    },
+    {
+      "path": "audio/w-turtle.mp3",
+      "bytes": 9452,
+      "sha": "84dad99c51872ca4"
+    },
+    {
+      "path": "img/e-1f403.webp",
+      "bytes": 17666,
+      "sha": "00b7f115f7f14e69"
+    },
+    {
+      "path": "img/e-1f40c.webp",
+      "bytes": 8654,
+      "sha": "f4228f7314be927b"
+    },
+    {
+      "path": "img/e-1f41c.webp",
+      "bytes": 7362,
+      "sha": "00279a1973bc307d"
+    },
+    {
+      "path": "img/e-1f41d.webp",
+      "bytes": 9010,
+      "sha": "8366210a2b5f8cd7"
+    },
+    {
+      "path": "img/e-1f422.webp",
+      "bytes": 9664,
+      "sha": "090227331294c85e"
+    },
+    {
+      "path": "img/e-1f426.webp",
+      "bytes": 10470,
+      "sha": "a5179adc3f5598fd"
+    },
+    {
+      "path": "img/e-1f438.webp",
+      "bytes": 16688,
+      "sha": "44d05dceb0f7f00c"
+    },
+    {
+      "path": "img/e-1f980.webp",
+      "bytes": 16366,
+      "sha": "48a92fa46a1d6a6e"
+    },
+    {
+      "path": "img/e-1f98b.webp",
+      "bytes": 15372,
+      "sha": "aff23fdfe8f23a85"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 8844,
+      "sha": "bde0d236e521f627"
+    },
+    {
+      "path": "listening.json",
+      "bytes": 291,
+      "sha": "25860bc408c963b5"
+    },
+    {
+      "path": "words.json",
+      "bytes": 1223,
+      "sha": "fe1125ad2d91aaff"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

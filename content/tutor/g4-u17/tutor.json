@@ -1,0 +1,1749 @@
+{
+ "id": "g4-u17",
+ "lesson": "g4-u17-in-the-city",
+ "title": "In the city",
+ "titleVi": "Trong thành phố",
+ "topic": "places in the city",
+ "topicVi": "các nơi trong thành phố",
+ "unitActs": [
+  "bakery",
+  "supermarket",
+  "bookstore",
+  "pharmacy",
+  "toy_store",
+  "flower_shop",
+  "cinema",
+  "museum",
+  "park",
+  "zoo",
+  "bank",
+  "post_office",
+  "market",
+  "cafe",
+  "bus_stop",
+  "go_straight",
+  "turn_left",
+  "turn_right",
+  "stop",
+  "turn_round",
+  "bridge",
+  "fountain",
+  "statue",
+  "taxi",
+  "traffic_light",
+  "school",
+  "library",
+  "hospital"
+ ],
+ "acts": [
+  {
+   "id": "bakery",
+   "say": "the bakery",
+   "vi": "tiệm bánh",
+   "emoji": "🥐",
+   "cat": "place",
+   "kw": [
+    "bakery"
+   ],
+   "c": "The bakery has fresh bread.",
+   "cVi": "Tiệm bánh có bánh mì mới.",
+   "q": "Do you like fresh bread?",
+   "qVi": "Em có thích bánh mì mới không?",
+   "yes": "Me too! It smells so good.",
+   "yesVi": "Thầy cũng vậy! Thơm quá đi.",
+   "no": "That is OK. Rice is good, too.",
+   "noVi": "Không sao. Cơm cũng ngon.",
+   "what": "a shop that makes bread",
+   "whatVi": "cửa hàng làm bánh mì"
+  },
+  {
+   "id": "supermarket",
+   "say": "the supermarket",
+   "vi": "siêu thị",
+   "emoji": "🛒",
+   "cat": "place",
+   "kw": [
+    "supermarket*"
+   ],
+   "c": "The supermarket is very big.",
+   "cVi": "Siêu thị rất to.",
+   "what": "a very big shop",
+   "whatVi": "cửa hàng rất to"
+  },
+  {
+   "id": "bookstore",
+   "say": "the bookstore",
+   "vi": "hiệu sách",
+   "emoji": "📚",
+   "cat": "place",
+   "kw": [
+    "bookstore*",
+    "bookshop*",
+    "book store*",
+    "book shop*"
+   ],
+   "c": "The bookstore has many books.",
+   "cVi": "Hiệu sách có nhiều sách.",
+   "q": "Do you like picture books?",
+   "qVi": "Em có thích truyện tranh không?",
+   "yes": "Me too! Pictures tell stories.",
+   "yesVi": "Thầy cũng vậy! Tranh biết kể chuyện.",
+   "no": "That is OK. Songs are fun, too.",
+   "noVi": "Không sao. Bài hát cũng vui.",
+   "what": "a shop that sells books",
+   "whatVi": "cửa hàng bán sách"
+  },
+  {
+   "id": "pharmacy",
+   "say": "the pharmacy",
+   "vi": "hiệu thuốc",
+   "emoji": "💊",
+   "cat": "place",
+   "kw": [
+    "pharmacy",
+    "pharmacies"
+   ],
+   "c": "Buy medicine there with an adult.",
+   "cVi": "Mua thuốc ở đó cùng người lớn.",
+   "what": "a shop that sells medicine",
+   "whatVi": "cửa hàng bán thuốc"
+  },
+  {
+   "id": "toy_store",
+   "say": "the toy store",
+   "vi": "cửa hàng đồ chơi",
+   "emoji": "🧸",
+   "cat": "place",
+   "kw": [
+    "toy store*",
+    "toy shop*"
+   ],
+   "c": "The toy store is colorful.",
+   "cVi": "Cửa hàng đồ chơi đầy màu sắc.",
+   "q": "Do you like toys?",
+   "qVi": "Em có thích đồ chơi không?",
+   "yes": "Fun! Homemade toys are great, too.",
+   "yesVi": "Vui quá! Đồ chơi tự làm cũng hay.",
+   "no": "That is OK. Games are fun.",
+   "noVi": "Không sao. Trò chơi cũng vui.",
+   "what": "a shop that sells toys",
+   "whatVi": "cửa hàng bán đồ chơi"
+  },
+  {
+   "id": "flower_shop",
+   "say": "the flower shop",
+   "vi": "tiệm hoa",
+   "emoji": "💐",
+   "cat": "place",
+   "kw": [
+    "flower shop*",
+    "flower store*"
+   ],
+   "c": "The flower shop smells sweet.",
+   "cVi": "Tiệm hoa thơm ngát.",
+   "q": "Do you like flowers?",
+   "qVi": "Em có thích hoa không?",
+   "yes": "Me too! They look pretty.",
+   "yesVi": "Thầy cũng vậy! Hoa đẹp lắm.",
+   "no": "That is OK. Leaves are nice, too.",
+   "noVi": "Không sao. Lá cây cũng đẹp.",
+   "what": "a shop that sells flowers",
+   "whatVi": "cửa hàng bán hoa"
+  },
+  {
+   "id": "cinema",
+   "say": "the cinema",
+   "vi": "rạp chiếu phim",
+   "emoji": "🎬",
+   "cat": "place",
+   "kw": [
+    "cinema*",
+    "movie theater*"
+   ],
+   "c": "The cinema shows movies.",
+   "cVi": "Rạp chiếu phim chiếu các bộ phim.",
+   "q": "Do you like cartoons?",
+   "qVi": "Em có thích hoạt hình không?",
+   "yes": "Me too! Rest your eyes, too.",
+   "yesVi": "Thầy cũng vậy! Nhớ cho mắt nghỉ nhé.",
+   "no": "That is OK. Playing is fun.",
+   "noVi": "Không sao. Vui chơi cũng thích.",
+   "what": "a place to watch movies",
+   "whatVi": "nơi xem phim"
+  },
+  {
+   "id": "museum",
+   "say": "the museum",
+   "vi": "bảo tàng",
+   "emoji": "🏛️",
+   "cat": "place",
+   "kw": [
+    "museum*"
+   ],
+   "c": "A museum has many old things.",
+   "cVi": "Bảo tàng có nhiều đồ cổ.",
+   "q": "Do you like very old things?",
+   "qVi": "Em có thích đồ thật cổ không?",
+   "yes": "Nice! They tell old stories.",
+   "yesVi": "Hay đấy! Chúng kể chuyện ngày xưa.",
+   "no": "That is OK. New things are fun.",
+   "noVi": "Không sao. Đồ mới cũng thú vị.",
+   "what": "a place with old things",
+   "whatVi": "nơi trưng bày đồ xưa"
+  },
+  {
+   "id": "park",
+   "say": "the park",
+   "vi": "công viên",
+   "emoji": "🌳",
+   "cat": "place",
+   "kw": [
+    "park",
+    "parks"
+   ],
+   "c": "The park is good for playing.",
+   "cVi": "Công viên là chỗ chơi thích.",
+   "q": "Do you like playing outside?",
+   "qVi": "Em có thích chơi ngoài trời không?",
+   "yes": "Great! Play in a safe place.",
+   "yesVi": "Tuyệt! Em chơi chỗ an toàn nhé.",
+   "no": "That is OK. Home games are fun.",
+   "noVi": "Không sao. Chơi ở nhà cũng vui.",
+   "what": "a green place to play",
+   "whatVi": "nơi xanh mát để chơi"
+  },
+  {
+   "id": "zoo",
+   "say": "the zoo",
+   "vi": "vườn thú",
+   "emoji": "🦁",
+   "cat": "place",
+   "kw": [
+    "zoo",
+    "zoos"
+   ],
+   "c": "The zoo has many animals.",
+   "cVi": "Vườn thú có nhiều con vật.",
+   "q": "Do you like animals?",
+   "qVi": "Em có thích động vật không?",
+   "yes": "Me too! Be kind to them.",
+   "yesVi": "Thầy cũng vậy! Đối tốt với chúng nhé.",
+   "no": "That is OK. Trees are nice.",
+   "noVi": "Không sao. Cây cối cũng đẹp.",
+   "what": "a place to see animals",
+   "whatVi": "nơi xem các con vật"
+  },
+  {
+   "id": "bank",
+   "say": "the bank",
+   "vi": "ngân hàng",
+   "emoji": "🏦",
+   "cat": "place",
+   "kw": [
+    "bank",
+    "banks"
+   ],
+   "c": "A bank keeps money safe.",
+   "cVi": "Ngân hàng giữ tiền an toàn.",
+   "what": "a place that keeps money",
+   "whatVi": "nơi giữ tiền"
+  },
+  {
+   "id": "post_office",
+   "say": "the post office",
+   "vi": "bưu điện",
+   "emoji": "🏤",
+   "cat": "place",
+   "kw": [
+    "post office*"
+   ],
+   "c": "The post office sends letters.",
+   "cVi": "Bưu điện gửi thư đi.",
+   "q": "Do you like writing letters?",
+   "qVi": "Em có thích viết thư không?",
+   "yes": "Lovely! Write one for your family.",
+   "yesVi": "Hay quá! Em viết cho gia đình nhé.",
+   "no": "That is OK. Draw a card.",
+   "noVi": "Không sao. Em vẽ một tấm thiệp nhé.",
+   "what": "a place that sends letters",
+   "whatVi": "nơi gửi thư từ"
+  },
+  {
+   "id": "market",
+   "say": "the market",
+   "vi": "chợ",
+   "emoji": "🧺",
+   "cat": "place",
+   "kw": [
+    "market",
+    "markets"
+   ],
+   "c": "The market has fresh food.",
+   "cVi": "Chợ có đồ ăn tươi.",
+   "q": "Do you help carry things home?",
+   "qVi": "Em có giúp xách đồ về không?",
+   "yes": "Kind helper! Carry light bags.",
+   "yesVi": "Em ngoan quá! Xách túi nhẹ thôi nhé.",
+   "no": "That is OK. Help another way.",
+   "noVi": "Không sao. Em giúp việc khác nhé.",
+   "what": "a place to buy food",
+   "whatVi": "nơi mua thức ăn"
+  },
+  {
+   "id": "cafe",
+   "say": "the cafe",
+   "vi": "quán cà phê",
+   "emoji": "☕",
+   "cat": "place",
+   "kw": [
+    "cafe",
+    "cafes"
+   ],
+   "c": "A cafe has drinks and snacks.",
+   "cVi": "Quán cà phê có đồ uống, đồ ăn vặt.",
+   "what": "a small place for drinks",
+   "whatVi": "quán nhỏ bán đồ uống"
+  },
+  {
+   "id": "bus_stop",
+   "say": "the bus stop",
+   "vi": "bến xe buýt",
+   "emoji": "🚏",
+   "cat": "place",
+   "kw": [
+    "bus stop*"
+   ],
+   "c": "Wait safely at the bus stop.",
+   "cVi": "Đợi xe ở bến cho an toàn nhé.",
+   "what": "a place to wait for buses",
+   "whatVi": "nơi đợi xe buýt"
+  },
+  {
+   "id": "go_straight",
+   "say": "go straight",
+   "vi": "đi thẳng",
+   "emoji": "⬆️",
+   "cat": "way",
+   "kw": [
+    "go straight",
+    "goes straight",
+    "going straight"
+   ],
+   "c": "Go straight means do not turn.",
+   "cVi": "Đi thẳng nghĩa là không rẽ.",
+   "what": "walk ahead and do not turn",
+   "whatVi": "đi tới, không rẽ"
+  },
+  {
+   "id": "turn_left",
+   "say": "turn left",
+   "vi": "rẽ trái",
+   "emoji": "⬅️",
+   "cat": "way",
+   "kw": [
+    "turn left",
+    "turns left"
+   ],
+   "c": "Look first, then turn left.",
+   "cVi": "Nhìn trước rồi hãy rẽ trái.",
+   "q": "Can you show me your left?",
+   "qVi": "Em chỉ bên trái được không?",
+   "yes": "Great! You know your left.",
+   "yesVi": "Giỏi! Em biết bên trái rồi.",
+   "no": "Hold up your left hand.",
+   "noVi": "Em giơ tay trái lên nhé.",
+   "what": "go to the left side",
+   "whatVi": "rẽ sang bên trái"
+  },
+  {
+   "id": "turn_right",
+   "say": "turn right",
+   "vi": "rẽ phải",
+   "emoji": "➡️",
+   "cat": "way",
+   "kw": [
+    "turn right",
+    "turns right"
+   ],
+   "c": "Look first, then turn right.",
+   "cVi": "Nhìn trước rồi hãy rẽ phải.",
+   "q": "Can you show me your right?",
+   "qVi": "Em chỉ bên phải được không?",
+   "yes": "Great! You know your right.",
+   "yesVi": "Giỏi! Em biết bên phải rồi.",
+   "no": "Hold up your right hand.",
+   "noVi": "Em giơ tay phải lên nhé.",
+   "what": "go to the right side",
+   "whatVi": "rẽ sang bên phải"
+  },
+  {
+   "id": "stop",
+   "say": "stop",
+   "vi": "dừng lại",
+   "emoji": "🛑",
+   "cat": "thing",
+   "kw": [
+    "stop",
+    "stops"
+   ],
+   "c": "Stop and look before crossing.",
+   "cVi": "Dừng lại và nhìn trước khi qua đường.",
+   "what": "do not move",
+   "whatVi": "đứng yên, không đi"
+  },
+  {
+   "id": "turn_round",
+   "say": "turn round",
+   "vi": "quay lại",
+   "emoji": "↩️",
+   "cat": "way",
+   "kw": [
+    "turn round",
+    "turn around"
+   ],
+   "c": "Turn round and go back.",
+   "cVi": "Quay người lại và đi về.",
+   "what": "turn to face the back",
+   "whatVi": "quay mặt ra phía sau"
+  },
+  {
+   "id": "bridge",
+   "say": "a bridge",
+   "vi": "cây cầu",
+   "emoji": "🌉",
+   "cat": "thing",
+   "kw": [
+    "bridge*"
+   ],
+   "c": "A bridge goes over water.",
+   "cVi": "Cầu bắc qua mặt nước.",
+   "q": "Do you see a bridge sometimes?",
+   "qVi": "Thỉnh thoảng em có thấy cầu không?",
+   "yes": "Nice! Walk carefully on it.",
+   "yesVi": "Hay đấy! Qua cầu em đi cẩn thận.",
+   "no": "Look for one in books.",
+   "noVi": "Em tìm xem trong sách nhé.",
+   "what": "a road over water",
+   "whatVi": "con đường bắc qua nước"
+  },
+  {
+   "id": "fountain",
+   "say": "a fountain",
+   "vi": "đài phun nước",
+   "emoji": "⛲",
+   "cat": "thing",
+   "kw": [
+    "fountain*"
+   ],
+   "c": "A fountain sends water up.",
+   "cVi": "Đài phun nước phun nước lên cao.",
+   "what": "water that jumps up high",
+   "whatVi": "nước phun lên cao"
+  },
+  {
+   "id": "statue",
+   "say": "a statue",
+   "vi": "bức tượng",
+   "emoji": "🗿",
+   "cat": "thing",
+   "kw": [
+    "statue*"
+   ],
+   "c": "A statue never moves.",
+   "cVi": "Tượng không bao giờ nhúc nhích.",
+   "q": "Can you stand like a statue?",
+   "qVi": "Em đứng im như tượng được không?",
+   "yes": "Cool! Keep very still.",
+   "yesVi": "Hay quá! Em đứng thật im nhé.",
+   "no": "Try again. Count to three.",
+   "noVi": "Thử lại nhé. Đếm đến ba.",
+   "what": "a figure made of stone",
+   "whatVi": "hình người, vật bằng đá"
+  },
+  {
+   "id": "taxi",
+   "say": "a taxi",
+   "vi": "xe taxi",
+   "emoji": "🚕",
+   "cat": "thing",
+   "kw": [
+    "taxi*"
+   ],
+   "c": "A taxi takes people places.",
+   "cVi": "Taxi chở người đi nhiều nơi.",
+   "what": "a car you pay to ride",
+   "whatVi": "xe chở khách lấy tiền"
+  },
+  {
+   "id": "traffic_light",
+   "say": "a traffic light",
+   "vi": "đèn giao thông",
+   "emoji": "🚦",
+   "cat": "thing",
+   "kw": [
+    "traffic light*"
+   ],
+   "c": "A traffic light has three colors.",
+   "cVi": "Đèn giao thông có ba màu.",
+   "q": "Do you know the three colors?",
+   "qVi": "Em có biết ba màu đó không?",
+   "yes": "Great! Red, yellow and green.",
+   "yesVi": "Giỏi! Đỏ, vàng và xanh.",
+   "no": "They are red, yellow, green.",
+   "noVi": "Đó là đỏ, vàng, xanh.",
+   "what": "lights that help on roads",
+   "whatVi": "đèn điều khiển xe trên đường"
+  },
+  {
+   "id": "school",
+   "say": "the school",
+   "vi": "trường học",
+   "emoji": "🏫",
+   "cat": "more",
+   "kw": [
+    "school*"
+   ],
+   "c": "A school is for learning.",
+   "cVi": "Trường học là nơi học tập.",
+   "what": "a place to learn",
+   "whatVi": "nơi học tập"
+  },
+  {
+   "id": "library",
+   "say": "the library",
+   "vi": "thư viện",
+   "emoji": "📖",
+   "cat": "more",
+   "kw": [
+    "library",
+    "libraries"
+   ],
+   "c": "You can borrow books there.",
+   "cVi": "Em có thể mượn sách ở đó.",
+   "what": "a place to borrow books",
+   "whatVi": "nơi mượn sách"
+  },
+  {
+   "id": "hospital",
+   "say": "the hospital",
+   "vi": "bệnh viện",
+   "emoji": "🏥",
+   "cat": "more",
+   "kw": [
+    "hospital*"
+   ],
+   "c": "Doctors help people at the hospital.",
+   "cVi": "Bác sĩ giúp người ở bệnh viện.",
+   "what": "a place for sick people",
+   "whatVi": "nơi chữa bệnh"
+  }
+ ],
+ "cats": {},
+ "beats": [
+  {
+   "id": "go",
+   "q": [
+    {
+     "en": "Where do you want to go?",
+     "vi": "Em muốn đi đâu?"
+    },
+    {
+     "en": "Pick a place. Where will you go?",
+     "vi": "Chọn một nơi nhé. Em đi đâu?"
+    }
+   ],
+   "hint": "I want to go to ___.",
+   "cat": "place",
+   "say": "I want to go to {a}.",
+   "you": {
+    "en": "You wanted to go to {a}.",
+    "vi": "em muốn đến {a}."
+   },
+   "open": [
+    "i want to go",
+    "i want to",
+    "i would like to go",
+    "i go to"
+   ],
+   "any": {
+    "en": "Thank you for telling me!",
+    "vi": "Cảm ơn em đã kể cho thầy!"
+   }
+  },
+  {
+   "id": "way",
+   "q": [
+    {
+     "en": "How can I get to the zoo?",
+     "vi": "Thầy đi đến vườn thú thế nào?"
+    },
+    {
+     "en": "Help me get to the zoo.",
+     "vi": "Giúp thầy đi đến vườn thú nhé."
+    }
+   ],
+   "hint": "You can ___.",
+   "cat": "way",
+   "say": "You can {a}.",
+   "open": [
+    "you can",
+    "first",
+    "then"
+   ],
+   "any": {
+    "en": "Thank you for helping me!",
+    "vi": "Cảm ơn em đã giúp thầy!"
+   }
+  },
+  {
+   "id": "near",
+   "q": [
+    {
+     "en": "What is near your home?",
+     "vi": "Gần nhà em có gì?"
+    },
+    {
+     "en": "Look around your home. What is there?",
+     "vi": "Nhìn quanh nhà em. Có gì ở đó?"
+    }
+   ],
+   "hint": "There is ___.",
+   "opts": [
+    {
+     "en": "There is a market.",
+     "vi": "Có một cái chợ.",
+     "emoji": "🧺",
+     "kw": [
+      "market*"
+     ],
+     "r": {
+      "en": "A market is busy and fun.",
+      "vi": "Chợ đông đúc và vui."
+     }
+    },
+    {
+     "en": "There is a school.",
+     "vi": "Có một ngôi trường.",
+     "emoji": "🏫",
+     "kw": [
+      "school*"
+     ],
+     "r": {
+      "en": "School is close. That helps.",
+      "vi": "Trường gần nhà. Tiện quá."
+     }
+    },
+    {
+     "en": "There is a small shop.",
+     "vi": "Có một cửa hàng nhỏ.",
+     "emoji": "🏪",
+     "kw": [
+      "shop*",
+      "store*"
+     ],
+     "r": {
+      "en": "Small shops are very helpful.",
+      "vi": "Cửa hàng nhỏ rất tiện lợi."
+     }
+    },
+    {
+     "en": "There are fields.",
+     "vi": "Có những cánh đồng.",
+     "emoji": "🌾",
+     "kw": [
+      "field*",
+      "rice"
+     ],
+     "r": {
+      "en": "Green fields are beautiful.",
+      "vi": "Đồng xanh đẹp lắm."
+     }
+    }
+   ],
+   "open": [
+    "there is",
+    "there are",
+    "i see",
+    "i can see",
+    "a"
+   ],
+   "any": {
+    "en": "Thank you. Every place is special.",
+    "vi": "Cảm ơn em. Nơi nào cũng đáng quý."
+   }
+  },
+  {
+   "id": "red",
+   "q": [
+    {
+     "en": "What does a red light mean?",
+     "vi": "Đèn đỏ nghĩa là gì?"
+    },
+    {
+     "en": "The light is red. What now?",
+     "vi": "Đèn đang đỏ. Giờ sao đây?"
+    }
+   ],
+   "hint": "It means ___.",
+   "opts": [
+    {
+     "en": "It means stop.",
+     "vi": "Nghĩa là dừng lại.",
+     "emoji": "🛑",
+     "kw": [
+      "stop*"
+     ],
+     "r": {
+      "en": "Yes! Red means stop.",
+      "vi": "Đúng rồi! Đèn đỏ là dừng."
+     },
+     "next": "sign"
+    },
+    {
+     "en": "It means wait.",
+     "vi": "Nghĩa là chờ.",
+     "emoji": "⏳",
+     "kw": [
+      "wait*"
+     ],
+     "r": {
+      "en": "Yes. Stop and wait for green.",
+      "vi": "Đúng. Dừng lại chờ đèn xanh."
+     },
+     "next": "sign"
+    },
+    {
+     "en": "It means go.",
+     "vi": "Nghĩa là đi.",
+     "emoji": "🏃",
+     "kw": [
+      "go"
+     ],
+     "r": {
+      "en": "Not quite. Red means stop.",
+      "vi": "Chưa đúng rồi. Đèn đỏ là dừng."
+     }
+    }
+   ],
+   "open": [
+    "stop",
+    "wait",
+    "you"
+   ],
+   "any": {
+    "en": "Remember, red means stop.",
+    "vi": "Nhớ nhé, đèn đỏ là dừng lại."
+   }
+  },
+  {
+   "id": "sign",
+   "q": [
+    {
+     "en": "Look! What does the sign say?",
+     "vi": "Nhìn kìa! Biển báo ghi gì?"
+    }
+   ],
+   "sub": true,
+   "hint": "It says ___.",
+   "opts": [
+    {
+     "en": "It says \"Stop\".",
+     "vi": "Biển ghi \"Dừng lại\".",
+     "emoji": "🛑",
+     "kw": [
+      "stop*"
+     ],
+     "r": {
+      "en": "Good reading! Then we stop.",
+      "vi": "Đọc giỏi! Vậy mình dừng nhé."
+     }
+    },
+    {
+     "en": "It says \"School\".",
+     "vi": "Biển ghi \"Trường học\".",
+     "emoji": "🚸",
+     "kw": [
+      "school*"
+     ],
+     "r": {
+      "en": "Children are near. Go slowly.",
+      "vi": "Có trẻ em. Đi chậm thôi."
+     }
+    },
+    {
+     "en": "It says \"Exit\".",
+     "vi": "Biển ghi \"Lối ra\".",
+     "emoji": "🚪",
+     "kw": [
+      "exit*"
+     ],
+     "r": {
+      "en": "That shows the way out.",
+      "vi": "Biển đó chỉ lối ra."
+     }
+    }
+   ],
+   "open": [
+    "it says",
+    "the sign says",
+    "it is"
+   ],
+   "any": {
+    "en": "Thank you. Signs help us.",
+    "vi": "Cảm ơn em. Biển báo giúp mình."
+   }
+  },
+  {
+   "id": "cross",
+   "q": [
+    {
+     "en": "How do you cross the road?",
+     "vi": "Em qua đường thế nào?"
+    },
+    {
+     "en": "You must cross the road. How?",
+     "vi": "Em cần qua đường. Làm thế nào?"
+    }
+   ],
+   "hint": "I ___.",
+   "opts": [
+    {
+     "en": "I cross with an adult.",
+     "vi": "Em qua đường cùng người lớn.",
+     "emoji": "🧑‍🤝‍🧑",
+     "kw": [
+      "adult*",
+      "mom",
+      "dad",
+      "grandma",
+      "grandpa",
+      "family",
+      "hand"
+     ],
+     "r": {
+      "en": "Very safe! Hold hands.",
+      "vi": "An toàn lắm! Nắm tay nhau nhé."
+     }
+    },
+    {
+     "en": "I look left and right.",
+     "vi": "Em nhìn trái, nhìn phải.",
+     "emoji": "👀",
+     "kw": [
+      "look*"
+     ],
+     "r": {
+      "en": "Good! Look again while walking.",
+      "vi": "Giỏi! Vừa đi vừa nhìn tiếp nhé."
+     }
+    },
+    {
+     "en": "I use the crosswalk.",
+     "vi": "Em đi trên vạch qua đường.",
+     "emoji": "🚸",
+     "kw": [
+      "crosswalk*",
+      "cross walk",
+      "zebra"
+     ],
+     "r": {
+      "en": "Great! An adult helps, too.",
+      "vi": "Tuyệt! Nhờ người lớn giúp nữa nhé."
+     }
+    },
+    {
+     "en": "I cross alone.",
+     "vi": "Em tự qua đường một mình.",
+     "emoji": "🚶",
+     "kw": [
+      "alone",
+      "by myself"
+     ],
+     "r": {
+      "en": "Wait. Ask an adult to help.",
+      "vi": "Khoan đã. Em nhờ người lớn giúp nhé."
+     }
+    }
+   ],
+   "open": [
+    "i"
+   ],
+   "any": {
+    "en": "Cross with an adult. Look carefully.",
+    "vi": "Qua đường cùng người lớn. Nhìn kỹ nhé."
+   }
+  },
+  {
+   "id": "bread",
+   "q": [
+    {
+     "en": "Where can you buy bread?",
+     "vi": "Em có thể mua bánh mì ở đâu?"
+    },
+    {
+     "en": "We want bread. Where do we go?",
+     "vi": "Mình muốn mua bánh mì. Đi đâu?"
+    }
+   ],
+   "hint": "At the ___.",
+   "opts": [
+    {
+     "en": "At the bakery.",
+     "vi": "Ở tiệm bánh.",
+     "emoji": "🥐",
+     "kw": [
+      "bakery"
+     ],
+     "r": {
+      "en": "Yes! It is fresh there.",
+      "vi": "Đúng! Ở đó bánh mới ra lò."
+     }
+    },
+    {
+     "en": "At the market.",
+     "vi": "Ở chợ.",
+     "emoji": "🧺",
+     "kw": [
+      "market*"
+     ],
+     "r": {
+      "en": "Yes. Markets sell many foods.",
+      "vi": "Đúng. Chợ bán nhiều đồ ăn."
+     }
+    },
+    {
+     "en": "At the supermarket.",
+     "vi": "Ở siêu thị.",
+     "emoji": "🛒",
+     "kw": [
+      "supermarket*"
+     ],
+     "r": {
+      "en": "Yes. Look on the shelves.",
+      "vi": "Đúng. Em tìm trên kệ nhé."
+     }
+    }
+   ],
+   "open": [
+    "at",
+    "in",
+    "you can",
+    "i can",
+    "i buy"
+   ],
+   "any": {
+    "en": "Thank you. Bread is tasty.",
+    "vi": "Cảm ơn em. Bánh mì ngon lắm."
+   }
+  },
+  {
+   "id": "lost",
+   "q": [
+    {
+     "en": "You are lost. Who can help?",
+     "vi": "Em bị lạc. Ai giúp được em?"
+    },
+    {
+     "en": "Lost in a big place? Who helps?",
+     "vi": "Bị lạc ở nơi rộng? Hỏi ai?"
+    }
+   ],
+   "hint": "I can ask ___.",
+   "opts": [
+    {
+     "en": "A police officer.",
+     "vi": "Chú công an.",
+     "emoji": "👮",
+     "kw": [
+      "police*"
+     ],
+     "r": {
+      "en": "Good. Police officers can help.",
+      "vi": "Đúng. Công an sẽ giúp em."
+     }
+    },
+    {
+     "en": "A shop worker.",
+     "vi": "Cô chú bán hàng.",
+     "emoji": "🧑‍💼",
+     "kw": [
+      "worker*"
+     ],
+     "r": {
+      "en": "Yes. Stay inside the shop.",
+      "vi": "Đúng. Em ở yên trong cửa hàng."
+     }
+    },
+    {
+     "en": "My teacher.",
+     "vi": "Thầy cô của em.",
+     "emoji": "🧑‍🏫",
+     "kw": [
+      "teacher*"
+     ],
+     "r": {
+      "en": "Good. Your teacher knows you.",
+      "vi": "Tốt. Thầy cô biết em mà."
+     }
+    },
+    {
+     "en": "I stay and call my family.",
+     "vi": "Em đứng yên và gọi người nhà.",
+     "emoji": "📞",
+     "kw": [
+      "call*",
+      "stay",
+      "phone",
+      "family",
+      "parents",
+      "mom",
+      "dad"
+     ],
+     "r": {
+      "en": "Smart! Wait in a safe place.",
+      "vi": "Khôn lắm! Đợi ở chỗ an toàn nhé."
+     }
+    }
+   ],
+   "open": [
+    "i",
+    "a",
+    "the",
+    "my",
+    "ask"
+   ],
+   "any": {
+    "en": "Never go away with strangers.",
+    "vi": "Đừng bao giờ đi theo người lạ."
+   }
+  },
+  {
+   "id": "tell",
+   "q": [
+    {
+     "en": "Tell me the way to the park.",
+     "vi": "Chỉ thầy đường đến công viên."
+    },
+    {
+     "en": "Help me find the park. Which way?",
+     "vi": "Giúp thầy tìm công viên. Đi hướng nào?"
+    }
+   ],
+   "hint": "Go straight. Then turn ___.",
+   "opts": [
+    {
+     "en": "Go straight. Then turn left.",
+     "vi": "Đi thẳng. Rồi rẽ trái.",
+     "emoji": "⬅️",
+     "kw": [
+      "left"
+     ],
+     "r": {
+      "en": "I see the park! Thank you.",
+      "vi": "Thầy thấy công viên rồi! Cảm ơn em."
+     }
+    },
+    {
+     "en": "Go straight. Then turn right.",
+     "vi": "Đi thẳng. Rồi rẽ phải.",
+     "emoji": "➡️",
+     "kw": [
+      "right"
+     ],
+     "r": {
+      "en": "Here is the park! Great help.",
+      "vi": "Công viên đây rồi! Em chỉ hay lắm."
+     }
+    },
+    {
+     "en": "Turn round. Then go straight.",
+     "vi": "Quay lại. Rồi đi thẳng.",
+     "emoji": "↩️",
+     "kw": [
+      "round",
+      "around",
+      "back"
+     ],
+     "r": {
+      "en": "I turn round. Now I see it!",
+      "vi": "Thầy quay lại. Thấy rồi!"
+     }
+    }
+   ],
+   "open": [
+    "go",
+    "turn",
+    "first",
+    "you"
+   ],
+   "any": {
+    "en": "Thank you! You are a guide.",
+    "vi": "Cảm ơn em! Em chỉ đường được đấy."
+   }
+  }
+ ],
+ "askme": [
+  "What place do you like?",
+  "Where is the museum?",
+  "How can I get to the park?",
+  "What is a crosswalk?",
+  "Do you like the zoo?"
+ ],
+ "faq": [
+  {
+   "q": [
+    "how are you",
+    "how are you today",
+    "are you ok"
+   ],
+   "a": "I am great, thank you! I am happy to talk with you.|Thầy khỏe, cảm ơn em! Thầy vui vì được nói chuyện với em."
+  },
+  {
+   "q": [
+    "what is your name",
+    "who are you"
+   ],
+   "a": "I am Mr. Mia, your English teacher in this app.|Thầy là thầy Mía, thầy dạy tiếng Anh trong app này."
+  },
+  {
+   "q": [
+    "how old are you"
+   ],
+   "a": "I am as old as this app. Ha ha!|Thầy bằng tuổi app này. Ha ha!"
+  },
+  {
+   "q": [
+    "are you a robot",
+    "are you real",
+    "are you a real person",
+    "are you human"
+   ],
+   "a": "I am not a real person. I am a teacher inside this app.|Thầy không phải người thật. Thầy là thầy giáo ở trong app này."
+  },
+  {
+   "q": [
+    "do you like me",
+    "do you love me"
+   ],
+   "a": "I like talking with you. You try hard!|Thầy thích nói chuyện với em. Em rất cố gắng!"
+  },
+  {
+   "q": [
+    "when is your birthday"
+   ],
+   "a": "My birthday is the first day we talk. Today is a good day!|Sinh nhật thầy là ngày đầu tiên mình nói chuyện. Hôm nay cũng là ngày vui!"
+  },
+  {
+   "q": [
+    "can you see me",
+    "do you see me"
+   ],
+   "a": "No, I cannot see you. I only hear your words.|Không, thầy không nhìn thấy em. Thầy chỉ nghe lời em nói."
+  },
+  {
+   "q": [
+    "where are you",
+    "where do you live"
+   ],
+   "a": "I live inside this app. It is a small home!|Thầy sống trong app này. Ngôi nhà nhỏ xíu!"
+  },
+  {
+   "q": [
+    "what do you like",
+    "what do you like doing"
+   ],
+   "a": "I like good questions, like yours!|Thầy thích những câu hỏi hay, như câu của em!"
+  },
+  {
+   "q": [
+    "what place do you like",
+    "what is your favorite place"
+   ],
+   "a": "I like the bookstore. It has stories.|Thầy thích hiệu sách. Ở đó có truyện."
+  },
+  {
+   "q": [
+    "where is the museum"
+   ],
+   "a": "In our story, next to a park.|Trong truyện của mình, cạnh công viên."
+  },
+  {
+   "q": [
+    "how can i get to the park"
+   ],
+   "a": "Go straight. Then turn left.|Đi thẳng. Rồi rẽ trái."
+  },
+  {
+   "q": [
+    "what is a crosswalk"
+   ],
+   "a": "It is a safe crossing place.|Là chỗ sang đường an toàn."
+  },
+  {
+   "q": [
+    "do you like the zoo"
+   ],
+   "a": "Yes. I watch the animals quietly.|Có. Thầy ngắm thú thật yên lặng."
+  },
+  {
+   "q": [
+    "what does a green light mean"
+   ],
+   "a": "Green means go. Look first.|Đèn xanh là đi. Nhớ nhìn trước."
+  },
+  {
+   "q": [
+    "what does a yellow light mean"
+   ],
+   "a": "Yellow means slow down and wait.|Đèn vàng là đi chậm và chờ."
+  }
+ ],
+ "riddleText": {
+  "ask": {
+   "en": "Listen and guess the place!",
+   "vi": "Nghe rồi đoán nơi nào nhé!"
+  },
+  "chip": "It is {a}.",
+  "hint": "It is ___."
+ },
+ "riddles": [
+  {
+   "a": "bakery",
+   "clues": [
+    {
+     "en": "I am a shop.",
+     "vi": "Là một cửa hàng."
+    },
+    {
+     "en": "I smell very good.",
+     "vi": "Thơm lắm."
+    },
+    {
+     "en": "I make fresh bread.",
+     "vi": "Làm bánh mì mới."
+    }
+   ]
+  },
+  {
+   "a": "pharmacy",
+   "clues": [
+    {
+     "en": "I am a shop.",
+     "vi": "Là một cửa hàng."
+    },
+    {
+     "en": "Adults visit me for health.",
+     "vi": "Người lớn đến vì sức khỏe."
+    },
+    {
+     "en": "I sell medicine.",
+     "vi": "Bán thuốc."
+    }
+   ]
+  },
+  {
+   "a": "bookstore",
+   "clues": [
+    {
+     "en": "I am a shop.",
+     "vi": "Là một cửa hàng."
+    },
+    {
+     "en": "I am full of stories.",
+     "vi": "Đầy những câu chuyện."
+    },
+    {
+     "en": "I sell books.",
+     "vi": "Bán sách."
+    }
+   ]
+  },
+  {
+   "a": "museum",
+   "clues": [
+    {
+     "en": "I am a big building.",
+     "vi": "Là tòa nhà lớn."
+    },
+    {
+     "en": "You walk and look quietly.",
+     "vi": "Em đi và ngắm trong yên lặng."
+    },
+    {
+     "en": "I show very old things.",
+     "vi": "Trưng bày đồ rất xưa."
+    }
+   ]
+  },
+  {
+   "a": "zoo",
+   "clues": [
+    {
+     "en": "Families visit me.",
+     "vi": "Các gia đình đến chơi."
+    },
+    {
+     "en": "I can be very noisy.",
+     "vi": "Có lúc rất ồn ào."
+    },
+    {
+     "en": "Many wild animals live here.",
+     "vi": "Nhiều thú hoang sống ở đây."
+    }
+   ]
+  },
+  {
+   "a": "post_office",
+   "clues": [
+    {
+     "en": "I am a busy building.",
+     "vi": "Là tòa nhà bận rộn."
+    },
+    {
+     "en": "People bring boxes to me.",
+     "vi": "Người ta mang hộp đến."
+    },
+    {
+     "en": "I send letters far away.",
+     "vi": "Gửi thư đi thật xa."
+    }
+   ]
+  },
+  {
+   "a": "cinema",
+   "clues": [
+    {
+     "en": "I am a big building.",
+     "vi": "Là tòa nhà lớn."
+    },
+    {
+     "en": "It is dark inside me.",
+     "vi": "Bên trong tối."
+    },
+    {
+     "en": "You watch movies on my screen.",
+     "vi": "Em xem phim trên màn ảnh."
+    }
+   ]
+  },
+  {
+   "a": "bank",
+   "clues": [
+    {
+     "en": "I am a building.",
+     "vi": "Là một tòa nhà."
+    },
+    {
+     "en": "Adults visit me.",
+     "vi": "Người lớn đến đây."
+    },
+    {
+     "en": "I keep people's money safe.",
+     "vi": "Giữ tiền an toàn."
+    }
+   ]
+  },
+  {
+   "a": "bridge",
+   "clues": [
+    {
+     "en": "I am long and strong.",
+     "vi": "Dài và chắc."
+    },
+    {
+     "en": "You can walk on me.",
+     "vi": "Em đi bộ trên đó được."
+    },
+    {
+     "en": "I take you over a river.",
+     "vi": "Đưa em qua sông."
+    }
+   ]
+  },
+  {
+   "a": "fountain",
+   "clues": [
+    {
+     "en": "I am often in parks.",
+     "vi": "Hay ở công viên."
+    },
+    {
+     "en": "I am wet all day.",
+     "vi": "Ướt suốt ngày."
+    },
+    {
+     "en": "Water jumps up from me.",
+     "vi": "Nước phun lên từ đó."
+    }
+   ]
+  },
+  {
+   "a": "traffic_light",
+   "clues": [
+    {
+     "en": "I stand by the road.",
+     "vi": "Đứng bên đường."
+    },
+    {
+     "en": "Drivers look at me.",
+     "vi": "Người lái xe nhìn vào."
+    },
+    {
+     "en": "I turn red, yellow and green.",
+     "vi": "Đổi màu đỏ, vàng, xanh."
+    }
+   ]
+  },
+  {
+   "a": "bus_stop",
+   "clues": [
+    {
+     "en": "I am by the road.",
+     "vi": "Ở bên đường."
+    },
+    {
+     "en": "People stand or sit here.",
+     "vi": "Người ta đứng hoặc ngồi."
+    },
+    {
+     "en": "They wait for the bus here.",
+     "vi": "Họ đợi xe ở đây."
+    }
+   ]
+  }
+ ],
+ "song": {
+  "mp3": "audio/chant.mp3",
+  "lines": [
+   {
+    "en": "Where's the cinema? Where's the park?",
+    "vi": "Rạp phim ở đâu? Công viên ở đâu?"
+   },
+   {
+    "en": "Go straight, turn left, before it's dark!",
+    "vi": "Đi thẳng, rẽ trái, kẻo trời tối mau!"
+   },
+   {
+    "en": "Next to the bakery, opposite the zoo!",
+    "vi": "Cạnh tiệm bánh, đối diện vườn thú!"
+   },
+   {
+    "en": "In the city, there's so much to do!",
+    "vi": "Trong thành phố, bao nhiêu điều để làm!"
+   }
+  ]
+ },
+ "story": {
+  "title": "The Little Map",
+  "titleVi": "Tấm bản đồ nhỏ",
+  "start": "a",
+  "pages": {
+   "a": {
+    "img": "🗺️🧳",
+    "lines": [
+     {
+      "en": "Ben, a tourist, wants to find the museum.",
+      "vi": "Ben, một khách du lịch, muốn tìm bảo tàng."
+     },
+     {
+      "en": "Lan and Mom see a map and sign.",
+      "vi": "Lan và mẹ thấy bản đồ và biển chỉ đường."
+     }
+    ],
+    "q": {
+     "en": "Do they read the map or sign?",
+     "vi": "Họ xem bản đồ hay đọc biển?"
+    },
+    "opts": [
+     {
+      "en": "They read the map.",
+      "vi": "Họ xem bản đồ.",
+      "emoji": "🗺️",
+      "kw": [
+       "map*"
+      ],
+      "to": "b"
+     },
+     {
+      "en": "They read the sign.",
+      "vi": "Họ đọc biển chỉ đường.",
+      "emoji": "🪧",
+      "kw": [
+       "sign*"
+      ],
+      "to": "c"
+     }
+    ]
+   },
+   "b": {
+    "img": "🗺️👀",
+    "lines": [
+     {
+      "en": "The map shows the way to the museum.",
+      "vi": "Bản đồ chỉ đường đến bảo tàng."
+     },
+     {
+      "en": "Go by a bridge or a fountain.",
+      "vi": "Đi qua cầu hoặc qua đài phun nước."
+     }
+    ],
+    "q": {
+     "en": "Do they choose the bridge or fountain?",
+     "vi": "Họ chọn đường cầu hay đài phun nước?"
+    },
+    "opts": [
+     {
+      "en": "They choose the bridge.",
+      "vi": "Họ chọn đường qua cầu.",
+      "emoji": "🌉",
+      "kw": [
+       "bridge*"
+      ],
+      "to": "d"
+     },
+     {
+      "en": "They choose the fountain.",
+      "vi": "Họ chọn đường đài phun nước.",
+      "emoji": "⛲",
+      "kw": [
+       "fountain*"
+      ],
+      "to": "e"
+     }
+    ]
+   },
+   "c": {
+    "img": "🪧⬅️",
+    "lines": [
+     {
+      "en": "The sign says, \"Museum: turn left.\"",
+      "vi": "Biển ghi: \"Bảo tàng: rẽ trái\"."
+     },
+     {
+      "en": "They see a bakery and a cafe.",
+      "vi": "Họ thấy tiệm bánh và quán cà phê."
+     }
+    ],
+    "q": {
+     "en": "Do they ask at the bakery or cafe?",
+     "vi": "Họ hỏi ở tiệm bánh hay quán cà phê?"
+    },
+    "opts": [
+     {
+      "en": "They ask at the bakery.",
+      "vi": "Họ hỏi ở tiệm bánh.",
+      "emoji": "🥐",
+      "kw": [
+       "bakery"
+      ],
+      "to": "f"
+     },
+     {
+      "en": "They ask at the cafe.",
+      "vi": "Họ hỏi ở quán cà phê.",
+      "emoji": "☕",
+      "kw": [
+       "cafe"
+      ],
+      "to": "g"
+     }
+    ]
+   },
+   "d": {
+    "img": "🌉🚦",
+    "lines": [
+     {
+      "en": "They cross the bridge. The light is red.",
+      "vi": "Họ qua cầu. Đèn đang đỏ."
+     },
+     {
+      "en": "A police officer stands near them.",
+      "vi": "Một chú công an đứng gần đó."
+     }
+    ],
+    "q": {
+     "en": "Do they wait or ask the officer?",
+     "vi": "Họ chờ đèn hay hỏi chú công an?"
+    },
+    "opts": [
+     {
+      "en": "They wait.",
+      "vi": "Họ chờ đèn.",
+      "emoji": "⏳",
+      "kw": [
+       "wait*"
+      ],
+      "to": "h"
+     },
+     {
+      "en": "They ask the officer.",
+      "vi": "Họ hỏi chú công an.",
+      "emoji": "👮",
+      "kw": [
+       "ask*",
+       "officer*",
+       "police*"
+      ],
+      "to": "i"
+     }
+    ]
+   },
+   "e": {
+    "img": "⛲🚏",
+    "lines": [
+     {
+      "en": "They pass the tall, pretty fountain.",
+      "vi": "Họ đi qua đài phun cao và đẹp."
+     },
+     {
+      "en": "A bus stop is next to it.",
+      "vi": "Bên cạnh có một bến xe buýt."
+     }
+    ],
+    "q": {
+     "en": "Do they walk or take the bus?",
+     "vi": "Họ đi bộ hay đi xe buýt?"
+    },
+    "opts": [
+     {
+      "en": "They walk.",
+      "vi": "Họ đi bộ.",
+      "emoji": "🚶",
+      "kw": [
+       "walk*"
+      ],
+      "to": "j"
+     },
+     {
+      "en": "They take the bus.",
+      "vi": "Họ đi xe buýt.",
+      "emoji": "🚌",
+      "kw": [
+       "bus"
+      ],
+      "to": "k"
+     }
+    ]
+   },
+   "f": {
+    "img": "🥐🏛️",
+    "lines": [
+     {
+      "en": "The baker smiles and points outside.",
+      "vi": "Cô thợ bánh mỉm cười chỉ ra ngoài."
+     },
+     {
+      "en": "The museum is opposite the bakery!",
+      "vi": "Bảo tàng ở ngay đối diện tiệm bánh!"
+     }
+    ],
+    "end": {
+     "en": "Ben laughs and says thank you. The end.",
+     "vi": "Ben bật cười và cảm ơn. Hết."
+    }
+   },
+   "g": {
+    "img": "☕➡️",
+    "lines": [
+     {
+      "en": "A woman at the cafe helps them.",
+      "vi": "Một cô ở quán cà phê giúp họ."
+     },
+     {
+      "en": "She says, \"Go straight. Turn right.\"",
+      "vi": "Cô nói: \"Đi thẳng. Rẽ phải.\""
+     }
+    ],
+    "end": {
+     "en": "They find the museum together. The end.",
+     "vi": "Họ cùng nhau tìm ra bảo tàng. Hết."
+    }
+   },
+   "h": {
+    "img": "🚦🟢",
+    "lines": [
+     {
+      "en": "The light turns green. They cross safely.",
+      "vi": "Đèn chuyển xanh. Họ qua đường an toàn."
+     },
+     {
+      "en": "Mom holds Lan's hand all the way.",
+      "vi": "Mẹ nắm tay Lan suốt đoạn đường."
+     }
+    ],
+    "end": {
+     "en": "There is the museum! The end.",
+     "vi": "Bảo tàng kia rồi! Hết."
+    }
+   },
+   "i": {
+    "img": "👮👉",
+    "lines": [
+     {
+      "en": "The officer says, \"It is very near.\"",
+      "vi": "Chú công an nói: \"Gần lắm rồi.\""
+     },
+     {
+      "en": "\"Go straight and look right.\"",
+      "vi": "\"Cứ đi thẳng rồi nhìn bên phải.\""
+     }
+    ],
+    "end": {
+     "en": "Ben finds the museum. The end.",
+     "vi": "Ben tìm thấy bảo tàng. Hết."
+    }
+   },
+   "j": {
+    "img": "🚶🏛️",
+    "lines": [
+     {
+      "en": "They walk and talk about the city.",
+      "vi": "Họ vừa đi vừa trò chuyện về thành phố."
+     },
+     {
+      "en": "The museum is next to a park.",
+      "vi": "Bảo tàng nằm cạnh một công viên."
+     }
+    ],
+    "end": {
+     "en": "Lan is a good little guide! The end.",
+     "vi": "Lan là hướng dẫn viên nhỏ giỏi quá! Hết."
+    }
+   },
+   "k": {
+    "img": "🚌🏛️",
+    "lines": [
+     {
+      "en": "Mom, Lan and Ben ride the bus.",
+      "vi": "Mẹ, Lan và Ben cùng đi xe buýt."
+     },
+     {
+      "en": "The bus stops right at the museum.",
+      "vi": "Xe dừng ngay trước bảo tàng."
+     }
+    ],
+    "end": {
+     "en": "Ben waves happily to them. The end.",
+     "vi": "Ben vui vẻ vẫy chào hai mẹ con. Hết."
+    }
+   }
+  }
+ },
+ "noFix": [
+  "once"
+ ],
+ "fix": [
+  {
+   "key": "next-to",
+   "re": "\\bit is next (the|a)\\b",
+   "to": "it is next to $1",
+   "tip": "\"Bên cạnh\" là \"next to\": It is next to the bank."
+  },
+  {
+   "key": "turn-the",
+   "re": "\\bturn (?:to |the )(left|right)\\b",
+   "to": "turn $1",
+   "tip": "Nói \"Turn left\", không có \"the\"."
+  }
+ ]
+}

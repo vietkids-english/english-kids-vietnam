@@ -1,0 +1,1631 @@
+{
+ "id": "g4-u12",
+ "lesson": "g4-u12-jobs",
+ "title": "Jobs",
+ "titleVi": "Nghề nghiệp",
+ "topic": "jobs",
+ "topicVi": "nghề nghiệp",
+ "unitActs": [
+  "nurse",
+  "doctor",
+  "dentist",
+  "vet",
+  "policeofficer",
+  "firefighter",
+  "farmer",
+  "chef",
+  "baker",
+  "mechanic",
+  "builder",
+  "pilot",
+  "busdriver",
+  "photographer",
+  "actor",
+  "officeworker",
+  "factoryworker",
+  "tailor",
+  "hairdresser",
+  "postman",
+  "teacher",
+  "hospital",
+  "farm",
+  "office",
+  "restaurant",
+  "airport",
+  "factory",
+  "athome",
+  "nursinghome"
+ ],
+ "acts": [
+  {
+   "id": "nurse",
+   "say": "a nurse",
+   "vi": "y tá",
+   "emoji": "👩‍⚕️",
+   "cat": "job",
+   "kw": [
+    "nurse",
+    "nurses"
+   ],
+   "c": "Nurses take good care of people.",
+   "cVi": "Y tá chăm sóc mọi người rất chu đáo.",
+   "q": "Do you like helping people?",
+   "qVi": "Em có thích giúp người khác không?",
+   "yes": "What a kind heart you have!",
+   "yesVi": "Em thật tốt bụng!",
+   "no": "That is OK. Small smiles help, too.",
+   "noVi": "Không sao. Một nụ cười cũng giúp ích.",
+   "what": "a person who cares for sick people",
+   "whatVi": "người chăm sóc người bệnh"
+  },
+  {
+   "id": "doctor",
+   "say": "a doctor",
+   "vi": "bác sĩ",
+   "emoji": "🩺",
+   "cat": "job",
+   "kw": [
+    "doctor",
+    "doctors"
+   ],
+   "c": "Doctors help sick people get better.",
+   "cVi": "Bác sĩ giúp người bệnh mau khỏe.",
+   "q": "Do you wash your hands often?",
+   "qVi": "Em có rửa tay thường xuyên không?",
+   "yes": "Great! Clean hands keep you healthy.",
+   "yesVi": "Tuyệt! Tay sạch giúp em khỏe mạnh.",
+   "no": "Try it before you eat.",
+   "noVi": "Em thử rửa tay trước khi ăn nhé.",
+   "what": "a person who treats sick people",
+   "whatVi": "người chữa bệnh"
+  },
+  {
+   "id": "dentist",
+   "say": "a dentist",
+   "vi": "nha sĩ",
+   "emoji": "🦷",
+   "cat": "job",
+   "kw": [
+    "dentist*"
+   ],
+   "c": "Dentists help keep our teeth healthy.",
+   "cVi": "Nha sĩ giúp răng ta khỏe.",
+   "q": "Do you brush your teeth daily?",
+   "qVi": "Ngày nào em cũng đánh răng chứ?",
+   "yes": "Super! Your teeth will thank you.",
+   "yesVi": "Giỏi quá! Răng em sẽ cảm ơn em.",
+   "no": "Start tonight. It is easy.",
+   "noVi": "Tối nay em bắt đầu nhé. Dễ lắm.",
+   "what": "a doctor for teeth",
+   "whatVi": "bác sĩ chữa răng"
+  },
+  {
+   "id": "vet",
+   "say": "a vet",
+   "vi": "bác sĩ thú y",
+   "emoji": "🐾",
+   "cat": "job",
+   "kw": [
+    "vet",
+    "vets"
+   ],
+   "c": "Vets are doctors for animals.",
+   "cVi": "Bác sĩ thú y là bác sĩ của loài vật.",
+   "q": "Do you like animals?",
+   "qVi": "Em có thích động vật không?",
+   "yes": "Me too! Be gentle with them.",
+   "yesVi": "Thầy cũng vậy! Em nhẹ nhàng với chúng nhé.",
+   "no": "That is OK. Other jobs are great.",
+   "noVi": "Không sao. Nghề khác cũng hay lắm.",
+   "what": "a doctor for animals",
+   "whatVi": "bác sĩ chữa cho động vật"
+  },
+  {
+   "id": "policeofficer",
+   "say": "a police officer",
+   "vi": "cảnh sát",
+   "emoji": "👮",
+   "cat": "job",
+   "kw": [
+    "police officer*",
+    "policeman",
+    "policewoman",
+    "police"
+   ],
+   "c": "Police officers help keep people safe.",
+   "cVi": "Cảnh sát giúp giữ an toàn cho mọi người.",
+   "q": "Do you wait at red lights?",
+   "qVi": "Đèn đỏ em có dừng lại không?",
+   "yes": "Good! That keeps everyone safe.",
+   "yesVi": "Tốt lắm! Vậy ai cũng an toàn.",
+   "no": "Please stop at red lights. Stay safe.",
+   "noVi": "Đèn đỏ em nhớ dừng nhé. An toàn.",
+   "what": "a person who keeps people safe",
+   "whatVi": "người giữ an toàn cho mọi người"
+  },
+  {
+   "id": "firefighter",
+   "say": "a firefighter",
+   "vi": "lính cứu hỏa",
+   "emoji": "🧑‍🚒",
+   "cat": "job",
+   "kw": [
+    "firefighter*",
+    "fire fighter*",
+    "fireman"
+   ],
+   "c": "Firefighters are very brave.",
+   "cVi": "Lính cứu hỏa rất dũng cảm.",
+   "q": "Do you like red trucks?",
+   "qVi": "Em có thích xe tải màu đỏ không?",
+   "yes": "Fire trucks are big and red!",
+   "yesVi": "Xe cứu hỏa to và đỏ rực!",
+   "no": "That is OK. Pick your own color.",
+   "noVi": "Không sao. Em chọn màu mình thích.",
+   "what": "a person who puts out fires",
+   "whatVi": "người dập lửa"
+  },
+  {
+   "id": "farmer",
+   "say": "a farmer",
+   "vi": "nông dân",
+   "emoji": "🧑‍🌾",
+   "cat": "job",
+   "kw": [
+    "farmer*"
+   ],
+   "c": "Farmers give us food. Thank them!",
+   "cVi": "Nông dân cho ta lương thực. Cảm ơn họ!",
+   "q": "Do you eat rice?",
+   "qVi": "Em có ăn cơm không?",
+   "yes": "Farmers grow that rice for us.",
+   "yesVi": "Nông dân trồng lúa cho ta đó.",
+   "no": "That is OK. Farmers grow vegetables, too.",
+   "noVi": "Không sao. Nông dân còn trồng rau nữa.",
+   "what": "a person who grows food",
+   "whatVi": "người trồng ra lương thực"
+  },
+  {
+   "id": "chef",
+   "say": "a chef",
+   "vi": "đầu bếp",
+   "emoji": "🧑‍🍳",
+   "cat": "job",
+   "kw": [
+    "chef*"
+   ],
+   "c": "Chefs cook very tasty food.",
+   "cVi": "Đầu bếp nấu món ăn rất ngon.",
+   "q": "Do you like cooking?",
+   "qVi": "Em có thích nấu ăn không?",
+   "yes": "Yum! Cook with an adult nearby.",
+   "yesVi": "Ngon quá! Nấu cùng người lớn nhé.",
+   "no": "That is OK. Eating is fun, too.",
+   "noVi": "Không sao. Ăn ngon cũng vui mà.",
+   "what": "a cook in a restaurant",
+   "whatVi": "người nấu bếp ở nhà hàng"
+  },
+  {
+   "id": "baker",
+   "say": "a baker",
+   "vi": "thợ làm bánh",
+   "emoji": "🥖",
+   "cat": "job",
+   "kw": [
+    "baker",
+    "bakers"
+   ],
+   "c": "Bakers make warm, fresh bread.",
+   "cVi": "Thợ làm bánh làm ra bánh mì nóng giòn.",
+   "q": "Do you like bread?",
+   "qVi": "Em có thích bánh mì không?",
+   "yes": "Me too! It smells so good.",
+   "yesVi": "Thầy cũng vậy! Thơm phức luôn.",
+   "no": "That is OK. Rice is great, too.",
+   "noVi": "Không sao. Cơm cũng ngon lắm.",
+   "what": "a person who makes bread",
+   "whatVi": "người làm bánh mì"
+  },
+  {
+   "id": "mechanic",
+   "say": "a mechanic",
+   "vi": "thợ máy",
+   "emoji": "🔧",
+   "cat": "job",
+   "kw": [
+    "mechanic*"
+   ],
+   "c": "Mechanics fix cars and motorbikes.",
+   "cVi": "Thợ máy sửa ô tô và xe máy.",
+   "q": "Do you like fixing things?",
+   "qVi": "Em có thích sửa đồ không?",
+   "yes": "Clever! Ask an adult to help.",
+   "yesVi": "Khéo quá! Em nhờ người lớn giúp nhé.",
+   "no": "That is OK. Watching is fine.",
+   "noVi": "Không sao. Đứng xem cũng được.",
+   "what": "a person who fixes machines",
+   "whatVi": "người sửa máy móc"
+  },
+  {
+   "id": "builder",
+   "say": "a builder",
+   "vi": "thợ xây",
+   "emoji": "👷",
+   "cat": "job",
+   "kw": [
+    "builder*"
+   ],
+   "c": "Builders make our homes strong.",
+   "cVi": "Thợ xây làm nhà ta vững chắc.",
+   "q": "Do you like building with blocks?",
+   "qVi": "Em có thích xếp khối không?",
+   "yes": "Great! You are a little builder.",
+   "yesVi": "Hay quá! Em là thợ xây nhí.",
+   "no": "That is OK. Drawing homes is fun.",
+   "noVi": "Không sao. Vẽ nhà cũng vui.",
+   "what": "a person who builds houses",
+   "whatVi": "người xây nhà"
+  },
+  {
+   "id": "pilot",
+   "say": "a pilot",
+   "vi": "phi công",
+   "emoji": "🧑‍✈️",
+   "cat": "job",
+   "kw": [
+    "pilot*"
+   ],
+   "c": "Pilots fly airplanes high in the sky.",
+   "cVi": "Phi công lái máy bay trên trời cao.",
+   "q": "Do you like looking at airplanes?",
+   "qVi": "Em có thích ngắm máy bay không?",
+   "yes": "Me too! They fly so high.",
+   "yesVi": "Thầy cũng vậy! Chúng bay cao quá.",
+   "no": "That is OK. Birds fly, too.",
+   "noVi": "Không sao. Chim cũng bay mà.",
+   "what": "a person who flies planes",
+   "whatVi": "người lái máy bay"
+  },
+  {
+   "id": "busdriver",
+   "say": "a bus driver",
+   "vi": "tài xế xe buýt",
+   "emoji": "🚌",
+   "cat": "job",
+   "kw": [
+    "bus driver*"
+   ],
+   "c": "Bus drivers take us places safely.",
+   "cVi": "Tài xế xe buýt đưa ta đi an toàn.",
+   "q": "Do you like riding a bus?",
+   "qVi": "Em có thích đi xe buýt không?",
+   "yes": "Nice! Sit down and hold on.",
+   "yesVi": "Hay đấy! Em ngồi xuống và bám chắc nhé.",
+   "no": "That is OK. Walking is good, too.",
+   "noVi": "Không sao. Đi bộ cũng tốt.",
+   "what": "a person who drives a bus",
+   "whatVi": "người lái xe buýt"
+  },
+  {
+   "id": "photographer",
+   "say": "a photographer",
+   "vi": "thợ chụp ảnh",
+   "emoji": "📷",
+   "cat": "job",
+   "kw": [
+    "photographer*"
+   ],
+   "c": "Photographers take beautiful pictures.",
+   "cVi": "Thợ chụp ảnh chụp những bức ảnh đẹp.",
+   "q": "Do you like pictures?",
+   "qVi": "Em có thích tranh ảnh không?",
+   "yes": "Pictures help us remember happy days.",
+   "yesVi": "Ảnh giúp ta nhớ những ngày vui.",
+   "no": "That is OK. Words can tell stories.",
+   "noVi": "Không sao. Lời nói cũng kể được chuyện.",
+   "what": "a person who takes pictures",
+   "whatVi": "người chụp ảnh"
+  },
+  {
+   "id": "actor",
+   "say": "an actor",
+   "vi": "diễn viên",
+   "emoji": "🎭",
+   "cat": "job",
+   "kw": [
+    "actor",
+    "actors",
+    "actress*"
+   ],
+   "c": "Actors tell stories in plays and movies.",
+   "cVi": "Diễn viên kể chuyện qua kịch và phim.",
+   "what": "a person who acts in plays",
+   "whatVi": "người diễn kịch, đóng phim"
+  },
+  {
+   "id": "officeworker",
+   "say": "an office worker",
+   "vi": "nhân viên văn phòng",
+   "emoji": "🧑‍💼",
+   "cat": "job",
+   "kw": [
+    "office worker*"
+   ],
+   "c": "Office workers often use computers.",
+   "cVi": "Nhân viên văn phòng hay dùng máy tính.",
+   "what": "a person who works in an office",
+   "whatVi": "người làm việc ở văn phòng"
+  },
+  {
+   "id": "factoryworker",
+   "say": "a factory worker",
+   "vi": "công nhân nhà máy",
+   "emoji": "⚙️",
+   "cat": "job",
+   "kw": [
+    "factory worker*"
+   ],
+   "c": "Factory workers make many useful things.",
+   "cVi": "Công nhân làm ra nhiều đồ có ích.",
+   "what": "a person who works in a factory",
+   "whatVi": "người làm việc ở nhà máy"
+  },
+  {
+   "id": "tailor",
+   "say": "a tailor",
+   "vi": "thợ may",
+   "emoji": "🧵",
+   "cat": "job",
+   "kw": [
+    "tailor*"
+   ],
+   "c": "Tailors make clothes fit well.",
+   "cVi": "Thợ may may quần áo vừa vặn.",
+   "q": "Do you like new clothes?",
+   "qVi": "Em có thích quần áo mới không?",
+   "yes": "A tailor can make nice ones.",
+   "yesVi": "Thợ may may được đồ đẹp đấy.",
+   "no": "That is OK. Old clothes are fine.",
+   "noVi": "Không sao. Đồ cũ mặc vẫn tốt.",
+   "what": "a person who makes clothes",
+   "whatVi": "người may quần áo"
+  },
+  {
+   "id": "hairdresser",
+   "say": "a hairdresser",
+   "vi": "thợ làm tóc",
+   "emoji": "💇",
+   "cat": "job",
+   "kw": [
+    "hairdresser*",
+    "hair dresser*",
+    "barber*"
+   ],
+   "c": "Hairdressers cut and comb hair.",
+   "cVi": "Thợ làm tóc cắt và chải tóc.",
+   "what": "a person who cuts hair",
+   "whatVi": "người cắt tóc"
+  },
+  {
+   "id": "postman",
+   "say": "a postman",
+   "vi": "người đưa thư",
+   "emoji": "📮",
+   "cat": "job",
+   "kw": [
+    "postman",
+    "postwoman",
+    "mail carrier",
+    "mailman"
+   ],
+   "c": "Postmen bring letters to our homes.",
+   "cVi": "Người đưa thư mang thư đến tận nhà.",
+   "what": "a person who brings letters",
+   "whatVi": "người mang thư đến"
+  },
+  {
+   "id": "teacher",
+   "say": "a teacher",
+   "vi": "giáo viên",
+   "emoji": "🧑‍🏫",
+   "cat": "job",
+   "kw": [
+    "teacher*"
+   ],
+   "c": "Teachers help us learn new things.",
+   "cVi": "Thầy cô giúp ta học điều mới.",
+   "what": "a person who helps you learn",
+   "whatVi": "người giúp em học"
+  },
+  {
+   "id": "hospital",
+   "say": "at a hospital",
+   "vi": "ở bệnh viện",
+   "emoji": "🏥",
+   "cat": "at",
+   "kw": [
+    "hospital*"
+   ],
+   "c": "A hospital helps sick people.",
+   "cVi": "Bệnh viện giúp người bệnh.",
+   "what": "a big place for sick people",
+   "whatVi": "nơi lớn chữa cho người bệnh"
+  },
+  {
+   "id": "farm",
+   "say": "on a farm",
+   "vi": "ở trang trại",
+   "emoji": "🚜",
+   "cat": "at",
+   "kw": [
+    "farm",
+    "farms"
+   ],
+   "c": "A farm has plants and animals.",
+   "cVi": "Trang trại có cây trồng và vật nuôi.",
+   "what": "land for growing food",
+   "whatVi": "đất để trồng trọt, chăn nuôi"
+  },
+  {
+   "id": "office",
+   "say": "in an office",
+   "vi": "ở văn phòng",
+   "emoji": "💻",
+   "cat": "at",
+   "kw": [
+    "office",
+    "offices"
+   ],
+   "c": "An office has desks and computers.",
+   "cVi": "Văn phòng có bàn làm việc và máy tính.",
+   "what": "a room for desk work",
+   "whatVi": "phòng làm việc bàn giấy"
+  },
+  {
+   "id": "restaurant",
+   "say": "in a restaurant",
+   "vi": "ở nhà hàng",
+   "emoji": "🍽️",
+   "cat": "at",
+   "kw": [
+    "restaurant*"
+   ],
+   "c": "People eat meals at a restaurant.",
+   "cVi": "Người ta dùng bữa ở nhà hàng.",
+   "what": "a place to buy a meal",
+   "whatVi": "nơi ăn uống có người phục vụ"
+  },
+  {
+   "id": "airport",
+   "say": "at an airport",
+   "vi": "ở sân bay",
+   "emoji": "🛫",
+   "cat": "at",
+   "kw": [
+    "airport*"
+   ],
+   "c": "Airplanes land at an airport.",
+   "cVi": "Máy bay hạ cánh ở sân bay.",
+   "what": "a place for airplanes",
+   "whatVi": "nơi dành cho máy bay"
+  },
+  {
+   "id": "factory",
+   "say": "in a factory",
+   "vi": "ở nhà máy",
+   "emoji": "🏭",
+   "cat": "at",
+   "kw": [
+    "factory",
+    "factories"
+   ],
+   "c": "A factory makes many things.",
+   "cVi": "Nhà máy làm ra nhiều thứ.",
+   "what": "a big building that makes things",
+   "whatVi": "tòa nhà lớn sản xuất đồ vật"
+  },
+  {
+   "id": "athome",
+   "say": "at home",
+   "vi": "ở nhà",
+   "emoji": "🏠",
+   "cat": "at",
+   "kw": [
+    "at home"
+   ],
+   "c": "Work at home is real work.",
+   "cVi": "Làm việc ở nhà cũng là làm việc thật.",
+   "what": "in your own house",
+   "whatVi": "trong chính nhà mình"
+  },
+  {
+   "id": "nursinghome",
+   "say": "in a nursing home",
+   "vi": "ở viện dưỡng lão",
+   "emoji": "🧓",
+   "cat": "at",
+   "kw": [
+    "nursing home*"
+   ],
+   "c": "A nursing home cares for old people.",
+   "cVi": "Viện dưỡng lão chăm sóc người già.",
+   "what": "a home with care for old people",
+   "whatVi": "nơi chăm sóc người cao tuổi"
+  }
+ ],
+ "cats": {},
+ "beats": [
+  {
+   "id": "job",
+   "q": [
+    {
+     "en": "What job do you like?",
+     "vi": "Em thích nghề nào?"
+    },
+    {
+     "en": "Think big! What job do you like?",
+     "vi": "Em cứ mơ nhé! Em thích nghề nào?"
+    }
+   ],
+   "hint": "I want to be ___.",
+   "cat": "job",
+   "say": "I want to be {a}.",
+   "you": {
+    "en": "You want to be {a}.",
+    "vi": "em muốn làm {a}."
+   },
+   "open": [
+    "i want to be",
+    "i want to",
+    "i like"
+   ],
+   "any": {
+    "en": "Thank you for telling me!",
+    "vi": "Cảm ơn em đã kể cho thầy!"
+   }
+  },
+  {
+   "id": "who",
+   "q": [
+    {
+     "en": "Who works in your family?",
+     "vi": "Trong nhà em, ai đi làm?"
+    },
+    {
+     "en": "Think of your family. Who works?",
+     "vi": "Nghĩ về gia đình. Ai đi làm?"
+    }
+   ],
+   "hint": "My ___ works.",
+   "opts": [
+    {
+     "en": "My mom works.",
+     "vi": "Mẹ em đi làm.",
+     "emoji": "👩",
+     "kw": [
+      "mom",
+      "mother",
+      "mum"
+     ],
+     "r": {
+      "en": "Moms work hard. Say thank you.",
+      "vi": "Mẹ làm việc vất vả. Em cảm ơn mẹ nhé."
+     }
+    },
+    {
+     "en": "My dad works.",
+     "vi": "Bố em đi làm.",
+     "emoji": "👨",
+     "kw": [
+      "dad",
+      "father"
+     ],
+     "r": {
+      "en": "Dads work hard. Say thank you.",
+      "vi": "Bố làm việc vất vả. Em cảm ơn bố nhé."
+     }
+    },
+    {
+     "en": "My grandparents work.",
+     "vi": "Ông bà em đi làm.",
+     "emoji": "👵",
+     "kw": [
+      "grandparents",
+      "grandma",
+      "grandpa",
+      "grandmother",
+      "grandfather"
+     ],
+     "r": {
+      "en": "Grandparents know so many things.",
+      "vi": "Ông bà biết rất nhiều điều."
+     }
+    },
+    {
+     "en": "My sister or brother works.",
+     "vi": "Anh chị em đi làm.",
+     "emoji": "🧑",
+     "kw": [
+      "sister",
+      "brother"
+     ],
+     "r": {
+      "en": "How helpful! Be proud of them.",
+      "vi": "Giỏi quá! Em hãy tự hào nhé."
+     }
+    }
+   ],
+   "open": [
+    "my",
+    "both"
+   ],
+   "any": {
+    "en": "Thank you. Every family is different.",
+    "vi": "Cảm ơn em. Mỗi gia đình mỗi khác."
+   }
+  },
+  {
+   "id": "do",
+   "q": [
+    {
+     "en": "Think of a grown-up. What job?",
+     "vi": "Nghĩ về một người lớn. Nghề gì?"
+    },
+    {
+     "en": "Think of someone. What do they do?",
+     "vi": "Nghĩ về một người. Người đó làm nghề gì?"
+    }
+   ],
+   "hint": "He or she is ___.",
+   "cat": "job",
+   "say": "He or she is {a}.",
+   "you": {
+    "en": "Someone you know is {a}.",
+    "vi": "người em biết làm {a}."
+   },
+   "open": [
+    "he is",
+    "she is",
+    "they are"
+   ],
+   "any": {
+    "en": "Thank you. All good work matters.",
+    "vi": "Cảm ơn em. Nghề tốt nào cũng quý."
+   }
+  },
+  {
+   "id": "where",
+   "q": [
+    {
+     "en": "Where does a grown-up you know work?",
+     "vi": "Một người lớn em biết làm ở đâu?"
+    },
+    {
+     "en": "Think of a worker. Where is that?",
+     "vi": "Nghĩ về một người đi làm. Ở đâu vậy?"
+    }
+   ],
+   "hint": "He or she works ___.",
+   "cat": "at",
+   "say": "He or she works {a}.",
+   "open": [
+    "he works",
+    "she works",
+    "they work"
+   ],
+   "any": {
+    "en": "I see. Thank you.",
+    "vi": "Thầy hiểu rồi. Cảm ơn em."
+   }
+  },
+  {
+   "id": "sick",
+   "q": [
+    {
+     "en": "Who helps us when we are sick?",
+     "vi": "Khi ta ốm, ai giúp ta?"
+    },
+    {
+     "en": "You feel sick. Who can help?",
+     "vi": "Em thấy ốm. Ai giúp được?"
+    }
+   ],
+   "hint": "A ___ helps us.",
+   "opts": [
+    {
+     "en": "A doctor helps us.",
+     "vi": "Bác sĩ giúp ta.",
+     "emoji": "🩺",
+     "kw": [
+      "doctor*"
+     ],
+     "r": {
+      "en": "Yes! Listen to your doctor.",
+      "vi": "Đúng vậy! Em nhớ nghe lời bác sĩ."
+     }
+    },
+    {
+     "en": "A nurse helps us.",
+     "vi": "Y tá giúp ta.",
+     "emoji": "👩‍⚕️",
+     "kw": [
+      "nurse*"
+     ],
+     "r": {
+      "en": "Yes! Nurses are kind helpers.",
+      "vi": "Đúng vậy! Y tá giúp rất tận tình."
+     }
+    },
+    {
+     "en": "My family helps us.",
+     "vi": "Gia đình giúp ta.",
+     "emoji": "👨‍👩‍👧",
+     "kw": [
+      "family",
+      "mom",
+      "dad",
+      "grandma",
+      "grandpa"
+     ],
+     "r": {
+      "en": "Yes! Tell them when you feel bad.",
+      "vi": "Đúng! Thấy mệt em báo người nhà nhé."
+     }
+    }
+   ],
+   "open": [
+    "a",
+    "the",
+    "my"
+   ],
+   "any": {
+    "en": "Good. Tell an adult when sick.",
+    "vi": "Tốt. Ốm thì báo người lớn nhé."
+   }
+  },
+  {
+   "id": "food",
+   "q": [
+    {
+     "en": "Who makes our food?",
+     "vi": "Ai làm ra đồ ăn cho ta?"
+    },
+    {
+     "en": "Think of your dinner. Who helped?",
+     "vi": "Nghĩ về bữa tối. Ai góp công?"
+    }
+   ],
+   "hint": "A ___ makes food.",
+   "opts": [
+    {
+     "en": "A farmer grows food.",
+     "vi": "Nông dân trồng lương thực.",
+     "emoji": "🌾",
+     "kw": [
+      "farmer*",
+      "grow*"
+     ],
+     "r": {
+      "en": "Yes! Thank you, farmers.",
+      "vi": "Đúng! Cảm ơn các bác nông dân."
+     }
+    },
+    {
+     "en": "A chef cooks food.",
+     "vi": "Đầu bếp nấu món ăn.",
+     "emoji": "🍲",
+     "kw": [
+      "chef*"
+     ],
+     "r": {
+      "en": "Yes! Chefs make tasty meals.",
+      "vi": "Đúng! Đầu bếp nấu món ngon."
+     }
+    },
+    {
+     "en": "A baker bakes bread.",
+     "vi": "Thợ làm bánh nướng bánh mì.",
+     "emoji": "🥖",
+     "kw": [
+      "baker*",
+      "bread"
+     ],
+     "r": {
+      "en": "Yes! Fresh bread is lovely.",
+      "vi": "Đúng! Bánh mì mới nướng ngon lắm."
+     }
+    },
+    {
+     "en": "My family cooks.",
+     "vi": "Người nhà em nấu.",
+     "emoji": "🍳",
+     "kw": [
+      "family",
+      "mom",
+      "dad",
+      "grandma",
+      "grandpa"
+     ],
+     "r": {
+      "en": "Home food is full of love.",
+      "vi": "Cơm nhà đầy tình thương."
+     }
+    }
+   ],
+   "open": [
+    "a",
+    "the",
+    "my"
+   ],
+   "any": {
+    "en": "Thank you. Many people help us.",
+    "vi": "Cảm ơn em. Nhiều người giúp ta lắm."
+   }
+  },
+  {
+   "id": "thanks",
+   "q": [
+    {
+     "en": "What do you say to workers?",
+     "vi": "Em nói gì với người lao động?"
+    },
+    {
+     "en": "A worker helps you. What do you say?",
+     "vi": "Một cô chú giúp em. Em nói gì?"
+    }
+   ],
+   "hint": "Thank you! / Hello!",
+   "opts": [
+    {
+     "en": "Thank you!",
+     "vi": "Em cảm ơn ạ!",
+     "emoji": "🙏",
+     "kw": [
+      "thank*"
+     ],
+     "r": {
+      "en": "Lovely! Those words are very kind.",
+      "vi": "Hay quá! Lời ấy thật tử tế."
+     }
+    },
+    {
+     "en": "Hello!",
+     "vi": "Em chào ạ!",
+     "emoji": "👋",
+     "kw": [
+      "hello",
+      "hi",
+      "good morning"
+     ],
+     "r": {
+      "en": "A friendly hello makes people smile.",
+      "vi": "Một lời chào làm người ta vui."
+     }
+    },
+    {
+     "en": "Have a nice day!",
+     "vi": "Chúc một ngày vui!",
+     "emoji": "🌞",
+     "kw": [
+      "nice day",
+      "good day"
+     ],
+     "r": {
+      "en": "How sweet! That is a nice wish.",
+      "vi": "Dễ thương quá! Lời chúc hay lắm."
+     }
+    }
+   ],
+   "open": [
+    "i say",
+    "good"
+   ],
+   "any": {
+    "en": "Kind words are always good.",
+    "vi": "Lời tử tế lúc nào cũng tốt."
+   }
+  },
+  {
+   "id": "tell",
+   "q": [
+    {
+     "en": "Tell me about a job you like.",
+     "vi": "Kể thầy nghe nghề em thích."
+    },
+    {
+     "en": "Say two things about a job.",
+     "vi": "Nói hai điều về một nghề."
+    }
+   ],
+   "hint": "I want to be ___. I like it.",
+   "cat": "job",
+   "say": "I want to be {a}. I like it.",
+   "you": {
+    "en": "You want to be {a}.",
+    "vi": "em muốn làm {a}."
+   },
+   "open": [
+    "i want to be",
+    "i like",
+    "he is",
+    "she is"
+   ],
+   "any": {
+    "en": "Thank you. That was good talking.",
+    "vi": "Cảm ơn em. Em nói hay lắm."
+   }
+  }
+ ],
+ "askme": [
+  "What is your job?",
+  "Do you like your job?",
+  "Where do you work?",
+  "What does a vet do?",
+  "What does a chef do?",
+  "What does a mechanic do?",
+  "Which job is the best?"
+ ],
+ "faq": [
+  {
+   "q": [
+    "how are you",
+    "how are you today",
+    "are you ok"
+   ],
+   "a": "I am great, thank you! I am happy to talk with you.|Thầy khỏe, cảm ơn em! Thầy vui vì được nói chuyện với em."
+  },
+  {
+   "q": [
+    "what is your name",
+    "who are you"
+   ],
+   "a": "I am Mr. Mia, your English teacher in this app.|Thầy là thầy Mía, thầy dạy tiếng Anh trong app này."
+  },
+  {
+   "q": [
+    "how old are you"
+   ],
+   "a": "I am as old as this app. Ha ha!|Thầy bằng tuổi app này. Ha ha!"
+  },
+  {
+   "q": [
+    "are you a robot",
+    "are you real",
+    "are you a real person",
+    "are you human"
+   ],
+   "a": "I am not a real person. I am a teacher inside this app.|Thầy không phải người thật. Thầy là thầy giáo ở trong app này."
+  },
+  {
+   "q": [
+    "do you like me",
+    "do you love me"
+   ],
+   "a": "I like talking with you. You try hard!|Thầy thích nói chuyện với em. Em rất cố gắng!"
+  },
+  {
+   "q": [
+    "when is your birthday"
+   ],
+   "a": "My birthday is the first day we talk. Today is a good day!|Sinh nhật thầy là ngày đầu tiên mình nói chuyện. Hôm nay cũng là ngày vui!"
+  },
+  {
+   "q": [
+    "can you see me",
+    "do you see me"
+   ],
+   "a": "No, I cannot see you. I only hear your words.|Không, thầy không nhìn thấy em. Thầy chỉ nghe lời em nói."
+  },
+  {
+   "q": [
+    "where are you",
+    "where do you live"
+   ],
+   "a": "I live inside this app. It is a small home!|Thầy sống trong app này. Ngôi nhà nhỏ xíu!"
+  },
+  {
+   "q": [
+    "what do you like",
+    "what do you like doing"
+   ],
+   "a": "I like good questions, like yours!|Thầy thích những câu hỏi hay, như câu của em!"
+  },
+  {
+   "q": [
+    "what is your job",
+    "what do you do"
+   ],
+   "a": "I am a teacher inside this app.|Thầy là thầy giáo trong app này."
+  },
+  {
+   "q": [
+    "do you like your job"
+   ],
+   "a": "Yes! I like learning with you.|Có chứ! Thầy thích học cùng em."
+  },
+  {
+   "q": [
+    "where do you work"
+   ],
+   "a": "I work inside this app.|Thầy làm việc trong app này."
+  },
+  {
+   "q": [
+    "what does a vet do",
+    "what is a vet"
+   ],
+   "a": "A vet helps sick animals.|Bác sĩ thú y chữa cho con vật ốm."
+  },
+  {
+   "q": [
+    "what does a chef do",
+    "what is a chef"
+   ],
+   "a": "A chef cooks food for people.|Đầu bếp nấu ăn cho mọi người."
+  },
+  {
+   "q": [
+    "what does a mechanic do",
+    "what is a mechanic"
+   ],
+   "a": "A mechanic fixes cars and machines.|Thợ máy sửa xe và máy móc."
+  },
+  {
+   "q": [
+    "which job is the best",
+    "what is the best job"
+   ],
+   "a": "Every honest job is good.|Nghề lương thiện nào cũng tốt."
+  }
+ ],
+ "riddleText": {
+  "ask": {
+   "en": "Listen and guess the job!",
+   "vi": "Nghe rồi đoán nghề gì nhé!"
+  },
+  "chip": "He or she is {a}.",
+  "hint": "He or she is ___."
+ },
+ "riddles": [
+  {
+   "a": "vet",
+   "clues": [
+    {
+     "en": "This person is a kind of doctor.",
+     "vi": "Người này là một loại bác sĩ."
+    },
+    {
+     "en": "He or she often sees dogs and cats.",
+     "vi": "Người này hay gặp chó và mèo."
+    },
+    {
+     "en": "This doctor only treats animals.",
+     "vi": "Bác sĩ này chỉ chữa cho động vật."
+    }
+   ]
+  },
+  {
+   "a": "dentist",
+   "clues": [
+    {
+     "en": "This person helps us stay healthy.",
+     "vi": "Người này giúp ta khỏe mạnh."
+    },
+    {
+     "en": "You open your mouth wide for them.",
+     "vi": "Em há to miệng cho người ấy xem."
+    },
+    {
+     "en": "He or she takes care of teeth.",
+     "vi": "Người này chăm sóc răng."
+    }
+   ]
+  },
+  {
+   "a": "nurse",
+   "clues": [
+    {
+     "en": "This person often works in a hospital.",
+     "vi": "Người này thường làm ở bệnh viện."
+    },
+    {
+     "en": "He or she helps the doctors.",
+     "vi": "Người này phụ giúp bác sĩ."
+    },
+    {
+     "en": "This person cares for patients all day.",
+     "vi": "Người này chăm bệnh nhân suốt ngày."
+    }
+   ]
+  },
+  {
+   "a": "farmer",
+   "clues": [
+    {
+     "en": "This person often works outside.",
+     "vi": "Người này thường làm ngoài trời."
+    },
+    {
+     "en": "He or she gets up very early.",
+     "vi": "Người này dậy rất sớm."
+    },
+    {
+     "en": "This person grows rice in the fields.",
+     "vi": "Người này trồng lúa ngoài đồng."
+    }
+   ]
+  },
+  {
+   "a": "chef",
+   "clues": [
+    {
+     "en": "This person works with food.",
+     "vi": "Người này làm việc với đồ ăn."
+    },
+    {
+     "en": "He or she often wears a tall hat.",
+     "vi": "Người này hay đội mũ cao."
+    },
+    {
+     "en": "This person cooks meals in a restaurant.",
+     "vi": "Người này nấu món ăn ở nhà hàng."
+    }
+   ]
+  },
+  {
+   "a": "baker",
+   "clues": [
+    {
+     "en": "This person works with food.",
+     "vi": "Người này làm việc với đồ ăn."
+    },
+    {
+     "en": "He or she uses a hot oven.",
+     "vi": "Người này dùng lò nướng nóng."
+    },
+    {
+     "en": "This person makes bread every day.",
+     "vi": "Người này làm bánh mì mỗi ngày."
+    }
+   ]
+  },
+  {
+   "a": "firefighter",
+   "clues": [
+    {
+     "en": "This person is very brave.",
+     "vi": "Người này rất dũng cảm."
+    },
+    {
+     "en": "He or she rides a big red truck.",
+     "vi": "Người này đi xe tải đỏ to."
+    },
+    {
+     "en": "This person puts out fires.",
+     "vi": "Người này dập lửa."
+    }
+   ]
+  },
+  {
+   "a": "pilot",
+   "clues": [
+    {
+     "en": "This person often wears a uniform.",
+     "vi": "Người này thường mặc đồng phục."
+    },
+    {
+     "en": "He or she works high in the sky.",
+     "vi": "Người này làm việc trên trời cao."
+    },
+    {
+     "en": "This person flies airplanes.",
+     "vi": "Người này lái máy bay."
+    }
+   ]
+  },
+  {
+   "a": "busdriver",
+   "clues": [
+    {
+     "en": "This person works on the road.",
+     "vi": "Người này làm việc trên đường."
+    },
+    {
+     "en": "He or she takes many people places.",
+     "vi": "Người này đưa nhiều người đi."
+    },
+    {
+     "en": "This person drives a big bus.",
+     "vi": "Người này lái xe buýt to."
+    }
+   ]
+  },
+  {
+   "a": "builder",
+   "clues": [
+    {
+     "en": "This person often wears a hard hat.",
+     "vi": "Người này hay đội mũ cứng."
+    },
+    {
+     "en": "He or she uses bricks and cement.",
+     "vi": "Người này dùng gạch và xi măng."
+    },
+    {
+     "en": "This person builds houses.",
+     "vi": "Người này xây nhà."
+    }
+   ]
+  },
+  {
+   "a": "mechanic",
+   "clues": [
+    {
+     "en": "This person uses many tools.",
+     "vi": "Người này dùng nhiều dụng cụ."
+    },
+    {
+     "en": "His or her hands can get oily.",
+     "vi": "Tay người này có thể dính dầu mỡ."
+    },
+    {
+     "en": "This person fixes cars and motorbikes.",
+     "vi": "Người này sửa ô tô và xe máy."
+    }
+   ]
+  },
+  {
+   "a": "tailor",
+   "clues": [
+    {
+     "en": "This person works with cloth.",
+     "vi": "Người này làm việc với vải."
+    },
+    {
+     "en": "He or she uses a needle and thread.",
+     "vi": "Người này dùng kim chỉ."
+    },
+    {
+     "en": "This person makes clothes for people.",
+     "vi": "Người này may quần áo cho mọi người."
+    }
+   ]
+  }
+ ],
+ "song": {
+  "mp3": "audio/chant.mp3",
+  "lines": [
+   {
+    "en": "What does he do? What does he do?",
+    "vi": "Chú ấy làm gì? Chú ấy làm gì?"
+   },
+   {
+    "en": "He's a pilot, flying high!",
+    "vi": "Chú ấy là phi công, bay trên trời cao!"
+   },
+   {
+    "en": "What does she do? What does she do?",
+    "vi": "Cô ấy làm gì? Cô ấy làm gì?"
+   },
+   {
+    "en": "She's a nurse, so kind, oh my!",
+    "vi": "Cô ấy là y tá, ôi tốt bụng làm sao!"
+   }
+  ]
+ },
+ "story": {
+  "title": "The Bus That Stopped",
+  "titleVi": "Chiếc xe buýt dừng lại",
+  "start": "a",
+  "pages": {
+   "a": {
+    "img": "🚌🛑",
+    "lines": [
+     {
+      "en": "Kim and Grandpa are on a bus.",
+      "vi": "Kim và ông đang đi xe buýt."
+     },
+     {
+      "en": "The bus stops. Ms. Ha is the driver.",
+      "vi": "Xe dừng. Cô Hà là tài xế."
+     }
+    ],
+    "q": {
+     "en": "Do they stay inside or get off?",
+     "vi": "Hai ông cháu ngồi trên xe hay xuống?"
+    },
+    "opts": [
+     {
+      "en": "They stay inside.",
+      "vi": "Hai ông cháu ngồi trên xe.",
+      "emoji": "💺",
+      "kw": [
+       "inside",
+       "stay*"
+      ],
+      "to": "b"
+     },
+     {
+      "en": "They get off.",
+      "vi": "Hai ông cháu xuống xe.",
+      "emoji": "🚏",
+      "kw": [
+       "off"
+      ],
+      "to": "c"
+     }
+    ]
+   },
+   "b": {
+    "img": "🥖🧺",
+    "lines": [
+     {
+      "en": "Mr. Tuan, a baker, sits near them.",
+      "vi": "Chú Tuấn, thợ làm bánh, ngồi gần đó."
+     },
+     {
+      "en": "He has a big basket of bread.",
+      "vi": "Chú mang một giỏ bánh mì to."
+     }
+    ],
+    "q": {
+     "en": "Does Kim help Mr. Tuan or Ms. Ha?",
+     "vi": "Kim giúp chú Tuấn hay cô Hà?"
+    },
+    "opts": [
+     {
+      "en": "Kim helps Mr. Tuan.",
+      "vi": "Kim giúp chú Tuấn.",
+      "emoji": "🥖",
+      "kw": [
+       "tuan"
+      ],
+      "to": "d"
+     },
+     {
+      "en": "Kim helps Ms. Ha.",
+      "vi": "Kim giúp cô Hà.",
+      "emoji": "🚌",
+      "kw": [
+       "ha"
+      ],
+      "to": "e"
+     }
+    ]
+   },
+   "c": {
+    "img": "🌱🔧",
+    "lines": [
+     {
+      "en": "Kim and Grandpa wait on the sidewalk.",
+      "vi": "Hai ông cháu đứng đợi trên vỉa hè."
+     },
+     {
+      "en": "They see a farm and a repair shop.",
+      "vi": "Họ thấy một nông trại và tiệm sửa xe."
+     }
+    ],
+    "q": {
+     "en": "Do they visit the farmer or mechanic?",
+     "vi": "Họ đến gặp bác nông dân hay thợ máy?"
+    },
+    "opts": [
+     {
+      "en": "They visit the farmer.",
+      "vi": "Họ đến gặp bác nông dân.",
+      "emoji": "🧑‍🌾",
+      "kw": [
+       "farmer"
+      ],
+      "to": "f"
+     },
+     {
+      "en": "They visit the mechanic.",
+      "vi": "Họ đến gặp chú thợ máy.",
+      "emoji": "🔧",
+      "kw": [
+       "mechanic"
+      ],
+      "to": "g"
+     }
+    ]
+   },
+   "d": {
+    "img": "🥖😋",
+    "lines": [
+     {
+      "en": "Kim holds the basket for Mr. Tuan.",
+      "vi": "Kim giữ giỏ bánh giúp chú Tuấn."
+     },
+     {
+      "en": "The people on the bus are hungry.",
+      "vi": "Mọi người trên xe đang đói bụng."
+     }
+    ],
+    "q": {
+     "en": "Does Mr. Tuan share bread or sing?",
+     "vi": "Chú Tuấn chia bánh hay hát?"
+    },
+    "opts": [
+     {
+      "en": "He shares the bread.",
+      "vi": "Chú chia bánh mì.",
+      "emoji": "🍞",
+      "kw": [
+       "share*",
+       "bread"
+      ],
+      "to": "h"
+     },
+     {
+      "en": "He sings a song.",
+      "vi": "Chú hát một bài.",
+      "emoji": "🎵",
+      "kw": [
+       "sing*",
+       "song"
+      ],
+      "to": "i"
+     }
+    ]
+   },
+   "e": {
+    "img": "📞💧",
+    "lines": [
+     {
+      "en": "Ms. Ha calls a mechanic for help.",
+      "vi": "Cô Hà gọi thợ máy đến giúp."
+     },
+     {
+      "en": "Kim brings her some water to drink.",
+      "vi": "Kim mang nước cho cô uống."
+     }
+    ],
+    "end": {
+     "en": "Soon the bus can go again. The end.",
+     "vi": "Chẳng mấy chốc xe lại chạy. Hết."
+    }
+   },
+   "f": {
+    "img": "🧑‍🌾🍈",
+    "lines": [
+     {
+      "en": "The farmer is watering her green plants.",
+      "vi": "Bác nông dân đang tưới rau xanh."
+     },
+     {
+      "en": "She shows them a big yellow melon.",
+      "vi": "Bác cho xem một quả dưa vàng to."
+     }
+    ],
+    "q": {
+     "en": "Does Kim water plants or ask questions?",
+     "vi": "Kim tưới cây hay hỏi chuyện?"
+    },
+    "opts": [
+     {
+      "en": "Kim waters the plants.",
+      "vi": "Kim tưới cây.",
+      "emoji": "💧",
+      "kw": [
+       "water*"
+      ],
+      "to": "j"
+     },
+     {
+      "en": "Kim asks some questions.",
+      "vi": "Kim hỏi vài câu.",
+      "emoji": "❓",
+      "kw": [
+       "question*",
+       "ask*"
+      ],
+      "to": "k"
+     }
+    ]
+   },
+   "g": {
+    "img": "🔧🚌",
+    "lines": [
+     {
+      "en": "The mechanic brings his tools to the bus.",
+      "vi": "Chú thợ máy mang đồ nghề đến xe."
+     },
+     {
+      "en": "He fixes it, and everyone claps.",
+      "vi": "Chú sửa xong, cả xe vỗ tay."
+     }
+    ],
+    "end": {
+     "en": "A mechanic is a great helper! The end.",
+     "vi": "Thợ máy giúp được nhiều lắm! Hết."
+    }
+   },
+   "h": {
+    "img": "🍞😊",
+    "lines": [
+     {
+      "en": "Everyone gets a little piece of bread.",
+      "vi": "Ai cũng được một mẩu bánh mì."
+     },
+     {
+      "en": "Now waiting does not feel long.",
+      "vi": "Giờ thì chờ đợi không còn lâu nữa."
+     }
+    ],
+    "end": {
+     "en": "What a kind baker! The end.",
+     "vi": "Chú thợ làm bánh tốt quá! Hết."
+    }
+   },
+   "i": {
+    "img": "🎵👏",
+    "lines": [
+     {
+      "en": "Mr. Tuan sings a funny bread song.",
+      "vi": "Chú Tuấn hát bài bánh mì vui nhộn."
+     },
+     {
+      "en": "Kim and Grandpa sing with him.",
+      "vi": "Kim và ông cùng hát theo."
+     }
+    ],
+    "end": {
+     "en": "The bus is full of smiles! The end.",
+     "vi": "Cả xe đầy tiếng cười! Hết."
+    }
+   },
+   "j": {
+    "img": "💧🍈",
+    "lines": [
+     {
+      "en": "Kim waters the plants very carefully.",
+      "vi": "Kim tưới cây thật cẩn thận."
+     },
+     {
+      "en": "\"Thank you for our food,\" Kim says.",
+      "vi": "Kim nói: \"Cháu cảm ơn bác đã làm ra đồ ăn.\""
+     }
+    ],
+    "end": {
+     "en": "Then they walk back to the bus. The end.",
+     "vi": "Rồi họ đi bộ về xe. Hết."
+    }
+   },
+   "k": {
+    "img": "❓🌱",
+    "lines": [
+     {
+      "en": "Kim asks, \"What do plants need?\"",
+      "vi": "Kim hỏi: \"Cây cần gì ạ?\""
+     },
+     {
+      "en": "The farmer says, \"Water, sun, and care.\"",
+      "vi": "Bác đáp: \"Nước, nắng và sự chăm sóc.\""
+     }
+    ],
+    "end": {
+     "en": "Kim learns something new today. The end.",
+     "vi": "Hôm nay Kim biết thêm điều mới. Hết."
+    }
+   }
+  }
+ },
+ "noFix": [
+  "once"
+ ],
+ "fix": [
+  {
+   "key": "a-job",
+   "re": "\\b(he|she) is (nurse|dentist|vet|farmer|chef|baker|mechanic|builder|pilot|firefighter|police officer|tailor|judge|hairdresser)\\b",
+   "to": "$1 is a $2",
+   "tip": "Nói nghề cần có \"a\": She is a nurse."
+  },
+  {
+   "key": "works",
+   "re": "\\b(he|she) work (in|at|on)\\b",
+   "to": "$1 works $2",
+   "tip": "Với he, she thêm \"s\": He works on a farm."
+  }
+ ]
+}

@@ -1,0 +1,1693 @@
+{
+ "id": "g4-u3",
+ "lesson": "g4-u3-my-week",
+ "title": "My week",
+ "titleVi": "Tuần của em",
+ "topic": "your week",
+ "topicVi": "tuần của em",
+ "unitActs": [
+  "monday",
+  "tuesday",
+  "wednesday",
+  "thursday",
+  "friday",
+  "saturday",
+  "sunday",
+  "piano",
+  "grandparents",
+  "shopping",
+  "clean",
+  "badminton",
+  "songs",
+  "chores",
+  "scooter",
+  "draw",
+  "football",
+  "tv",
+  "bike",
+  "math",
+  "english",
+  "science",
+  "art",
+  "music",
+  "pe",
+  "vietnamese",
+  "weekend",
+  "lesson",
+  "diary",
+  "study",
+  "ballet",
+  "match"
+ ],
+ "acts": [
+  {
+   "id": "monday",
+   "say": "Monday",
+   "vi": "thứ Hai",
+   "emoji": "1️⃣",
+   "cat": "day",
+   "kw": [
+    "monday",
+    "mondays"
+   ],
+   "c": "Monday starts the school week.",
+   "cVi": "Thứ Hai bắt đầu tuần học.",
+   "q": "Do you like Mondays?",
+   "qVi": "Em có thích thứ Hai không?",
+   "yes": "Great! A happy start to the week.",
+   "yesVi": "Tuyệt! Tuần mới vui vẻ nhé.",
+   "no": "That is OK. Smile and try.",
+   "noVi": "Không sao. Em cười lên và cố nhé.",
+   "what": "the day after Sunday",
+   "whatVi": "ngày sau Chủ nhật"
+  },
+  {
+   "id": "tuesday",
+   "say": "Tuesday",
+   "vi": "thứ Ba",
+   "emoji": "2️⃣",
+   "cat": "day",
+   "kw": [
+    "tuesday",
+    "tuesdays"
+   ],
+   "c": "Tuesday comes after Monday.",
+   "cVi": "Thứ Ba đến sau thứ Hai.",
+   "q": "Are you busy on Tuesdays?",
+   "qVi": "Thứ Ba em có bận không?",
+   "yes": "Remember to rest a little, too.",
+   "yesVi": "Nhớ nghỉ ngơi một chút nhé.",
+   "no": "Nice! You have some free time.",
+   "noVi": "Hay quá! Em có chút giờ rảnh.",
+   "what": "the day after Monday",
+   "whatVi": "ngày sau thứ Hai"
+  },
+  {
+   "id": "wednesday",
+   "say": "Wednesday",
+   "vi": "thứ Tư",
+   "emoji": "3️⃣",
+   "cat": "day",
+   "kw": [
+    "wednesday",
+    "wednesdays"
+   ],
+   "c": "Wednesday is in the middle.",
+   "cVi": "Thứ Tư nằm ở giữa tuần.",
+   "q": "Can you spell Wednesday?",
+   "qVi": "Em đánh vần Wednesday được không?",
+   "yes": "Wow! That is a hard word.",
+   "yesVi": "Ồ! Từ đó khó đấy.",
+   "no": "It starts with W. Try it.",
+   "noVi": "Nó bắt đầu bằng chữ W. Em thử nhé.",
+   "what": "the day after Tuesday",
+   "whatVi": "ngày sau thứ Ba"
+  },
+  {
+   "id": "thursday",
+   "say": "Thursday",
+   "vi": "thứ Năm",
+   "emoji": "4️⃣",
+   "cat": "day",
+   "kw": [
+    "thursday",
+    "thursdays"
+   ],
+   "c": "Thursday comes before Friday.",
+   "cVi": "Thứ Năm đến trước thứ Sáu.",
+   "q": "Do you have English on Thursdays?",
+   "qVi": "Thứ Năm em có học tiếng Anh không?",
+   "yes": "Great! Enjoy your English lesson.",
+   "yesVi": "Tuyệt! Học tiếng Anh vui nhé.",
+   "no": "That is OK. You can practice here.",
+   "noVi": "Không sao. Em luyện ở đây nhé.",
+   "what": "the day after Wednesday",
+   "whatVi": "ngày sau thứ Tư"
+  },
+  {
+   "id": "friday",
+   "say": "Friday",
+   "vi": "thứ Sáu",
+   "emoji": "5️⃣",
+   "cat": "day",
+   "kw": [
+    "friday",
+    "fridays"
+   ],
+   "c": "Friday is before the weekend.",
+   "cVi": "Thứ Sáu ở ngay trước cuối tuần.",
+   "q": "Are you happy on Fridays?",
+   "qVi": "Thứ Sáu em có vui không?",
+   "yes": "Me too! The weekend is near.",
+   "yesVi": "Thầy cũng vậy! Sắp cuối tuần rồi.",
+   "no": "That is OK. Rest and feel better.",
+   "noVi": "Không sao. Em nghỉ cho khỏe nhé.",
+   "what": "the day after Thursday",
+   "whatVi": "ngày sau thứ Năm"
+  },
+  {
+   "id": "saturday",
+   "say": "Saturday",
+   "vi": "thứ Bảy",
+   "emoji": "6️⃣",
+   "cat": "day",
+   "kw": [
+    "saturday",
+    "saturdays"
+   ],
+   "c": "Saturday is a weekend day.",
+   "cVi": "Thứ Bảy là ngày cuối tuần.",
+   "q": "Do you play on Saturdays?",
+   "qVi": "Thứ Bảy em có chơi không?",
+   "yes": "Fun! Play in a safe place.",
+   "yesVi": "Vui quá! Em chơi ở chỗ an toàn nhé.",
+   "no": "That is OK. Rest is good.",
+   "noVi": "Không sao. Nghỉ ngơi cũng tốt.",
+   "what": "the day after Friday",
+   "whatVi": "ngày sau thứ Sáu"
+  },
+  {
+   "id": "sunday",
+   "say": "Sunday",
+   "vi": "Chủ nhật",
+   "emoji": "7️⃣",
+   "cat": "day",
+   "kw": [
+    "sunday",
+    "sundays"
+   ],
+   "c": "Sunday is a good day to rest.",
+   "cVi": "Chủ nhật là ngày nghỉ ngơi.",
+   "q": "Do you get up late on Sundays?",
+   "qVi": "Chủ nhật em có dậy muộn không?",
+   "yes": "A little extra sleep is nice.",
+   "yesVi": "Ngủ thêm một chút thật thích.",
+   "no": "Wow! You are an early bird.",
+   "noVi": "Ồ! Em dậy sớm ghê.",
+   "what": "the day after Saturday",
+   "whatVi": "ngày sau thứ Bảy"
+  },
+  {
+   "id": "piano",
+   "say": "play the piano",
+   "vi": "chơi đàn piano",
+   "emoji": "🎹",
+   "cat": "do",
+   "kw": [
+    "play the piano",
+    "play piano",
+    "playing the piano",
+    "piano"
+   ],
+   "c": "Piano music sounds very nice.",
+   "cVi": "Tiếng đàn piano nghe rất hay.",
+   "q": "Do you like piano music?",
+   "qVi": "Em có thích tiếng đàn piano không?",
+   "yes": "Me too! It sounds soft.",
+   "yesVi": "Thầy cũng thích! Nghe thật êm.",
+   "no": "That is OK. Pick another song.",
+   "noVi": "Không sao. Em chọn bài khác nhé.",
+   "what": "to make music on a piano",
+   "whatVi": "đánh đàn piano"
+  },
+  {
+   "id": "grandparents",
+   "say": "visit Grandma and Grandpa",
+   "vi": "thăm ông bà",
+   "emoji": "👵",
+   "cat": "do",
+   "kw": [
+    "visit grandma and grandpa",
+    "visit grandparents",
+    "visit my grandparents",
+    "visiting grandparents"
+   ],
+   "c": "Grandparents have many good stories.",
+   "cVi": "Ông bà có nhiều chuyện hay.",
+   "what": "to go and see grandparents",
+   "whatVi": "đến thăm ông bà"
+  },
+  {
+   "id": "shopping",
+   "say": "go shopping",
+   "vi": "đi mua sắm",
+   "emoji": "🛒",
+   "cat": "do",
+   "kw": [
+    "go shopping",
+    "going shopping",
+    "shopping"
+   ],
+   "c": "You can help carry small bags.",
+   "cVi": "Em có thể giúp xách túi nhỏ.",
+   "q": "Do you like markets?",
+   "qVi": "Em có thích đi chợ không?",
+   "yes": "Markets have many colors.",
+   "yesVi": "Chợ có nhiều màu sắc.",
+   "no": "That is OK. Home is nice.",
+   "noVi": "Không sao. Ở nhà cũng thích.",
+   "what": "to go and buy things",
+   "whatVi": "đi mua đồ"
+  },
+  {
+   "id": "clean",
+   "say": "clean the house",
+   "vi": "dọn nhà",
+   "emoji": "🧹",
+   "cat": "do",
+   "kw": [
+    "clean the house",
+    "cleaning the house",
+    "clean house"
+   ],
+   "c": "A clean house feels good.",
+   "cVi": "Nhà sạch thật dễ chịu.",
+   "q": "Do you clean your own desk?",
+   "qVi": "Em có tự dọn bàn học không?",
+   "yes": "Well done! A tidy desk helps.",
+   "yesVi": "Giỏi! Bàn gọn giúp em học.",
+   "no": "Try one small corner today.",
+   "noVi": "Hôm nay em thử dọn một góc nhé.",
+   "what": "to make the house clean",
+   "whatVi": "làm nhà sạch sẽ"
+  },
+  {
+   "id": "badminton",
+   "say": "play badminton",
+   "vi": "chơi cầu lông",
+   "emoji": "🏸",
+   "cat": "do",
+   "kw": [
+    "play badminton",
+    "playing badminton",
+    "badminton"
+   ],
+   "c": "Badminton is fun with a friend.",
+   "cVi": "Đánh cầu lông với bạn rất vui.",
+   "q": "Can you hit a shuttlecock?",
+   "qVi": "Em đánh trúng quả cầu được không?",
+   "yes": "Great hit! Well done!",
+   "yesVi": "Cú đánh hay! Giỏi lắm!",
+   "no": "Practice slowly. You can do it.",
+   "noVi": "Em tập từ từ. Em làm được mà.",
+   "what": "a game with rackets",
+   "whatVi": "trò chơi dùng vợt"
+  },
+  {
+   "id": "songs",
+   "say": "listen to music",
+   "vi": "nghe nhạc",
+   "emoji": "🎧",
+   "cat": "do",
+   "kw": [
+    "listen to music",
+    "listening to music"
+   ],
+   "c": "Songs can make us happy.",
+   "cVi": "Bài hát có thể làm ta vui.",
+   "q": "Do you sing with the songs?",
+   "qVi": "Em có hát theo nhạc không?",
+   "yes": "La la la! Sing with joy.",
+   "yesVi": "La la la! Hát thật vui nhé.",
+   "no": "That is OK. Just listen.",
+   "noVi": "Không sao. Em cứ nghe thôi.",
+   "what": "to hear songs",
+   "whatVi": "nghe bài hát"
+  },
+  {
+   "id": "chores",
+   "say": "do housework",
+   "vi": "làm việc nhà",
+   "emoji": "🧺",
+   "cat": "do",
+   "kw": [
+    "do housework",
+    "doing housework",
+    "do the housework",
+    "do chores"
+   ],
+   "c": "Housework is a way to help.",
+   "cVi": "Làm việc nhà là một cách giúp đỡ.",
+   "what": "to do work at home",
+   "whatVi": "làm việc trong nhà"
+  },
+  {
+   "id": "scooter",
+   "say": "ride a scooter",
+   "vi": "đi xe trượt",
+   "emoji": "🛴",
+   "cat": "do",
+   "kw": [
+    "ride a scooter",
+    "riding a scooter",
+    "scooter"
+   ],
+   "c": "Wear a helmet on a scooter.",
+   "cVi": "Đi xe trượt nhớ đội mũ bảo hiểm.",
+   "what": "to move on a scooter",
+   "whatVi": "di chuyển bằng xe trượt"
+  },
+  {
+   "id": "draw",
+   "say": "draw pictures",
+   "vi": "vẽ tranh",
+   "emoji": "🖍️",
+   "cat": "do",
+   "kw": [
+    "draw pictures",
+    "draw a picture",
+    "drawing",
+    "draw"
+   ],
+   "c": "Drawing shows your ideas.",
+   "cVi": "Vẽ giúp em kể ý của mình.",
+   "what": "to make pictures",
+   "whatVi": "tạo ra bức tranh"
+  },
+  {
+   "id": "football",
+   "say": "play football",
+   "vi": "chơi bóng đá",
+   "emoji": "⚽",
+   "cat": "do",
+   "kw": [
+    "play football",
+    "play soccer",
+    "football"
+   ],
+   "c": "Football needs a team.",
+   "cVi": "Đá bóng cần có đồng đội.",
+   "what": "to kick a ball in a game",
+   "whatVi": "đá bóng theo trận"
+  },
+  {
+   "id": "tv",
+   "say": "watch TV",
+   "vi": "xem ti vi",
+   "emoji": "📺",
+   "cat": "do",
+   "kw": [
+    "watch tv",
+    "watching tv",
+    "watch television"
+   ],
+   "c": "Rest your eyes after TV.",
+   "cVi": "Xem ti vi xong, cho mắt nghỉ nhé.",
+   "what": "to see shows on a screen",
+   "whatVi": "xem chương trình trên màn hình"
+  },
+  {
+   "id": "bike",
+   "say": "ride a bike",
+   "vi": "đi xe đạp",
+   "emoji": "🚲",
+   "cat": "do",
+   "kw": [
+    "ride a bike",
+    "ride my bike",
+    "riding a bike"
+   ],
+   "c": "Riding a bike is good exercise.",
+   "cVi": "Đạp xe là vận động tốt.",
+   "what": "to move on two wheels",
+   "whatVi": "đi bằng xe hai bánh"
+  },
+  {
+   "id": "math",
+   "say": "Math",
+   "vi": "môn Toán",
+   "emoji": "➗",
+   "cat": "sub",
+   "kw": [
+    "math",
+    "maths",
+    "mathematics"
+   ],
+   "c": "Math helps you count things.",
+   "cVi": "Toán giúp em đếm mọi thứ.",
+   "q": "Is Math easy for you?",
+   "qVi": "Em học Toán có thấy dễ không?",
+   "yes": "Great! Help a friend with it.",
+   "yesVi": "Tuyệt! Em giúp bạn học nhé.",
+   "no": "That is OK. Practice a little.",
+   "noVi": "Không sao. Em luyện từng chút nhé.",
+   "what": "a lesson about numbers",
+   "whatVi": "môn học về con số"
+  },
+  {
+   "id": "english",
+   "say": "English",
+   "vi": "môn Tiếng Anh",
+   "emoji": "🔤",
+   "cat": "sub",
+   "kw": [
+    "english"
+   ],
+   "c": "English helps you meet new friends.",
+   "cVi": "Tiếng Anh giúp em quen bạn mới.",
+   "q": "Do you like English songs?",
+   "qVi": "Em có thích bài hát tiếng Anh không?",
+   "yes": "Sing them to learn new words.",
+   "yesVi": "Em hát để học thêm từ nhé.",
+   "no": "That is OK. Try short stories.",
+   "noVi": "Không sao. Em thử đọc truyện ngắn.",
+   "what": "a language many people use",
+   "whatVi": "ngôn ngữ nhiều người dùng"
+  },
+  {
+   "id": "science",
+   "say": "Science",
+   "vi": "môn Khoa học",
+   "emoji": "🔬",
+   "cat": "sub",
+   "kw": [
+    "science"
+   ],
+   "c": "Science asks why things happen.",
+   "cVi": "Khoa học hỏi vì sao mọi việc xảy ra.",
+   "q": "Do you like to ask why?",
+   "qVi": "Em có thích hỏi “vì sao” không?",
+   "yes": "Great! Scientists ask why, too.",
+   "yesVi": "Tuyệt! Nhà khoa học cũng vậy.",
+   "no": "That is OK. Look and wonder.",
+   "noVi": "Không sao. Em cứ quan sát nhé.",
+   "what": "a lesson about our world",
+   "whatVi": "môn học về thế giới quanh ta"
+  },
+  {
+   "id": "art",
+   "say": "Art",
+   "vi": "môn Mỹ thuật",
+   "emoji": "🎨",
+   "cat": "sub",
+   "kw": [
+    "art"
+   ],
+   "c": "In Art, you can draw and paint.",
+   "cVi": "Giờ Mỹ thuật em được vẽ.",
+   "q": "Do you like bright colors?",
+   "qVi": "Em có thích màu tươi không?",
+   "yes": "Me too! They look happy.",
+   "yesVi": "Thầy cũng vậy! Trông vui lắm.",
+   "no": "Soft colors are pretty, too.",
+   "noVi": "Màu nhẹ cũng đẹp mà.",
+   "what": "a lesson about drawing",
+   "whatVi": "môn học về vẽ"
+  },
+  {
+   "id": "music",
+   "say": "Music",
+   "vi": "môn Âm nhạc",
+   "emoji": "🎵",
+   "cat": "sub",
+   "kw": [
+    "music"
+   ],
+   "c": "In Music, we sing together.",
+   "cVi": "Giờ Âm nhạc chúng ta cùng hát.",
+   "what": "a lesson about songs",
+   "whatVi": "môn học về bài hát"
+  },
+  {
+   "id": "pe",
+   "say": "P.E.",
+   "vi": "môn Thể dục",
+   "emoji": "🤸",
+   "cat": "sub",
+   "kw": [
+    "pe",
+    "p e"
+   ],
+   "c": "P.E. keeps your body strong.",
+   "cVi": "Thể dục giúp cơ thể khỏe.",
+   "what": "a lesson for moving your body",
+   "whatVi": "môn học vận động cơ thể"
+  },
+  {
+   "id": "vietnamese",
+   "say": "Vietnamese",
+   "vi": "môn Tiếng Việt",
+   "emoji": "🇻🇳",
+   "cat": "sub",
+   "kw": [
+    "vietnamese"
+   ],
+   "c": "Vietnamese is a beautiful language.",
+   "cVi": "Tiếng Việt là ngôn ngữ đẹp.",
+   "what": "the language of Viet Nam",
+   "whatVi": "tiếng nói của Việt Nam"
+  },
+  {
+   "id": "weekend",
+   "say": "the weekend",
+   "vi": "cuối tuần",
+   "emoji": "🎉",
+   "cat": "thing",
+   "kw": [
+    "weekend",
+    "weekends"
+   ],
+   "c": "The weekend has two fun days.",
+   "cVi": "Cuối tuần có hai ngày vui.",
+   "what": "Saturday and Sunday",
+   "whatVi": "thứ Bảy và Chủ nhật"
+  },
+  {
+   "id": "lesson",
+   "say": "a lesson",
+   "vi": "tiết học",
+   "emoji": "📘",
+   "cat": "thing",
+   "kw": [
+    "lesson",
+    "lessons"
+   ],
+   "c": "Every lesson teaches something new.",
+   "cVi": "Mỗi tiết học dạy điều mới.",
+   "what": "a time to learn something",
+   "whatVi": "thời gian để học một điều"
+  },
+  {
+   "id": "diary",
+   "say": "a diary",
+   "vi": "cuốn nhật ký",
+   "emoji": "📔",
+   "cat": "thing",
+   "kw": [
+    "diary"
+   ],
+   "c": "A diary keeps your happy days.",
+   "cVi": "Nhật ký giữ lại ngày vui.",
+   "what": "a book about your days",
+   "whatVi": "cuốn sổ ghi chuyện mỗi ngày"
+  },
+  {
+   "id": "study",
+   "say": "study at school",
+   "vi": "học ở trường",
+   "emoji": "🏫",
+   "cat": "thing",
+   "kw": [
+    "study at school",
+    "studying at school"
+   ],
+   "c": "We study at school with friends.",
+   "cVi": "Ta học ở trường cùng bạn bè.",
+   "what": "to learn in class",
+   "whatVi": "học trong lớp"
+  },
+  {
+   "id": "ballet",
+   "say": "a ballet class",
+   "vi": "lớp múa ba lê",
+   "emoji": "🩰",
+   "cat": "thing",
+   "kw": [
+    "ballet class",
+    "ballet"
+   ],
+   "c": "Ballet is a graceful dance.",
+   "cVi": "Múa ba lê rất uyển chuyển.",
+   "what": "a class for ballet dancing",
+   "whatVi": "lớp học múa ba lê"
+  },
+  {
+   "id": "match",
+   "say": "a football match",
+   "vi": "trận bóng đá",
+   "emoji": "🏟️",
+   "cat": "thing",
+   "kw": [
+    "football match",
+    "match"
+   ],
+   "c": "A football match has two teams.",
+   "cVi": "Trận bóng đá có hai đội.",
+   "what": "a game between two teams",
+   "whatVi": "cuộc đấu giữa hai đội"
+  }
+ ],
+ "cats": {},
+ "beats": [
+  {
+   "id": "day",
+   "q": [
+    {
+     "en": "What day do you like?",
+     "vi": "Em thích ngày nào?"
+    },
+    {
+     "en": "Tell me your favorite day.",
+     "vi": "Kể thầy nghe ngày em thích nhất."
+    }
+   ],
+   "hint": "I like ___.",
+   "cat": "day",
+   "say": "I like {a}.",
+   "you": {
+    "en": "You like {a}.",
+    "vi": "em thích {a}."
+   },
+   "open": [
+    "i like",
+    "i love",
+    "my favorite"
+   ],
+   "any": {
+    "en": "Thank you for telling me!",
+    "vi": "Cảm ơn em đã kể cho thầy!"
+   }
+  },
+  {
+   "id": "sunday",
+   "q": [
+    {
+     "en": "What do you do on Sundays?",
+     "vi": "Chủ nhật em làm gì?"
+    },
+    {
+     "en": "It is Sunday! What do you do?",
+     "vi": "Chủ nhật rồi! Em làm gì nào?"
+    }
+   ],
+   "hint": "I ___ on Sundays.",
+   "cat": "do",
+   "say": "I {a} on Sundays.",
+   "you": {
+    "en": "You {a} on Sundays.",
+    "vi": "chủ nhật em {a}."
+   },
+   "open": [
+    "i",
+    "on sundays i"
+   ],
+   "any": {
+    "en": "I see. Thank you!",
+    "vi": "Thầy hiểu rồi. Cảm ơn em!"
+   }
+  },
+  {
+   "id": "monday",
+   "q": [
+    {
+     "en": "What do you do on Mondays?",
+     "vi": "Thứ Hai em làm gì?"
+    },
+    {
+     "en": "A new week! What happens on Monday?",
+     "vi": "Tuần mới rồi! Thứ Hai có gì nào?"
+    }
+   ],
+   "hint": "I ___ on Mondays.",
+   "opts": [
+    {
+     "en": "I study at school.",
+     "vi": "Em học ở trường.",
+     "emoji": "🏫",
+     "kw": [
+      "study",
+      "school"
+     ],
+     "r": {
+      "en": "School on Monday. Do your best!",
+      "vi": "Thứ Hai đi học. Cố lên em!"
+     }
+    },
+    {
+     "en": "I have P.E.",
+     "vi": "Em có giờ Thể dục.",
+     "emoji": "🤸",
+     "kw": [
+      "pe",
+      "p e"
+     ],
+     "r": {
+      "en": "Run and stretch. Very healthy!",
+      "vi": "Chạy và vươn người. Khỏe lắm!"
+     }
+    },
+    {
+     "en": "We have a flag ceremony.",
+     "vi": "Chúng em chào cờ.",
+     "emoji": "🚩",
+     "kw": [
+      "flag"
+     ],
+     "r": {
+      "en": "Stand tall and sing proudly.",
+      "vi": "Đứng nghiêm và hát thật tự hào."
+     }
+    },
+    {
+     "en": "I play with my friends.",
+     "vi": "Em chơi với các bạn.",
+     "emoji": "🤝",
+     "kw": [
+      "friend",
+      "friends"
+     ],
+     "r": {
+      "en": "Friends make Monday better.",
+      "vi": "Có bạn thì thứ Hai vui hơn."
+     },
+     "next": "game"
+    }
+   ],
+   "open": [
+    "i",
+    "we"
+   ],
+   "any": {
+    "en": "Thank you. Have a good Monday.",
+    "vi": "Cảm ơn em. Chúc em thứ Hai vui."
+   }
+  },
+  {
+   "id": "game",
+   "q": [
+    {
+     "en": "What do you play together?",
+     "vi": "Các em chơi gì cùng nhau?"
+    }
+   ],
+   "sub": true,
+   "hint": "We play ___.",
+   "opts": [
+    {
+     "en": "We play football.",
+     "vi": "Chúng em đá bóng.",
+     "emoji": "⚽",
+     "kw": [
+      "football",
+      "soccer"
+     ],
+     "r": {
+      "en": "Football is fun with a team.",
+      "vi": "Đá bóng cùng đội thật vui."
+     }
+    },
+    {
+     "en": "We play hide and seek.",
+     "vi": "Chúng em chơi trốn tìm.",
+     "emoji": "🙈",
+     "kw": [
+      "hide"
+     ],
+     "r": {
+      "en": "Fun! Hide in safe places.",
+      "vi": "Vui quá! Nhớ trốn chỗ an toàn."
+     }
+    },
+    {
+     "en": "We play chess.",
+     "vi": "Chúng em chơi cờ.",
+     "emoji": "♟️",
+     "kw": [
+      "chess"
+     ],
+     "r": {
+      "en": "Chess helps you think hard.",
+      "vi": "Chơi cờ giúp em nghĩ kỹ."
+     }
+    }
+   ],
+   "open": [
+    "we",
+    "i"
+   ],
+   "any": {
+    "en": "Sounds fun. Thank you!",
+    "vi": "Nghe vui đấy. Cảm ơn em!"
+   }
+  },
+  {
+   "id": "subject",
+   "q": [
+    {
+     "en": "What subject do you like?",
+     "vi": "Em thích môn học nào?"
+    },
+    {
+     "en": "Think of school. Which lesson is fun?",
+     "vi": "Nghĩ về trường. Môn nào vui?"
+    }
+   ],
+   "hint": "I like ___.",
+   "cat": "sub",
+   "say": "I like {a}.",
+   "you": {
+    "en": "You like {a}.",
+    "vi": "em thích {a}."
+   },
+   "open": [
+    "i like",
+    "i love",
+    "my favorite"
+   ],
+   "any": {
+    "en": "Thank you. Learning is fun.",
+    "vi": "Cảm ơn em. Học tập thật vui."
+   }
+  },
+  {
+   "id": "grand",
+   "q": [
+    {
+     "en": "Do you visit your grandparents on weekends?",
+     "vi": "Cuối tuần em có thăm ông bà không?"
+    },
+    {
+     "en": "On weekends, do you see grandparents?",
+     "vi": "Cuối tuần em có gặp ông bà không?"
+    }
+   ],
+   "hint": "Yes, I do. / No, I do not.",
+   "opts": [
+    {
+     "en": "Yes, I do.",
+     "vi": "Em có.",
+     "emoji": "👵",
+     "kw": [
+      "yes"
+     ],
+     "r": {
+      "en": "How lovely! Enjoy your time together.",
+      "vi": "Thích quá! Em vui bên ông bà nhé."
+     }
+    },
+    {
+     "en": "No, I do not.",
+     "vi": "Em không.",
+     "emoji": "🙂",
+     "kw": [
+      "no",
+      "do not"
+     ],
+     "r": {
+      "en": "That is OK. Thank you.",
+      "vi": "Không sao. Cảm ơn em."
+     }
+    },
+    {
+     "en": "Sometimes I call them.",
+     "vi": "Thỉnh thoảng em gọi điện.",
+     "emoji": "📞",
+     "kw": [
+      "call"
+     ],
+     "r": {
+      "en": "A call can make them smile.",
+      "vi": "Một cuộc gọi làm ông bà vui."
+     }
+    }
+   ],
+   "open": [
+    "i",
+    "sometimes",
+    "my"
+   ],
+   "any": {
+    "en": "Thank you for telling me.",
+    "vi": "Cảm ơn em đã kể cho thầy."
+   }
+  },
+  {
+   "id": "help",
+   "q": [
+    {
+     "en": "Do you help clean the house?",
+     "vi": "Em có giúp dọn nhà không?"
+    },
+    {
+     "en": "Who cleans at home? Do you help?",
+     "vi": "Nhà em ai dọn? Em có giúp không?"
+    }
+   ],
+   "hint": "Yes, I do. / No, I do not.",
+   "opts": [
+    {
+     "en": "Yes, I do.",
+     "vi": "Có ạ.",
+     "emoji": "👍",
+     "kw": [
+      "yes"
+     ],
+     "r": {
+      "en": "Great helper! Your family is lucky.",
+      "vi": "Em giúp việc giỏi quá! Cả nhà được nhờ."
+     }
+    },
+    {
+     "en": "I sweep the floor.",
+     "vi": "Em quét nhà.",
+     "emoji": "🧹",
+     "kw": [
+      "sweep*"
+     ],
+     "r": {
+      "en": "A clean floor looks nice.",
+      "vi": "Sàn sạch trông thật đẹp."
+     }
+    },
+    {
+     "en": "No, I do not.",
+     "vi": "Không ạ.",
+     "emoji": "🙂",
+     "kw": [
+      "no",
+      "do not"
+     ],
+     "r": {
+      "en": "That is OK. Try one small job.",
+      "vi": "Không sao. Em thử một việc nhỏ nhé."
+     }
+    }
+   ],
+   "open": [
+    "i",
+    "we",
+    "sometimes i"
+   ],
+   "any": {
+    "en": "Thank you. Small help is kind.",
+    "vi": "Cảm ơn em. Giúp chút cũng quý."
+   }
+  },
+  {
+   "id": "today",
+   "q": [
+    {
+     "en": "What day is it today?",
+     "vi": "Hôm nay là thứ mấy?"
+    },
+    {
+     "en": "I have no calendar. What day is it?",
+     "vi": "Thầy không có lịch. Nay thứ mấy?"
+    }
+   ],
+   "hint": "It is ___.",
+   "cat": "day",
+   "say": "It is {a}.",
+   "open": [
+    "it is",
+    "today is"
+   ],
+   "any": {
+    "en": "Thank you for checking!",
+    "vi": "Cảm ơn em đã xem giúp!"
+   }
+  },
+  {
+   "id": "tell",
+   "q": [
+    {
+     "en": "Tell me about your weekend.",
+     "vi": "Kể thầy nghe về cuối tuần của em."
+    },
+    {
+     "en": "Say two sentences about your weekend.",
+     "vi": "Nói hai câu về cuối tuần của em."
+    }
+   ],
+   "hint": "I ___ on weekends. It is ___.",
+   "cat": "do",
+   "say": "I {a} on weekends. It is fun.",
+   "you": {
+    "en": "You {a} on weekends.",
+    "vi": "cuối tuần em {a}."
+   },
+   "open": [
+    "i",
+    "on weekends i",
+    "on saturday",
+    "on sunday"
+   ],
+   "any": {
+    "en": "Thank you! You told me a lot.",
+    "vi": "Cảm ơn em! Em kể được nhiều lắm."
+   }
+  }
+ ],
+ "askme": [
+  "What day is it?",
+  "What day do you like?",
+  "What do you do on Sundays?",
+  "What subject do you like?",
+  "Do you like Mondays?"
+ ],
+ "faq": [
+  {
+   "q": [
+    "how are you",
+    "how are you today",
+    "are you ok"
+   ],
+   "a": "I am great, thank you! I am happy to talk with you.|Thầy khỏe, cảm ơn em! Thầy vui vì được nói chuyện với em."
+  },
+  {
+   "q": [
+    "what is your name",
+    "who are you"
+   ],
+   "a": "I am Mr. Mia, your English teacher in this app.|Thầy là thầy Mía, thầy dạy tiếng Anh trong app này."
+  },
+  {
+   "q": [
+    "how old are you"
+   ],
+   "a": "I am as old as this app. Ha ha!|Thầy bằng tuổi app này. Ha ha!"
+  },
+  {
+   "q": [
+    "are you a robot",
+    "are you real",
+    "are you a real person",
+    "are you human"
+   ],
+   "a": "I am not a real person. I am a teacher inside this app.|Thầy không phải người thật. Thầy là thầy giáo ở trong app này."
+  },
+  {
+   "q": [
+    "do you like me",
+    "do you love me"
+   ],
+   "a": "I like talking with you. You try hard!|Thầy thích nói chuyện với em. Em rất cố gắng!"
+  },
+  {
+   "q": [
+    "when is your birthday"
+   ],
+   "a": "My birthday is the first day we talk. Today is a good day!|Sinh nhật thầy là ngày đầu tiên mình nói chuyện. Hôm nay cũng là ngày vui!"
+  },
+  {
+   "q": [
+    "can you see me",
+    "do you see me"
+   ],
+   "a": "No, I cannot see you. I only hear your words.|Không, thầy không nhìn thấy em. Thầy chỉ nghe lời em nói."
+  },
+  {
+   "q": [
+    "where are you",
+    "where do you live"
+   ],
+   "a": "I live inside this app. It is a small home!|Thầy sống trong app này. Ngôi nhà nhỏ xíu!"
+  },
+  {
+   "q": [
+    "what do you like",
+    "what do you like doing"
+   ],
+   "a": "I like good questions, like yours!|Thầy thích những câu hỏi hay, như câu của em!"
+  },
+  {
+   "q": [
+    "what day is it",
+    "what day is it today"
+   ],
+   "a": "I have no calendar. Ask an adult.|Thầy không có lịch. Em hỏi người lớn nhé."
+  },
+  {
+   "q": [
+    "what day do you like",
+    "what is your favorite day"
+   ],
+   "a": "I like Saturday. It is a fun day.|Thầy thích thứ Bảy. Ngày đó vui lắm."
+  },
+  {
+   "q": [
+    "what do you do on sundays",
+    "what do you do on sunday"
+   ],
+   "a": "On Sundays, I think of new riddles.|Chủ nhật thầy nghĩ câu đố mới."
+  },
+  {
+   "q": [
+    "what subject do you like",
+    "what is your favorite subject"
+   ],
+   "a": "I like English. We can talk!|Thầy thích tiếng Anh. Mình nói chuyện được!"
+  },
+  {
+   "q": [
+    "do you like mondays",
+    "do you like monday"
+   ],
+   "a": "Yes! A new week is a new start.|Có! Tuần mới là khởi đầu mới."
+  },
+  {
+   "q": [
+    "how many days are in a week"
+   ],
+   "a": "There are seven days.|Có bảy ngày."
+  }
+ ],
+ "riddleText": {
+  "ask": {
+   "en": "Listen and guess the word!",
+   "vi": "Nghe rồi đoán từ nhé!"
+  },
+  "chip": "It is \"{a}\".",
+  "hint": "It is \"___\"."
+ },
+ "riddles": [
+  {
+   "a": "monday",
+   "clues": [
+    {
+     "en": "It is a school day.",
+     "vi": "Đó là ngày đi học."
+    },
+    {
+     "en": "Many schools have flag ceremonies then.",
+     "vi": "Nhiều trường chào cờ ngày này."
+    },
+    {
+     "en": "It comes right after Sunday.",
+     "vi": "Nó đến ngay sau Chủ nhật."
+    }
+   ]
+  },
+  {
+   "a": "wednesday",
+   "clues": [
+    {
+     "en": "It is a long word.",
+     "vi": "Đó là một từ dài."
+    },
+    {
+     "en": "It is in the middle.",
+     "vi": "Nó nằm ở giữa tuần."
+    },
+    {
+     "en": "It comes after Tuesday.",
+     "vi": "Nó đến sau thứ Ba."
+    }
+   ]
+  },
+  {
+   "a": "friday",
+   "clues": [
+    {
+     "en": "It is a happy day.",
+     "vi": "Đó là một ngày vui."
+    },
+    {
+     "en": "The weekend is very near.",
+     "vi": "Cuối tuần sắp đến rồi."
+    },
+    {
+     "en": "It comes after Thursday.",
+     "vi": "Nó đến sau thứ Năm."
+    }
+   ]
+  },
+  {
+   "a": "saturday",
+   "clues": [
+    {
+     "en": "It is a weekend day.",
+     "vi": "Đó là một ngày cuối tuần."
+    },
+    {
+     "en": "It starts with the letter S.",
+     "vi": "Nó bắt đầu bằng chữ S."
+    },
+    {
+     "en": "It comes after Friday.",
+     "vi": "Nó đến sau thứ Sáu."
+    }
+   ]
+  },
+  {
+   "a": "sunday",
+   "clues": [
+    {
+     "en": "It is a weekend day.",
+     "vi": "Đó là một ngày cuối tuần."
+    },
+    {
+     "en": "It ends the weekend.",
+     "vi": "Nó khép lại cuối tuần."
+    },
+    {
+     "en": "It comes after Saturday.",
+     "vi": "Nó đến sau thứ Bảy."
+    }
+   ]
+  },
+  {
+   "a": "math",
+   "clues": [
+    {
+     "en": "It is a school subject.",
+     "vi": "Đó là một môn học."
+    },
+    {
+     "en": "You use your head a lot.",
+     "vi": "Em phải động não nhiều."
+    },
+    {
+     "en": "You add and take away numbers.",
+     "vi": "Em cộng và trừ các số."
+    }
+   ]
+  },
+  {
+   "a": "science",
+   "clues": [
+    {
+     "en": "It is a school subject.",
+     "vi": "Đó là một môn học."
+    },
+    {
+     "en": "You ask why and test.",
+     "vi": "Em hỏi vì sao và thử."
+    },
+    {
+     "en": "You learn about plants and animals.",
+     "vi": "Em học về cây cối và loài vật."
+    }
+   ]
+  },
+  {
+   "a": "art",
+   "clues": [
+    {
+     "en": "It is a school subject.",
+     "vi": "Đó là một môn học."
+    },
+    {
+     "en": "You use your hands.",
+     "vi": "Em dùng đôi tay."
+    },
+    {
+     "en": "You draw and paint pictures.",
+     "vi": "Em vẽ và tô tranh."
+    }
+   ]
+  },
+  {
+   "a": "diary",
+   "clues": [
+    {
+     "en": "You can hold it.",
+     "vi": "Em cầm nó được."
+    },
+    {
+     "en": "It has many pages.",
+     "vi": "Nó có nhiều trang."
+    },
+    {
+     "en": "You write about your day there.",
+     "vi": "Em viết chuyện trong ngày vào đó."
+    }
+   ]
+  },
+  {
+   "a": "piano",
+   "clues": [
+    {
+     "en": "You use your fingers.",
+     "vi": "Em dùng các ngón tay."
+    },
+    {
+     "en": "You make music.",
+     "vi": "Em tạo ra âm nhạc."
+    },
+    {
+     "en": "You touch black and white keys.",
+     "vi": "Em nhấn các phím đen trắng."
+    }
+   ]
+  },
+  {
+   "a": "badminton",
+   "clues": [
+    {
+     "en": "Two people can play it.",
+     "vi": "Hai người có thể chơi trò này."
+    },
+    {
+     "en": "You hold a racket.",
+     "vi": "Em cầm một chiếc vợt."
+    },
+    {
+     "en": "You hit a shuttlecock.",
+     "vi": "Em đánh quả cầu lông."
+    }
+   ]
+  },
+  {
+   "a": "shopping",
+   "clues": [
+    {
+     "en": "You do this at stores.",
+     "vi": "Việc này làm ở cửa hàng."
+    },
+    {
+     "en": "You may bring a big bag.",
+     "vi": "Em có thể mang theo túi to."
+    },
+    {
+     "en": "You look and buy things.",
+     "vi": "Em xem và mua đồ."
+    }
+   ]
+  }
+ ],
+ "song": {
+  "mp3": "audio/chant.mp3",
+  "lines": [
+   {
+    "en": "Monday, Tuesday, Wednesday too!",
+    "vi": "Thứ Hai, thứ Ba, cả thứ Tư nữa!"
+   },
+   {
+    "en": "Thursday, Friday, school for you!",
+    "vi": "Thứ Năm, thứ Sáu, mình đến trường thôi!"
+   },
+   {
+    "en": "Saturday, Sunday, time to play!",
+    "vi": "Thứ Bảy, Chủ nhật, đến giờ chơi rồi!"
+   },
+   {
+    "en": "What day is it? It's a happy day!",
+    "vi": "Hôm nay thứ mấy? Là một ngày vui!"
+   }
+  ]
+ },
+ "story": {
+  "title": "The Diary with an Empty Page",
+  "titleVi": "Cuốn nhật ký còn trang trống",
+  "start": "a",
+  "pages": {
+   "a": {
+    "img": "📔✏️",
+    "lines": [
+     {
+      "en": "Kim writes in her diary every day.",
+      "vi": "Kim ngày nào cũng viết nhật ký."
+     },
+     {
+      "en": "But Saturday's page is still empty.",
+      "vi": "Nhưng trang thứ Bảy còn để trống."
+     }
+    ],
+    "q": {
+     "en": "Does Kim go outside or stay home?",
+     "vi": "Kim ra ngoài hay ở nhà?"
+    },
+    "opts": [
+     {
+      "en": "Kim goes outside.",
+      "vi": "Kim ra ngoài.",
+      "emoji": "🌳",
+      "kw": [
+       "outside"
+      ],
+      "to": "b"
+     },
+     {
+      "en": "Kim stays home.",
+      "vi": "Kim ở nhà.",
+      "emoji": "🏠",
+      "kw": [
+       "home"
+      ],
+      "to": "c"
+     }
+    ]
+   },
+   "b": {
+    "img": "🌳👦",
+    "lines": [
+     {
+      "en": "Outside, Kim meets her friend Leo.",
+      "vi": "Ngoài sân, Kim gặp bạn Leo."
+     },
+     {
+      "en": "Leo has two rackets and two scooters.",
+      "vi": "Leo có hai cây vợt và hai xe trượt."
+     }
+    ],
+    "q": {
+     "en": "Do they play badminton or ride scooters?",
+     "vi": "Hai bạn đánh cầu lông hay đi xe trượt?"
+    },
+    "opts": [
+     {
+      "en": "They play badminton.",
+      "vi": "Hai bạn đánh cầu lông.",
+      "emoji": "🏸",
+      "kw": [
+       "badminton"
+      ],
+      "to": "d"
+     },
+     {
+      "en": "They ride scooters.",
+      "vi": "Hai bạn đi xe trượt.",
+      "emoji": "🛴",
+      "kw": [
+       "scooter*"
+      ],
+      "to": "e"
+     }
+    ]
+   },
+   "c": {
+    "img": "🏠👵",
+    "lines": [
+     {
+      "en": "Grandma is at home today.",
+      "vi": "Hôm nay bà ở nhà."
+     },
+     {
+      "en": "She is busy with many things.",
+      "vi": "Bà đang bận nhiều việc."
+     }
+    ],
+    "q": {
+     "en": "Does Kim clean or play the piano?",
+     "vi": "Kim dọn dẹp hay chơi đàn piano?"
+    },
+    "opts": [
+     {
+      "en": "Kim helps clean.",
+      "vi": "Kim giúp dọn dẹp.",
+      "emoji": "🧹",
+      "kw": [
+       "clean"
+      ],
+      "to": "f"
+     },
+     {
+      "en": "Kim plays the piano.",
+      "vi": "Kim chơi đàn piano.",
+      "emoji": "🎹",
+      "kw": [
+       "piano"
+      ],
+      "to": "g"
+     }
+    ]
+   },
+   "d": {
+    "img": "🏸🌳",
+    "lines": [
+     {
+      "en": "Oh! The shuttlecock is in a tree.",
+      "vi": "Ôi! Quả cầu mắc trên cây."
+     },
+     {
+      "en": "Leo's dad is working near them.",
+      "vi": "Bố của Leo đang làm việc gần đó."
+     }
+    ],
+    "q": {
+     "en": "Do they ask Leo's dad or wait?",
+     "vi": "Hai bạn nhờ bố Leo hay ngồi đợi?"
+    },
+    "opts": [
+     {
+      "en": "They ask Leo's dad.",
+      "vi": "Hai bạn nhờ bố Leo.",
+      "emoji": "👨",
+      "kw": [
+       "ask",
+       "dad"
+      ],
+      "to": "h"
+     },
+     {
+      "en": "They wait for the wind.",
+      "vi": "Hai bạn đợi gió thổi.",
+      "emoji": "🍃",
+      "kw": [
+       "wait*",
+       "wind"
+      ],
+      "to": "i"
+     }
+    ]
+   },
+   "e": {
+    "img": "🛴⛑️",
+    "lines": [
+     {
+      "en": "First, they put on their helmets.",
+      "vi": "Đầu tiên, hai bạn đội mũ bảo hiểm."
+     },
+     {
+      "en": "Then they ride slowly in the yard.",
+      "vi": "Rồi hai bạn chạy chậm trong sân."
+     }
+    ],
+    "end": {
+     "en": "Kim writes, “Scooters are fun!” The end.",
+     "vi": "Kim viết: “Đi xe trượt vui quá!” Hết."
+    }
+   },
+   "f": {
+    "img": "🧹📷",
+    "lines": [
+     {
+      "en": "Under a chair, Kim finds old photos.",
+      "vi": "Dưới ghế, Kim thấy mấy tấm ảnh cũ."
+     },
+     {
+      "en": "Grandma looks young in one photo.",
+      "vi": "Có tấm ảnh bà còn trẻ."
+     }
+    ],
+    "q": {
+     "en": "Does Kim ask about it or draw?",
+     "vi": "Kim hỏi về ảnh hay vẽ lại?"
+    },
+    "opts": [
+     {
+      "en": "Kim asks about it.",
+      "vi": "Kim hỏi về tấm ảnh.",
+      "emoji": "❓",
+      "kw": [
+       "ask*"
+      ],
+      "to": "j"
+     },
+     {
+      "en": "Kim draws Grandma.",
+      "vi": "Kim vẽ bà.",
+      "emoji": "🖍️",
+      "kw": [
+       "draw*"
+      ],
+      "to": "k"
+     }
+    ]
+   },
+   "g": {
+    "img": "🎹👵",
+    "lines": [
+     {
+      "en": "Kim plays a short, happy song.",
+      "vi": "Kim đàn một bài ngắn, vui tai."
+     },
+     {
+      "en": "Grandma stops and claps her hands.",
+      "vi": "Bà dừng tay và vỗ tay khen."
+     }
+    ],
+    "end": {
+     "en": "Kim writes about the song. The end.",
+     "vi": "Kim viết về bài đàn. Hết."
+    }
+   },
+   "h": {
+    "img": "👨🏸",
+    "lines": [
+     {
+      "en": "Leo's dad gets it down with care.",
+      "vi": "Bố Leo cẩn thận lấy quả cầu xuống."
+     },
+     {
+      "en": "They all play one more game.",
+      "vi": "Cả ba chơi thêm một ván."
+     }
+    ],
+    "end": {
+     "en": "Kim's page is full now! The end.",
+     "vi": "Trang của Kim đã kín chữ! Hết."
+    }
+   },
+   "i": {
+    "img": "🍃😄",
+    "lines": [
+     {
+      "en": "The wind blows and blows.",
+      "vi": "Gió thổi, thổi mãi."
+     },
+     {
+      "en": "Plop! The shuttlecock falls on Leo's head.",
+      "vi": "Bộp! Quả cầu rơi trúng đầu Leo."
+     }
+    ],
+    "end": {
+     "en": "Kim writes a funny page. The end.",
+     "vi": "Kim viết một trang thật vui. Hết."
+    }
+   },
+   "j": {
+    "img": "👵💬",
+    "lines": [
+     {
+      "en": "Grandma tells a story about her school.",
+      "vi": "Bà kể chuyện ngôi trường của bà."
+     },
+     {
+      "en": "Kim listens to every word.",
+      "vi": "Kim lắng nghe từng lời."
+     }
+    ],
+    "end": {
+     "en": "The diary has Grandma's story. The end.",
+     "vi": "Nhật ký có chuyện của bà. Hết."
+    }
+   },
+   "k": {
+    "img": "🖍️👵",
+    "lines": [
+     {
+      "en": "Kim draws Grandma on the empty page.",
+      "vi": "Kim vẽ bà lên trang giấy trống."
+     },
+     {
+      "en": "Grandma smiles and hugs her.",
+      "vi": "Bà mỉm cười và ôm Kim."
+     }
+    ],
+    "end": {
+     "en": "What a beautiful Saturday! The end.",
+     "vi": "Một ngày thứ Bảy thật đẹp! Hết."
+    }
+   }
+  }
+ },
+ "noFix": [
+  "once"
+ ],
+ "fix": [
+  {
+   "key": "on-day",
+   "re": "\\bi (study|play|visit|clean|go|do|listen|have) ([a-z ]{2,24}?) (?:in|at) (mondays?|tuesdays?|wednesdays?|thursdays?|fridays?|saturdays?|sundays?)\\b",
+   "to": "i $1 $2 on $3",
+   "tip": "Trước tên ngày dùng \"on\": on Mondays."
+  },
+  {
+   "key": "have-subject",
+   "re": "\\bi has\\b",
+   "to": "i have",
+   "tip": "Với \"I\" dùng \"have\": I have Math."
+  }
+ ]
+}

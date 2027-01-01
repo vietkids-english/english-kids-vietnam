@@ -1,0 +1,678 @@
+{
+  "id": "g1-u4-bedroom",
+  "strand": "B",
+  "level": "g1",
+  "title": "Unit 4 · In the bedroom",
+  "titleVi": "Lớp 1 · Unit 4 · Trong phòng ngủ",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Bám tên Unit và từ vựng cơ bản của Tiếng Anh 1 Global Success; lời, hội thoại, chant, bài tập tự soạn (không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.",
+  "path": "english/g1-u4-bedroom",
+  "bytes": 1841664,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 2734,
+      "sha": "3bdf1258d9f16d92"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 134061,
+      "sha": "7896ceae14d2161f"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 11565,
+      "sha": "dff23708cf1ddb43"
+    },
+    {
+      "path": "audio/d10.mp3",
+      "bytes": 15885,
+      "sha": "31f9293c32c2daa7"
+    },
+    {
+      "path": "audio/d11.mp3",
+      "bytes": 10701,
+      "sha": "6d0690430b7b2bd5"
+    },
+    {
+      "path": "audio/d12.mp3",
+      "bytes": 11324,
+      "sha": "6d128b641a81e173"
+    },
+    {
+      "path": "audio/d13.mp3",
+      "bytes": 11468,
+      "sha": "bd7da5c50509697d"
+    },
+    {
+      "path": "audio/d14.mp3",
+      "bytes": 12237,
+      "sha": "a17e1d07feb52775"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 12140,
+      "sha": "8a35edad57d9b4f5"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 12429,
+      "sha": "d8b0f9c167589f7b"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 10893,
+      "sha": "ad99736749c376c4"
+    },
+    {
+      "path": "audio/d5.mp3",
+      "bytes": 10029,
+      "sha": "369a21b2dbc1e506"
+    },
+    {
+      "path": "audio/d6.mp3",
+      "bytes": 12188,
+      "sha": "a4894101c3f6ea4b"
+    },
+    {
+      "path": "audio/d7.mp3",
+      "bytes": 11756,
+      "sha": "b192a342218b2cd6"
+    },
+    {
+      "path": "audio/d8.mp3",
+      "bytes": 10700,
+      "sha": "06fd0d4c426ec1e5"
+    },
+    {
+      "path": "audio/d9.mp3",
+      "bytes": 12237,
+      "sha": "17b4e343bac16b27"
+    },
+    {
+      "path": "audio/find-the-ball.mp3",
+      "bytes": 11324,
+      "sha": "f886d90507db5137"
+    },
+    {
+      "path": "audio/find-the-bed.mp3",
+      "bytes": 11324,
+      "sha": "e760044ddf1d72e5"
+    },
+    {
+      "path": "audio/find-the-chair.mp3",
+      "bytes": 12044,
+      "sha": "526ce83da172fa48"
+    },
+    {
+      "path": "audio/find-the-dress.mp3",
+      "bytes": 11756,
+      "sha": "7784312467c87c48"
+    },
+    {
+      "path": "audio/find-the-hat.mp3",
+      "bytes": 11180,
+      "sha": "64b2a8e53c66bb87"
+    },
+    {
+      "path": "audio/find-the-robot.mp3",
+      "bytes": 12188,
+      "sha": "64155894fc2f0f9d"
+    },
+    {
+      "path": "audio/find-the-shirt.mp3",
+      "bytes": 11468,
+      "sha": "03b6bd2a74b0bbe8"
+    },
+    {
+      "path": "audio/find-the-shoes.mp3",
+      "bytes": 12044,
+      "sha": "681d98828ef481d5"
+    },
+    {
+      "path": "audio/find-the-socks.mp3",
+      "bytes": 11324,
+      "sha": "2b6750a43173789a"
+    },
+    {
+      "path": "audio/find-the-teddy-bear.mp3",
+      "bytes": 11757,
+      "sha": "a965442f82277fcc"
+    },
+    {
+      "path": "audio/g1.mp3",
+      "bytes": 11756,
+      "sha": "6f90a5e192e2f094"
+    },
+    {
+      "path": "audio/g2.mp3",
+      "bytes": 12044,
+      "sha": "f7a3aa4706ac1f13"
+    },
+    {
+      "path": "audio/k-bedtime.mp3",
+      "bytes": 11900,
+      "sha": "994477c9ad1ab3af"
+    },
+    {
+      "path": "audio/k-clothes.mp3",
+      "bytes": 11036,
+      "sha": "d39a21d213617dbf"
+    },
+    {
+      "path": "audio/k-room.mp3",
+      "bytes": 10028,
+      "sha": "305801b6207d3609"
+    },
+    {
+      "path": "audio/k-toys-and-pets.mp3",
+      "bytes": 13340,
+      "sha": "0d217162f3b69a0a"
+    },
+    {
+      "path": "audio/l1.mp3",
+      "bytes": 11949,
+      "sha": "3745359fcf71b536"
+    },
+    {
+      "path": "audio/l2.mp3",
+      "bytes": 8877,
+      "sha": "8a929f547b8049d0"
+    },
+    {
+      "path": "audio/l3.mp3",
+      "bytes": 12476,
+      "sha": "1aa0f9b41ac28235"
+    },
+    {
+      "path": "audio/l4.mp3",
+      "bytes": 12333,
+      "sha": "e3565dab74354feb"
+    },
+    {
+      "path": "audio/l5.mp3",
+      "bytes": 10125,
+      "sha": "1d9e22040f6f5dda"
+    },
+    {
+      "path": "audio/m1o1.mp3",
+      "bytes": 19340,
+      "sha": "e1bbbb15fb468a49"
+    },
+    {
+      "path": "audio/m1o2.mp3",
+      "bytes": 17228,
+      "sha": "59decc2e72f17813"
+    },
+    {
+      "path": "audio/m1o3.mp3",
+      "bytes": 26156,
+      "sha": "16842532085b1913"
+    },
+    {
+      "path": "audio/m2o1.mp3",
+      "bytes": 15117,
+      "sha": "1b598335d4eae9c8"
+    },
+    {
+      "path": "audio/m2o2.mp3",
+      "bytes": 12141,
+      "sha": "987cf37bac93f724"
+    },
+    {
+      "path": "audio/m2o3.mp3",
+      "bytes": 17997,
+      "sha": "29e8b925ecf52b7c"
+    },
+    {
+      "path": "audio/p-bag.mp3",
+      "bytes": 9452,
+      "sha": "52a3be6afde032a4"
+    },
+    {
+      "path": "audio/p-ball.mp3",
+      "bytes": 10460,
+      "sha": "82cce7fb6fc1b4e3"
+    },
+    {
+      "path": "audio/p-bed.mp3",
+      "bytes": 9884,
+      "sha": "12f89c7c918f0bd4"
+    },
+    {
+      "path": "audio/p-dog.mp3",
+      "bytes": 10460,
+      "sha": "bb71b6592966bd27"
+    },
+    {
+      "path": "audio/p-duck.mp3",
+      "bytes": 8444,
+      "sha": "709da7a0386f3e2e"
+    },
+    {
+      "path": "audio/ps-door.mp3",
+      "bytes": 15597,
+      "sha": "6a16b9f662862f8d"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 10797,
+      "sha": "20d594d5aa4326e2"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 11324,
+      "sha": "b566a5b336fe2b5f"
+    },
+    {
+      "path": "audio/s3.mp3",
+      "bytes": 12188,
+      "sha": "6a6331dec9482447"
+    },
+    {
+      "path": "audio/s4.mp3",
+      "bytes": 11276,
+      "sha": "f4f4d488badfec7a"
+    },
+    {
+      "path": "audio/s5.mp3",
+      "bytes": 12044,
+      "sha": "bbec4d323e8f5da0"
+    },
+    {
+      "path": "audio/s6.mp3",
+      "bytes": 8877,
+      "sha": "59c4f3613a65521b"
+    },
+    {
+      "path": "audio/s7.mp3",
+      "bytes": 11565,
+      "sha": "ae3b5bc4b077e4db"
+    },
+    {
+      "path": "audio/scene.mp3",
+      "bytes": 13005,
+      "sha": "44241e4dd34d664c"
+    },
+    {
+      "path": "audio/w-alarm-clock.mp3",
+      "bytes": 12332,
+      "sha": "62ddc93b582fbbb9"
+    },
+    {
+      "path": "audio/w-bag.mp3",
+      "bytes": 9308,
+      "sha": "85d179ef557ca120"
+    },
+    {
+      "path": "audio/w-ball.mp3",
+      "bytes": 9452,
+      "sha": "8ca11d76e6b1bbc9"
+    },
+    {
+      "path": "audio/w-bed.mp3",
+      "bytes": 8732,
+      "sha": "5ecb8efcfb5fd57c"
+    },
+    {
+      "path": "audio/w-blocks.mp3",
+      "bytes": 10028,
+      "sha": "71878c3646d7bb5b"
+    },
+    {
+      "path": "audio/w-book.mp3",
+      "bytes": 9164,
+      "sha": "d956763bca8f7a8e"
+    },
+    {
+      "path": "audio/w-car.mp3",
+      "bytes": 8300,
+      "sha": "909a4f6e7ee885bb"
+    },
+    {
+      "path": "audio/w-cat.mp3",
+      "bytes": 8732,
+      "sha": "dbb4926ca6fbcbc7"
+    },
+    {
+      "path": "audio/w-chair.mp3",
+      "bytes": 9596,
+      "sha": "be9f1c4ce8a08566"
+    },
+    {
+      "path": "audio/w-coat.mp3",
+      "bytes": 8876,
+      "sha": "ffd86a9895102ef7"
+    },
+    {
+      "path": "audio/w-desk.mp3",
+      "bytes": 9740,
+      "sha": "61953b814eafaa44"
+    },
+    {
+      "path": "audio/w-dog.mp3",
+      "bytes": 9164,
+      "sha": "96f8a926263d24e2"
+    },
+    {
+      "path": "audio/w-doll.mp3",
+      "bytes": 9596,
+      "sha": "9e9f48fa4ed08618"
+    },
+    {
+      "path": "audio/w-door.mp3",
+      "bytes": 9452,
+      "sha": "0d7b40df40775cff"
+    },
+    {
+      "path": "audio/w-dress.mp3",
+      "bytes": 10028,
+      "sha": "33c281484c2c0340"
+    },
+    {
+      "path": "audio/w-duck.mp3",
+      "bytes": 8156,
+      "sha": "e29264ea570a1a4b"
+    },
+    {
+      "path": "audio/w-hat.mp3",
+      "bytes": 9452,
+      "sha": "86d7e601c71a8472"
+    },
+    {
+      "path": "audio/w-kite.mp3",
+      "bytes": 8876,
+      "sha": "d5270d97361bb951"
+    },
+    {
+      "path": "audio/w-lamp.mp3",
+      "bytes": 9452,
+      "sha": "2c5684596b96afc5"
+    },
+    {
+      "path": "audio/w-pants.mp3",
+      "bytes": 9452,
+      "sha": "2994ccea4023a4a4"
+    },
+    {
+      "path": "audio/w-rabbit.mp3",
+      "bytes": 10028,
+      "sha": "dfc5c3eedb6e3b6f"
+    },
+    {
+      "path": "audio/w-robot.mp3",
+      "bytes": 10892,
+      "sha": "b39a130cadc5ac43"
+    },
+    {
+      "path": "audio/w-shirt.mp3",
+      "bytes": 9740,
+      "sha": "85c5d1aac9bb5876"
+    },
+    {
+      "path": "audio/w-shoes.mp3",
+      "bytes": 10316,
+      "sha": "53da08f36925818f"
+    },
+    {
+      "path": "audio/w-shorts.mp3",
+      "bytes": 9740,
+      "sha": "72621fe8cac19115"
+    },
+    {
+      "path": "audio/w-slippers.mp3",
+      "bytes": 11180,
+      "sha": "a2a2d12a2f3393e3"
+    },
+    {
+      "path": "audio/w-soap.mp3",
+      "bytes": 9452,
+      "sha": "da59cdf8f7d50c3a"
+    },
+    {
+      "path": "audio/w-socks.mp3",
+      "bytes": 10173,
+      "sha": "5e6caa6513834881"
+    },
+    {
+      "path": "audio/w-teddy-bear.mp3",
+      "bytes": 11756,
+      "sha": "b54d5d4b1209a4b3"
+    },
+    {
+      "path": "audio/w-toothbrush.mp3",
+      "bytes": 11036,
+      "sha": "bd6becf779430f40"
+    },
+    {
+      "path": "audio/w-window.mp3",
+      "bytes": 9308,
+      "sha": "a40e91c957c0878d"
+    },
+    {
+      "path": "img/d01.webp",
+      "bytes": 26176,
+      "sha": "c1ea21516e43ae03"
+    },
+    {
+      "path": "img/d02.webp",
+      "bytes": 19784,
+      "sha": "6a048d0f0a3286f1"
+    },
+    {
+      "path": "img/d03.webp",
+      "bytes": 29946,
+      "sha": "bce2fdfa9b6da6fb"
+    },
+    {
+      "path": "img/d04.webp",
+      "bytes": 21092,
+      "sha": "721024e3595783b5"
+    },
+    {
+      "path": "img/d06.webp",
+      "bytes": 26724,
+      "sha": "4916a7d1e47801e3"
+    },
+    {
+      "path": "img/d07.webp",
+      "bytes": 43324,
+      "sha": "b60f286a5a721eb4"
+    },
+    {
+      "path": "img/d08.webp",
+      "bytes": 30520,
+      "sha": "507d9e5423573151"
+    },
+    {
+      "path": "img/d09.webp",
+      "bytes": 18732,
+      "sha": "0793c22152ca6b06"
+    },
+    {
+      "path": "img/d12.webp",
+      "bytes": 18248,
+      "sha": "e2cd2bc51124995b"
+    },
+    {
+      "path": "img/e-1f392.webp",
+      "bytes": 12994,
+      "sha": "8576d2123dd16d25"
+    },
+    {
+      "path": "img/e-1f3e0.webp",
+      "bytes": 15970,
+      "sha": "514e6d8c44dc9a6f"
+    },
+    {
+      "path": "img/e-1f430.webp",
+      "bytes": 17354,
+      "sha": "6c0526603fffcd6b"
+    },
+    {
+      "path": "img/e-1f431.webp",
+      "bytes": 16536,
+      "sha": "62a65321bbc36671"
+    },
+    {
+      "path": "img/e-1f436.webp",
+      "bytes": 15852,
+      "sha": "3cfe29ae2a9ec76d"
+    },
+    {
+      "path": "img/e-1f452.webp",
+      "bytes": 7366,
+      "sha": "86e44524d5e6dcd0"
+    },
+    {
+      "path": "img/e-1f455.webp",
+      "bytes": 9340,
+      "sha": "3cd4de3729acf6d1"
+    },
+    {
+      "path": "img/e-1f456.webp",
+      "bytes": 11776,
+      "sha": "f7e8d03d9c774f80"
+    },
+    {
+      "path": "img/e-1f457.webp",
+      "bytes": 14468,
+      "sha": "9d1520ca3f00953d"
+    },
+    {
+      "path": "img/e-1f45c.webp",
+      "bytes": 12636,
+      "sha": "a9205286e5037dbc"
+    },
+    {
+      "path": "img/e-1f45f.webp",
+      "bytes": 4816,
+      "sha": "cba4425a5546c7c5"
+    },
+    {
+      "path": "img/e-1f4a1.webp",
+      "bytes": 5936,
+      "sha": "a135681c13d18c3d"
+    },
+    {
+      "path": "img/e-1f4d8.webp",
+      "bytes": 9758,
+      "sha": "92aade67497fd20d"
+    },
+    {
+      "path": "img/e-1f5c4.webp",
+      "bytes": 16644,
+      "sha": "a2a97a8c7fc3a134"
+    },
+    {
+      "path": "img/e-1f697.webp",
+      "bytes": 8712,
+      "sha": "7bfbdfadc81b5df0"
+    },
+    {
+      "path": "img/e-1f6aa.webp",
+      "bytes": 14338,
+      "sha": "76bf07b46363e0c8"
+    },
+    {
+      "path": "img/e-1f6cf.webp",
+      "bytes": 10814,
+      "sha": "31185e4536e798a1"
+    },
+    {
+      "path": "img/e-1f916.webp",
+      "bytes": 19708,
+      "sha": "4629fd5b7cb70427"
+    },
+    {
+      "path": "img/e-1f986.webp",
+      "bytes": 8248,
+      "sha": "3b65d3b9ec64a2d0"
+    },
+    {
+      "path": "img/e-1f9e5.webp",
+      "bytes": 15012,
+      "sha": "31a0fce9b526c547"
+    },
+    {
+      "path": "img/e-1f9e6.webp",
+      "bytes": 10114,
+      "sha": "c5308132a7ed5f9b"
+    },
+    {
+      "path": "img/e-1f9f1.webp",
+      "bytes": 9284,
+      "sha": "ce0f01b7dbcec1aa"
+    },
+    {
+      "path": "img/e-1f9f8.webp",
+      "bytes": 20168,
+      "sha": "c1c8fb4021eeb2d4"
+    },
+    {
+      "path": "img/e-1f9fc.webp",
+      "bytes": 6606,
+      "sha": "ceac77e5a497db5d"
+    },
+    {
+      "path": "img/e-1fa73.webp",
+      "bytes": 11954,
+      "sha": "5edc379ab4d60863"
+    },
+    {
+      "path": "img/e-1fa74.webp",
+      "bytes": 7588,
+      "sha": "8de1d6e76c62ef99"
+    },
+    {
+      "path": "img/e-1fa81.webp",
+      "bytes": 6106,
+      "sha": "72993c73e3c12e2a"
+    },
+    {
+      "path": "img/e-1fa86.webp",
+      "bytes": 12218,
+      "sha": "406c9b849b64259b"
+    },
+    {
+      "path": "img/e-1fa91.webp",
+      "bytes": 9538,
+      "sha": "34e383e7cbfbfa59"
+    },
+    {
+      "path": "img/e-1fa9f.webp",
+      "bytes": 25998,
+      "sha": "747a7e67b57d49f9"
+    },
+    {
+      "path": "img/e-1faa5.webp",
+      "bytes": 3604,
+      "sha": "99bad293a2c3ce4a"
+    },
+    {
+      "path": "img/e-23f0.webp",
+      "bytes": 21232,
+      "sha": "b75cb8e1dd58d76a"
+    },
+    {
+      "path": "img/e-26bd.webp",
+      "bytes": 5356,
+      "sha": "3275c71f96b3e24c"
+    },
+    {
+      "path": "img/t.webp",
+      "bytes": 70424,
+      "sha": "d25106a378ac2489"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 29169,
+      "sha": "06baacd3d74b75a8"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

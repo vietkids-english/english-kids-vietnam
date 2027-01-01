@@ -1,0 +1,72 @@
+[
+ {
+  "id": "mummy",
+  "en": "mummy",
+  "vi": "mẹ",
+  "img": "👩",
+  "audio": "audio/w-mummy.mp3",
+  "tags": [
+   "family"
+  ]
+ },
+ {
+  "id": "daddy",
+  "en": "daddy",
+  "vi": "bố",
+  "img": "👨",
+  "audio": "audio/w-daddy.mp3",
+  "tags": [
+   "family"
+  ]
+ },
+ {
+  "id": "baby",
+  "en": "baby",
+  "vi": "em bé",
+  "img": "img/e-1f476.webp",
+  "audio": "audio/w-baby.mp3",
+  "tags": [
+   "family"
+  ]
+ },
+ {
+  "id": "grandma",
+  "en": "grandma",
+  "vi": "bà",
+  "img": "img/e-1f475.webp",
+  "audio": "audio/w-grandma.mp3",
+  "tags": [
+   "family"
+  ]
+ },
+ {
+  "id": "grandpa",
+  "en": "grandpa",
+  "vi": "ông",
+  "img": "img/e-1f474.webp",
+  "audio": "audio/w-grandpa.mp3",
+  "tags": [
+   "family"
+  ]
+ },
+ {
+  "id": "sister",
+  "en": "sister",
+  "vi": "chị, em gái",
+  "img": "img/e-1f467.webp",
+  "audio": "audio/w-sister.mp3",
+  "tags": [
+   "family"
+  ]
+ },
+ {
+  "id": "brother",
+  "en": "brother",
+  "vi": "anh, em trai",
+  "img": "img/e-1f466.webp",
+  "audio": "audio/w-brother.mp3",
+  "tags": [
+   "family"
+  ]
+ }
+]

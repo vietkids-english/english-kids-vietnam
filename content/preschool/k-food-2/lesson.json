@@ -1,0 +1,492 @@
+{
+ "id": "k-food-2",
+ "strand": "A",
+ "level": "k",
+ "title": "Fruit",
+ "titleVi": "Hoa quả",
+ "emoji": "🥭",
+ "parentTip": "Bố mẹ chơi cùng con: đi chợ, cho con chọn quả và nói tên \"mango, orange\". Lúc ăn hoa quả hỏi \"Do you like watermelon?\".",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-orange",
+     "type": "flashcard",
+     "word": "orange",
+     "vi": "quả cam",
+     "img": "img/e-1f34a.webp",
+     "audio": "audio/w-orange.mp3"
+    },
+    {
+     "id": "fl-mango",
+     "type": "flashcard",
+     "word": "mango",
+     "vi": "quả xoài",
+     "img": "img/e-1f96d.webp",
+     "audio": "audio/w-mango.mp3"
+    },
+    {
+     "id": "fl-grapes",
+     "type": "flashcard",
+     "word": "grapes",
+     "vi": "quả nho",
+     "img": "img/e-1f347.webp",
+     "audio": "audio/w-grapes.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-mango.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f347.webp"
+      },
+      {
+       "img": "img/e-1f96d.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-watermelon",
+     "type": "flashcard",
+     "word": "watermelon",
+     "vi": "quả dưa hấu",
+     "img": "img/e-1f349.webp",
+     "audio": "audio/w-watermelon.mp3"
+    },
+    {
+     "id": "fl-strawberry",
+     "type": "flashcard",
+     "word": "strawberry",
+     "vi": "quả dâu tây",
+     "img": "img/e-1f353.webp",
+     "audio": "audio/w-strawberry.mp3"
+    },
+    {
+     "id": "fl-pineapple",
+     "type": "flashcard",
+     "word": "pineapple",
+     "vi": "quả dứa",
+     "img": "img/e-1f34d.webp",
+     "audio": "audio/w-pineapple.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-strawberry.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f353.webp"
+      },
+      {
+       "img": "img/e-1f34d.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "fl-coconut",
+     "type": "flashcard",
+     "word": "coconut",
+     "vi": "quả dừa",
+     "img": "img/e-1f965.webp",
+     "audio": "audio/w-coconut.mp3"
+    },
+    {
+     "id": "fl-lemon",
+     "type": "flashcard",
+     "word": "lemon",
+     "vi": "quả chanh",
+     "img": "img/e-1f34b.webp",
+     "audio": "audio/w-lemon.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I like mangoes.",
+     "audio": "audio/s1.mp3",
+     "img": "img/e-1f96d.webp"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "An orange, please.",
+     "audio": "audio/s2.mp3",
+     "img": "img/e-1f34a.webp"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Watermelon is yummy!",
+     "audio": "audio/s3.mp3",
+     "img": "img/e-1f349.webp"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A big coconut!",
+     "audio": "audio/s4.mp3",
+     "img": "img/e-1f965.webp"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "A yellow lemon.",
+     "audio": "audio/s5.mp3",
+     "img": "img/e-1f34b.webp"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "🥭",
+     "text": "Reach up and pick a mango!",
+     "audio": "audio/t1.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🍉",
+     "text": "Roll the watermelon! Roll, roll!",
+     "audio": "audio/t2.mp3",
+     "move": "spin"
+    },
+    {
+     "id": "t-3",
+     "emoji": "🥥",
+     "text": "Shake the coconut tree! Shake, shake!",
+     "audio": "audio/t3.mp3",
+     "move": "clap"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🍍",
+     "text": "Stand tall like a pineapple!",
+     "audio": "audio/t4.mp3",
+     "move": "fly"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f349.webp"
+       },
+       "right": "watermelon",
+       "audio": "audio/w-watermelon.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f353.webp"
+       },
+       "right": "strawberry",
+       "audio": "audio/w-strawberry.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f34d.webp"
+       },
+       "right": "pineapple",
+       "audio": "audio/w-pineapple.mp3"
+      }
+     ]
+    },
+    {
+     "id": "pl-2",
+     "type": "count",
+     "prompt": "How many strawberries?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "img/e-1f353.webp",
+     "n": 5,
+     "choices": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "find",
+     "scene": "shop",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "orange",
+       "img": "img/e-1f34a.webp",
+       "audio": "audio/w-orange.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the orange!",
+        "audio": "audio/w-orange.mp3"
+       }
+      },
+      {
+       "word": "mango",
+       "img": "img/e-1f96d.webp",
+       "audio": "audio/w-mango.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the mango!",
+        "audio": "audio/w-mango.mp3"
+       }
+      },
+      {
+       "word": "grapes",
+       "img": "img/e-1f347.webp",
+       "audio": "audio/w-grapes.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the grapes!",
+        "audio": "audio/w-grapes.mp3"
+       }
+      },
+      {
+       "word": "watermelon",
+       "img": "img/e-1f349.webp",
+       "audio": "audio/w-watermelon.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the watermelon!",
+        "audio": "audio/w-watermelon.mp3"
+       }
+      },
+      {
+       "word": "strawberry",
+       "img": "img/e-1f353.webp",
+       "audio": "audio/w-strawberry.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the strawberry!",
+        "audio": "audio/w-strawberry.mp3"
+       }
+      },
+      {
+       "word": "pineapple",
+       "img": "img/e-1f34d.webp",
+       "audio": "audio/w-pineapple.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the pineapple!",
+        "audio": "audio/w-pineapple.mp3"
+       }
+      },
+      {
+       "word": "coconut",
+       "img": "img/e-1f965.webp",
+       "audio": "audio/w-coconut.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the coconut!",
+        "audio": "audio/w-coconut.mp3"
+       }
+      },
+      {
+       "word": "lemon",
+       "img": "img/e-1f34b.webp",
+       "audio": "audio/w-lemon.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the lemon!",
+        "audio": "audio/w-lemon.mp3"
+       }
+      }
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "shop",
+     "seller": "🧑‍🌾",
+     "basket": "🧺",
+     "stall": [
+      {
+       "word": "orange",
+       "img": "img/e-1f34a.webp",
+       "audio": "audio/w-orange.mp3"
+      },
+      {
+       "word": "mango",
+       "img": "img/e-1f96d.webp",
+       "audio": "audio/w-mango.mp3"
+      },
+      {
+       "word": "grapes",
+       "img": "img/e-1f347.webp",
+       "audio": "audio/w-grapes.mp3"
+      },
+      {
+       "word": "watermelon",
+       "img": "img/e-1f349.webp",
+       "audio": "audio/w-watermelon.mp3"
+      },
+      {
+       "word": "pineapple",
+       "img": "img/e-1f34d.webp",
+       "audio": "audio/w-pineapple.mp3"
+      },
+      {
+       "word": "coconut",
+       "img": "img/e-1f965.webp",
+       "audio": "audio/w-coconut.mp3"
+      }
+     ],
+     "orders": [
+      {
+       "say": "mango",
+       "audio": "audio/w-mango.mp3",
+       "want": [
+        "mango"
+       ]
+      },
+      {
+       "say": "coconut",
+       "audio": "audio/w-coconut.mp3",
+       "want": [
+        "coconut"
+       ]
+      },
+      {
+       "say": "orange",
+       "audio": "audio/w-orange.mp3",
+       "want": [
+        "orange"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "sort",
+     "prompt": "Big or small?",
+     "promptVi": "Quả to hay quả nhỏ?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "🍉 big",
+      "🍇 small"
+     ],
+     "items": [
+      {
+       "img": "img/e-1f965.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f353.webp",
+       "bin": 1
+      },
+      {
+       "img": "img/e-1f34d.webp",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f352.webp",
+       "bin": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "A big watermelon.",
+     "promptVi": "Một quả dưa hấu to.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f34d.webp"
+      },
+      {
+       "img": "img/e-1f34a.webp"
+      },
+      {
+       "img": "img/e-1f349.webp"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "I like grapes.",
+     "promptVi": "Con thích nho.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f965.webp"
+      },
+      {
+       "img": "img/e-1f347.webp"
+      },
+      {
+       "img": "img/e-1f34b.webp"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I see a pineapple.",
+     "promptVi": "Con thấy một quả dứa.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I",
+      "see",
+      "a pineapple 🍍"
+     ]
+    }
+   ]
+  }
+ ]
+}

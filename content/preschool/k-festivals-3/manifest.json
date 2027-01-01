@@ -1,0 +1,228 @@
+{
+  "id": "k-festivals-3",
+  "strand": "A",
+  "level": "k",
+  "title": "Christmas",
+  "titleVi": "Giáng sinh",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "note": "Chủ đề Lễ hội · bài 3 theo Thông tư 50 (lĩnh vực làm quen tiếng Anh tự chọn). Hình: emoji. Lời, chant, truyện tự soạn. Giọng: Kokoro-82M.",
+  "path": "preschool/k-festivals-3",
+  "bytes": 614192,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 990,
+      "sha": "bdd8eaa1d9b3452c"
+    },
+    {
+      "path": "audio/done.mp3",
+      "bytes": 17132,
+      "sha": "a54c937789e33d8f"
+    },
+    {
+      "path": "audio/l-move.mp3",
+      "bytes": 67724,
+      "sha": "c653139c75624d10"
+    },
+    {
+      "path": "audio/l-words.mp3",
+      "bytes": 93260,
+      "sha": "bdac086bec8f623e"
+    },
+    {
+      "path": "audio/p1.mp3",
+      "bytes": 12332,
+      "sha": "a6d20a6b4fb6e78d"
+    },
+    {
+      "path": "audio/p2.mp3",
+      "bytes": 14060,
+      "sha": "b247776edfe87ecf"
+    },
+    {
+      "path": "audio/p3.mp3",
+      "bytes": 9836,
+      "sha": "5f901cf46344c8d7"
+    },
+    {
+      "path": "audio/q-count.mp3",
+      "bytes": 11036,
+      "sha": "86a62f4d7e0e4356"
+    },
+    {
+      "path": "audio/q-sort.mp3",
+      "bytes": 13772,
+      "sha": "d19f1ba0d84e5bec"
+    },
+    {
+      "path": "audio/q-where.mp3",
+      "bytes": 10892,
+      "sha": "0228498f049fe714"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 11180,
+      "sha": "ae41a9c32454c054"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 17708,
+      "sha": "98a872f054337aa7"
+    },
+    {
+      "path": "audio/s3.mp3",
+      "bytes": 10748,
+      "sha": "1fa538cb0af6ad82"
+    },
+    {
+      "path": "audio/s4.mp3",
+      "bytes": 12188,
+      "sha": "986e11588c3f7812"
+    },
+    {
+      "path": "audio/s5.mp3",
+      "bytes": 10604,
+      "sha": "448d8b1eb62ed113"
+    },
+    {
+      "path": "audio/step-listen.mp3",
+      "bytes": 12620,
+      "sha": "38edfd60c4d2b22b"
+    },
+    {
+      "path": "audio/step-move.mp3",
+      "bytes": 12044,
+      "sha": "268ab56c3554b022"
+    },
+    {
+      "path": "audio/step-phrase.mp3",
+      "bytes": 15356,
+      "sha": "c6b8e1ac49fecda2"
+    },
+    {
+      "path": "audio/step-play.mp3",
+      "bytes": 12332,
+      "sha": "e0d551287818bbeb"
+    },
+    {
+      "path": "audio/step-repeat.mp3",
+      "bytes": 9740,
+      "sha": "daec12d002858ba6"
+    },
+    {
+      "path": "audio/t1.mp3",
+      "bytes": 10796,
+      "sha": "31c38039bd02017a"
+    },
+    {
+      "path": "audio/t2.mp3",
+      "bytes": 18764,
+      "sha": "52d0013669860752"
+    },
+    {
+      "path": "audio/t3.mp3",
+      "bytes": 20876,
+      "sha": "072f4d72c82a51d4"
+    },
+    {
+      "path": "audio/t4.mp3",
+      "bytes": 10796,
+      "sha": "f745aa5212ae81d2"
+    },
+    {
+      "path": "audio/title.mp3",
+      "bytes": 11756,
+      "sha": "ad6667b7fd2d1eb2"
+    },
+    {
+      "path": "audio/w-angel.mp3",
+      "bytes": 9740,
+      "sha": "ad7c1cd1dff7eaa4"
+    },
+    {
+      "path": "audio/w-bell.mp3",
+      "bytes": 9308,
+      "sha": "a54429cdbe0cb5d6"
+    },
+    {
+      "path": "audio/w-christmas-tree.mp3",
+      "bytes": 12332,
+      "sha": "c63c70b3a9543618"
+    },
+    {
+      "path": "audio/w-reindeer.mp3",
+      "bytes": 9452,
+      "sha": "c33dfc60371a6fed"
+    },
+    {
+      "path": "audio/w-santa.mp3",
+      "bytes": 11180,
+      "sha": "1b2b3defc3d2216c"
+    },
+    {
+      "path": "audio/w-snow.mp3",
+      "bytes": 9740,
+      "sha": "3c96513cb0b8e296"
+    },
+    {
+      "path": "audio/w-snowman.mp3",
+      "bytes": 11036,
+      "sha": "842e525eccdc9db2"
+    },
+    {
+      "path": "audio/w-stocking.mp3",
+      "bytes": 11036,
+      "sha": "cb4c1a2b7ec07ecc"
+    },
+    {
+      "path": "img/e-1f514.webp",
+      "bytes": 10560,
+      "sha": "100abc23f833d15c"
+    },
+    {
+      "path": "img/e-1f56f.webp",
+      "bytes": 5472,
+      "sha": "aaa9bc672c03959d"
+    },
+    {
+      "path": "img/e-1f973.webp",
+      "bytes": 8894,
+      "sha": "dd1c0e78f87b73d7"
+    },
+    {
+      "path": "img/e-1f98c.webp",
+      "bytes": 20682,
+      "sha": "186c456c3544672c"
+    },
+    {
+      "path": "img/e-1f9e6.webp",
+      "bytes": 10114,
+      "sha": "c5308132a7ed5f9b"
+    },
+    {
+      "path": "img/e-26c4.webp",
+      "bytes": 15716,
+      "sha": "19ce7f992c85c5eb"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 8837,
+      "sha": "165a0e67e789fccf"
+    },
+    {
+      "path": "listening.json",
+      "bytes": 279,
+      "sha": "f0327f601b061fbe"
+    },
+    {
+      "path": "words.json",
+      "bytes": 1272,
+      "sha": "5573c5287ca43ea3"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

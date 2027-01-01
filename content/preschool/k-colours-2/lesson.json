@@ -1,0 +1,450 @@
+{
+ "id": "k-colours-2",
+ "strand": "A",
+ "level": "k",
+ "title": "Let's paint!",
+ "titleVi": "Cùng tô vẽ",
+ "emoji": "🖌️",
+ "parentTip": "Bố mẹ chơi cùng con: cho con tô màu bằng cọ trên giấy, hỏi \"What colour is it?\". Tìm đồ màu đen, trắng, nâu trong nhà.",
+ "steps": [
+  {
+   "kind": "listen",
+   "title": "Listen",
+   "vi": "Nghe",
+   "activities": [
+    {
+     "id": "fl-black",
+     "type": "flashcard",
+     "word": "black",
+     "vi": "màu đen",
+     "img": "⚫",
+     "audio": "audio/w-black.mp3"
+    },
+    {
+     "id": "fl-white",
+     "type": "flashcard",
+     "word": "white",
+     "vi": "màu trắng",
+     "img": "⚪",
+     "audio": "audio/w-white.mp3"
+    },
+    {
+     "id": "fl-brown",
+     "type": "flashcard",
+     "word": "brown",
+     "vi": "màu nâu",
+     "img": "🟤",
+     "audio": "audio/w-brown.mp3"
+    },
+    {
+     "id": "qg-1",
+     "type": "listen",
+     "audio": "audio/w-white.mp3",
+     "choices": [
+      {
+       "img": "⚫"
+      },
+      {
+       "img": "⚪"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-paint",
+     "type": "flashcard",
+     "word": "paint",
+     "vi": "màu vẽ",
+     "img": "img/e-1f3a8.webp",
+     "audio": "audio/w-paint.mp3"
+    },
+    {
+     "id": "fl-brush",
+     "type": "flashcard",
+     "word": "brush",
+     "vi": "cây cọ",
+     "img": "img/e-1f58c.webp",
+     "audio": "audio/w-brush.mp3"
+    },
+    {
+     "id": "fl-paper",
+     "type": "flashcard",
+     "word": "paper",
+     "vi": "tờ giấy",
+     "img": "📄",
+     "audio": "audio/w-paper.mp3"
+    },
+    {
+     "id": "qg-2",
+     "type": "listen",
+     "audio": "audio/w-paper.mp3",
+     "choices": [
+      {
+       "img": "img/e-1f58c.webp"
+      },
+      {
+       "img": "📄"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "fl-draw",
+     "type": "flashcard",
+     "word": "draw",
+     "vi": "vẽ",
+     "img": "img/e-1f58d.webp",
+     "audio": "audio/w-draw.mp3"
+    },
+    {
+     "id": "fl-picture",
+     "type": "flashcard",
+     "word": "picture",
+     "vi": "bức tranh",
+     "img": "img/e-1f5bc.webp",
+     "audio": "audio/w-picture.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "repeat",
+   "title": "Say it",
+   "vi": "Nhại theo",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "It's black.",
+     "audio": "audio/s1.mp3",
+     "img": "⚫"
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "It's white.",
+     "audio": "audio/s2.mp3",
+     "img": "⚪"
+    },
+    {
+     "id": "sp-3",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I like brown.",
+     "audio": "audio/s3.mp3",
+     "img": "🟤"
+    },
+    {
+     "id": "sp-4",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "Let's paint!",
+     "audio": "audio/s4.mp3",
+     "img": "img/e-1f3a8.webp"
+    },
+    {
+     "id": "sp-5",
+     "type": "speak",
+     "prompt": "Say it!",
+     "say": "I can draw.",
+     "audio": "audio/s5.mp3",
+     "img": "img/e-1f58d.webp"
+    }
+   ]
+  },
+  {
+   "kind": "move",
+   "title": "Move",
+   "vi": "Vận động",
+   "tpr": [
+    {
+     "id": "t-1",
+     "emoji": "🖌️",
+     "text": "Paint big circles in the air!",
+     "audio": "audio/t1.mp3",
+     "move": "spin"
+    },
+    {
+     "id": "t-2",
+     "emoji": "🖍️",
+     "text": "Draw a line, up and down!",
+     "audio": "audio/t2.mp3",
+     "move": "fly"
+    },
+    {
+     "id": "t-3",
+     "emoji": "⚫",
+     "text": "Jump on black! Jump, jump!",
+     "audio": "audio/t3.mp3",
+     "move": "jump"
+    },
+    {
+     "id": "t-4",
+     "emoji": "🎨",
+     "text": "Clap and say: Let's paint!",
+     "audio": "audio/t4.mp3",
+     "move": "clap"
+    }
+   ]
+  },
+  {
+   "kind": "play",
+   "title": "Play",
+   "vi": "Chơi",
+   "activities": [
+    {
+     "id": "pl-1",
+     "type": "choice",
+     "prompt": "Which one is brown?",
+     "promptVi": "Màu nâu đâu?",
+     "audio": "audio/q-where.mp3",
+     "choices": [
+      {
+       "img": "🟤"
+      },
+      {
+       "img": "📄"
+      },
+      {
+       "img": "img/e-1f5bc.webp"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "pl-2",
+     "type": "match",
+     "prompt": "Match!",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/e-1f3a8.webp"
+       },
+       "right": "paint",
+       "audio": "audio/w-paint.mp3"
+      },
+      {
+       "left": {
+        "img": "img/e-1f58c.webp"
+       },
+       "right": "brush",
+       "audio": "audio/w-brush.mp3"
+      },
+      {
+       "left": {
+        "img": "📄"
+       },
+       "right": "paper",
+       "audio": "audio/w-paper.mp3"
+      }
+     ]
+    },
+    {
+     "id": "pl-3",
+     "type": "sort",
+     "prompt": "Black or white?",
+     "promptVi": "Màu đen hay màu trắng?",
+     "audio": "audio/q-sort.mp3",
+     "bins": [
+      "⚫ black",
+      "⚪ white"
+     ],
+     "items": [
+      {
+       "img": "🖤",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f95b.webp",
+       "bin": 1
+      },
+      {
+       "img": "🎱",
+       "bin": 0
+      },
+      {
+       "img": "img/e-1f95a.webp",
+       "bin": 1
+      }
+     ]
+    },
+    {
+     "id": "pl-4",
+     "type": "count",
+     "prompt": "How many brushes?",
+     "promptVi": "Đếm xem có mấy?",
+     "audio": "audio/q-count.mp3",
+     "thing": "img/e-1f58c.webp",
+     "n": 3,
+     "choices": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "id": "pl-5",
+     "type": "find",
+     "scene": "room",
+     "rounds": 3,
+     "items": [
+      {
+       "word": "black",
+       "img": "⚫",
+       "audio": "audio/w-black.mp3",
+       "x": 60,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the black!",
+        "audio": "audio/w-black.mp3"
+       }
+      },
+      {
+       "word": "white",
+       "img": "⚪",
+       "audio": "audio/w-white.mp3",
+       "x": 180,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the white!",
+        "audio": "audio/w-white.mp3"
+       }
+      },
+      {
+       "word": "brown",
+       "img": "🟤",
+       "audio": "audio/w-brown.mp3",
+       "x": 300,
+       "y": 82,
+       "size": 80,
+       "ask": {
+        "text": "Find the brown!",
+        "audio": "audio/w-brown.mp3"
+       }
+      },
+      {
+       "word": "paint",
+       "img": "img/e-1f3a8.webp",
+       "audio": "audio/w-paint.mp3",
+       "x": 60,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the paint!",
+        "audio": "audio/w-paint.mp3"
+       }
+      },
+      {
+       "word": "brush",
+       "img": "img/e-1f58c.webp",
+       "audio": "audio/w-brush.mp3",
+       "x": 180,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the brush!",
+        "audio": "audio/w-brush.mp3"
+       }
+      },
+      {
+       "word": "paper",
+       "img": "📄",
+       "audio": "audio/w-paper.mp3",
+       "x": 300,
+       "y": 192,
+       "size": 80,
+       "ask": {
+        "text": "Find the paper!",
+        "audio": "audio/w-paper.mp3"
+       }
+      },
+      {
+       "word": "draw",
+       "img": "img/e-1f58d.webp",
+       "audio": "audio/w-draw.mp3",
+       "x": 60,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the draw!",
+        "audio": "audio/w-draw.mp3"
+       }
+      },
+      {
+       "word": "picture",
+       "img": "img/e-1f5bc.webp",
+       "audio": "audio/w-picture.mp3",
+       "x": 180,
+       "y": 310,
+       "size": 80,
+       "ask": {
+        "text": "Find the picture!",
+        "audio": "audio/w-picture.mp3"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "phrase",
+   "title": "Sentences",
+   "vi": "Câu ngắn",
+   "activities": [
+    {
+     "id": "ph-1",
+     "type": "listen",
+     "prompt": "It's brown.",
+     "promptVi": "Màu nâu.",
+     "audio": "audio/p1.mp3",
+     "choices": [
+      {
+       "img": "⚫"
+      },
+      {
+       "img": "img/e-1f58d.webp"
+      },
+      {
+       "img": "🟤"
+      }
+     ],
+     "answer": 2
+    },
+    {
+     "id": "ph-2",
+     "type": "listen",
+     "prompt": "My brush.",
+     "promptVi": "Cây cọ của con.",
+     "audio": "audio/p2.mp3",
+     "choices": [
+      {
+       "img": "⚪"
+      },
+      {
+       "img": "img/e-1f58c.webp"
+      },
+      {
+       "img": "⚫"
+      }
+     ],
+     "answer": 1
+    },
+    {
+     "id": "ph-3",
+     "type": "order",
+     "prompt": "I see a picture.",
+     "promptVi": "Con thấy một bức tranh.",
+     "audio": "audio/p3.mp3",
+     "words": [
+      "I",
+      "see",
+      "a picture 🖼️"
+     ]
+    }
+   ]
+  }
+ ]
+}

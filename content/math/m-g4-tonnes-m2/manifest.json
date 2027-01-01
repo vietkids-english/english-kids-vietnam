@@ -1,0 +1,129 @@
+{
+  "id": "m-g4-tonnes-m2",
+  "strand": "C",
+  "level": "g4",
+  "title": "Tonnes, square metres",
+  "titleVi": "Tấn, mét vuông",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "fraction-falls",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-g4-tonnes-m2",
+  "bytes": 367328,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 593,
+      "sha": "eb389ede7c7bcf1b"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 66093,
+      "sha": "5c7c428ab01908c8"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 12141,
+      "sha": "54012abd4f3f77e5"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 21837,
+      "sha": "e916bacbd026e41e"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 12141,
+      "sha": "c801cd62a11d91c2"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 11565,
+      "sha": "c7451cdaf953a52f"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 12620,
+      "sha": "be7611e49c314144"
+    },
+    {
+      "path": "audio/q-fi-1.mp3",
+      "bytes": 11324,
+      "sha": "1bc1f7f310f2aabc"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 14445,
+      "sha": "998d06c875a95c9c"
+    },
+    {
+      "path": "audio/q-nu-2.mp3",
+      "bytes": 18189,
+      "sha": "e3af9f81c149fd6b"
+    },
+    {
+      "path": "audio/q-nu-3.mp3",
+      "bytes": 30093,
+      "sha": "b6a1985fd2c5fce9"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 18093,
+      "sha": "5a37495ca202fb2a"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 16749,
+      "sha": "2c120a5cde6004d2"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 15117,
+      "sha": "f12bd112a831700c"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 30861,
+      "sha": "477d71613ec4c3a5"
+    },
+    {
+      "path": "audio/w-kilogram.mp3",
+      "bytes": 10892,
+      "sha": "2ef234ee90467d61"
+    },
+    {
+      "path": "audio/w-quintal.mp3",
+      "bytes": 11036,
+      "sha": "8425605b44b995a2"
+    },
+    {
+      "path": "audio/w-square-decimetre.mp3",
+      "bytes": 13772,
+      "sha": "4affa504fa0fd70f"
+    },
+    {
+      "path": "audio/w-square-metre.mp3",
+      "bytes": 11900,
+      "sha": "acec39c54fd0a727"
+    },
+    {
+      "path": "audio/w-tonne.mp3",
+      "bytes": 8732,
+      "sha": "4bc2167a9e7b6e5f"
+    },
+    {
+      "path": "img/e-1f392.webp",
+      "bytes": 12994,
+      "sha": "8576d2123dd16d25"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 6141,
+      "sha": "f8a5cd7962fca869"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}
