@@ -11,7 +11,7 @@
   ],
   "note": "Bám tên Unit và từ vựng cơ bản của Tiếng Anh 5 Global Success; lời, hội thoại, chant, bài tập tự soạn (không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.",
   "path": "english/g5-u14-staying-healthy",
-  "bytes": 2528629,
+  "bytes": 2503599,
   "files": [
     {
       "path": "audio/.tts.json",
@@ -714,11 +714,6 @@
       "sha": "afb34f9f7f56d4d3"
     },
     {
-      "path": "img/e-1f938.webp",
-      "bytes": 17988,
-      "sha": "62951e892cdc9004"
-    },
-    {
       "path": "img/e-1f951.webp",
       "bytes": 8686,
       "sha": "60a165165465edc1"
@@ -779,11 +774,6 @@
       "sha": "ccbffe0836077627"
     },
     {
-      "path": "img/e-1f9cd.webp",
-      "bytes": 6958,
-      "sha": "196607a7338adccb"
-    },
-    {
       "path": "img/e-1f9d8.webp",
       "bytes": 15188,
       "sha": "2c1876a841ff8136"
@@ -815,8 +805,8 @@
     },
     {
       "path": "lesson.json",
-      "bytes": 46127,
-      "sha": "2e8b18e9dbc57e1f"
+      "bytes": 46043,
+      "sha": "5aef1d67b254d81b"
     }
   ],
   "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"

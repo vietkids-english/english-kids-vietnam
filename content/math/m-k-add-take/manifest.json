@@ -1,0 +1,154 @@
+{
+  "id": "m-k-add-take",
+  "strand": "C",
+  "level": "k",
+  "title": "Add and take away",
+  "titleVi": "Thêm vào, bớt đi trong phạm vi 10",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "counting-cove",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-k-add-take",
+  "bytes": 430026,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 706,
+      "sha": "174f1e2134a7027c"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 55820,
+      "sha": "aef38e7dc84498bb"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 12332,
+      "sha": "f8935c1a1723558f"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 19052,
+      "sha": "07551b92fd156d9e"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 10700,
+      "sha": "238285cf070d4e70"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 21356,
+      "sha": "054743e39f461c49"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 28172,
+      "sha": "a79b1e70e3a3c89c"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 25868,
+      "sha": "d1d87ccbf949e6b9"
+    },
+    {
+      "path": "audio/q-ch-3.mp3",
+      "bytes": 27788,
+      "sha": "3e496009f7fe668f"
+    },
+    {
+      "path": "audio/q-ch-4.mp3",
+      "bytes": 11660,
+      "sha": "0ca0975df8a6cb5e"
+    },
+    {
+      "path": "audio/q-co-1.mp3",
+      "bytes": 25196,
+      "sha": "e5e967717225cc79"
+    },
+    {
+      "path": "audio/q-li-1.mp3",
+      "bytes": 13100,
+      "sha": "c838dd3d33c3f445"
+    },
+    {
+      "path": "audio/q-li-2.mp3",
+      "bytes": 11468,
+      "sha": "4fdede1970107939"
+    },
+    {
+      "path": "audio/q-li-t1.mp3",
+      "bytes": 11180,
+      "sha": "3543aed70720984a"
+    },
+    {
+      "path": "audio/q-nu-1.mp3",
+      "bytes": 27308,
+      "sha": "007d6054bd5404fd"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 11468,
+      "sha": "bd3b0381dd3a49bd"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 12716,
+      "sha": "83c6aabefb5490f7"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 11852,
+      "sha": "44662e2d265f82bc"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 23852,
+      "sha": "3d498b2127b57361"
+    },
+    {
+      "path": "audio/w-add.mp3",
+      "bytes": 8732,
+      "sha": "ceba2b6953319c3e"
+    },
+    {
+      "path": "audio/w-come.mp3",
+      "bytes": 8876,
+      "sha": "51e279eb912902e0"
+    },
+    {
+      "path": "audio/w-fly-away.mp3",
+      "bytes": 11468,
+      "sha": "6f034ce9e814ba6c"
+    },
+    {
+      "path": "audio/w-how-many-now.mp3",
+      "bytes": 10748,
+      "sha": "620fc80683b3c05b"
+    },
+    {
+      "path": "audio/w-take-away.mp3",
+      "bytes": 10892,
+      "sha": "c3315979cfa25caa"
+    },
+    {
+      "path": "img/e-1f986.webp",
+      "bytes": 8248,
+      "sha": "3b65d3b9ec64a2d0"
+    },
+    {
+      "path": "img/tf-5-3.w.svg",
+      "bytes": 1522,
+      "sha": "03cdbd5876cd61e9"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 7946,
+      "sha": "d689f4f64c52b5ec"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

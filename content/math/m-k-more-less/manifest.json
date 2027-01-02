@@ -12,12 +12,12 @@
   "region": "counting-cove",
   "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
   "path": "math/m-k-more-less",
-  "bytes": 333952,
+  "bytes": 346120,
   "files": [
     {
       "path": "audio/.tts.json",
-      "bytes": 573,
-      "sha": "953e51daccc11096"
+      "bytes": 605,
+      "sha": "80202d80fc408466"
     },
     {
       "path": "audio/chant.mp3",
@@ -58,6 +58,11 @@
       "path": "audio/q-fi-1.mp3",
       "bytes": 11612,
       "sha": "350bf3312218b679"
+    },
+    {
+      "path": "audio/q-li-t1.mp3",
+      "bytes": 11948,
+      "sha": "d6b580928e33b458"
     },
     {
       "path": "audio/q-nu-1.mp3",
@@ -121,8 +126,8 @@
     },
     {
       "path": "lesson.json",
-      "bytes": 5965,
-      "sha": "5c24bcfbfb9454d2"
+      "bytes": 6153,
+      "sha": "45ab5d6504810dd0"
     }
   ],
   "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"

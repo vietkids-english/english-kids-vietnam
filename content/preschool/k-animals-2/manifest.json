@@ -11,7 +11,7 @@
   ],
   "note": "Chủ đề Con vật · bài 2 theo Thông tư 50 (lĩnh vực làm quen tiếng Anh tự chọn). Hình: emoji. Lời, chant, truyện tự soạn. Giọng: Kokoro-82M.",
   "path": "preschool/k-animals-2",
-  "bytes": 702631,
+  "bytes": 702674,
   "files": [
     {
       "path": "audio/.tts.json",
@@ -220,8 +220,8 @@
     },
     {
       "path": "lesson.json",
-      "bytes": 8976,
-      "sha": "da49a2dcea8448fc"
+      "bytes": 9019,
+      "sha": "5fc5ea261f854e30"
     },
     {
       "path": "listening.json",

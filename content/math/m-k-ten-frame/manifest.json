@@ -1,0 +1,234 @@
+{
+  "id": "m-k-ten-frame",
+  "strand": "C",
+  "level": "k",
+  "title": "Ten frame",
+  "titleVi": "Khung 10 ô, gộp cho đủ 10",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "counting-cove",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-k-ten-frame",
+  "bytes": 376226,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 762,
+      "sha": "0492188070c3327d"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 51692,
+      "sha": "f8809d66f9987570"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 11084,
+      "sha": "52405004193804ed"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 11660,
+      "sha": "9d6bef8b9f26f31e"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 11276,
+      "sha": "2e9d8ee3c6c67c02"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 21356,
+      "sha": "b970b2e66373e06a"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 11612,
+      "sha": "19571cf1793c749a"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 11276,
+      "sha": "5aead4ea16749652"
+    },
+    {
+      "path": "audio/q-ch-3.mp3",
+      "bytes": 11276,
+      "sha": "e7959de9efbfe0c5"
+    },
+    {
+      "path": "audio/q-ch-4.mp3",
+      "bytes": 10796,
+      "sha": "33f58205e552647c"
+    },
+    {
+      "path": "audio/q-ch-5.mp3",
+      "bytes": 11276,
+      "sha": "85326e5ca831c539"
+    },
+    {
+      "path": "audio/q-co-1.mp3",
+      "bytes": 11612,
+      "sha": "0218e2f595a54234"
+    },
+    {
+      "path": "audio/q-li-1.mp3",
+      "bytes": 12332,
+      "sha": "504f447254aac931"
+    },
+    {
+      "path": "audio/q-li-2.mp3",
+      "bytes": 11564,
+      "sha": "50b00c188731007c"
+    },
+    {
+      "path": "audio/q-li-t1.mp3",
+      "bytes": 10700,
+      "sha": "ef669d1eedf25481"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 14060,
+      "sha": "2f3eb2095a054e19"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 12044,
+      "sha": "3fe1555c1a3ba825"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 10220,
+      "sha": "97437e6b4ad8de5a"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 25004,
+      "sha": "3155decfc2d9a5dd"
+    },
+    {
+      "path": "audio/w-eight.mp3",
+      "bytes": 8444,
+      "sha": "38943a0be3bc8a29"
+    },
+    {
+      "path": "audio/w-empty.mp3",
+      "bytes": 10172,
+      "sha": "f4081d9fbf2d3b5c"
+    },
+    {
+      "path": "audio/w-five.mp3",
+      "bytes": 9164,
+      "sha": "247f92e555ac7bf7"
+    },
+    {
+      "path": "audio/w-full.mp3",
+      "bytes": 9308,
+      "sha": "f462e22acea1173f"
+    },
+    {
+      "path": "audio/w-make-ten.mp3",
+      "bytes": 11324,
+      "sha": "c8468044456c6902"
+    },
+    {
+      "path": "audio/w-ten-frame.mp3",
+      "bytes": 11324,
+      "sha": "8f5200ee6c0430f7"
+    },
+    {
+      "path": "audio/w-ten.mp3",
+      "bytes": 9164,
+      "sha": "da166082dd00ba89"
+    },
+    {
+      "path": "img/e-1f95a.webp",
+      "bytes": 5880,
+      "sha": "3d9208dd8d68fc5f"
+    },
+    {
+      "path": "img/tf-0.w.svg",
+      "bytes": 1142,
+      "sha": "8ba734c8aa338966"
+    },
+    {
+      "path": "img/tf-10.w.svg",
+      "bytes": 1618,
+      "sha": "343daad809e16f17"
+    },
+    {
+      "path": "img/tf-3-2.w.svg",
+      "bytes": 1380,
+      "sha": "e57687c3d0a16ad6"
+    },
+    {
+      "path": "img/tf-4-4.w.svg",
+      "bytes": 1522,
+      "sha": "e392556419876dce"
+    },
+    {
+      "path": "img/tf-4.w.svg",
+      "bytes": 1332,
+      "sha": "cb07d413face3049"
+    },
+    {
+      "path": "img/tf-5-2.w.svg",
+      "bytes": 1474,
+      "sha": "bdb49f7ea48fc3da"
+    },
+    {
+      "path": "img/tf-5-3.w.svg",
+      "bytes": 1522,
+      "sha": "03cdbd5876cd61e9"
+    },
+    {
+      "path": "img/tf-5-4.w.svg",
+      "bytes": 1570,
+      "sha": "ff29d5163156cc1c"
+    },
+    {
+      "path": "img/tf-5.w.svg",
+      "bytes": 1380,
+      "sha": "fc911da8abd86661"
+    },
+    {
+      "path": "img/tf-6-4.w.svg",
+      "bytes": 1618,
+      "sha": "2f99b3460f1f6c44"
+    },
+    {
+      "path": "img/tf-6.w.svg",
+      "bytes": 1427,
+      "sha": "4c1e71eb977e2b9c"
+    },
+    {
+      "path": "img/tf-7-3.w.svg",
+      "bytes": 1618,
+      "sha": "d37d5ce1aca01a30"
+    },
+    {
+      "path": "img/tf-7.w.svg",
+      "bytes": 1474,
+      "sha": "4880dd67614cccfa"
+    },
+    {
+      "path": "img/tf-8.w.svg",
+      "bytes": 1522,
+      "sha": "837f03e6478c75f5"
+    },
+    {
+      "path": "img/tf-9.w.svg",
+      "bytes": 1570,
+      "sha": "dc44088d4efa9a80"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 7675,
+      "sha": "8a4738b837d23392"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

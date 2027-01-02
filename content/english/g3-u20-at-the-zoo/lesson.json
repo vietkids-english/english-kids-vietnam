@@ -208,7 +208,7 @@
   {
    "word": "swinging",
    "vi": "đu người",
-   "img": "img/e-1f938.webp",
+   "img": "🤸",
    "audio": "audio/w-swinging.mp3",
    "tags": [
     "sgk"
@@ -420,7 +420,7 @@
       },
       {
        "left": {
-        "img": "img/e-1f938.webp"
+        "img": "🤸"
        },
        "right": "swinging",
        "audio": "audio/w-swinging.mp3"

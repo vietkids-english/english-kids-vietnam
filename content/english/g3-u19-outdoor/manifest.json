@@ -11,7 +11,7 @@
   ],
   "note": "Bám tên Unit và từ vựng cơ bản của Tiếng Anh 3 Global Success; lời, hội thoại, chant, bài tập tự soạn (không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.",
   "path": "english/g3-u19-outdoor",
-  "bytes": 2094270,
+  "bytes": 2076270,
   "files": [
     {
       "path": "audio/.tts.json",
@@ -589,11 +589,6 @@
       "sha": "afb34f9f7f56d4d3"
     },
     {
-      "path": "img/e-1f938.webp",
-      "bytes": 17988,
-      "sha": "62951e892cdc9004"
-    },
-    {
       "path": "img/e-1f97e.webp",
       "bytes": 7262,
       "sha": "0cc72f7865f6f504"
@@ -630,8 +625,8 @@
     },
     {
       "path": "lesson.json",
-      "bytes": 35315,
-      "sha": "ceebdc4c29b4d3a1"
+      "bytes": 35303,
+      "sha": "2ddff439cff529e3"
     }
   ],
   "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"

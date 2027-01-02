@@ -11,7 +11,7 @@
   ],
   "note": "Bám tên Unit và từ vựng cơ bản của Tiếng Anh 3 Global Success; lời, hội thoại, chant, bài tập tự soạn (không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.",
   "path": "english/g3-u10-break-time",
-  "bytes": 2114744,
+  "bytes": 2096720,
   "files": [
     {
       "path": "audio/.tts.json",
@@ -574,11 +574,6 @@
       "sha": "eadb31bea8f7c334"
     },
     {
-      "path": "img/e-1f938.webp",
-      "bytes": 17988,
-      "sha": "62951e892cdc9004"
-    },
-    {
       "path": "img/e-1f95b.webp",
       "bytes": 7966,
       "sha": "98d48e2703af386d"
@@ -630,8 +625,8 @@
     },
     {
       "path": "lesson.json",
-      "bytes": 34427,
-      "sha": "cbf09b98e13ced01"
+      "bytes": 34391,
+      "sha": "cd835261dbbd1366"
     }
   ],
   "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"

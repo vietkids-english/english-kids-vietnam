@@ -11,7 +11,7 @@
   ],
   "note": "Chủ đề Gia đình theo Thông tư 50 (lĩnh vực làm quen tiếng Anh tự chọn). Hình: emoji. Lời, chant, truyện tự soạn. Giọng: Kokoro-82M.",
   "path": "preschool/k-family",
-  "bytes": 848350,
+  "bytes": 840789,
   "files": [
     {
       "path": "audio/.tts.json",
@@ -224,11 +224,6 @@
       "sha": "88fc45df2979e080"
     },
     {
-      "path": "img/e-1f469.webp",
-      "bytes": 7604,
-      "sha": "2b5acdd24f50d31d"
-    },
-    {
       "path": "img/e-1f474.webp",
       "bytes": 13818,
       "sha": "0a288cf40edb87c0"
@@ -245,8 +240,8 @@
     },
     {
       "path": "lesson.json",
-      "bytes": 8329,
-      "sha": "bb9c6277645a925d"
+      "bytes": 8372,
+      "sha": "22b6e78b72eb984c"
     },
     {
       "path": "listening.json",

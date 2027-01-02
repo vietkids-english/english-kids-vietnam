@@ -70,7 +70,16 @@
      "type": "flashcard",
      "word": "big",
      "vi": "to",
-     "img": "🐘",
+     "pair": [
+      {
+       "img": "🐘"
+      },
+      {
+       "img": "🐭",
+       "scale": 0.3,
+       "dim": true
+      }
+     ],
      "audio": "audio/w-big.mp3"
     },
     {
@@ -78,7 +87,16 @@
      "type": "flashcard",
      "word": "small",
      "vi": "nhỏ",
-     "img": "🐭",
+     "pair": [
+      {
+       "img": "🐘",
+       "dim": true
+      },
+      {
+       "img": "🐭",
+       "scale": 0.3
+      }
+     ],
      "audio": "audio/w-small.mp3"
     },
     {
@@ -86,7 +104,16 @@
      "type": "flashcard",
      "word": "long",
      "vi": "dài",
-     "img": "🐍",
+     "pair": [
+      {
+       "img": "🐍"
+      },
+      {
+       "img": "🐛",
+       "scale": 0.45,
+       "dim": true
+      }
+     ],
      "audio": "audio/w-long.mp3"
     },
     {
@@ -94,7 +121,16 @@
      "type": "flashcard",
      "word": "short",
      "vi": "ngắn",
-     "img": "🐛",
+     "pair": [
+      {
+       "img": "🐍",
+       "dim": true
+      },
+      {
+       "img": "🐛",
+       "scale": 0.45
+      }
+     ],
      "audio": "audio/w-short.mp3"
     },
     {
@@ -102,7 +138,16 @@
      "type": "flashcard",
      "word": "tall",
      "vi": "cao",
-     "img": "img/e-1f992.webp",
+     "pair": [
+      {
+       "img": "img/e-1f992.webp"
+      },
+      {
+       "img": "img/e-1f415.webp",
+       "scale": 0.4,
+       "dim": true
+      }
+     ],
      "audio": "audio/w-tall.mp3"
     },
     {
@@ -115,19 +160,23 @@
        "left": {
         "text": "🐘"
        },
-       "right": "big"
+       "right": "big",
+       "audio": "audio/w-big.mp3"
       },
       {
        "left": {
-        "text": "🐭"
+        "text": "🐭",
+        "scale": 0.4
        },
-       "right": "small"
+       "right": "small",
+       "audio": "audio/w-small.mp3"
       },
       {
        "left": {
         "text": "🦒"
        },
-       "right": "tall"
+       "right": "tall",
+       "audio": "audio/w-tall.mp3"
       }
      ]
     }
@@ -166,16 +215,20 @@
    ],
    "activities": [
     {
-     "id": "or-1",
-     "type": "order",
-     "prompt": "Make the sentence.",
-     "promptVi": "Xếp thành câu.",
-     "words": [
-      "The",
-      "snake",
-      "is",
-      "long."
-     ]
+     "id": "li-t1",
+     "type": "listen",
+     "promptVi": "Nghe rồi chọn hình đúng.",
+     "audio": "audio/q-li-t1.mp3",
+     "choices": [
+      {
+       "text": "🐍"
+      },
+      {
+       "text": "🐛",
+       "scale": 0.45
+      }
+     ],
+     "answer": 0
     },
     {
      "id": "fi-1",
@@ -208,7 +261,8 @@
        "text": "🐘"
       },
       {
-       "text": "🐭"
+       "text": "🐭",
+       "scale": 0.3
       }
      ],
      "answer": 0,
@@ -223,7 +277,8 @@
        "text": "🐻"
       },
       {
-       "text": "🐜"
+       "text": "🐜",
+       "scale": 0.3
       }
      ],
      "answer": 1,
@@ -238,7 +293,8 @@
        "text": "🐍"
       },
       {
-       "text": "🐛"
+       "text": "🐛",
+       "scale": 0.45
       }
      ],
      "answer": 0,
@@ -250,7 +306,8 @@
      "prompt": "Which one is short?",
      "choices": [
       {
-       "text": "✏️"
+       "text": "✏️",
+       "scale": 0.45
       },
       {
        "text": "📏"
@@ -299,7 +356,16 @@
     {
      "id": "sp-1",
      "type": "speak",
-     "img": "🐘",
+     "pair": [
+      {
+       "img": "🐘"
+      },
+      {
+       "img": "🐭",
+       "scale": 0.3,
+       "dim": true
+      }
+     ],
      "say": "The elephant is big.",
      "audio": "audio/s1.mp3",
      "accept": [
@@ -310,7 +376,16 @@
     {
      "id": "sp-2",
      "type": "speak",
-     "img": "🐭",
+     "pair": [
+      {
+       "img": "🐘",
+       "dim": true
+      },
+      {
+       "img": "🐭",
+       "scale": 0.3
+      }
+     ],
      "say": "The mouse is small.",
      "audio": "audio/s2.mp3",
      "accept": [

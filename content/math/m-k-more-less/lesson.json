@@ -115,19 +115,22 @@
        "left": {
         "text": "➕"
        },
-       "right": "one more"
+       "right": "one more",
+       "audio": "audio/w-one-more.mp3"
       },
       {
        "left": {
         "text": "➖"
        },
-       "right": "one less"
+       "right": "one less",
+       "audio": "audio/w-one-less.mp3"
       },
       {
        "left": {
         "text": "🟰"
        },
-       "right": "same"
+       "right": "same",
+       "audio": "audio/w-same.mp3"
       }
      ]
     }
@@ -166,18 +169,19 @@
    ],
    "activities": [
     {
-     "id": "or-1",
-     "type": "order",
-     "prompt": "Make the sentence.",
-     "promptVi": "Xếp thành câu.",
-     "words": [
-      "Four",
-      "and",
-      "one",
-      "more",
-      "is",
-      "five."
-     ]
+     "id": "li-t1",
+     "type": "listen",
+     "promptVi": "Nghe rồi chọn hình đúng.",
+     "audio": "audio/q-li-t1.mp3",
+     "choices": [
+      {
+       "text": "🍎🍎🍎🍎 ➕ 🍎"
+      },
+      {
+       "text": "🍎🍎🍎🍎 ➖ 🍎"
+      }
+     ],
+     "answer": 0
     },
     {
      "id": "fi-1",

@@ -11,7 +11,7 @@
   ],
   "note": "Chủ đề Trường mầm non · bài 3 theo Thông tư 50 (lĩnh vực làm quen tiếng Anh tự chọn). Hình: emoji. Lời, chant, truyện tự soạn. Giọng: Kokoro-82M.",
   "path": "preschool/k-school-3",
-  "bytes": 633196,
+  "bytes": 615148,
   "files": [
     {
       "path": "audio/.tts.json",
@@ -214,19 +214,14 @@
       "sha": "31185e4536e798a1"
     },
     {
-      "path": "img/e-1f938.webp",
-      "bytes": 17988,
-      "sha": "62951e892cdc9004"
-    },
-    {
       "path": "img/e-1f944.webp",
       "bytes": 4796,
       "sha": "778801b3e3be8031"
     },
     {
       "path": "lesson.json",
-      "bytes": 8676,
-      "sha": "d23b54fb529ae94e"
+      "bytes": 8628,
+      "sha": "5e087ac3bb313a05"
     },
     {
       "path": "listening.json",
@@ -235,8 +230,8 @@
     },
     {
       "path": "words.json",
-      "bytes": 1189,
-      "sha": "bba136b8f7134385"
+      "bytes": 1177,
+      "sha": "202e1a857b4628c8"
     }
   ],
   "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"

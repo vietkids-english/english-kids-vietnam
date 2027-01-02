@@ -11,7 +11,7 @@
   ],
   "note": "Bám tên Unit và từ vựng cơ bản của Tiếng Anh 2 Global Success; lời, hội thoại, chant, bài tập tự soạn (không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.",
   "path": "english/g2-u14-home",
-  "bytes": 2060430,
+  "bytes": 2052826,
   "files": [
     {
       "path": "audio/.tts.json",
@@ -582,11 +582,6 @@
       "path": "img/e-1f467.webp",
       "bytes": 13242,
       "sha": "88fc45df2979e080"
-    },
-    {
-      "path": "img/e-1f469.webp",
-      "bytes": 7604,
-      "sha": "2b5acdd24f50d31d"
     },
     {
       "path": "img/e-1f475.webp",

@@ -73,7 +73,7 @@
   {
    "word": "P.E.",
    "vi": "môn Thể dục",
-   "img": "img/e-1f938.webp",
+   "img": "🤸",
    "audio": "audio/w-p-e.mp3",
    "tags": [
     "fun"
@@ -352,7 +352,7 @@
       },
       {
        "left": {
-        "img": "img/e-1f938.webp"
+        "img": "🤸"
        },
        "right": "P.E.",
        "audio": "audio/w-p-e.mp3"
@@ -798,7 +798,7 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "img/e-1f938.webp",
+     "img": "🤸",
      "sentence": "I have P.E. ___ Fridays.",
      "choices": [
       "on",
@@ -1713,7 +1713,7 @@
       },
       {
        "word": "P.E.",
-       "img": "img/e-1f938.webp",
+       "img": "🤸",
        "audio": "audio/w-p-e.mp3"
       },
       {

@@ -127,7 +127,7 @@
   {
    "word": "P.E.",
    "vi": "môn Thể dục",
-   "img": "img/e-1f938.webp",
+   "img": "🤸",
    "audio": "audio/w-p-e.mp3",
    "tags": [
     "subjects"
@@ -531,7 +531,7 @@
        "img": "☀️"
       },
       {
-       "img": "img/e-1f938.webp"
+       "img": "🤸"
       },
       {
        "img": "🧺"
@@ -736,7 +736,7 @@
        "img": "🎵"
       },
       {
-       "img": "img/e-1f938.webp"
+       "img": "🤸"
       }
      ],
      "answer": 0
@@ -866,7 +866,7 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "img/e-1f938.webp",
+     "img": "🤸",
      "sentence": "We have ___ on Thursdays.",
      "choices": [
       "P.E.",
@@ -1783,7 +1783,7 @@
       },
       {
        "word": "P.E.",
-       "img": "img/e-1f938.webp",
+       "img": "🤸",
        "audio": "audio/w-p-e.mp3"
       },
       {

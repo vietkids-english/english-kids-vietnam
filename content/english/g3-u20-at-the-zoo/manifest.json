@@ -11,7 +11,7 @@
   ],
   "note": "Bám tên Unit và từ vựng cơ bản của Tiếng Anh 3 Global Success; lời, hội thoại, chant, bài tập tự soạn (không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.",
   "path": "english/g3-u20-at-the-zoo",
-  "bytes": 2416701,
+  "bytes": 2398689,
   "files": [
     {
       "path": "audio/.tts.json",
@@ -649,11 +649,6 @@
       "sha": "1e88fa6c79680464"
     },
     {
-      "path": "img/e-1f938.webp",
-      "bytes": 17988,
-      "sha": "62951e892cdc9004"
-    },
-    {
       "path": "img/e-1f981.webp",
       "bytes": 24324,
       "sha": "62d50ab8e08690a1"
@@ -730,8 +725,8 @@
     },
     {
       "path": "lesson.json",
-      "bytes": 37835,
-      "sha": "1dbb71aa4b87ec1a"
+      "bytes": 37811,
+      "sha": "fde2c134a5a9c229"
     }
   ],
   "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"

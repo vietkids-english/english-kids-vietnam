@@ -12,7 +12,7 @@
   "region": "counting-cove",
   "note": "Toán tiếng Anh, bám mạch bài Toán Kết nối tri thức (chỉ bám phạm vi, lời và đề tự soạn).",
   "path": "math/m-k-count5",
-  "bytes": 353708,
+  "bytes": 340650,
   "files": [
     {
       "path": "audio/.tts.json",
@@ -120,11 +120,6 @@
       "sha": "4d2d5c18270ee146"
     },
     {
-      "path": "img/e-1f590.webp",
-      "bytes": 13046,
-      "sha": "088d38e9dc6f667d"
-    },
-    {
       "path": "img/e-1f980.webp",
       "bytes": 16366,
       "sha": "48a92fa46a1d6a6e"
@@ -136,8 +131,8 @@
     },
     {
       "path": "lesson.json",
-      "bytes": 5731,
-      "sha": "d5441bf15320528d"
+      "bytes": 5719,
+      "sha": "f04faecb0c170a80"
     }
   ],
   "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"

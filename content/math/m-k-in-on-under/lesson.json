@@ -115,19 +115,22 @@
        "left": {
         "text": "📥"
        },
-       "right": "in"
+       "right": "in",
+       "audio": "audio/w-in.mp3"
       },
       {
        "left": {
         "text": "🔝"
        },
-       "right": "on"
+       "right": "on",
+       "audio": "audio/w-on.mp3"
       },
       {
        "left": {
         "text": "⬇️"
        },
-       "right": "under"
+       "right": "under",
+       "audio": "audio/w-under.mp3"
       }
      ]
     }
@@ -166,18 +169,19 @@
    ],
    "activities": [
     {
-     "id": "or-1",
-     "type": "order",
-     "prompt": "Make the sentence.",
-     "promptVi": "Xếp thành câu.",
-     "words": [
-      "The",
-      "ball",
-      "is",
-      "under",
-      "the",
-      "table."
-     ]
+     "id": "li-t1",
+     "type": "listen",
+     "promptVi": "Nghe rồi chọn hình đúng.",
+     "audio": "audio/q-li-t1.mp3",
+     "choices": [
+      {
+       "text": "⚽⬇️🪑"
+      },
+      {
+       "text": "⚽🔝🪑"
+      }
+     ],
+     "answer": 0
     },
     {
      "id": "fi-1",

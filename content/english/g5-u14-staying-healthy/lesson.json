@@ -55,7 +55,7 @@
   {
    "word": "do morning exercise",
    "vi": "tập thể dục buổi sáng",
-   "img": "img/e-1f938.webp",
+   "img": "🤸",
    "audio": "audio/w-do-morning-exercise.mp3",
    "tags": [
     "hab"
@@ -437,7 +437,7 @@
      "pairs": [
       {
        "left": {
-        "img": "img/e-1f938.webp"
+        "img": "🤸"
        },
        "right": "do morning exercise",
        "audio": "audio/w-do-morning-exercise.mp3"
@@ -932,7 +932,7 @@
        "img": "img/e-1f6b6.webp"
       },
       {
-       "img": "img/e-1f938.webp"
+       "img": "🤸"
       }
      ],
      "answer": 1
@@ -1035,7 +1035,7 @@
      "type": "fill",
      "prompt": "Choose the word.",
      "promptVi": "Chọn từ đúng.",
-     "img": "img/e-1f938.webp",
+     "img": "🤸",
      "sentence": "How often do you do morning exercise? ___.",
      "choices": [
       "Every day",
@@ -1095,7 +1095,7 @@
        "text": "help"
       },
       {
-       "img": "img/e-1f9cd.webp",
+       "img": "🧍",
        "text": "thin"
       }
      ],
@@ -1109,7 +1109,7 @@
      "audio": "audio/p-thin.mp3",
      "choices": [
       {
-       "img": "img/e-1f9cd.webp",
+       "img": "🧍",
        "text": "thin"
       },
       {
@@ -2012,7 +2012,7 @@
      "stall": [
       {
        "word": "do morning exercise",
-       "img": "img/e-1f938.webp",
+       "img": "🤸",
        "audio": "audio/w-do-morning-exercise.mp3"
       },
       {

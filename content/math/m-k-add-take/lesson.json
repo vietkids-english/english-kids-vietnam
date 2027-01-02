@@ -1,0 +1,400 @@
+{
+ "id": "m-k-add-take",
+ "strand": "C",
+ "grade": "k",
+ "title": "Add and take away",
+ "titleVi": "Thêm vào, bớt đi trong phạm vi 10",
+ "emoji": "🐦",
+ "region": "counting-cove",
+ "words": [
+  {
+   "word": "add",
+   "vi": "thêm vào",
+   "img": "🐦🐦 ➕ 🐦",
+   "audio": "audio/w-add.mp3"
+  },
+  {
+   "word": "take away",
+   "vi": "bớt đi",
+   "img": "🐦🐦🐦 ➖ 🐦",
+   "audio": "audio/w-take-away.mp3"
+  },
+  {
+   "word": "fly away",
+   "vi": "bay đi",
+   "img": "🐦💨",
+   "audio": "audio/w-fly-away.mp3"
+  },
+  {
+   "word": "come",
+   "vi": "đến thêm",
+   "img": "🐱➡️",
+   "audio": "audio/w-come.mp3"
+  },
+  {
+   "word": "how many now",
+   "vi": "bây giờ có mấy",
+   "img": "❓",
+   "audio": "audio/w-how-many-now.mp3"
+  }
+ ],
+ "patterns": [
+  "___ and ___ more is ___.",
+  "___ take away ___ is ___."
+ ],
+ "review": "Kể chuyện nhỏ khi ăn: \"Four grapes. I eat one. How many now?\" để con thêm, bớt bằng đồ thật.",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Three little birds up in a tree,",
+     "One flies away, now two I see!",
+     "Two little birds, one more comes,",
+     "Now there are three, beat the drums!"
+    ],
+    "imgs": [
+     "🐦🐦🐦",
+     "🐦🐦🐦 ➖ 🐦",
+     "🐦🐦 ➕ 🐦",
+     "🐦🐦🐦"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "add",
+     "vi": "thêm vào",
+     "img": "🐦🐦 ➕ 🐦",
+     "audio": "audio/w-add.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "take away",
+     "vi": "bớt đi",
+     "img": "🐦🐦🐦 ➖ 🐦",
+     "audio": "audio/w-take-away.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "fly away",
+     "vi": "bay đi",
+     "img": "🐦💨",
+     "audio": "audio/w-fly-away.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "come",
+     "vi": "đến thêm",
+     "img": "🐱➡️",
+     "audio": "audio/w-come.mp3"
+    },
+    {
+     "id": "fc-4",
+     "type": "flashcard",
+     "word": "how many now",
+     "vi": "bây giờ có mấy",
+     "img": "❓",
+     "audio": "audio/w-how-many-now.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "text": "➕"
+       },
+       "right": "add",
+       "audio": "audio/w-add.mp3"
+      },
+      {
+       "left": {
+        "text": "➖"
+       },
+       "right": "take away",
+       "audio": "audio/w-take-away.mp3"
+      },
+      {
+       "left": {
+        "text": "🐦💨"
+       },
+       "right": "fly away",
+       "audio": "audio/w-fly-away.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Three birds are in the tree.",
+     "vi": "Có ba con chim trên cây.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Oh! One bird flies away.",
+     "vi": "Ồ! Một con bay đi rồi.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "How many birds now?",
+     "vi": "Bây giờ còn mấy con?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Two birds! Three take away one is two.",
+     "vi": "Hai con! Ba bớt một còn hai.",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "li-t1",
+     "type": "listen",
+     "promptVi": "Nghe rồi chọn hình đúng.",
+     "audio": "audio/q-li-t1.mp3",
+     "choices": [
+      {
+       "text": "🐦🐦 ➕ 🐦"
+      },
+      {
+       "text": "🐦🐦 ➖ 🐦"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Three birds. One flies away. How many now?",
+     "choices": [
+      {
+       "text": "1"
+      },
+      {
+       "text": "2"
+      },
+      {
+       "text": "3"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "🐦🐦🐦 ➖ 🐦"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Two cats. Two more come. How many now?",
+     "choices": [
+      {
+       "text": "3"
+      },
+      {
+       "text": "4"
+      },
+      {
+       "text": "5"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "🐱🐱 ➕ 🐱🐱"
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "promptVi": "Nghe rồi chọn hình đúng.",
+     "audio": "audio/q-li-1.mp3",
+     "choices": [
+      {
+       "text": "2"
+      },
+      {
+       "text": "3"
+      },
+      {
+       "text": "4"
+      }
+     ],
+     "answer": 0,
+     "img": "🍎🍎🍎🍎 ➖ 🍎🍎"
+    },
+    {
+     "id": "co-1",
+     "type": "count",
+     "prompt": "Six ducks and three more ducks. How many ducks in all?",
+     "promptVi": "Chạm đếm từng cái rồi chọn số.",
+     "thing": "img/e-1f986.webp",
+     "n": 9,
+     "choices": [
+      8,
+      9,
+      10
+     ],
+     "audio": "audio/q-co-1.mp3"
+    },
+    {
+     "id": "ch-3",
+     "type": "choice",
+     "prompt": "Seven fish. Two swim away. How many now?",
+     "choices": [
+      {
+       "text": "4"
+      },
+      {
+       "text": "5"
+      },
+      {
+       "text": "6"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-3.mp3",
+     "img": "🐟🐟🐟🐟🐟🐟🐟 ➖ 🐟🐟"
+    },
+    {
+     "id": "ch-4",
+     "type": "choice",
+     "prompt": "Five and three more is…",
+     "choices": [
+      {
+       "text": "7"
+      },
+      {
+       "text": "8"
+      },
+      {
+       "text": "9"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-4.mp3",
+     "img": "img/tf-5-3.w.svg"
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "promptVi": "Nghe rồi chọn hình đúng.",
+     "audio": "audio/q-li-2.mp3",
+     "choices": [
+      {
+       "text": "🍓🍓🍓🍓🍓🍓"
+      },
+      {
+       "text": "🍓🍓🍓🍓"
+      },
+      {
+       "text": "🍓🍓"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "nu-1",
+     "type": "number",
+     "prompt": "Ten balloons. One pops. How many now?",
+     "answer": 9,
+     "audio": "audio/q-nu-1.mp3",
+     "img": "🎈🎈🎈🎈🎈🎈🎈🎈🎈🎈 ➖ 🎈"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "There are 6 cookies on a plate. Bo eats 2 cookies.",
+    "vi": "Có 6 cái bánh quy trên đĩa. Bo ăn 2 cái.",
+    "img": "🍪🍪🍪🍪🍪🍪 ➖ 🍪🍪",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "How many cookies are left?",
+     "choices": [
+      {
+       "text": "3"
+      },
+      {
+       "text": "4"
+      },
+      {
+       "text": "5"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-pr-1.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "🐦🐦🐦 ➖ 🐦",
+     "say": "Three take away one is two.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "3 take away 1 is 2",
+      "three take away one two"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "img/tf-5-3.w.svg",
+     "say": "Five and three more is eight.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "5 and 3 is 8",
+      "five and three eight"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -11,7 +11,7 @@
   ],
   "note": "Chủ đề Số đếm theo Thông tư 50 (lĩnh vực làm quen tiếng Anh tự chọn). Hình: emoji. Lời, chant, truyện tự soạn. Giọng: Kokoro-82M.",
   "path": "preschool/k-numbers",
-  "bytes": 909659,
+  "bytes": 896601,
   "files": [
     {
       "path": "audio/.tts.json",
@@ -224,19 +224,14 @@
       "sha": "f884c5cb7edf4e80"
     },
     {
-      "path": "img/e-1f590.webp",
-      "bytes": 13046,
-      "sha": "088d38e9dc6f667d"
-    },
-    {
       "path": "img/e-2b50.webp",
       "bytes": 13164,
       "sha": "6608c1c1185e0cf2"
     },
     {
       "path": "lesson.json",
-      "bytes": 8078,
-      "sha": "d35862825fae2edc"
+      "bytes": 8066,
+      "sha": "4d56f230fbb1f31d"
     },
     {
       "path": "listening.json",

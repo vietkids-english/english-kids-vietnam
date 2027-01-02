@@ -37,7 +37,7 @@
   {
    "word": "slim",
    "vi": "mảnh khảnh",
-   "img": "img/e-1f9cd.webp",
+   "img": "🧍",
    "audio": "audio/w-slim.mp3",
    "tags": [
     "size"
@@ -375,7 +375,7 @@
       },
       {
        "left": {
-        "img": "img/e-1f9cd.webp"
+        "img": "🧍"
        },
        "right": "slim",
        "audio": "audio/w-slim.mp3"
@@ -1293,7 +1293,7 @@
      "prompt": "Listen to the talk.",
      "promptVi": "Nghe đoạn nói chuyện (có thể nghe nhiều lần), rồi trả lời câu hỏi.",
      "title": "Ngoc and David",
-     "img": "img/e-1f9cd.webp",
+     "img": "🧍",
      "sentences": [
       {
        "text": "David, is this your brother?",
@@ -1430,7 +1430,7 @@
      "prompt": "Listen and read.",
      "promptVi": "Nghe và đọc. Chạm vào câu để nghe lại, xem nghĩa.",
      "title": "Bill's family",
-     "img": "img/e-1f9cd.webp",
+     "img": "🧍",
      "sentences": [
       {
        "text": "Hello, I'm Bill.",
@@ -1680,7 +1680,7 @@
      "mode": "type",
      "word": "slim",
      "vi": "mảnh khảnh",
-     "img": "img/e-1f9cd.webp",
+     "img": "🧍",
      "frame": "She's thin. She's ___.",
      "prompt": "Look and write.",
      "promptVi": "Nhìn hình, viết từ còn thiếu."
@@ -1768,7 +1768,7 @@
       },
       {
        "word": "slim",
-       "img": "img/e-1f9cd.webp",
+       "img": "🧍",
        "audio": "audio/w-slim.mp3"
       },
       {

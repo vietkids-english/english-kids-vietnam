@@ -100,7 +100,7 @@
   {
    "word": "gymnastics",
    "vi": "thể dục dụng cụ",
-   "img": "img/e-1f938.webp",
+   "img": "🤸",
    "audio": "audio/w-gymnastics.mp3",
    "tags": [
     "more"
@@ -415,7 +415,7 @@
       },
       {
        "left": {
-        "img": "img/e-1f938.webp"
+        "img": "🤸"
        },
        "right": "gymnastics",
        "audio": "audio/w-gymnastics.mp3"
@@ -2007,7 +2007,7 @@
       },
       {
        "word": "gymnastics",
-       "img": "img/e-1f938.webp",
+       "img": "🤸",
        "audio": "audio/w-gymnastics.mp3"
       },
       {

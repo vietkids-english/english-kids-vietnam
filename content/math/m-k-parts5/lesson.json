@@ -1,0 +1,392 @@
+{
+ "id": "m-k-parts5",
+ "strand": "C",
+ "grade": "k",
+ "title": "Parts of 5",
+ "titleVi": "Tách, gộp trong phạm vi 5",
+ "emoji": "🍒",
+ "region": "counting-cove",
+ "words": [
+  {
+   "word": "whole",
+   "vi": "cả nhóm (gộp lại)",
+   "img": "🍎🍎🍎🍎🍎",
+   "audio": "audio/w-whole.mp3"
+  },
+  {
+   "word": "part",
+   "vi": "một phần (tách ra)",
+   "img": "🍎🍎",
+   "audio": "audio/w-part.mp3"
+  },
+  {
+   "word": "together",
+   "vi": "gộp lại",
+   "img": "🍎🍎 ➕ 🍎🍎🍎",
+   "audio": "audio/w-together.mp3"
+  },
+  {
+   "word": "number bond",
+   "vi": "sơ đồ tách gộp",
+   "img": "img/bond-5-2-3.w.svg",
+   "audio": "audio/w-number-bond.mp3"
+  }
+ ],
+ "patterns": [
+  "___ and ___ make five.",
+  "Five is two and three."
+ ],
+ "review": "Cho con 5 hạt đậu, chia vào hai tay theo nhiều cách rồi nói: \"Two and three make five\", \"One and four make five\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "One and two make three!",
+     "Two and two make four!",
+     "Two and three make five!",
+     "Let's make some more!"
+    ],
+    "imgs": [
+     "img/bond-3-1-2.w.svg",
+     "img/bond-4-2-2.w.svg",
+     "img/bond-5-2-3.w.svg",
+     "🍎🍎 ➕ 🍎🍎🍎"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "whole",
+     "vi": "cả nhóm (gộp lại)",
+     "img": "🍎🍎🍎🍎🍎",
+     "audio": "audio/w-whole.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "part",
+     "vi": "một phần (tách ra)",
+     "img": "🍎🍎",
+     "audio": "audio/w-part.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "together",
+     "vi": "gộp lại",
+     "img": "🍎🍎 ➕ 🍎🍎🍎",
+     "audio": "audio/w-together.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "number bond",
+     "vi": "sơ đồ tách gộp",
+     "img": "img/bond-5-2-3.w.svg",
+     "audio": "audio/w-number-bond.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/bond-3-1-2.w.svg"
+       },
+       "right": "three",
+       "audio": "audio/w-three.mp3"
+      },
+      {
+       "left": {
+        "img": "img/bond-4-1-3.w.svg"
+       },
+       "right": "four",
+       "audio": "audio/w-four.mp3"
+      },
+      {
+       "left": {
+        "img": "img/bond-5-2-3.w.svg"
+       },
+       "right": "five",
+       "audio": "audio/w-five.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "pu",
+     "text": "I have five apples.",
+     "vi": "Mình có năm quả táo.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Put two here and three there.",
+     "vi": "Để hai quả ở đây, ba quả ở kia.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Two apples and three apples.",
+     "vi": "Hai quả táo và ba quả táo.",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "Two and three make five!",
+     "vi": "Hai và ba gộp lại là năm!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "li-t1",
+     "type": "listen",
+     "promptVi": "Nghe rồi chọn hình đúng.",
+     "audio": "audio/q-li-t1.mp3",
+     "choices": [
+      {
+       "img": "img/bond-5-2-3.w.svg"
+      },
+      {
+       "img": "img/bond-5-1-4.w.svg"
+      },
+      {
+       "img": "img/bond-4-2-2.w.svg"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "Two and three make…",
+     "choices": [
+      {
+       "text": "4"
+      },
+      {
+       "text": "5"
+      },
+      {
+       "text": "6"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "🍎🍎 ➕ 🍎🍎🍎"
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "promptVi": "Nghe rồi chọn hình đúng.",
+     "audio": "audio/q-li-1.mp3",
+     "choices": [
+      {
+       "text": "🐟 ➕ 🐟🐟🐟"
+      },
+      {
+       "text": "🐟🐟 ➕ 🐟🐟"
+      },
+      {
+       "text": "🐟 ➕ 🐟🐟"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "co-1",
+     "type": "count",
+     "prompt": "How many ladybirds in all?",
+     "promptVi": "Chạm đếm từng cái rồi chọn số.",
+     "thing": "img/e-1f41e.webp",
+     "n": 4,
+     "choices": [
+      3,
+      4,
+      5
+     ],
+     "audio": "audio/q-co-1.mp3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "Five is two and…",
+     "choices": [
+      {
+       "text": "2"
+      },
+      {
+       "text": "3"
+      },
+      {
+       "text": "4"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "img/bond-5-2-q.w.svg"
+    },
+    {
+     "id": "so-1",
+     "type": "sort",
+     "prompt": "How many in all? Put them in the right box.",
+     "promptVi": "Xếp vào đúng ô.",
+     "audio": "audio/q-so-1.mp3",
+     "bins": [
+      "3",
+      "4",
+      "5"
+     ],
+     "items": [
+      {
+       "img": "🍎 ➕ 🍎🍎",
+       "bin": 0
+      },
+      {
+       "img": "🍎🍎 ➕ 🍎🍎",
+       "bin": 1
+      },
+      {
+       "img": "🍎🍎 ➕ 🍎🍎🍎",
+       "bin": 2
+      },
+      {
+       "img": "🍎 ➕ 🍎🍎🍎🍎",
+       "bin": 2
+      }
+     ]
+    },
+    {
+     "id": "ch-3",
+     "type": "choice",
+     "prompt": "Four is one and…",
+     "choices": [
+      {
+       "text": "1"
+      },
+      {
+       "text": "2"
+      },
+      {
+       "text": "3"
+      }
+     ],
+     "answer": 2,
+     "audio": "audio/q-ch-3.mp3",
+     "img": "img/bond-4-1-q.w.svg"
+    },
+    {
+     "id": "ch-4",
+     "type": "choice",
+     "prompt": "Which one makes five?",
+     "choices": [
+      {
+       "img": "img/bond-5-1-4.w.svg"
+      },
+      {
+       "img": "img/bond-4-1-3.w.svg"
+      },
+      {
+       "img": "img/bond-3-1-2.w.svg"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-4.mp3"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "There are 4 ducks. 2 ducks swim in the pond. The other ducks are on the grass.",
+    "vi": "Có 4 con vịt. 2 con đang bơi dưới ao. Mấy con còn lại ở trên bãi cỏ?",
+    "img": "🦆🦆🦆🦆",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "How many ducks are on the grass?",
+     "choices": [
+      {
+       "text": "1"
+      },
+      {
+       "text": "2"
+      },
+      {
+       "text": "3"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-pr-1.mp3",
+     "img": "img/bond-4-2-q.w.svg"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "img/bond-5-2-3.w.svg",
+     "say": "Two and three make five.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "2 and 3 make 5",
+      "two and three five"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "img/bond-5-1-4.w.svg",
+     "say": "Five is one and four.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "5 is 1 and 4",
+      "five one and four"
+     ]
+    }
+   ]
+  }
+ ]
+}

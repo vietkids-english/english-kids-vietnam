@@ -297,7 +297,7 @@
     {
      "id": "sp-2",
      "type": "speak",
-     "img": "img/e-1f590.webp",
+     "img": "🖐",
      "say": "One, two, three, four, five!",
      "accept": [
       "1 2 3 4 5"

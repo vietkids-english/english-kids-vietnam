@@ -199,7 +199,7 @@
   {
    "word": "PE",
    "vi": "môn Thể dục",
-   "img": "img/e-1f938.webp",
+   "img": "🤸",
    "audio": "audio/w-pe.mp3",
    "tags": [
     "sgk"
@@ -489,7 +489,7 @@
       },
       {
        "left": {
-        "img": "img/e-1f938.webp"
+        "img": "🤸"
        },
        "right": "PE",
        "audio": "audio/w-pe.mp3"

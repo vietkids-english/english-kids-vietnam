@@ -1,0 +1,194 @@
+{
+  "id": "m-k-parts5",
+  "strand": "C",
+  "level": "k",
+  "title": "Parts of 5",
+  "titleVi": "Tách, gộp trong phạm vi 5",
+  "version": "0.1.0",
+  "sources": [
+    "vk-self-001",
+    "kokoro-82m"
+  ],
+  "region": "counting-cove",
+  "note": "Toán tiếng Anh, bám phạm vi bài Toán Kết nối tri thức; lời và đề tự soạn.",
+  "path": "math/m-k-parts5",
+  "bytes": 357078,
+  "files": [
+    {
+      "path": "audio/.tts.json",
+      "bytes": 734,
+      "sha": "f3e1679b76659a3d"
+    },
+    {
+      "path": "audio/chant.mp3",
+      "bytes": 43916,
+      "sha": "a5807244804ad391"
+    },
+    {
+      "path": "audio/d1.mp3",
+      "bytes": 11372,
+      "sha": "e41aff014e7214db"
+    },
+    {
+      "path": "audio/d2.mp3",
+      "bytes": 12044,
+      "sha": "af683234a5ef27da"
+    },
+    {
+      "path": "audio/d3.mp3",
+      "bytes": 13580,
+      "sha": "4fe284c3b1174338"
+    },
+    {
+      "path": "audio/d4.mp3",
+      "bytes": 10988,
+      "sha": "4494feb0f55d5ffe"
+    },
+    {
+      "path": "audio/q-ch-1.mp3",
+      "bytes": 10124,
+      "sha": "fcc9aaa593948f67"
+    },
+    {
+      "path": "audio/q-ch-2.mp3",
+      "bytes": 10700,
+      "sha": "38d4e1e71d561685"
+    },
+    {
+      "path": "audio/q-ch-3.mp3",
+      "bytes": 10412,
+      "sha": "6b8258f88348da62"
+    },
+    {
+      "path": "audio/q-ch-4.mp3",
+      "bytes": 10604,
+      "sha": "109718bb3876ab82"
+    },
+    {
+      "path": "audio/q-co-1.mp3",
+      "bytes": 12524,
+      "sha": "19edae5ee529ae10"
+    },
+    {
+      "path": "audio/q-li-1.mp3",
+      "bytes": 10988,
+      "sha": "b4eb6e976d5c4485"
+    },
+    {
+      "path": "audio/q-li-t1.mp3",
+      "bytes": 11276,
+      "sha": "522b99df502ece6f"
+    },
+    {
+      "path": "audio/q-pr-1.mp3",
+      "bytes": 12716,
+      "sha": "47d199605780539a"
+    },
+    {
+      "path": "audio/q-so-1.mp3",
+      "bytes": 19916,
+      "sha": "d138c0840a760364"
+    },
+    {
+      "path": "audio/s1.mp3",
+      "bytes": 11276,
+      "sha": "32a918eaf727adca"
+    },
+    {
+      "path": "audio/s2.mp3",
+      "bytes": 10988,
+      "sha": "c32f03a3f7065b0b"
+    },
+    {
+      "path": "audio/story.mp3",
+      "bytes": 33644,
+      "sha": "92feb196b300926b"
+    },
+    {
+      "path": "audio/w-five.mp3",
+      "bytes": 9164,
+      "sha": "1a907a2fb8b7bd7a"
+    },
+    {
+      "path": "audio/w-four.mp3",
+      "bytes": 9596,
+      "sha": "1c62baf24b3e135e"
+    },
+    {
+      "path": "audio/w-number-bond.mp3",
+      "bytes": 11324,
+      "sha": "ee2ae86e02edffac"
+    },
+    {
+      "path": "audio/w-part.mp3",
+      "bytes": 9020,
+      "sha": "7dd645b7c3a4daa0"
+    },
+    {
+      "path": "audio/w-three.mp3",
+      "bytes": 9740,
+      "sha": "f7512bd88a471f8b"
+    },
+    {
+      "path": "audio/w-together.mp3",
+      "bytes": 10172,
+      "sha": "a94cc115be6afbde"
+    },
+    {
+      "path": "audio/w-whole.mp3",
+      "bytes": 9308,
+      "sha": "607f005b6c7ba9e7"
+    },
+    {
+      "path": "img/bond-3-1-2.w.svg",
+      "bytes": 754,
+      "sha": "3216d722ffead0be"
+    },
+    {
+      "path": "img/bond-4-1-3.w.svg",
+      "bytes": 851,
+      "sha": "bad0e32906d32feb"
+    },
+    {
+      "path": "img/bond-4-1-q.w.svg",
+      "bytes": 828,
+      "sha": "e3d2e477e1889ba4"
+    },
+    {
+      "path": "img/bond-4-2-2.w.svg",
+      "bytes": 850,
+      "sha": "e64d6444586f2f24"
+    },
+    {
+      "path": "img/bond-4-2-q.w.svg",
+      "bytes": 876,
+      "sha": "6ec340f5ea91c565"
+    },
+    {
+      "path": "img/bond-5-1-4.w.svg",
+      "bytes": 948,
+      "sha": "ad39f9aedf695a8e"
+    },
+    {
+      "path": "img/bond-5-2-3.w.svg",
+      "bytes": 947,
+      "sha": "3dda8e3c5f69ee50"
+    },
+    {
+      "path": "img/bond-5-2-q.w.svg",
+      "bytes": 924,
+      "sha": "77eb169ffd2ed495"
+    },
+    {
+      "path": "img/e-1f41e.webp",
+      "bytes": 16148,
+      "sha": "0ba1a1d31fb5127a"
+    },
+    {
+      "path": "lesson.json",
+      "bytes": 7826,
+      "sha": "35276378339ba100"
+    }
+  ],
+  "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"
+}

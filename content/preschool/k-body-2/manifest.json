@@ -11,7 +11,7 @@
   ],
   "note": "Chủ đề Cơ thể · bài 2 theo Thông tư 50 (lĩnh vực làm quen tiếng Anh tự chọn). Hình: emoji. Lời, chant, truyện tự soạn. Giọng: Kokoro-82M.",
   "path": "preschool/k-body-2",
-  "bytes": 597209,
+  "bytes": 584091,
   "files": [
     {
       "path": "audio/.tts.json",
@@ -189,11 +189,6 @@
       "sha": "cba4425a5546c7c5"
     },
     {
-      "path": "img/e-1f590.webp",
-      "bytes": 13046,
-      "sha": "088d38e9dc6f667d"
-    },
-    {
       "path": "img/e-1f642.webp",
       "bytes": 16094,
       "sha": "141d3bbe2d5d647a"
@@ -215,8 +210,8 @@
     },
     {
       "path": "lesson.json",
-      "bytes": 8387,
-      "sha": "11a11057ba3d0de0"
+      "bytes": 8327,
+      "sha": "c0032e3814bb9da9"
     },
     {
       "path": "listening.json",
@@ -225,8 +220,8 @@
     },
     {
       "path": "words.json",
-      "bytes": 1138,
-      "sha": "72bedd315103022b"
+      "bytes": 1126,
+      "sha": "72c3a1dc44faaa6b"
     }
   ],
   "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"

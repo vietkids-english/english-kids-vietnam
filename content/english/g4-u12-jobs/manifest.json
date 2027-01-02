@@ -11,7 +11,7 @@
   ],
   "note": "Bám tên Unit và từ vựng cơ bản của Tiếng Anh 4 Global Success; lời, hội thoại, chant, bài tập tự soạn (không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.",
   "path": "english/g4-u12-jobs",
-  "bytes": 2192525,
+  "bytes": 2184921,
   "files": [
     {
       "path": "audio/.tts.json",
@@ -642,11 +642,6 @@
       "path": "img/e-1f436.webp",
       "bytes": 15852,
       "sha": "3cfe29ae2a9ec76d"
-    },
-    {
-      "path": "img/e-1f469.webp",
-      "bytes": 7604,
-      "sha": "2b5acdd24f50d31d"
     },
     {
       "path": "img/e-1f46e.webp",

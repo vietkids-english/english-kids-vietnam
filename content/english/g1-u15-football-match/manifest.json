@@ -11,7 +11,7 @@
   ],
   "note": "Bám tên Unit và từ vựng cơ bản của Tiếng Anh 1 Global Success; lời, hội thoại, chant, bài tập tự soạn (không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.",
   "path": "english/g1-u15-football-match",
-  "bytes": 2058112,
+  "bytes": 2037450,
   "files": [
     {
       "path": "audio/.tts.json",
@@ -599,11 +599,6 @@
       "sha": "88fc45df2979e080"
     },
     {
-      "path": "img/e-1f469.webp",
-      "bytes": 7604,
-      "sha": "2b5acdd24f50d31d"
-    },
-    {
       "path": "img/e-1f475.webp",
       "bytes": 10448,
       "sha": "f4ce7252d2ed912d"
@@ -622,11 +617,6 @@
       "path": "img/e-1f58a.webp",
       "bytes": 5962,
       "sha": "88b337f647a2e16d"
-    },
-    {
-      "path": "img/e-1f590.webp",
-      "bytes": 13046,
-      "sha": "088d38e9dc6f667d"
     },
     {
       "path": "img/e-1f642.webp",
@@ -685,8 +675,8 @@
     },
     {
       "path": "lesson.json",
-      "bytes": 28599,
-      "sha": "21b66c39f22f1812"
+      "bytes": 28587,
+      "sha": "cf27d9895175c689"
     }
   ],
   "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"

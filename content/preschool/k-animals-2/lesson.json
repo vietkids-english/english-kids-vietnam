@@ -229,7 +229,8 @@
       },
       {
        "img": "🐭",
-       "bin": 1
+       "bin": 1,
+       "scale": 0.45
       },
       {
        "img": "img/e-1f43b.webp",
@@ -237,7 +238,8 @@
       },
       {
        "img": "img/e-1f41c.webp",
-       "bin": 1
+       "bin": 1,
+       "scale": 0.4
       }
      ]
     },

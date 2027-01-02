@@ -28,7 +28,7 @@
   {
    "word": "gym",
    "vi": "phòng thể dục",
-   "img": "img/e-1f938.webp",
+   "img": "🤸",
    "audio": "audio/w-gym.mp3",
    "tags": [
     "rooms"
@@ -266,7 +266,7 @@
       },
       {
        "left": {
-        "img": "img/e-1f938.webp"
+        "img": "🤸"
        },
        "right": "gym",
        "audio": "audio/w-gym.mp3"
@@ -363,7 +363,7 @@
        "img": "🚻"
       },
       {
-       "img": "img/e-1f938.webp"
+       "img": "🤸"
       },
       {
        "img": "img/e-1f3a8.webp"
@@ -404,7 +404,7 @@
        "img": "img/e-1f4bb.webp"
       },
       {
-       "img": "img/e-1f938.webp"
+       "img": "🤸"
       }
      ],
      "answer": 0
@@ -1503,7 +1503,7 @@
       },
       {
        "word": "gym",
-       "img": "img/e-1f938.webp",
+       "img": "🤸",
        "audio": "audio/w-gym.mp3"
       },
       {

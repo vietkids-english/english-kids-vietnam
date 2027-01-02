@@ -115,19 +115,22 @@
        "left": {
         "text": "🔵"
        },
-       "right": "circle"
+       "right": "circle",
+       "audio": "audio/w-circle.mp3"
       },
       {
        "left": {
         "text": "🟥"
        },
-       "right": "square"
+       "right": "square",
+       "audio": "audio/w-square.mp3"
       },
       {
        "left": {
         "text": "🔺"
        },
-       "right": "triangle"
+       "right": "triangle",
+       "audio": "audio/w-triangle.mp3"
       }
      ]
     }
@@ -166,17 +169,22 @@
    ],
    "activities": [
     {
-     "id": "or-1",
-     "type": "order",
-     "prompt": "Make the sentence.",
-     "promptVi": "Xếp thành câu.",
-     "words": [
-      "It",
-      "is",
-      "a",
-      "big",
-      "circle."
-     ]
+     "id": "li-t1",
+     "type": "listen",
+     "promptVi": "Nghe rồi chọn hình đúng.",
+     "audio": "audio/q-li-t1.mp3",
+     "choices": [
+      {
+       "text": "🔵"
+      },
+      {
+       "text": "🔺"
+      },
+      {
+       "text": "🟥"
+      }
+     ],
+     "answer": 0
     },
     {
      "id": "fi-1",

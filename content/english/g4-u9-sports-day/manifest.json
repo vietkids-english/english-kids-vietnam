@@ -11,7 +11,7 @@
   ],
   "note": "Bám tên Unit và từ vựng cơ bản của Tiếng Anh 4 Global Success; lời, hội thoại, chant, bài tập tự soạn (không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.",
   "path": "english/g4-u9-sports-day",
-  "bytes": 2228934,
+  "bytes": 2210910,
   "files": [
     {
       "path": "audio/.tts.json",
@@ -714,11 +714,6 @@
       "sha": "7dcd1aa05f7f000e"
     },
     {
-      "path": "img/e-1f938.webp",
-      "bytes": 17988,
-      "sha": "62951e892cdc9004"
-    },
-    {
       "path": "img/e-1f947.webp",
       "bytes": 5624,
       "sha": "290317d93f5d8263"
@@ -765,8 +760,8 @@
     },
     {
       "path": "lesson.json",
-      "bytes": 44631,
-      "sha": "655274366c0c840d"
+      "bytes": 44595,
+      "sha": "bcf4c6a4d21f6fd1"
     }
   ],
   "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"

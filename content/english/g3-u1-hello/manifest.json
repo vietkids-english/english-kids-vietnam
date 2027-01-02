@@ -11,7 +11,7 @@
   ],
   "note": "Bám tên Unit và từ vựng cơ bản của Tiếng Anh 3 Global Success; lời, hội thoại, chant, bài tập tự soạn (không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.",
   "path": "english/g3-u1-hello",
-  "bytes": 1766137,
+  "bytes": 1758533,
   "files": [
     {
       "path": "audio/.tts.json",
@@ -502,11 +502,6 @@
       "path": "img/e-1f452.webp",
       "bytes": 7366,
       "sha": "86e44524d5e6dcd0"
-    },
-    {
-      "path": "img/e-1f469.webp",
-      "bytes": 7604,
-      "sha": "2b5acdd24f50d31d"
     },
     {
       "path": "img/e-1f474.webp",

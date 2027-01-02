@@ -11,7 +11,7 @@
   ],
   "note": "Bám tên Unit và từ vựng cơ bản của Tiếng Anh 2 Global Success; lời, hội thoại, chant, bài tập tự soạn (không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.",
   "path": "english/g2-u11-playground",
-  "bytes": 2118124,
+  "bytes": 2100124,
   "files": [
     {
       "path": "audio/.tts.json",
@@ -584,11 +584,6 @@
       "sha": "8a8d457c1a52aac5"
     },
     {
-      "path": "img/e-1f938.webp",
-      "bytes": 17988,
-      "sha": "62951e892cdc9004"
-    },
-    {
       "path": "img/e-1fa81.webp",
       "bytes": 6106,
       "sha": "72993c73e3c12e2a"
@@ -625,8 +620,8 @@
     },
     {
       "path": "lesson.json",
-      "bytes": 29191,
-      "sha": "afb5aa5dba9388be"
+      "bytes": 29179,
+      "sha": "c5f22822cc11560f"
     }
   ],
   "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"

@@ -115,19 +115,22 @@
        "left": {
         "text": "6"
        },
-       "right": "six"
+       "right": "six",
+       "audio": "audio/w-six.mp3"
       },
       {
        "left": {
         "text": "8"
        },
-       "right": "eight"
+       "right": "eight",
+       "audio": "audio/w-eight.mp3"
       },
       {
        "left": {
         "text": "10"
        },
-       "right": "ten"
+       "right": "ten",
+       "audio": "audio/w-ten.mp3"
       }
      ]
     }
@@ -166,17 +169,22 @@
    ],
    "activities": [
     {
-     "id": "or-1",
-     "type": "order",
-     "prompt": "Make the sentence.",
-     "promptVi": "Xếp thành câu.",
-     "words": [
-      "I",
-      "can",
-      "count",
-      "to",
-      "ten."
-     ]
+     "id": "li-t1",
+     "type": "listen",
+     "promptVi": "Nghe rồi chọn hình đúng.",
+     "audio": "audio/q-li-t1.mp3",
+     "choices": [
+      {
+       "text": "🎈🎈🎈🎈🎈🎈🎈🎈🎈🎈"
+      },
+      {
+       "text": "🎈🎈🎈🎈🎈🎈"
+      },
+      {
+       "text": "🎈🎈🎈🎈🎈🎈🎈🎈"
+      }
+     ],
+     "answer": 0
     },
     {
      "id": "fi-1",

@@ -885,7 +885,7 @@
      "type": "speak",
      "prompt": "Listen and say.",
      "promptVi": "Nghe rồi nói theo.",
-     "img": "img/e-1f938.webp",
+     "img": "🤸",
      "audio": "audio/p-skip.mp3",
      "say": "skip"
     },

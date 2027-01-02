@@ -11,7 +11,7 @@
   ],
   "note": "Bám tên Unit và từ vựng cơ bản của Tiếng Anh 4 Global Success; lời, hội thoại, chant, bài tập tự soạn (không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.",
   "path": "english/g4-u3-my-week",
-  "bytes": 2249086,
+  "bytes": 2231038,
   "files": [
     {
       "path": "audio/.tts.json",
@@ -624,11 +624,6 @@
       "sha": "88977ba6088c2183"
     },
     {
-      "path": "img/e-1f938.webp",
-      "bytes": 17988,
-      "sha": "62951e892cdc9004"
-    },
-    {
       "path": "img/e-1f9f9.webp",
       "bytes": 10028,
       "sha": "4f7b31e5d6bdc889"
@@ -650,8 +645,8 @@
     },
     {
       "path": "lesson.json",
-      "bytes": 39486,
-      "sha": "615c4a52b9d89345"
+      "bytes": 39426,
+      "sha": "36208e7f1efad76c"
     }
   ],
   "copyright": "© 2026 VietKids English · CC BY-NC-SA 4.0 · nghiêm cấm kinh doanh"

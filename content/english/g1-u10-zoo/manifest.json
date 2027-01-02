@@ -11,7 +11,7 @@
   ],
   "note": "Bám tên Unit và từ vựng cơ bản của Tiếng Anh 1 Global Success; lời, hội thoại, chant, bài tập tự soạn (không chép sách). Từ vựng, mẫu câu cần đối chiếu sách.",
   "path": "english/g1-u10-zoo",
-  "bytes": 2322657,
+  "bytes": 2315053,
   "files": [
     {
       "path": "audio/.tts.json",
@@ -577,11 +577,6 @@
       "path": "img/e-1f43c.webp",
       "bytes": 14274,
       "sha": "47fcc54b9e0c19ba"
-    },
-    {
-      "path": "img/e-1f469.webp",
-      "bytes": 7604,
-      "sha": "2b5acdd24f50d31d"
     },
     {
       "path": "img/e-1f476.webp",

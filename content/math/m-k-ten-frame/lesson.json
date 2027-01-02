@@ -1,0 +1,399 @@
+{
+ "id": "m-k-ten-frame",
+ "strand": "C",
+ "grade": "k",
+ "title": "Ten frame",
+ "titleVi": "Khung 10 ô, gộp cho đủ 10",
+ "emoji": "🔟",
+ "region": "counting-cove",
+ "words": [
+  {
+   "word": "ten frame",
+   "vi": "khung 10 ô",
+   "img": "img/tf-4.w.svg",
+   "audio": "audio/w-ten-frame.mp3"
+  },
+  {
+   "word": "full",
+   "vi": "đầy (đủ 10)",
+   "img": "img/tf-10.w.svg",
+   "audio": "audio/w-full.mp3"
+  },
+  {
+   "word": "empty",
+   "vi": "ô trống",
+   "img": "img/tf-0.w.svg",
+   "audio": "audio/w-empty.mp3"
+  },
+  {
+   "word": "make ten",
+   "vi": "gộp cho đủ 10",
+   "img": "img/tf-7-3.w.svg",
+   "audio": "audio/w-make-ten.mp3"
+  }
+ ],
+ "patterns": [
+  "I see ___ dots.",
+  "___ and ___ make ten."
+ ],
+ "review": "Dùng vỉ trứng hoặc khay đá 10 ô: con bỏ hạt vào từng ô, đếm ô trống rồi nói \"Seven and three make ten\".",
+ "steps": [
+  {
+   "kind": "warmup",
+   "icon": "🎵",
+   "title": "Chant",
+   "vi": "Khởi động: chant toán",
+   "chant": {
+    "audio": "audio/chant.mp3",
+    "lines": [
+     "Ten little boxes in a frame,",
+     "Fill them up, let's play a game!",
+     "Seven and three, that makes ten!",
+     "Count them all and start again!"
+    ],
+    "imgs": [
+     "img/tf-0.w.svg",
+     "img/tf-10.w.svg",
+     "img/tf-7-3.w.svg",
+     "img/tf-10.w.svg"
+    ]
+   }
+  },
+  {
+   "kind": "terms",
+   "icon": "📖",
+   "title": "Math words",
+   "vi": "Thuật ngữ",
+   "activities": [
+    {
+     "id": "fc-0",
+     "type": "flashcard",
+     "word": "ten frame",
+     "vi": "khung 10 ô",
+     "img": "img/tf-4.w.svg",
+     "audio": "audio/w-ten-frame.mp3"
+    },
+    {
+     "id": "fc-1",
+     "type": "flashcard",
+     "word": "full",
+     "vi": "đầy (đủ 10)",
+     "img": "img/tf-10.w.svg",
+     "audio": "audio/w-full.mp3"
+    },
+    {
+     "id": "fc-2",
+     "type": "flashcard",
+     "word": "empty",
+     "vi": "ô trống",
+     "img": "img/tf-0.w.svg",
+     "audio": "audio/w-empty.mp3"
+    },
+    {
+     "id": "fc-3",
+     "type": "flashcard",
+     "word": "make ten",
+     "vi": "gộp cho đủ 10",
+     "img": "img/tf-7-3.w.svg",
+     "audio": "audio/w-make-ten.mp3"
+    },
+    {
+     "id": "ma-1",
+     "type": "match",
+     "prompt": "Match.",
+     "promptVi": "Nối cho đúng.",
+     "pairs": [
+      {
+       "left": {
+        "img": "img/tf-5.w.svg"
+       },
+       "right": "five",
+       "audio": "audio/w-five.mp3"
+      },
+      {
+       "left": {
+        "img": "img/tf-8.w.svg"
+       },
+       "right": "eight",
+       "audio": "audio/w-eight.mp3"
+      },
+      {
+       "left": {
+        "img": "img/tf-10.w.svg"
+       },
+       "right": "ten",
+       "audio": "audio/w-ten.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "patterns",
+   "icon": "💬",
+   "title": "Talk",
+   "vi": "Mẫu câu",
+   "dialogue": [
+    {
+     "who": "sam",
+     "text": "Look at my ten frame.",
+     "vi": "Nhìn khung 10 ô của mình này.",
+     "audio": "audio/d1.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "I see seven dots.",
+     "vi": "Mình thấy bảy chấm.",
+     "audio": "audio/d2.mp3"
+    },
+    {
+     "who": "sam",
+     "text": "How many more to make ten?",
+     "vi": "Cần thêm mấy chấm nữa cho đủ mười?",
+     "audio": "audio/d3.mp3"
+    },
+    {
+     "who": "pu",
+     "text": "Three more! Seven and three make ten!",
+     "vi": "Thêm ba! Bảy và ba gộp lại là mười!",
+     "audio": "audio/d4.mp3"
+    }
+   ],
+   "activities": [
+    {
+     "id": "li-t1",
+     "type": "listen",
+     "promptVi": "Nghe rồi chọn hình đúng.",
+     "audio": "audio/q-li-t1.mp3",
+     "choices": [
+      {
+       "img": "img/tf-6.w.svg"
+      },
+      {
+       "img": "img/tf-8.w.svg"
+      },
+      {
+       "img": "img/tf-4.w.svg"
+      }
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "kind": "practice",
+   "icon": "🎲",
+   "title": "Play",
+   "vi": "Luyện tập",
+   "activities": [
+    {
+     "id": "ch-1",
+     "type": "choice",
+     "prompt": "How many dots?",
+     "choices": [
+      {
+       "text": "6"
+      },
+      {
+       "text": "7"
+      },
+      {
+       "text": "8"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-1.mp3",
+     "img": "img/tf-7.w.svg"
+    },
+    {
+     "id": "li-1",
+     "type": "listen",
+     "promptVi": "Nghe rồi chọn hình đúng.",
+     "audio": "audio/q-li-1.mp3",
+     "choices": [
+      {
+       "img": "img/tf-8.w.svg"
+      },
+      {
+       "img": "img/tf-6.w.svg"
+      },
+      {
+       "img": "img/tf-9.w.svg"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "co-1",
+     "type": "count",
+     "prompt": "Count the eggs.",
+     "promptVi": "Chạm đếm từng cái rồi chọn số.",
+     "thing": "img/e-1f95a.webp",
+     "n": 10,
+     "choices": [
+      8,
+      9,
+      10
+     ],
+     "audio": "audio/q-co-1.mp3"
+    },
+    {
+     "id": "ch-2",
+     "type": "choice",
+     "prompt": "How many more to make ten?",
+     "choices": [
+      {
+       "text": "2"
+      },
+      {
+       "text": "3"
+      },
+      {
+       "text": "4"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-2.mp3",
+     "img": "img/tf-7.w.svg"
+    },
+    {
+     "id": "ch-3",
+     "type": "choice",
+     "prompt": "How many more to make ten?",
+     "choices": [
+      {
+       "text": "1"
+      },
+      {
+       "text": "2"
+      },
+      {
+       "text": "3"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-3.mp3",
+     "img": "img/tf-9.w.svg"
+    },
+    {
+     "id": "ch-4",
+     "type": "choice",
+     "prompt": "Which one makes ten?",
+     "choices": [
+      {
+       "img": "img/tf-6-4.w.svg"
+      },
+      {
+       "img": "img/tf-5-3.w.svg"
+      },
+      {
+       "img": "img/tf-4-4.w.svg"
+      }
+     ],
+     "answer": 0,
+     "audio": "audio/q-ch-4.mp3"
+    },
+    {
+     "id": "li-2",
+     "type": "listen",
+     "promptVi": "Nghe rồi chọn hình đúng.",
+     "audio": "audio/q-li-2.mp3",
+     "choices": [
+      {
+       "img": "img/tf-5-2.w.svg"
+      },
+      {
+       "img": "img/tf-5-4.w.svg"
+      },
+      {
+       "img": "img/tf-3-2.w.svg"
+      }
+     ],
+     "answer": 0
+    },
+    {
+     "id": "ch-5",
+     "type": "choice",
+     "prompt": "How many more to make ten?",
+     "choices": [
+      {
+       "text": "4"
+      },
+      {
+       "text": "5"
+      },
+      {
+       "text": "6"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-ch-5.mp3",
+     "img": "img/tf-5.w.svg"
+    }
+   ]
+  },
+  {
+   "kind": "problem",
+   "icon": "🧩",
+   "title": "Story",
+   "vi": "Toán có lời văn",
+   "story": {
+    "text": "Lan has 6 eggs. Her egg box has 10 places.",
+    "vi": "Lan có 6 quả trứng. Hộp trứng có 10 chỗ.",
+    "img": "🥚🥚🥚🥚🥚🥚",
+    "audio": "audio/story.mp3"
+   },
+   "activities": [
+    {
+     "id": "pr-1",
+     "type": "choice",
+     "prompt": "How many more eggs can go in the box?",
+     "choices": [
+      {
+       "text": "3"
+      },
+      {
+       "text": "4"
+      },
+      {
+       "text": "5"
+      }
+     ],
+     "answer": 1,
+     "audio": "audio/q-pr-1.mp3",
+     "img": "img/tf-6.w.svg"
+    }
+   ]
+  },
+  {
+   "kind": "speak",
+   "icon": "🎤",
+   "title": "Say it",
+   "vi": "Nói đáp án",
+   "activities": [
+    {
+     "id": "sp-1",
+     "type": "speak",
+     "img": "img/tf-7-3.w.svg",
+     "say": "Seven and three make ten.",
+     "audio": "audio/s1.mp3",
+     "accept": [
+      "7 and 3 make 10",
+      "seven three ten"
+     ]
+    },
+    {
+     "id": "sp-2",
+     "type": "speak",
+     "img": "img/tf-8.w.svg",
+     "say": "I see eight dots.",
+     "audio": "audio/s2.mp3",
+     "accept": [
+      "eight dots",
+      "8 dots"
+     ]
+    }
+   ]
+  }
+ ]
+}
